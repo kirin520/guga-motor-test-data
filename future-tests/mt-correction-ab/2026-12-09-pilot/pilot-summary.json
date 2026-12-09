@@ -1,0 +1,103 @@
+{
+  "status": "four_pilots_complete",
+  "rightConfigurationUnchanged": true,
+  "trials": [
+    {
+      "trial": "trial-001",
+      "configuration": "A",
+      "direction": 1,
+      "startupSustainedMs": 303.494,
+      "startupPeakRpm": 12.677,
+      "risePeakRpm": 24.481,
+      "fallTroughRpm": 4.479,
+      "riseT90Ms": 74.849,
+      "fallT90Ms": 94.59,
+      "riseSettlingMs": 2464.849,
+      "fallSettlingMs": 4124.522,
+      "steadySpeedRpm": [
+        10.094081632653062,
+        20.082479591836734,
+        10.04365306122449
+      ],
+      "riseMaxMtCorrectionRpm": 3.071765343270458,
+      "fallMinMtCorrectionRpm": -3.051341371573181,
+      "wheelSamples": 3654,
+      "stateSamples": 352,
+      "traceSamples": 36,
+      "supplyVoltageV": null
+    },
+    {
+      "trial": "trial-002",
+      "configuration": "B",
+      "direction": -1,
+      "startupSustainedMs": 1031.114,
+      "startupPeakRpm": 19.125,
+      "risePeakRpm": 21.187,
+      "fallTroughRpm": 8.391,
+      "riseT90Ms": 109.498,
+      "fallT90Ms": 120.021,
+      "riseSettlingMs": 474.434,
+      "fallSettlingMs": 930.022,
+      "steadySpeedRpm": [
+        -10.007071428571429,
+        -20.151826530612244,
+        -10.047428571428572
+      ],
+      "riseMaxMtCorrectionRpm": 0.0,
+      "fallMinMtCorrectionRpm": 0.0,
+      "wheelSamples": 3633,
+      "stateSamples": 351,
+      "traceSamples": 36,
+      "supplyVoltageV": null
+    },
+    {
+      "trial": "trial-003",
+      "configuration": "A",
+      "direction": -1,
+      "startupSustainedMs": 400.466,
+      "startupPeakRpm": 13.479,
+      "risePeakRpm": 24.017,
+      "fallTroughRpm": 4.637,
+      "riseT90Ms": 81.022,
+      "fallT90Ms": 111.328,
+      "riseSettlingMs": 2611.022,
+      "fallSettlingMs": 1671.327,
+      "steadySpeedRpm": [
+        -9.904673469387754,
+        -20.216714285714286,
+        -9.919071428571428
+      ],
+      "riseMaxMtCorrectionRpm": 3.0186630168575377,
+      "fallMinMtCorrectionRpm": -2.793999328187491,
+      "wheelSamples": 3627,
+      "stateSamples": 351,
+      "traceSamples": 36,
+      "supplyVoltageV": null
+    },
+    {
+      "trial": "trial-004",
+      "configuration": "B",
+      "direction": 1,
+      "startupSustainedMs": 234.958,
+      "startupPeakRpm": 11.479,
+      "risePeakRpm": 21.671,
+      "fallTroughRpm": 8.453,
+      "riseT90Ms": 134.276,
+      "fallT90Ms": 139.527,
+      "riseSettlingMs": 489.343,
+      "fallSettlingMs": 459.527,
+      "steadySpeedRpm": [
+        10.005948979591837,
+        20.023907216494845,
+        9.976010204081632
+      ],
+      "riseMaxMtCorrectionRpm": 0.0,
+      "fallMinMtCorrectionRpm": 0.0,
+      "wheelSamples": 3635,
+      "stateSamples": 352,
+      "traceSamples": 36,
+      "supplyVoltageV": null
+    }
+  ],
+  "nextPlannedTrial": "trial-005"
+}

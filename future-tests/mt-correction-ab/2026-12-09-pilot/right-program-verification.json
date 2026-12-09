@@ -1,0 +1,14 @@
+{
+  "firmware": "2.0.2-dev-pcb1.4",
+  "sourceCommit": "eb7935d3c8f464d4489a8187e7caebbe41f30113",
+  "rightNode": 1,
+  "programSha256": "99a0ff3e07bae337ef3e9bea035c6de2490bbc0aea6dba13ef311ba36bb67cfd",
+  "programmedAndComparedBytes": 104848,
+  "settingsSha256": "f5efa412b382c8b5e6ab35a7af8c3bb3905bf818d8986650f7bbdfce700cf7ae",
+  "verifiedBackup": "artifacts\\mt-correction-ab\\right-before-flash-20261209-202324",
+  "parameterReadbackMatches": true,
+  "volatileCoordinateZeroBefore": 3748,
+  "volatileCoordinateZeroAfter": 4714,
+  "recorderWords": 9,
+  "ready": true
+}
