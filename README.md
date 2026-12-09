@@ -12,5 +12,7 @@
 ## 分析报告与后续计划
 
 - [右轮速度控制分析：数据复算、问题假设、MT 慢修正 A/B 及下一轮测试计划](2026-12-09/right-startup-speed-steps/CONTROL_ANALYSIS_AND_TEST_PLAN.md)
+- [正式 8 条 MT 慢修正 A/B 数据独立复核与异常起动分析](future-tests/mt-correction-ab/2026-12-09-complete/CONTROL_ANALYSIS_REVIEW.md)
+- [下一阶段具体实验步骤：采样时序、起动标定、S 策略、C 慢修正及组合验收](future-tests/mt-correction-ab/NEXT_EXPERIMENT_PROTOCOL.md)
 
 右轮试验均使用 PCB1.4 节点 1、前馈＋PI 和固定 GMR 测速窗口。功能验证和重复起动试验使用 Product 2.0.1-dev-pcb1.4（`ed4f8ba`），MT 慢修正 A/B 试跑及正式对照使用带连续控制状态记录的 Product 2.0.2-dev-pcb1.4（`eb7935d`）。车轮架空，供电电压未记录。
