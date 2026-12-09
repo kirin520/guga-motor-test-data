@@ -1,0 +1,171 @@
+{
+  "direction": "reverse",
+  "angleDeg": 0,
+  "qualifiedDutyPermille": 65,
+  "nextLowerDutyPermille": 60,
+  "trials": {
+    "70": [
+      {
+        "signedDutyPermille": -70,
+        "startAngleDeg": 358.26416015625,
+        "samples": 18,
+        "busVoltageV": null,
+        "motorTemperatureC": null,
+        "startup32": {
+          "started": true,
+          "first_progress_ms": 19.069,
+          "confirmed_ms": 99.071,
+          "output_progress_counts": 269,
+          "motor_progress_counts": 503
+        },
+        "startup46": {
+          "started": true,
+          "first_progress_ms": 19.069,
+          "confirmed_ms": 99.071,
+          "output_progress_counts": 269,
+          "motor_progress_counts": 503
+        }
+      },
+      {
+        "signedDutyPermille": -70,
+        "startAngleDeg": 356.693115234375,
+        "samples": 18,
+        "busVoltageV": null,
+        "motorTemperatureC": null,
+        "startup32": {
+          "started": true,
+          "first_progress_ms": 15.072,
+          "confirmed_ms": 95.005,
+          "output_progress_counts": 142,
+          "motor_progress_counts": 265
+        },
+        "startup46": {
+          "started": true,
+          "first_progress_ms": 15.072,
+          "confirmed_ms": 95.005,
+          "output_progress_counts": 142,
+          "motor_progress_counts": 265
+        }
+      }
+    ],
+    "65": [
+      {
+        "signedDutyPermille": -65,
+        "startAngleDeg": 0.68115234375,
+        "samples": 18,
+        "busVoltageV": null,
+        "motorTemperatureC": null,
+        "startup32": {
+          "started": false
+        },
+        "startup46": {
+          "started": false
+        }
+      },
+      {
+        "signedDutyPermille": -65,
+        "startAngleDeg": 0.615234375,
+        "samples": 18,
+        "busVoltageV": null,
+        "motorTemperatureC": null,
+        "startup32": {
+          "started": true,
+          "first_progress_ms": 38.172,
+          "confirmed_ms": 118.181,
+          "output_progress_counts": 189,
+          "motor_progress_counts": 349
+        },
+        "startup46": {
+          "started": true,
+          "first_progress_ms": 38.172,
+          "confirmed_ms": 118.181,
+          "output_progress_counts": 189,
+          "motor_progress_counts": 349
+        }
+      },
+      {
+        "signedDutyPermille": -65,
+        "startAngleDeg": 359.80224609375,
+        "samples": 18,
+        "busVoltageV": null,
+        "motorTemperatureC": null,
+        "startup32": {
+          "started": true,
+          "first_progress_ms": 59.073,
+          "confirmed_ms": 139.071,
+          "output_progress_counts": 266,
+          "motor_progress_counts": 476
+        },
+        "startup46": {
+          "started": true,
+          "first_progress_ms": 59.073,
+          "confirmed_ms": 139.071,
+          "output_progress_counts": 266,
+          "motor_progress_counts": 476
+        }
+      }
+    ],
+    "60": [
+      {
+        "signedDutyPermille": -60,
+        "startAngleDeg": 358.494873046875,
+        "samples": 18,
+        "busVoltageV": null,
+        "motorTemperatureC": null,
+        "startup32": {
+          "started": true,
+          "first_progress_ms": 17.071,
+          "confirmed_ms": 97.073,
+          "output_progress_counts": 132,
+          "motor_progress_counts": 295
+        },
+        "startup46": {
+          "started": true,
+          "first_progress_ms": 17.071,
+          "confirmed_ms": 97.073,
+          "output_progress_counts": 132,
+          "motor_progress_counts": 295
+        }
+      },
+      {
+        "signedDutyPermille": -60,
+        "startAngleDeg": 359.439697265625,
+        "samples": 18,
+        "busVoltageV": null,
+        "motorTemperatureC": null,
+        "startup32": {
+          "started": false
+        },
+        "startup46": {
+          "started": false
+        }
+      },
+      {
+        "signedDutyPermille": -60,
+        "startAngleDeg": 359.67041015625,
+        "samples": 18,
+        "busVoltageV": null,
+        "motorTemperatureC": null,
+        "startup32": {
+          "started": false
+        },
+        "startup46": {
+          "started": false
+        }
+      },
+      {
+        "signedDutyPermille": -60,
+        "startAngleDeg": 359.725341796875,
+        "samples": 18,
+        "busVoltageV": null,
+        "motorTemperatureC": null,
+        "startup32": {
+          "started": false
+        },
+        "startup46": {
+          "started": false
+        }
+      }
+    ]
+  }
+}

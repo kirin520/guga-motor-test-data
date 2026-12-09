@@ -1,0 +1,28 @@
+{
+  "direction": 1,
+  "targetRpm": 10,
+  "diagnosticSamples": 142,
+  "spanUs": 2710330,
+  "wheelSamples": 616,
+  "eventsUs": {
+    "targetAcceptUs": 86556237,
+    "startRxUs": 86586342,
+    "runAuthorizedUs": 86586524,
+    "bridgePrepareUs": 86645028,
+    "firstPwmWriteUs": 86645042,
+    "firstPwmAppliedUs": 86650025,
+    "firstGmrMotionUs": 86659032,
+    "firstMtMotionUs": 86659032,
+    "sustainedMotionUs": 87304033,
+    "sustainedMotionConfirmedUs": 87394033
+  },
+  "delaysUs": {
+    "targetAcceptToStartRx": 30105,
+    "startRxToFirstPwmWrite": 58700,
+    "firstPwmAppliedToSustainedMotion": 654008
+  },
+  "peakMtRpm": 22.543,
+  "peakAppliedPwmPermille": 99,
+  "tailMedianAppliedPwmPermille": 54,
+  "sustainedCanMsFromTarget": 747.796
+}

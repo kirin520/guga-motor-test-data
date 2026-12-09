@@ -1,0 +1,30 @@
+{
+  "direction": -1,
+  "targetRpm": -10,
+  "diagnosticSamples": 142,
+  "spanUs": 2695355,
+  "wheelSamples": 618,
+  "eventsUs": {
+    "targetAcceptUs": 1220981673,
+    "startRxUs": 1221030667,
+    "runAuthorizedUs": 1221030857,
+    "bridgePrepareUs": 1221089298,
+    "firstPwmWriteUs": 1221089312,
+    "firstPwmAppliedUs": 1221094026,
+    "firstGmrMotionUs": 1221099129,
+    "firstMtMotionUs": 1221164100,
+    "sustainedMotionUs": 1221174100,
+    "sustainedMotionConfirmedUs": 1221269216
+  },
+  "delaysUs": {
+    "targetAcceptToStartRx": 48994,
+    "startRxToFirstPwmWrite": 58645,
+    "firstPwmAppliedToSustainedMotion": 80074
+  },
+  "peakMtRpm": 12.993,
+  "peakAppliedPwmPermille": 71,
+  "tailMedianAppliedPwmPermille": 57.0,
+  "sustainedCanMsFromTarget": 192.427,
+  "angleGapDeg": 0.2197265625,
+  "folder": "candidate-reverse-retry-02"
+}

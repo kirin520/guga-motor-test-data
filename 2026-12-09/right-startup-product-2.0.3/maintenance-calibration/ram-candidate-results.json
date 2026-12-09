@@ -1,0 +1,62 @@
+{
+  "forward": {
+    "direction": 1,
+    "targetRpm": 10,
+    "diagnosticSamples": 142,
+    "spanUs": 2710242,
+    "wheelSamples": 623,
+    "eventsUs": {
+      "targetAcceptUs": 1050647785,
+      "startRxUs": 1050703375,
+      "runAuthorizedUs": 1050703557,
+      "bridgePrepareUs": 1050760026,
+      "firstPwmWriteUs": 1050760039,
+      "firstPwmAppliedUs": 1050765027,
+      "firstGmrMotionUs": 1050769033,
+      "firstMtMotionUs": 1050799203,
+      "sustainedMotionUs": 1050814098,
+      "sustainedMotionConfirmedUs": 1050904100
+    },
+    "delaysUs": {
+      "targetAcceptToStartRx": 55590,
+      "startRxToFirstPwmWrite": 56664,
+      "firstPwmAppliedToSustainedMotion": 49071
+    },
+    "peakMtRpm": 13.267,
+    "peakAppliedPwmPermille": 68,
+    "tailMedianAppliedPwmPermille": 54,
+    "sustainedCanMsFromTarget": 166.313,
+    "angleGapDeg": 1.153564453125,
+    "folder": "candidate-forward"
+  },
+  "reverse": {
+    "direction": -1,
+    "targetRpm": -10,
+    "diagnosticSamples": 142,
+    "spanUs": 2695355,
+    "wheelSamples": 618,
+    "eventsUs": {
+      "targetAcceptUs": 1220981673,
+      "startRxUs": 1221030667,
+      "runAuthorizedUs": 1221030857,
+      "bridgePrepareUs": 1221089298,
+      "firstPwmWriteUs": 1221089312,
+      "firstPwmAppliedUs": 1221094026,
+      "firstGmrMotionUs": 1221099129,
+      "firstMtMotionUs": 1221164100,
+      "sustainedMotionUs": 1221174100,
+      "sustainedMotionConfirmedUs": 1221269216
+    },
+    "delaysUs": {
+      "targetAcceptToStartRx": 48994,
+      "startRxToFirstPwmWrite": 58645,
+      "firstPwmAppliedToSustainedMotion": 80074
+    },
+    "peakMtRpm": 12.993,
+    "peakAppliedPwmPermille": 71,
+    "tailMedianAppliedPwmPermille": 57.0,
+    "sustainedCanMsFromTarget": 192.427,
+    "angleGapDeg": 0.2197265625,
+    "folder": "candidate-reverse-retry-02"
+  }
+}

@@ -8,6 +8,7 @@
 | 2026-12-09 | 右轮架空速度试验 | [10 rpm 重复起动与转动中的 10 → 20 → 10 rpm 阶跃](2026-12-09/right-startup-speed-steps/) |
 | 2026-12-09 | 右轮 MT 慢修正 A/B 试跑 | [四条有效试次、初步分析和改进方向](future-tests/mt-correction-ab/2026-12-09-pilot/) |
 | 2026-12-09 | 右轮 MT 慢修正正式对照 | [八条正式试次、角度配对、复算结果和原始数据](future-tests/mt-correction-ab/2026-12-09-complete/) |
+| 2026-12-09 | 右轮 Product 2.0.3 起动标定与前馈验证 | [起动事件、起转与维持占空比、前馈候选对照](2026-12-09/right-startup-product-2.0.3/) |
 
 ## 分析报告与后续计划
 
@@ -15,4 +16,4 @@
 - [正式 8 条 MT 慢修正 A/B 数据独立复核与异常起动分析](future-tests/mt-correction-ab/2026-12-09-complete/CONTROL_ANALYSIS_REVIEW.md)
 - [下一阶段具体实验步骤：采样时序、起动标定、S 策略、C 慢修正及组合验收](future-tests/mt-correction-ab/NEXT_EXPERIMENT_PROTOCOL.md)
 
-右轮试验均使用 PCB1.4 节点 1、前馈＋PI 和固定 GMR 测速窗口。功能验证和重复起动试验使用 Product 2.0.1-dev-pcb1.4（`ed4f8ba`），MT 慢修正 A/B 试跑及正式对照使用带连续控制状态记录的 Product 2.0.2-dev-pcb1.4（`eb7935d`）。车轮架空，供电电压未记录。
+右轮试验均使用架空的 PCB1.4 节点 1。闭环试次使用前馈＋PI 和固定 GMR 测速窗口。功能验证和重复起动试验使用 Product 2.0.1-dev-pcb1.4（`ed4f8ba`），MT 慢修正 A/B 使用 Product 2.0.2-dev-pcb1.4（`eb7935d`），起动标定和前馈验证使用 Product 2.0.3-dev-pcb1.4（`848f303`）。供电电压未记录。

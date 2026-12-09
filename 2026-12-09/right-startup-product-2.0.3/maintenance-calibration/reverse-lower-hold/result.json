@@ -1,0 +1,30 @@
+{
+  "signedDutyPermille": -80,
+  "startAngleDeg": 90.94482421875,
+  "samples": 185,
+  "busVoltageV": null,
+  "motorTemperatureC": null,
+  "platforms": [
+    {
+      "dutyPermille": -80,
+      "appliedUs": 5357,
+      "motorControlCps": 459.97066261791554,
+      "outputRpm": 18.965401908246047
+    },
+    {
+      "dutyPermille": -54,
+      "appliedUs": 1022884,
+      "invalidReason": "The plateau did not settle with both encoders in the expected direction"
+    },
+    {
+      "dutyPermille": -51,
+      "appliedUs": 2043310,
+      "invalidReason": "The plateau did not settle with both encoders in the expected direction"
+    },
+    {
+      "dutyPermille": -48,
+      "appliedUs": 2824857,
+      "invalidReason": "The plateau did not settle with both encoders in the expected direction"
+    }
+  ]
+}

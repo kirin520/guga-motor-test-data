@@ -1,0 +1,637 @@
+{
+  "schema": "guga.right_startup_bench.v1",
+  "program": {
+    "node": 1,
+    "sourceCommit": "848f3030100c42b2f251028cafac56776381d644",
+    "productVersion": "2.0.3-dev-pcb1.4",
+    "programSha256": "562201d2d85da01c52f27084b554f5f2b95423884ae303cb9bea841d6763ee3b",
+    "settingsSha256BeforeAndAfter": "f5efa412b382c8b5e6ab35a7af8c3bb3905bf818d8986650f7bbdfce700cf7ae",
+    "verifiedByFlasher": true,
+    "previousRuntimeSnapshot": "../../future-tests/mt-correction-ab/2026-12-09-complete/post-formal-right.json",
+    "postProgramSnapshot": "after-program.json",
+    "canVerification": {
+      "node": 1,
+      "canFdVersion": "1.6",
+      "nominalBitRate": 500000,
+      "dataBitRate": 2000000,
+      "twoNodesFreshAfterProgramming": true
+    },
+    "flashSaveSequenceAfterRestore": 11
+  },
+  "flashRecordSequence": 11,
+  "originalSettingsReadBack": true,
+  "busVoltageV": null,
+  "motorTemperatureC": null,
+  "validRawCaptures": 55,
+  "testedRamChanges": {
+    "0x0406": 7393,
+    "0x0407": 24,
+    "0x080D": 30
+  },
+  "byDirection": {
+    "forward": {
+      "baseline": {
+        "direction": 1,
+        "targetRpm": 10,
+        "diagnosticSamples": 142,
+        "spanUs": 2710330,
+        "wheelSamples": 616,
+        "eventsUs": {
+          "targetAcceptUs": 86556237,
+          "startRxUs": 86586342,
+          "runAuthorizedUs": 86586524,
+          "bridgePrepareUs": 86645028,
+          "firstPwmWriteUs": 86645042,
+          "firstPwmAppliedUs": 86650025,
+          "firstGmrMotionUs": 86659032,
+          "firstMtMotionUs": 86659032,
+          "sustainedMotionUs": 87304033,
+          "sustainedMotionConfirmedUs": 87394033
+        },
+        "delaysUs": {
+          "targetAcceptToStartRx": 30105,
+          "startRxToFirstPwmWrite": 58700,
+          "firstPwmAppliedToSustainedMotion": 654008
+        },
+        "peakMtRpm": 22.543,
+        "peakAppliedPwmPermille": 99,
+        "tailMedianAppliedPwmPermille": 54,
+        "sustainedCanMsFromTarget": 747.796,
+        "initialMtRawAngleDeg": 180.50537109375,
+        "firstTwoSecondsCapturedIAE": 12.6917740115,
+        "iaeWindowMs": [
+          9.007,
+          1999.008
+        ],
+        "lateMeanMtRpm": 10.542377777777778,
+        "lateStdMtRpm": 0.2271952453423549
+      },
+      "ramCandidate": {
+        "direction": 1,
+        "targetRpm": 10,
+        "diagnosticSamples": 142,
+        "spanUs": 2710242,
+        "wheelSamples": 623,
+        "eventsUs": {
+          "targetAcceptUs": 1050647785,
+          "startRxUs": 1050703375,
+          "runAuthorizedUs": 1050703557,
+          "bridgePrepareUs": 1050760026,
+          "firstPwmWriteUs": 1050760039,
+          "firstPwmAppliedUs": 1050765027,
+          "firstGmrMotionUs": 1050769033,
+          "firstMtMotionUs": 1050799203,
+          "sustainedMotionUs": 1050814098,
+          "sustainedMotionConfirmedUs": 1050904100
+        },
+        "delaysUs": {
+          "targetAcceptToStartRx": 55590,
+          "startRxToFirstPwmWrite": 56664,
+          "firstPwmAppliedToSustainedMotion": 49071
+        },
+        "peakMtRpm": 13.267,
+        "peakAppliedPwmPermille": 68,
+        "tailMedianAppliedPwmPermille": 54,
+        "sustainedCanMsFromTarget": 166.313,
+        "initialMtRawAngleDeg": 181.658935546875,
+        "firstTwoSecondsCapturedIAE": 2.9698368244999998,
+        "iaeWindowMs": [
+          4.006,
+          1994.005
+        ],
+        "lateMeanMtRpm": 10.29556043956044,
+        "lateStdMtRpm": 0.22157995152650467,
+        "angleGapDeg": 1.153564453125
+      },
+      "rawStartCandidate": {
+        "selectedPermille": 75,
+        "initialCandidate": {
+          "dutyPermille": 70,
+          "qualifiedAngles": 3,
+          "testedAngles": 3,
+          "validation": [
+            {
+              "signedDutyPermille": 70,
+              "startAngleDeg": 89.703369140625,
+              "samples": 18,
+              "busVoltageV": null,
+              "motorTemperatureC": null,
+              "startup32": {
+                "started": false
+              },
+              "startup46": {
+                "started": false
+              }
+            },
+            {
+              "signedDutyPermille": 70,
+              "startAngleDeg": 179.6044921875,
+              "samples": 18,
+              "busVoltageV": null,
+              "motorTemperatureC": null,
+              "startup32": {
+                "started": true,
+                "first_progress_ms": 19.072,
+                "confirmed_ms": 99.007,
+                "output_progress_counts": 291,
+                "motor_progress_counts": 565
+              },
+              "startup46": {
+                "started": true,
+                "first_progress_ms": 19.072,
+                "confirmed_ms": 99.007,
+                "output_progress_counts": 291,
+                "motor_progress_counts": 565
+              }
+            }
+          ]
+        },
+        "retests": [
+          {
+            "dutyPermille": 75,
+            "samples": [
+              {
+                "signedDutyPermille": 75,
+                "startAngleDeg": 89.044189453125,
+                "samples": 18,
+                "busVoltageV": null,
+                "motorTemperatureC": null,
+                "startup32": {
+                  "started": true,
+                  "first_progress_ms": 14.995,
+                  "confirmed_ms": 94.994,
+                  "output_progress_counts": 282,
+                  "motor_progress_counts": 586
+                },
+                "startup46": {
+                  "started": true,
+                  "first_progress_ms": 14.995,
+                  "confirmed_ms": 94.994,
+                  "output_progress_counts": 282,
+                  "motor_progress_counts": 586
+                }
+              },
+              {
+                "signedDutyPermille": 75,
+                "startAngleDeg": 179.89013671875,
+                "samples": 18,
+                "busVoltageV": null,
+                "motorTemperatureC": null,
+                "startup32": {
+                  "started": true,
+                  "first_progress_ms": 18.072,
+                  "confirmed_ms": 98.007,
+                  "output_progress_counts": 367,
+                  "motor_progress_counts": 656
+                },
+                "startup46": {
+                  "started": true,
+                  "first_progress_ms": 18.072,
+                  "confirmed_ms": 98.007,
+                  "output_progress_counts": 367,
+                  "motor_progress_counts": 656
+                }
+              },
+              {
+                "signedDutyPermille": 75,
+                "startAngleDeg": 0.911865234375,
+                "samples": 18,
+                "busVoltageV": null,
+                "motorTemperatureC": null,
+                "startup32": {
+                  "started": true,
+                  "first_progress_ms": 36.178,
+                  "confirmed_ms": 116.181,
+                  "output_progress_counts": 525,
+                  "motor_progress_counts": 892
+                },
+                "startup46": {
+                  "started": true,
+                  "first_progress_ms": 36.178,
+                  "confirmed_ms": 116.181,
+                  "output_progress_counts": 525,
+                  "motor_progress_counts": 892
+                }
+              },
+              {
+                "signedDutyPermille": 75,
+                "startAngleDeg": 89.58251953125,
+                "samples": 18,
+                "busVoltageV": null,
+                "motorTemperatureC": null,
+                "startup32": {
+                  "started": true,
+                  "first_progress_ms": 18.007,
+                  "confirmed_ms": 98.007,
+                  "output_progress_counts": 378,
+                  "motor_progress_counts": 643
+                },
+                "startup46": {
+                  "started": true,
+                  "first_progress_ms": 18.007,
+                  "confirmed_ms": 98.007,
+                  "output_progress_counts": 378,
+                  "motor_progress_counts": 643
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "maintenanceCaptures": [
+        {
+          "signedDutyPermille": 80,
+          "startAngleDeg": 89.84619140625,
+          "samples": 188,
+          "busVoltageV": null,
+          "motorTemperatureC": null,
+          "platforms": [
+            {
+              "dutyPermille": 80,
+              "appliedUs": 5389,
+              "motorControlCps": 496.5877555610383,
+              "outputRpm": 20.234690390703314
+            },
+            {
+              "dutyPermille": 55,
+              "appliedUs": 1065945,
+              "motorControlCps": 267.7866113388661,
+              "outputRpm": 10.761128356443884
+            },
+            {
+              "dutyPermille": 45,
+              "appliedUs": 1920998,
+              "invalidReason": "The plateau did not settle with both encoders in the expected direction"
+            },
+            {
+              "dutyPermille": 35,
+              "appliedUs": 2858767,
+              "invalidReason": "The plateau did not settle with both encoders in the expected direction"
+            }
+          ]
+        },
+        {
+          "signedDutyPermille": 77,
+          "startAngleDeg": 180.626220703125,
+          "samples": 180,
+          "busVoltageV": null,
+          "motorTemperatureC": null,
+          "platforms": [
+            {
+              "dutyPermille": 77,
+              "appliedUs": 5262,
+              "motorControlCps": 469.1354052163485,
+              "outputRpm": 18.953169687334245
+            },
+            {
+              "dutyPermille": 55,
+              "appliedUs": 1142015,
+              "motorControlCps": 274.26142511102137,
+              "outputRpm": 11.040854493834441
+            },
+            {
+              "dutyPermille": 45,
+              "appliedUs": 2432452,
+              "invalidReason": "The plateau did not settle with both encoders in the expected direction"
+            }
+          ]
+        },
+        {
+          "signedDutyPermille": 80,
+          "startAngleDeg": 92.021484375,
+          "samples": 185,
+          "busVoltageV": null,
+          "motorTemperatureC": null,
+          "platforms": [
+            {
+              "dutyPermille": 80,
+              "appliedUs": 5301,
+              "motorControlCps": 496.93081444431397,
+              "outputRpm": 20.508343099532468
+            },
+            {
+              "dutyPermille": 53,
+              "appliedUs": 967865,
+              "motorControlCps": 250.54498612762583,
+              "outputRpm": 10.253137322370394
+            },
+            {
+              "dutyPermille": 50,
+              "appliedUs": 1921046,
+              "invalidReason": "The plateau did not settle with both encoders in the expected direction"
+            },
+            {
+              "dutyPermille": 48,
+              "appliedUs": 2842224,
+              "motorControlCps": 211.5651111964908,
+              "outputRpm": 8.599278015833217
+            }
+          ]
+        },
+        {
+          "signedDutyPermille": 75,
+          "startAngleDeg": 180.1318359375,
+          "samples": 188,
+          "busVoltageV": null,
+          "motorTemperatureC": null,
+          "platforms": [
+            {
+              "dutyPermille": 75,
+              "appliedUs": 5374,
+              "motorControlCps": 437.94383701473384,
+              "outputRpm": 17.807009169273382
+            },
+            {
+              "dutyPermille": 48,
+              "appliedUs": 915051,
+              "invalidReason": "The plateau did not settle with both encoders in the expected direction"
+            },
+            {
+              "dutyPermille": 47,
+              "appliedUs": 1841237,
+              "invalidReason": "The plateau did not settle with both encoders in the expected direction"
+            },
+            {
+              "dutyPermille": 46,
+              "appliedUs": 2823557,
+              "invalidReason": "The plateau did not settle with both encoders in the expected direction"
+            }
+          ]
+        }
+      ]
+    },
+    "reverse": {
+      "baseline": {
+        "direction": -1,
+        "targetRpm": -10,
+        "diagnosticSamples": 142,
+        "spanUs": 2715241,
+        "wheelSamples": 623,
+        "eventsUs": {
+          "targetAcceptUs": 196190851,
+          "startRxUs": 196225961,
+          "runAuthorizedUs": 196226151,
+          "bridgePrepareUs": 196284299,
+          "firstPwmWriteUs": 196284313,
+          "firstPwmAppliedUs": 196289026,
+          "firstGmrMotionUs": 196299197,
+          "firstMtMotionUs": 196314100,
+          "sustainedMotionUs": 196329214,
+          "sustainedMotionConfirmedUs": 196424098
+        },
+        "delaysUs": {
+          "targetAcceptToStartRx": 35110,
+          "startRxToFirstPwmWrite": 58352,
+          "firstPwmAppliedToSustainedMotion": 40188
+        },
+        "peakMtRpm": 12.312,
+        "peakAppliedPwmPermille": 67,
+        "tailMedianAppliedPwmPermille": 59,
+        "sustainedCanMsFromTarget": 143.18,
+        "initialMtRawAngleDeg": 90.76904296875,
+        "firstTwoSecondsCapturedIAE": 3.176517231,
+        "iaeWindowMs": [
+          5.006,
+          1995.074
+        ],
+        "lateMeanMtRpm": 10.311021978021978,
+        "lateStdMtRpm": 0.6012323969326354
+      },
+      "ramCandidate": {
+        "direction": -1,
+        "targetRpm": -10,
+        "diagnosticSamples": 142,
+        "spanUs": 2695355,
+        "wheelSamples": 618,
+        "eventsUs": {
+          "targetAcceptUs": 1220981673,
+          "startRxUs": 1221030667,
+          "runAuthorizedUs": 1221030857,
+          "bridgePrepareUs": 1221089298,
+          "firstPwmWriteUs": 1221089312,
+          "firstPwmAppliedUs": 1221094026,
+          "firstGmrMotionUs": 1221099129,
+          "firstMtMotionUs": 1221164100,
+          "sustainedMotionUs": 1221174100,
+          "sustainedMotionConfirmedUs": 1221269216
+        },
+        "delaysUs": {
+          "targetAcceptToStartRx": 48994,
+          "startRxToFirstPwmWrite": 58645,
+          "firstPwmAppliedToSustainedMotion": 80074
+        },
+        "peakMtRpm": 12.993,
+        "peakAppliedPwmPermille": 71,
+        "tailMedianAppliedPwmPermille": 57.0,
+        "sustainedCanMsFromTarget": 192.427,
+        "initialMtRawAngleDeg": 90.98876953125,
+        "firstTwoSecondsCapturedIAE": 3.442598435,
+        "iaeWindowMs": [
+          0.078,
+          1990.074
+        ],
+        "lateMeanMtRpm": 10.263477777777778,
+        "lateStdMtRpm": 0.43553617601444305,
+        "angleGapDeg": 0.2197265625
+      },
+      "rawStartCandidate": {
+        "selectedPermille": 70,
+        "initialCandidate": {
+          "dutyPermille": 70,
+          "qualifiedAngles": 3,
+          "testedAngles": 3,
+          "validation": [
+            {
+              "signedDutyPermille": -70,
+              "startAngleDeg": 87.91259765625,
+              "samples": 18,
+              "busVoltageV": null,
+              "motorTemperatureC": null,
+              "startup32": {
+                "started": true,
+                "first_progress_ms": 16.005,
+                "confirmed_ms": 96.072,
+                "output_progress_counts": 200,
+                "motor_progress_counts": 474
+              },
+              "startup46": {
+                "started": true,
+                "first_progress_ms": 16.005,
+                "confirmed_ms": 96.072,
+                "output_progress_counts": 200,
+                "motor_progress_counts": 474
+              }
+            },
+            {
+              "signedDutyPermille": -70,
+              "startAngleDeg": 181.2744140625,
+              "samples": 18,
+              "busVoltageV": null,
+              "motorTemperatureC": null,
+              "startup32": {
+                "started": true,
+                "first_progress_ms": 36.069,
+                "confirmed_ms": 116.002,
+                "output_progress_counts": 214,
+                "motor_progress_counts": 416
+              },
+              "startup46": {
+                "started": true,
+                "first_progress_ms": 36.069,
+                "confirmed_ms": 116.002,
+                "output_progress_counts": 214,
+                "motor_progress_counts": 416
+              }
+            }
+          ]
+        },
+        "retests": []
+      },
+      "maintenanceCaptures": [
+        {
+          "signedDutyPermille": -82,
+          "startAngleDeg": 90.615234375,
+          "samples": 188,
+          "busVoltageV": null,
+          "motorTemperatureC": null,
+          "platforms": [
+            {
+              "dutyPermille": -82,
+              "appliedUs": 5173,
+              "motorControlCps": 487.8362217922647,
+              "outputRpm": 19.958246693627256
+            },
+            {
+              "dutyPermille": -58,
+              "appliedUs": 1071133,
+              "motorControlCps": 280.76500344148957,
+              "outputRpm": 11.400023172505977
+            },
+            {
+              "dutyPermille": -46,
+              "appliedUs": 1959152,
+              "invalidReason": "The plateau did not settle with both encoders in the expected direction"
+            },
+            {
+              "dutyPermille": -36,
+              "appliedUs": 2840326,
+              "invalidReason": "The plateau did not settle with both encoders in the expected direction"
+            }
+          ]
+        },
+        {
+          "signedDutyPermille": -79,
+          "startAngleDeg": 178.692626953125,
+          "samples": 180,
+          "busVoltageV": null,
+          "motorTemperatureC": null,
+          "platforms": [
+            {
+              "dutyPermille": -79,
+              "appliedUs": 5610,
+              "motorControlCps": 465.866783812281,
+              "outputRpm": 18.815964120558487
+            },
+            {
+              "dutyPermille": -58,
+              "appliedUs": 1106772,
+              "motorControlCps": 284.6870119282269,
+              "outputRpm": 11.50270595818245
+            },
+            {
+              "dutyPermille": -46,
+              "appliedUs": 2436046,
+              "invalidReason": "The plateau did not settle with both encoders in the expected direction"
+            }
+          ]
+        },
+        {
+          "signedDutyPermille": -80,
+          "startAngleDeg": 90.94482421875,
+          "samples": 185,
+          "busVoltageV": null,
+          "motorTemperatureC": null,
+          "platforms": [
+            {
+              "dutyPermille": -80,
+              "appliedUs": 5357,
+              "motorControlCps": 459.97066261791554,
+              "outputRpm": 18.965401908246047
+            },
+            {
+              "dutyPermille": -54,
+              "appliedUs": 1022884,
+              "invalidReason": "The plateau did not settle with both encoders in the expected direction"
+            },
+            {
+              "dutyPermille": -51,
+              "appliedUs": 2043310,
+              "invalidReason": "The plateau did not settle with both encoders in the expected direction"
+            },
+            {
+              "dutyPermille": -48,
+              "appliedUs": 2824857,
+              "invalidReason": "The plateau did not settle with both encoders in the expected direction"
+            }
+          ]
+        },
+        {
+          "signedDutyPermille": -75,
+          "startAngleDeg": 180.54931640625,
+          "samples": 188,
+          "busVoltageV": null,
+          "motorTemperatureC": null,
+          "platforms": [
+            {
+              "dutyPermille": -75,
+              "appliedUs": 5957,
+              "motorControlCps": 424.05443265959576,
+              "outputRpm": 17.405043955300204
+            },
+            {
+              "dutyPermille": -56,
+              "appliedUs": 935018,
+              "motorControlCps": 252.55559341362334,
+              "outputRpm": 10.148427866664875
+            },
+            {
+              "dutyPermille": -55,
+              "appliedUs": 1896575,
+              "motorControlCps": 245.16905490057582,
+              "outputRpm": 9.919541821827838
+            },
+            {
+              "dutyPermille": -54,
+              "appliedUs": 2885320,
+              "invalidReason": "The plateau did not settle with both encoders in the expected direction"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "finalStandstill": {
+    "now_ms": 5133708,
+    "motion_id": 53,
+    "ready": 1,
+    "running": 0,
+    "stop_pending": 0,
+    "trip": 0,
+    "valid": 3,
+    "speed_valid": 3,
+    "left_count": 5,
+    "right_count": 254640,
+    "left_mrpm": 0,
+    "right_mrpm": 0,
+    "left_target_mrpm": 0,
+    "right_target_mrpm": 0,
+    "left_position_ms": 5133700,
+    "right_position_ms": 5133700,
+    "left_speed_ms": 5133700,
+    "right_speed_ms": 5133700,
+    "left_sample_us": 838816794,
+    "right_sample_us": 1341504097,
+    "left_fault": 0,
+    "right_fault": 0
+  }
+}

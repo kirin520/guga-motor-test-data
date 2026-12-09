@@ -1,0 +1,23 @@
+{
+  "id": "startup-reverse",
+  "phase": "measurement",
+  "condition": "A",
+  "direction": -1,
+  "trace_event": "start",
+  "platforms": [
+    {
+      "targetRpm": -10,
+      "durationMs": 5000
+    }
+  ],
+  "targets": [],
+  "startedAt": "2026-12-09T14:18:01.789346+00:00",
+  "node": 1,
+  "firmware": "2.0.3-dev-pcb1.4",
+  "commit": "848f3030100c42b2f251028cafac56776381d644",
+  "busVoltageV": null,
+  "motorTemperatureC": null,
+  "status": "interrupted",
+  "preflightError": "No motor status received",
+  "endedAt": "2026-12-09T14:18:03.908475+00:00"
+}

@@ -1,0 +1,1579 @@
+{
+  "schema": "guga.calibration.capture.v1",
+  "node": 1,
+  "axis": {
+    "0x0201": 2000,
+    "0x0204": 2824735,
+    "0x050A": 0,
+    "0x0802": 1,
+    "0x0803": -1,
+    "0x0804": -1
+  },
+  "runs": {
+    "capture": {
+      "result": {
+        "job": "raw_capture",
+        "job_code": 10,
+        "state": "DONE",
+        "state_code": 2,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "started_us_32": 939503652,
+      "period_us": 20000,
+      "duration_us": 3750000,
+      "output_origin_raw": 16396,
+      "motor_origin_count": -474663,
+      "output_origin_count": -245748,
+      "phases": [
+        {
+          "applied_us": 5374,
+          "duty_permille": 75
+        },
+        {
+          "applied_us": 915051,
+          "duty_permille": 48
+        },
+        {
+          "applied_us": 1841237,
+          "duty_permille": 47
+        },
+        {
+          "applied_us": 2823557,
+          "duty_permille": 46
+        }
+      ],
+      "samples": [
+        {
+          "time_us": 469,
+          "motor_count": 0,
+          "output_count": 0,
+          "duty_permille": 0,
+          "phase": 255,
+          "flags": 191
+        },
+        {
+          "time_us": 20380,
+          "motor_count": -21,
+          "output_count": -12,
+          "duty_permille": 75,
+          "phase": 0,
+          "flags": 191
+        },
+        {
+          "time_us": 40379,
+          "motor_count": -98,
+          "output_count": -54,
+          "duty_permille": 75,
+          "phase": 0,
+          "flags": 191
+        },
+        {
+          "time_us": 60446,
+          "motor_count": -167,
+          "output_count": -89,
+          "duty_permille": 75,
+          "phase": 0,
+          "flags": 191
+        },
+        {
+          "time_us": 80447,
+          "motor_count": -339,
+          "output_count": -203,
+          "duty_permille": 75,
+          "phase": 0,
+          "flags": 191
+        },
+        {
+          "time_us": 100381,
+          "motor_count": -560,
+          "output_count": -332,
+          "duty_permille": 75,
+          "phase": 0,
+          "flags": 191
+        },
+        {
+          "time_us": 120445,
+          "motor_count": -830,
+          "output_count": -483,
+          "duty_permille": 75,
+          "phase": 0,
+          "flags": 191
+        },
+        {
+          "time_us": 140380,
+          "motor_count": -1100,
+          "output_count": -644,
+          "duty_permille": 75,
+          "phase": 0,
+          "flags": 191
+        },
+        {
+          "time_us": 160381,
+          "motor_count": -1380,
+          "output_count": -809,
+          "duty_permille": 75,
+          "phase": 0,
+          "flags": 191
+        },
+        {
+          "time_us": 180447,
+          "motor_count": -1682,
+          "output_count": -974,
+          "duty_permille": 75,
+          "phase": 0,
+          "flags": 191
+        },
+        {
+          "time_us": 200447,
+          "motor_count": -1987,
+          "output_count": -1154,
+          "duty_permille": 75,
+          "phase": 0,
+          "flags": 191
+        },
+        {
+          "time_us": 220448,
+          "motor_count": -2293,
+          "output_count": -1337,
+          "duty_permille": 75,
+          "phase": 0,
+          "flags": 191
+        },
+        {
+          "time_us": 240448,
+          "motor_count": -2621,
+          "output_count": -1534,
+          "duty_permille": 75,
+          "phase": 0,
+          "flags": 191
+        },
+        {
+          "time_us": 260380,
+          "motor_count": -2953,
+          "output_count": -1728,
+          "duty_permille": 75,
+          "phase": 0,
+          "flags": 191
+        },
+        {
+          "time_us": 280379,
+          "motor_count": -3270,
+          "output_count": -1919,
+          "duty_permille": 75,
+          "phase": 0,
+          "flags": 191
+        },
+        {
+          "time_us": 300380,
+          "motor_count": -3601,
+          "output_count": -2106,
+          "duty_permille": 75,
+          "phase": 0,
+          "flags": 191
+        },
+        {
+          "time_us": 320448,
+          "motor_count": -3934,
+          "output_count": -2296,
+          "duty_permille": 75,
+          "phase": 0,
+          "flags": 191
+        },
+        {
+          "time_us": 340446,
+          "motor_count": -4258,
+          "output_count": -2487,
+          "duty_permille": 75,
+          "phase": 0,
+          "flags": 191
+        },
+        {
+          "time_us": 360446,
+          "motor_count": -4598,
+          "output_count": -2692,
+          "duty_permille": 75,
+          "phase": 0,
+          "flags": 191
+        },
+        {
+          "time_us": 380447,
+          "motor_count": -4943,
+          "output_count": -2886,
+          "duty_permille": 75,
+          "phase": 0,
+          "flags": 191
+        },
+        {
+          "time_us": 400380,
+          "motor_count": -5266,
+          "output_count": -3073,
+          "duty_permille": 75,
+          "phase": 0,
+          "flags": 191
+        },
+        {
+          "time_us": 420379,
+          "motor_count": -5601,
+          "output_count": -3259,
+          "duty_permille": 75,
+          "phase": 0,
+          "flags": 191
+        },
+        {
+          "time_us": 440448,
+          "motor_count": -5936,
+          "output_count": -3452,
+          "duty_permille": 75,
+          "phase": 0,
+          "flags": 191
+        },
+        {
+          "time_us": 460447,
+          "motor_count": -6262,
+          "output_count": -3648,
+          "duty_permille": 75,
+          "phase": 0,
+          "flags": 191
+        },
+        {
+          "time_us": 480380,
+          "motor_count": -6601,
+          "output_count": -3850,
+          "duty_permille": 75,
+          "phase": 0,
+          "flags": 191
+        },
+        {
+          "time_us": 500448,
+          "motor_count": -6946,
+          "output_count": -4052,
+          "duty_permille": 75,
+          "phase": 0,
+          "flags": 191
+        },
+        {
+          "time_us": 520381,
+          "motor_count": -7269,
+          "output_count": -4245,
+          "duty_permille": 75,
+          "phase": 0,
+          "flags": 191
+        },
+        {
+          "time_us": 540447,
+          "motor_count": -7607,
+          "output_count": -4437,
+          "duty_permille": 75,
+          "phase": 0,
+          "flags": 191
+        },
+        {
+          "time_us": 560448,
+          "motor_count": -7942,
+          "output_count": -4631,
+          "duty_permille": 75,
+          "phase": 0,
+          "flags": 191
+        },
+        {
+          "time_us": 580445,
+          "motor_count": -8269,
+          "output_count": -4827,
+          "duty_permille": 75,
+          "phase": 0,
+          "flags": 191
+        },
+        {
+          "time_us": 600381,
+          "motor_count": -8610,
+          "output_count": -5026,
+          "duty_permille": 75,
+          "phase": 0,
+          "flags": 191
+        },
+        {
+          "time_us": 620446,
+          "motor_count": -8957,
+          "output_count": -5226,
+          "duty_permille": 75,
+          "phase": 0,
+          "flags": 191
+        },
+        {
+          "time_us": 640445,
+          "motor_count": -9283,
+          "output_count": -5415,
+          "duty_permille": 75,
+          "phase": 0,
+          "flags": 191
+        },
+        {
+          "time_us": 660381,
+          "motor_count": -9620,
+          "output_count": -5602,
+          "duty_permille": 75,
+          "phase": 0,
+          "flags": 191
+        },
+        {
+          "time_us": 680448,
+          "motor_count": -9958,
+          "output_count": -5790,
+          "duty_permille": 75,
+          "phase": 0,
+          "flags": 191
+        },
+        {
+          "time_us": 700447,
+          "motor_count": -10287,
+          "output_count": -5983,
+          "duty_permille": 75,
+          "phase": 0,
+          "flags": 191
+        },
+        {
+          "time_us": 720446,
+          "motor_count": -10631,
+          "output_count": -6188,
+          "duty_permille": 75,
+          "phase": 0,
+          "flags": 191
+        },
+        {
+          "time_us": 740448,
+          "motor_count": -10977,
+          "output_count": -6392,
+          "duty_permille": 75,
+          "phase": 0,
+          "flags": 191
+        },
+        {
+          "time_us": 760448,
+          "motor_count": -11304,
+          "output_count": -6591,
+          "duty_permille": 75,
+          "phase": 0,
+          "flags": 191
+        },
+        {
+          "time_us": 780447,
+          "motor_count": -11643,
+          "output_count": -6778,
+          "duty_permille": 75,
+          "phase": 0,
+          "flags": 191
+        },
+        {
+          "time_us": 800380,
+          "motor_count": -11978,
+          "output_count": -6969,
+          "duty_permille": 75,
+          "phase": 0,
+          "flags": 191
+        },
+        {
+          "time_us": 820446,
+          "motor_count": -12309,
+          "output_count": -7160,
+          "duty_permille": 75,
+          "phase": 0,
+          "flags": 191
+        },
+        {
+          "time_us": 840447,
+          "motor_count": -12656,
+          "output_count": -7361,
+          "duty_permille": 75,
+          "phase": 0,
+          "flags": 191
+        },
+        {
+          "time_us": 860447,
+          "motor_count": -12998,
+          "output_count": -7560,
+          "duty_permille": 75,
+          "phase": 0,
+          "flags": 191
+        },
+        {
+          "time_us": 880446,
+          "motor_count": -13326,
+          "output_count": -7755,
+          "duty_permille": 75,
+          "phase": 0,
+          "flags": 191
+        },
+        {
+          "time_us": 900447,
+          "motor_count": -13666,
+          "output_count": -7947,
+          "duty_permille": 75,
+          "phase": 0,
+          "flags": 191
+        },
+        {
+          "time_us": 920446,
+          "motor_count": -14001,
+          "output_count": -8140,
+          "duty_permille": 48,
+          "phase": 1,
+          "flags": 191
+        },
+        {
+          "time_us": 940445,
+          "motor_count": -14297,
+          "output_count": -8308,
+          "duty_permille": 48,
+          "phase": 1,
+          "flags": 191
+        },
+        {
+          "time_us": 960447,
+          "motor_count": -14567,
+          "output_count": -8453,
+          "duty_permille": 48,
+          "phase": 1,
+          "flags": 191
+        },
+        {
+          "time_us": 980446,
+          "motor_count": -14822,
+          "output_count": -8611,
+          "duty_permille": 48,
+          "phase": 1,
+          "flags": 191
+        },
+        {
+          "time_us": 1000446,
+          "motor_count": -15042,
+          "output_count": -8735,
+          "duty_permille": 48,
+          "phase": 1,
+          "flags": 191
+        },
+        {
+          "time_us": 1020448,
+          "motor_count": -15215,
+          "output_count": -8836,
+          "duty_permille": 48,
+          "phase": 1,
+          "flags": 191
+        },
+        {
+          "time_us": 1040445,
+          "motor_count": -15414,
+          "output_count": -8964,
+          "duty_permille": 48,
+          "phase": 1,
+          "flags": 191
+        },
+        {
+          "time_us": 1060381,
+          "motor_count": -15573,
+          "output_count": -9047,
+          "duty_permille": 48,
+          "phase": 1,
+          "flags": 191
+        },
+        {
+          "time_us": 1080447,
+          "motor_count": -15763,
+          "output_count": -9154,
+          "duty_permille": 48,
+          "phase": 1,
+          "flags": 191
+        },
+        {
+          "time_us": 1100381,
+          "motor_count": -15902,
+          "output_count": -9228,
+          "duty_permille": 48,
+          "phase": 1,
+          "flags": 191
+        },
+        {
+          "time_us": 1120381,
+          "motor_count": -16080,
+          "output_count": -9341,
+          "duty_permille": 48,
+          "phase": 1,
+          "flags": 191
+        },
+        {
+          "time_us": 1140380,
+          "motor_count": -16204,
+          "output_count": -9408,
+          "duty_permille": 48,
+          "phase": 1,
+          "flags": 191
+        },
+        {
+          "time_us": 1160381,
+          "motor_count": -16382,
+          "output_count": -9507,
+          "duty_permille": 48,
+          "phase": 1,
+          "flags": 191
+        },
+        {
+          "time_us": 1180447,
+          "motor_count": -16524,
+          "output_count": -9582,
+          "duty_permille": 48,
+          "phase": 1,
+          "flags": 191
+        },
+        {
+          "time_us": 1200380,
+          "motor_count": -16709,
+          "output_count": -9697,
+          "duty_permille": 48,
+          "phase": 1,
+          "flags": 191
+        },
+        {
+          "time_us": 1220446,
+          "motor_count": -16847,
+          "output_count": -9776,
+          "duty_permille": 48,
+          "phase": 1,
+          "flags": 191
+        },
+        {
+          "time_us": 1240446,
+          "motor_count": -17002,
+          "output_count": -9864,
+          "duty_permille": 48,
+          "phase": 1,
+          "flags": 191
+        },
+        {
+          "time_us": 1260380,
+          "motor_count": -17136,
+          "output_count": -9945,
+          "duty_permille": 48,
+          "phase": 1,
+          "flags": 191
+        },
+        {
+          "time_us": 1280381,
+          "motor_count": -17255,
+          "output_count": -10012,
+          "duty_permille": 48,
+          "phase": 1,
+          "flags": 191
+        },
+        {
+          "time_us": 1300447,
+          "motor_count": -17424,
+          "output_count": -10123,
+          "duty_permille": 48,
+          "phase": 1,
+          "flags": 191
+        },
+        {
+          "time_us": 1320447,
+          "motor_count": -17546,
+          "output_count": -10189,
+          "duty_permille": 48,
+          "phase": 1,
+          "flags": 191
+        },
+        {
+          "time_us": 1340380,
+          "motor_count": -17721,
+          "output_count": -10287,
+          "duty_permille": 48,
+          "phase": 1,
+          "flags": 191
+        },
+        {
+          "time_us": 1360380,
+          "motor_count": -17850,
+          "output_count": -10361,
+          "duty_permille": 48,
+          "phase": 1,
+          "flags": 191
+        },
+        {
+          "time_us": 1380447,
+          "motor_count": -18010,
+          "output_count": -10458,
+          "duty_permille": 48,
+          "phase": 1,
+          "flags": 191
+        },
+        {
+          "time_us": 1400445,
+          "motor_count": -18148,
+          "output_count": -10540,
+          "duty_permille": 48,
+          "phase": 1,
+          "flags": 191
+        },
+        {
+          "time_us": 1420446,
+          "motor_count": -18291,
+          "output_count": -10616,
+          "duty_permille": 48,
+          "phase": 1,
+          "flags": 191
+        },
+        {
+          "time_us": 1440446,
+          "motor_count": -18457,
+          "output_count": -10711,
+          "duty_permille": 48,
+          "phase": 1,
+          "flags": 191
+        },
+        {
+          "time_us": 1460448,
+          "motor_count": -18609,
+          "output_count": -10791,
+          "duty_permille": 48,
+          "phase": 1,
+          "flags": 191
+        },
+        {
+          "time_us": 1480381,
+          "motor_count": -18788,
+          "output_count": -10904,
+          "duty_permille": 48,
+          "phase": 1,
+          "flags": 191
+        },
+        {
+          "time_us": 1500447,
+          "motor_count": -18923,
+          "output_count": -10976,
+          "duty_permille": 48,
+          "phase": 1,
+          "flags": 191
+        },
+        {
+          "time_us": 1520445,
+          "motor_count": -19087,
+          "output_count": -11069,
+          "duty_permille": 48,
+          "phase": 1,
+          "flags": 191
+        },
+        {
+          "time_us": 1540446,
+          "motor_count": -19197,
+          "output_count": -11133,
+          "duty_permille": 48,
+          "phase": 1,
+          "flags": 191
+        },
+        {
+          "time_us": 1560447,
+          "motor_count": -19364,
+          "output_count": -11242,
+          "duty_permille": 48,
+          "phase": 1,
+          "flags": 191
+        },
+        {
+          "time_us": 1580381,
+          "motor_count": -19498,
+          "output_count": -11325,
+          "duty_permille": 48,
+          "phase": 1,
+          "flags": 191
+        },
+        {
+          "time_us": 1600445,
+          "motor_count": -19658,
+          "output_count": -11411,
+          "duty_permille": 48,
+          "phase": 1,
+          "flags": 191
+        },
+        {
+          "time_us": 1620448,
+          "motor_count": -19810,
+          "output_count": -11498,
+          "duty_permille": 48,
+          "phase": 1,
+          "flags": 191
+        },
+        {
+          "time_us": 1640380,
+          "motor_count": -19949,
+          "output_count": -11573,
+          "duty_permille": 48,
+          "phase": 1,
+          "flags": 191
+        },
+        {
+          "time_us": 1660380,
+          "motor_count": -20112,
+          "output_count": -11679,
+          "duty_permille": 48,
+          "phase": 1,
+          "flags": 191
+        },
+        {
+          "time_us": 1680380,
+          "motor_count": -20233,
+          "output_count": -11746,
+          "duty_permille": 48,
+          "phase": 1,
+          "flags": 191
+        },
+        {
+          "time_us": 1700445,
+          "motor_count": -20412,
+          "output_count": -11844,
+          "duty_permille": 48,
+          "phase": 1,
+          "flags": 191
+        },
+        {
+          "time_us": 1720447,
+          "motor_count": -20551,
+          "output_count": -11918,
+          "duty_permille": 48,
+          "phase": 1,
+          "flags": 191
+        },
+        {
+          "time_us": 1740445,
+          "motor_count": -20742,
+          "output_count": -12038,
+          "duty_permille": 48,
+          "phase": 1,
+          "flags": 191
+        },
+        {
+          "time_us": 1760447,
+          "motor_count": -20874,
+          "output_count": -12114,
+          "duty_permille": 48,
+          "phase": 1,
+          "flags": 191
+        },
+        {
+          "time_us": 1780446,
+          "motor_count": -21041,
+          "output_count": -12210,
+          "duty_permille": 48,
+          "phase": 1,
+          "flags": 191
+        },
+        {
+          "time_us": 1800381,
+          "motor_count": -21159,
+          "output_count": -12285,
+          "duty_permille": 48,
+          "phase": 1,
+          "flags": 191
+        },
+        {
+          "time_us": 1820381,
+          "motor_count": -21298,
+          "output_count": -12368,
+          "duty_permille": 48,
+          "phase": 1,
+          "flags": 191
+        },
+        {
+          "time_us": 1840447,
+          "motor_count": -21456,
+          "output_count": -12470,
+          "duty_permille": 48,
+          "phase": 1,
+          "flags": 191
+        },
+        {
+          "time_us": 1860445,
+          "motor_count": -21585,
+          "output_count": -12541,
+          "duty_permille": 47,
+          "phase": 2,
+          "flags": 191
+        },
+        {
+          "time_us": 1880380,
+          "motor_count": -21757,
+          "output_count": -12638,
+          "duty_permille": 47,
+          "phase": 2,
+          "flags": 191
+        },
+        {
+          "time_us": 1900447,
+          "motor_count": -21874,
+          "output_count": -12706,
+          "duty_permille": 47,
+          "phase": 2,
+          "flags": 191
+        },
+        {
+          "time_us": 1920380,
+          "motor_count": -22038,
+          "output_count": -12805,
+          "duty_permille": 47,
+          "phase": 2,
+          "flags": 191
+        },
+        {
+          "time_us": 1940445,
+          "motor_count": -22160,
+          "output_count": -12879,
+          "duty_permille": 47,
+          "phase": 2,
+          "flags": 191
+        },
+        {
+          "time_us": 1960381,
+          "motor_count": -22306,
+          "output_count": -12955,
+          "duty_permille": 47,
+          "phase": 2,
+          "flags": 191
+        },
+        {
+          "time_us": 1980381,
+          "motor_count": -22463,
+          "output_count": -13044,
+          "duty_permille": 47,
+          "phase": 2,
+          "flags": 191
+        },
+        {
+          "time_us": 2000446,
+          "motor_count": -22611,
+          "output_count": -13121,
+          "duty_permille": 47,
+          "phase": 2,
+          "flags": 191
+        },
+        {
+          "time_us": 2020448,
+          "motor_count": -22787,
+          "output_count": -13232,
+          "duty_permille": 47,
+          "phase": 2,
+          "flags": 191
+        },
+        {
+          "time_us": 2040446,
+          "motor_count": -22914,
+          "output_count": -13300,
+          "duty_permille": 47,
+          "phase": 2,
+          "flags": 191
+        },
+        {
+          "time_us": 2060445,
+          "motor_count": -23075,
+          "output_count": -13394,
+          "duty_permille": 47,
+          "phase": 2,
+          "flags": 191
+        },
+        {
+          "time_us": 2080448,
+          "motor_count": -23177,
+          "output_count": -13455,
+          "duty_permille": 47,
+          "phase": 2,
+          "flags": 191
+        },
+        {
+          "time_us": 2100446,
+          "motor_count": -23325,
+          "output_count": -13542,
+          "duty_permille": 47,
+          "phase": 2,
+          "flags": 191
+        },
+        {
+          "time_us": 2120381,
+          "motor_count": -23469,
+          "output_count": -13634,
+          "duty_permille": 47,
+          "phase": 2,
+          "flags": 191
+        },
+        {
+          "time_us": 2140446,
+          "motor_count": -23602,
+          "output_count": -13704,
+          "duty_permille": 47,
+          "phase": 2,
+          "flags": 191
+        },
+        {
+          "time_us": 2160381,
+          "motor_count": -23769,
+          "output_count": -13798,
+          "duty_permille": 47,
+          "phase": 2,
+          "flags": 191
+        },
+        {
+          "time_us": 2180380,
+          "motor_count": -23886,
+          "output_count": -13865,
+          "duty_permille": 47,
+          "phase": 2,
+          "flags": 191
+        },
+        {
+          "time_us": 2200445,
+          "motor_count": -24054,
+          "output_count": -13967,
+          "duty_permille": 47,
+          "phase": 2,
+          "flags": 191
+        },
+        {
+          "time_us": 2220445,
+          "motor_count": -24170,
+          "output_count": -14039,
+          "duty_permille": 47,
+          "phase": 2,
+          "flags": 191
+        },
+        {
+          "time_us": 2240380,
+          "motor_count": -24326,
+          "output_count": -14125,
+          "duty_permille": 47,
+          "phase": 2,
+          "flags": 191
+        },
+        {
+          "time_us": 2260447,
+          "motor_count": -24477,
+          "output_count": -14213,
+          "duty_permille": 47,
+          "phase": 2,
+          "flags": 191
+        },
+        {
+          "time_us": 2280446,
+          "motor_count": -24635,
+          "output_count": -14299,
+          "duty_permille": 47,
+          "phase": 2,
+          "flags": 191
+        },
+        {
+          "time_us": 2300447,
+          "motor_count": -24802,
+          "output_count": -14410,
+          "duty_permille": 47,
+          "phase": 2,
+          "flags": 191
+        },
+        {
+          "time_us": 2320381,
+          "motor_count": -24936,
+          "output_count": -14480,
+          "duty_permille": 47,
+          "phase": 2,
+          "flags": 191
+        },
+        {
+          "time_us": 2340447,
+          "motor_count": -25095,
+          "output_count": -14574,
+          "duty_permille": 47,
+          "phase": 2,
+          "flags": 191
+        },
+        {
+          "time_us": 2360445,
+          "motor_count": -25199,
+          "output_count": -14636,
+          "duty_permille": 47,
+          "phase": 2,
+          "flags": 191
+        },
+        {
+          "time_us": 2380446,
+          "motor_count": -25363,
+          "output_count": -14737,
+          "duty_permille": 47,
+          "phase": 2,
+          "flags": 191
+        },
+        {
+          "time_us": 2400447,
+          "motor_count": -25495,
+          "output_count": -14825,
+          "duty_permille": 47,
+          "phase": 2,
+          "flags": 191
+        },
+        {
+          "time_us": 2420380,
+          "motor_count": -25649,
+          "output_count": -14909,
+          "duty_permille": 47,
+          "phase": 2,
+          "flags": 191
+        },
+        {
+          "time_us": 2440447,
+          "motor_count": -25803,
+          "output_count": -14999,
+          "duty_permille": 47,
+          "phase": 2,
+          "flags": 191
+        },
+        {
+          "time_us": 2460447,
+          "motor_count": -25933,
+          "output_count": -15072,
+          "duty_permille": 47,
+          "phase": 2,
+          "flags": 191
+        },
+        {
+          "time_us": 2480446,
+          "motor_count": -26098,
+          "output_count": -15176,
+          "duty_permille": 47,
+          "phase": 2,
+          "flags": 191
+        },
+        {
+          "time_us": 2500446,
+          "motor_count": -26212,
+          "output_count": -15240,
+          "duty_permille": 47,
+          "phase": 2,
+          "flags": 191
+        },
+        {
+          "time_us": 2520445,
+          "motor_count": -26387,
+          "output_count": -15336,
+          "duty_permille": 47,
+          "phase": 2,
+          "flags": 191
+        },
+        {
+          "time_us": 2540446,
+          "motor_count": -26523,
+          "output_count": -15411,
+          "duty_permille": 47,
+          "phase": 2,
+          "flags": 191
+        },
+        {
+          "time_us": 2560446,
+          "motor_count": -26706,
+          "output_count": -15510,
+          "duty_permille": 47,
+          "phase": 2,
+          "flags": 191
+        },
+        {
+          "time_us": 2580448,
+          "motor_count": -26846,
+          "output_count": -15596,
+          "duty_permille": 47,
+          "phase": 2,
+          "flags": 191
+        },
+        {
+          "time_us": 2600381,
+          "motor_count": -27003,
+          "output_count": -15684,
+          "duty_permille": 47,
+          "phase": 2,
+          "flags": 191
+        },
+        {
+          "time_us": 2620445,
+          "motor_count": -27138,
+          "output_count": -15769,
+          "duty_permille": 47,
+          "phase": 2,
+          "flags": 191
+        },
+        {
+          "time_us": 2640381,
+          "motor_count": -27258,
+          "output_count": -15836,
+          "duty_permille": 47,
+          "phase": 2,
+          "flags": 191
+        },
+        {
+          "time_us": 2660381,
+          "motor_count": -27427,
+          "output_count": -15941,
+          "duty_permille": 47,
+          "phase": 2,
+          "flags": 191
+        },
+        {
+          "time_us": 2680447,
+          "motor_count": -27549,
+          "output_count": -16014,
+          "duty_permille": 47,
+          "phase": 2,
+          "flags": 191
+        },
+        {
+          "time_us": 2700448,
+          "motor_count": -27725,
+          "output_count": -16115,
+          "duty_permille": 47,
+          "phase": 2,
+          "flags": 191
+        },
+        {
+          "time_us": 2720446,
+          "motor_count": -27851,
+          "output_count": -16191,
+          "duty_permille": 47,
+          "phase": 2,
+          "flags": 191
+        },
+        {
+          "time_us": 2740380,
+          "motor_count": -28009,
+          "output_count": -16279,
+          "duty_permille": 47,
+          "phase": 2,
+          "flags": 191
+        },
+        {
+          "time_us": 2760380,
+          "motor_count": -28145,
+          "output_count": -16364,
+          "duty_permille": 47,
+          "phase": 2,
+          "flags": 191
+        },
+        {
+          "time_us": 2780445,
+          "motor_count": -28285,
+          "output_count": -16440,
+          "duty_permille": 47,
+          "phase": 2,
+          "flags": 191
+        },
+        {
+          "time_us": 2800380,
+          "motor_count": -28451,
+          "output_count": -16535,
+          "duty_permille": 47,
+          "phase": 2,
+          "flags": 191
+        },
+        {
+          "time_us": 2820381,
+          "motor_count": -28596,
+          "output_count": -16612,
+          "duty_permille": 47,
+          "phase": 2,
+          "flags": 191
+        },
+        {
+          "time_us": 2840447,
+          "motor_count": -28779,
+          "output_count": -16722,
+          "duty_permille": 46,
+          "phase": 3,
+          "flags": 191
+        },
+        {
+          "time_us": 2860448,
+          "motor_count": -28907,
+          "output_count": -16796,
+          "duty_permille": 46,
+          "phase": 3,
+          "flags": 191
+        },
+        {
+          "time_us": 2880447,
+          "motor_count": -29071,
+          "output_count": -16893,
+          "duty_permille": 46,
+          "phase": 3,
+          "flags": 191
+        },
+        {
+          "time_us": 2900380,
+          "motor_count": -29175,
+          "output_count": -16957,
+          "duty_permille": 46,
+          "phase": 3,
+          "flags": 191
+        },
+        {
+          "time_us": 2920446,
+          "motor_count": -29323,
+          "output_count": -17041,
+          "duty_permille": 46,
+          "phase": 3,
+          "flags": 191
+        },
+        {
+          "time_us": 2940380,
+          "motor_count": -29467,
+          "output_count": -17134,
+          "duty_permille": 46,
+          "phase": 3,
+          "flags": 191
+        },
+        {
+          "time_us": 2960446,
+          "motor_count": -29596,
+          "output_count": -17209,
+          "duty_permille": 46,
+          "phase": 3,
+          "flags": 191
+        },
+        {
+          "time_us": 2980446,
+          "motor_count": -29763,
+          "output_count": -17306,
+          "duty_permille": 46,
+          "phase": 3,
+          "flags": 191
+        },
+        {
+          "time_us": 3000447,
+          "motor_count": -29874,
+          "output_count": -17371,
+          "duty_permille": 46,
+          "phase": 3,
+          "flags": 191
+        },
+        {
+          "time_us": 3020445,
+          "motor_count": -30036,
+          "output_count": -17461,
+          "duty_permille": 46,
+          "phase": 3,
+          "flags": 191
+        },
+        {
+          "time_us": 3040447,
+          "motor_count": -30154,
+          "output_count": -17539,
+          "duty_permille": 46,
+          "phase": 3,
+          "flags": 191
+        },
+        {
+          "time_us": 3060446,
+          "motor_count": -30289,
+          "output_count": -17612,
+          "duty_permille": 46,
+          "phase": 3,
+          "flags": 191
+        },
+        {
+          "time_us": 3080448,
+          "motor_count": -30449,
+          "output_count": -17702,
+          "duty_permille": 46,
+          "phase": 3,
+          "flags": 191
+        },
+        {
+          "time_us": 3100447,
+          "motor_count": -30582,
+          "output_count": -17772,
+          "duty_permille": 46,
+          "phase": 3,
+          "flags": 191
+        },
+        {
+          "time_us": 3120446,
+          "motor_count": -30764,
+          "output_count": -17872,
+          "duty_permille": 46,
+          "phase": 3,
+          "flags": 191
+        },
+        {
+          "time_us": 3140380,
+          "motor_count": -30883,
+          "output_count": -17943,
+          "duty_permille": 46,
+          "phase": 3,
+          "flags": 191
+        },
+        {
+          "time_us": 3160380,
+          "motor_count": -31045,
+          "output_count": -18035,
+          "duty_permille": 46,
+          "phase": 3,
+          "flags": 191
+        },
+        {
+          "time_us": 3180447,
+          "motor_count": -31155,
+          "output_count": -18107,
+          "duty_permille": 46,
+          "phase": 3,
+          "flags": 191
+        },
+        {
+          "time_us": 3200446,
+          "motor_count": -31280,
+          "output_count": -18176,
+          "duty_permille": 46,
+          "phase": 3,
+          "flags": 191
+        },
+        {
+          "time_us": 3220445,
+          "motor_count": -31439,
+          "output_count": -18277,
+          "duty_permille": 46,
+          "phase": 3,
+          "flags": 191
+        },
+        {
+          "time_us": 3240445,
+          "motor_count": -31554,
+          "output_count": -18347,
+          "duty_permille": 46,
+          "phase": 3,
+          "flags": 191
+        },
+        {
+          "time_us": 3260381,
+          "motor_count": -31726,
+          "output_count": -18446,
+          "duty_permille": 46,
+          "phase": 3,
+          "flags": 191
+        },
+        {
+          "time_us": 3280380,
+          "motor_count": -31845,
+          "output_count": -18518,
+          "duty_permille": 46,
+          "phase": 3,
+          "flags": 191
+        },
+        {
+          "time_us": 3300446,
+          "motor_count": -31994,
+          "output_count": -18597,
+          "duty_permille": 46,
+          "phase": 3,
+          "flags": 191
+        },
+        {
+          "time_us": 3320447,
+          "motor_count": -32132,
+          "output_count": -18681,
+          "duty_permille": 46,
+          "phase": 3,
+          "flags": 191
+        },
+        {
+          "time_us": 3340447,
+          "motor_count": -32248,
+          "output_count": -18747,
+          "duty_permille": 46,
+          "phase": 3,
+          "flags": 191
+        },
+        {
+          "time_us": 3360380,
+          "motor_count": -32418,
+          "output_count": -18846,
+          "duty_permille": 46,
+          "phase": 3,
+          "flags": 191
+        },
+        {
+          "time_us": 3380445,
+          "motor_count": -32545,
+          "output_count": -18915,
+          "duty_permille": 46,
+          "phase": 3,
+          "flags": 191
+        },
+        {
+          "time_us": 3400446,
+          "motor_count": -32728,
+          "output_count": -19010,
+          "duty_permille": 46,
+          "phase": 3,
+          "flags": 191
+        },
+        {
+          "time_us": 3420448,
+          "motor_count": -32857,
+          "output_count": -19088,
+          "duty_permille": 46,
+          "phase": 3,
+          "flags": 191
+        },
+        {
+          "time_us": 3440445,
+          "motor_count": -33014,
+          "output_count": -19173,
+          "duty_permille": 46,
+          "phase": 3,
+          "flags": 191
+        },
+        {
+          "time_us": 3460445,
+          "motor_count": -33138,
+          "output_count": -19250,
+          "duty_permille": 46,
+          "phase": 3,
+          "flags": 191
+        },
+        {
+          "time_us": 3480446,
+          "motor_count": -33248,
+          "output_count": -19313,
+          "duty_permille": 46,
+          "phase": 3,
+          "flags": 191
+        },
+        {
+          "time_us": 3500446,
+          "motor_count": -33414,
+          "output_count": -19409,
+          "duty_permille": 46,
+          "phase": 3,
+          "flags": 191
+        },
+        {
+          "time_us": 3520381,
+          "motor_count": -33528,
+          "output_count": -19482,
+          "duty_permille": 46,
+          "phase": 3,
+          "flags": 191
+        },
+        {
+          "time_us": 3540447,
+          "motor_count": -33696,
+          "output_count": -19579,
+          "duty_permille": 46,
+          "phase": 3,
+          "flags": 191
+        },
+        {
+          "time_us": 3560446,
+          "motor_count": -33826,
+          "output_count": -19660,
+          "duty_permille": 46,
+          "phase": 3,
+          "flags": 191
+        },
+        {
+          "time_us": 3580446,
+          "motor_count": -33962,
+          "output_count": -19733,
+          "duty_permille": 46,
+          "phase": 3,
+          "flags": 191
+        },
+        {
+          "time_us": 3600381,
+          "motor_count": -34113,
+          "output_count": -19822,
+          "duty_permille": 46,
+          "phase": 3,
+          "flags": 191
+        },
+        {
+          "time_us": 3620447,
+          "motor_count": -34221,
+          "output_count": -19887,
+          "duty_permille": 46,
+          "phase": 3,
+          "flags": 191
+        },
+        {
+          "time_us": 3640380,
+          "motor_count": -34392,
+          "output_count": -19983,
+          "duty_permille": 46,
+          "phase": 3,
+          "flags": 191
+        },
+        {
+          "time_us": 3660447,
+          "motor_count": -34521,
+          "output_count": -20058,
+          "duty_permille": 46,
+          "phase": 3,
+          "flags": 191
+        },
+        {
+          "time_us": 3680381,
+          "motor_count": -34698,
+          "output_count": -20146,
+          "duty_permille": 46,
+          "phase": 3,
+          "flags": 191
+        },
+        {
+          "time_us": 3700447,
+          "motor_count": -34838,
+          "output_count": -20230,
+          "duty_permille": 46,
+          "phase": 3,
+          "flags": 191
+        },
+        {
+          "time_us": 3720447,
+          "motor_count": -34989,
+          "output_count": -20316,
+          "duty_permille": 46,
+          "phase": 3,
+          "flags": 191
+        },
+        {
+          "time_us": 3740447,
+          "motor_count": -35125,
+          "output_count": -20399,
+          "duty_permille": 46,
+          "phase": 3,
+          "flags": 191
+        }
+      ]
+    }
+  },
+  "stationaryAfter": {
+    "now_ms": 4735867,
+    "motion_id": 50,
+    "ready": 1,
+    "running": 0,
+    "stop_pending": 0,
+    "trip": 0,
+    "valid": 3,
+    "speed_valid": 3,
+    "left_count": -10,
+    "right_count": 295823,
+    "left_mrpm": 0,
+    "right_mrpm": 0,
+    "left_target_mrpm": 0,
+    "right_target_mrpm": 0,
+    "left_position_ms": 4735862,
+    "right_position_ms": 4735858,
+    "left_speed_ms": 4735862,
+    "right_speed_ms": 4735858,
+    "left_sample_us": 440976793,
+    "right_sample_us": 943664095,
+    "left_fault": 0,
+    "right_fault": 0
+  },
+  "lastWheelFeedbackGapUs": 15001
+}

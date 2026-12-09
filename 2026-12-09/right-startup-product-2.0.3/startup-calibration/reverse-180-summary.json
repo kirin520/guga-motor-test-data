@@ -1,0 +1,80 @@
+{
+  "direction": "reverse",
+  "angleDeg": 180,
+  "qualifiedDutyPermille": 70,
+  "nextLowerDutyPermille": 65,
+  "trials": {
+    "65": [
+      {
+        "signedDutyPermille": -65,
+        "startAngleDeg": 178.92333984375,
+        "samples": 18,
+        "busVoltageV": null,
+        "motorTemperatureC": null,
+        "startup32": {
+          "started": false
+        },
+        "startup46": {
+          "started": false
+        }
+      },
+      {
+        "signedDutyPermille": -65,
+        "startAngleDeg": 179.022216796875,
+        "samples": 18,
+        "busVoltageV": null,
+        "motorTemperatureC": null,
+        "startup32": {
+          "started": false
+        },
+        "startup46": {
+          "started": false
+        }
+      }
+    ],
+    "70": [
+      {
+        "signedDutyPermille": -70,
+        "startAngleDeg": 179.12109375,
+        "samples": 18,
+        "busVoltageV": null,
+        "motorTemperatureC": null,
+        "startup32": {
+          "started": true,
+          "first_progress_ms": 38.07,
+          "confirmed_ms": 118.068,
+          "output_progress_counts": 205,
+          "motor_progress_counts": 372
+        },
+        "startup46": {
+          "started": true,
+          "first_progress_ms": 38.07,
+          "confirmed_ms": 118.068,
+          "output_progress_counts": 205,
+          "motor_progress_counts": 372
+        }
+      },
+      {
+        "signedDutyPermille": -70,
+        "startAngleDeg": 180.263671875,
+        "samples": 18,
+        "busVoltageV": null,
+        "motorTemperatureC": null,
+        "startup32": {
+          "started": true,
+          "first_progress_ms": 39.006,
+          "confirmed_ms": 119.007,
+          "output_progress_counts": 427,
+          "motor_progress_counts": 729
+        },
+        "startup46": {
+          "started": true,
+          "first_progress_ms": 39.006,
+          "confirmed_ms": 119.007,
+          "output_progress_counts": 427,
+          "motor_progress_counts": 729
+        }
+      }
+    ]
+  }
+}

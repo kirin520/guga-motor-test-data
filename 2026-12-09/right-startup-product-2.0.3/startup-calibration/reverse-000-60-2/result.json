@@ -1,0 +1,13 @@
+{
+  "signedDutyPermille": -60,
+  "startAngleDeg": 359.439697265625,
+  "samples": 18,
+  "busVoltageV": null,
+  "motorTemperatureC": null,
+  "startup32": {
+    "started": false
+  },
+  "startup46": {
+    "started": false
+  }
+}

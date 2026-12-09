@@ -1,0 +1,86 @@
+{
+  "schema": "guga.calibration.profile.v1",
+  "node": 1,
+  "source_axis": {
+    "0x0201": 2000,
+    "0x0204": 2824735,
+    "0x050A": 0,
+    "0x0802": 1,
+    "0x0803": -1,
+    "0x0804": -1
+  },
+  "settings": {
+    "0x0406": 7393,
+    "0x0407": 24,
+    "0x080D": 30
+  },
+  "diagnostics": {
+    "forward": {
+      "method": "steady PWM line fit",
+      "gainQ16": 7393,
+      "offsetPermille": 24,
+      "maxResidualPermille": 1.1071625468174275,
+      "dutyAt10RpmPermille": 52.10456781709811,
+      "points": [
+        {
+          "dutyPermille": 48,
+          "motorControlCps": 211.5651111964908,
+          "outputRpm": 8.599278015833217
+        },
+        {
+          "dutyPermille": 53,
+          "motorControlCps": 250.54498612762583,
+          "outputRpm": 10.253137322370394
+        },
+        {
+          "dutyPermille": 55,
+          "motorControlCps": 271.02401822494375,
+          "outputRpm": 10.900991425139162
+        },
+        {
+          "dutyPermille": 75,
+          "motorControlCps": 437.94383701473384,
+          "outputRpm": 17.807009169273382
+        },
+        {
+          "dutyPermille": 77,
+          "motorControlCps": 469.1354052163485,
+          "outputRpm": 18.953169687334245
+        },
+        {
+          "dutyPermille": 80,
+          "motorControlCps": 496.75928500267617,
+          "outputRpm": 20.37151674511789
+        }
+      ]
+    },
+    "reverse": {
+      "method": "10 rpm bias with existing gain",
+      "gainQ16": 6643,
+      "offsetPermille": 30,
+      "dutyAt10RpmPermille": 54.814991237894695,
+      "points": [
+        {
+          "dutyPermille": -58,
+          "appliedUs": 1071133,
+          "motorControlCps": 280.76500344148957,
+          "outputRpm": 11.400023172505977
+        },
+        {
+          "dutyPermille": -58,
+          "appliedUs": 1106772,
+          "motorControlCps": 284.6870119282269,
+          "outputRpm": 11.50270595818245
+        },
+        {
+          "dutyPermille": -55,
+          "appliedUs": 1896575,
+          "motorControlCps": 245.16905490057582,
+          "outputRpm": 9.919541821827838
+        }
+      ],
+      "nearTargetCaptures": 3,
+      "capturesWithoutStableNearTargetPoint": 1
+    }
+  }
+}

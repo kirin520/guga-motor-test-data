@@ -1,0 +1,18 @@
+{
+  "node": 1,
+  "sourceCommit": "848f3030100c42b2f251028cafac56776381d644",
+  "productVersion": "2.0.3-dev-pcb1.4",
+  "programSha256": "562201d2d85da01c52f27084b554f5f2b95423884ae303cb9bea841d6763ee3b",
+  "settingsSha256BeforeAndAfter": "f5efa412b382c8b5e6ab35a7af8c3bb3905bf818d8986650f7bbdfce700cf7ae",
+  "verifiedByFlasher": true,
+  "previousRuntimeSnapshot": "../../future-tests/mt-correction-ab/2026-12-09-complete/post-formal-right.json",
+  "postProgramSnapshot": "after-program.json",
+  "canVerification": {
+    "node": 1,
+    "canFdVersion": "1.6",
+    "nominalBitRate": 500000,
+    "dataBitRate": 2000000,
+    "twoNodesFreshAfterProgramming": true
+  },
+  "flashSaveSequenceAfterRestore": 11
+}

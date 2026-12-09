@@ -1,0 +1,21 @@
+{
+  "signedDutyPermille": -70,
+  "startAngleDeg": 180.263671875,
+  "samples": 18,
+  "busVoltageV": null,
+  "motorTemperatureC": null,
+  "startup32": {
+    "started": true,
+    "first_progress_ms": 39.006,
+    "confirmed_ms": 119.007,
+    "output_progress_counts": 427,
+    "motor_progress_counts": 729
+  },
+  "startup46": {
+    "started": true,
+    "first_progress_ms": 39.006,
+    "confirmed_ms": 119.007,
+    "output_progress_counts": 427,
+    "motor_progress_counts": 729
+  }
+}
