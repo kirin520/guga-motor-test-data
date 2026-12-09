@@ -1,0 +1,45 @@
+{
+  "command": "Vs 0 10 2200",
+  "ack": "BENCH OK ms=182196 id=5 lease_ms=2200 ",
+  "motionEvent": "BENCH EVENT id=5 result=stop elapsed_ms=979 left_count=1 right_count=1073 valid=3 settled=1 trip=0",
+  "events": [
+    "STOP PENDING id=6 ",
+    "BENCH EVENT id=5 result=stop elapsed_ms=979 left_count=1 right_count=1073 valid=3 settled=1 trip=0",
+    "BENCH EVENT id=6 result=stop elapsed_ms=127 left_count=1 right_count=1073 valid=3 settled=1 trip=0",
+    "BENCH END tx_drop=0"
+  ],
+  "finalState": "OK 41 STATE now_ms=185787 motion_id=5 ready=1 running=0 stop_pending=0 trip=0 valid=3 speed_valid=3 left_count=1 right_count=1166 left_mrpm=0 right_mrpm=0 left_target_mrpm=0 right_target_mrpm=0 left_position_ms=185782 right_position_ms=185784 left_speed_ms=185782 right_speed_ms=185784 left_sample_us=185824033 right_sample_us=185824031 left_fault=0 right_fault=0",
+  "samples": 358,
+  "uartDrops": 0,
+  "peakSignedOutputRpm": 13.093,
+  "captureSetpointRegionMedianRpm": 0.0,
+  "deltaCount": 718,
+  "deltaDeg": 7.88818359375,
+  "finalOutputSpeedMaxAbsRpm": 0.0,
+  "timing": [
+    {
+      "index": 10,
+      "sequence": 36,
+      "kind": 1,
+      "result": 0,
+      "sofUs": 182243807
+    },
+    {
+      "index": 11,
+      "sequence": 37,
+      "kind": 1,
+      "result": 3,
+      "sofUs": 182309845
+    },
+    {
+      "index": 12,
+      "sequence": 0,
+      "kind": 2,
+      "result": 2,
+      "sofUs": 183093851,
+      "pwmUs": 183094007,
+      "sofToPwmUs": 156
+    }
+  ],
+  "brakeCommandHostUtcMs": 1796810621454.6174
+}

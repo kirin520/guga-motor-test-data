@@ -1,0 +1,44 @@
+{
+  "lastSpeedBeforeAction": {
+    "outputMilliRpm": 8717,
+    "motorMilliRpm": 248570,
+    "positionMilliDeg": 98085,
+    "targetMilliDeg": -2147483648,
+    "sampleUs": 312954032,
+    "positionCount": 8928,
+    "positionValid": true,
+    "positionZeroRevision": 1,
+    "nodeUptimeMs": 312959
+  },
+  "lastPingHostUtcMs": 1796810751309.9756,
+  "actionHostUtcMs": 1796810751340.407,
+  "zeroTargetState": "OK 51 STATE now_ms=313430 motion_id=7 ready=0 running=0 stop_pending=0 trip=0 valid=3 speed_valid=3 left_count=1 right_count=9162 left_mrpm=0 right_mrpm=0 left_target_mrpm=0 right_target_mrpm=0 left_position_ms=313422 right_position_ms=313425 left_speed_ms=313422 right_speed_ms=313425 left_sample_us=313469032 right_sample_us=313464094 left_fault=0 right_fault=0",
+  "afterActionState": "OK 52 STATE now_ms=313530 motion_id=7 ready=0 running=0 stop_pending=0 trip=0 valid=3 speed_valid=3 left_count=1 right_count=9162 left_mrpm=0 right_mrpm=0 left_target_mrpm=0 right_target_mrpm=0 left_position_ms=313522 right_position_ms=313525 left_speed_ms=313522 right_speed_ms=313525 left_sample_us=313569032 right_sample_us=313564093 left_fault=0 right_fault=0",
+  "finalState": "OK 54 STATE now_ms=313625 motion_id=7 ready=1 running=0 stop_pending=0 trip=0 valid=3 speed_valid=3 left_count=1 right_count=9162 left_mrpm=0 right_mrpm=0 left_target_mrpm=0 right_target_mrpm=0 left_position_ms=313622 right_position_ms=313615 left_speed_ms=313622 right_speed_ms=313615 left_sample_us=313664089 right_sample_us=313659033 left_fault=0 right_fault=0",
+  "timing": [
+    {
+      "index": 20,
+      "sequence": 1,
+      "kind": 1,
+      "result": 0,
+      "sofUs": 312745436
+    },
+    {
+      "index": 21,
+      "sequence": 2,
+      "kind": 1,
+      "result": 2,
+      "sofUs": 312975018,
+      "pwmUs": 312975174,
+      "sofToPwmUs": 156
+    },
+    {
+      "index": 22,
+      "sequence": 0,
+      "kind": 2,
+      "result": 3,
+      "sofUs": 313526233
+    }
+  ],
+  "maxFinalSpeedAbsRpm": 0.0
+}

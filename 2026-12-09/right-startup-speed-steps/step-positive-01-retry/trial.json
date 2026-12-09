@@ -1,0 +1,96 @@
+{
+  "trial": "step-positive-01-retry",
+  "case": "step",
+  "direction": 1,
+  "traceTrigger": "up",
+  "startedAt": "2026-12-09T19:06:21.556019+08:00",
+  "targets": [
+    {
+      "revPerMin": 10,
+      "sequence": 1,
+      "sendHostMs": 1796814382150.762,
+      "txAckHostMs": 1796814382169.349
+    },
+    {
+      "revPerMin": 20,
+      "sequence": 2,
+      "sendHostMs": 1796814386129.6606,
+      "txAckHostMs": 1796814386149.2356
+    },
+    {
+      "revPerMin": 10,
+      "sequence": 3,
+      "sendHostMs": 1796814390157.3625,
+      "txAckHostMs": 1796814390169.683
+    }
+  ],
+  "before": "OK 61 STATE now_ms=462217 motion_id=0 ready=1 running=0 stop_pending=0 trip=0 valid=3 speed_valid=3 left_count=-13 right_count=66418 left_mrpm=0 right_mrpm=0 left_target_mrpm=0 right_target_mrpm=0 left_position_ms=462213 right_position_ms=462209 left_speed_ms=462213 right_speed_ms=462209 left_sample_us=462259032 right_sample_us=462248033 left_fault=0 right_fault=0",
+  "startRequestHostMs": 1796814382169.3513,
+  "startAckHostMs": 1796814382199.5952,
+  "preStepStable": false,
+  "preStepPlateau": {
+    "windowSec": 0.85,
+    "mtMeanRpm": 10.257170731707317,
+    "mtStdRpm": 0.43642968882708755,
+    "mtMinRpm": 9.226,
+    "mtMaxRpm": 11.172,
+    "samples": 82
+  },
+  "preStepCriterion": "0.85 s plateau: 9 to 11 rpm mean, standard deviation at most 0.70 rpm, 8 to 12 rpm range",
+  "traceArmRequestHostMs": 1796814386101.8616,
+  "traceArmAckHostMs": 1796814386129.6565,
+  "after": "OK 62 STATE now_ms=475449 motion_id=0 ready=1 running=0 stop_pending=0 trip=0 valid=3 speed_valid=3 left_count=-4 right_count=155565 left_mrpm=0 right_mrpm=0 left_target_mrpm=0 right_target_mrpm=0 left_position_ms=475443 right_position_ms=475439 left_speed_ms=475443 right_speed_ms=475439 left_sample_us=475489032 right_sample_us=475475032 left_fault=0 right_fault=0",
+  "provenance": {
+    "port": "COM4",
+    "node": 1,
+    "firmware": "2.0.1-dev-pcb1.4",
+    "commit": "ed4f8ba",
+    "mode": "signed output speed, CAN ARM 5",
+    "maintenance": "PING about every 75 ms",
+    "supplyVoltageV": null,
+    "support": "wheels raised"
+  },
+  "nFrames": 1313,
+  "uartDrops": 0,
+  "timing": [
+    {
+      "index": 39,
+      "sequence": 1,
+      "kind": 1,
+      "result": 0,
+      "sofUs": 462768886,
+      "acceptUs": 462769012
+    },
+    {
+      "index": 40,
+      "sequence": 2,
+      "kind": 1,
+      "result": 2,
+      "sofUs": 466747974,
+      "acceptUs": 466748429,
+      "pwmUs": 466748719,
+      "sofToPwmUs": 745
+    },
+    {
+      "index": 41,
+      "sequence": 3,
+      "kind": 1,
+      "result": 2,
+      "sofUs": 470775016,
+      "acceptUs": 470775143,
+      "pwmUs": 470776535,
+      "sofToPwmUs": 1519
+    },
+    {
+      "index": 42,
+      "sequence": 0,
+      "kind": 2,
+      "result": 2,
+      "sofUs": 474792565,
+      "acceptUs": 474792690,
+      "pwmUs": 474792720,
+      "sofToPwmUs": 155
+    }
+  ],
+  "nTraceRows": 36
+}

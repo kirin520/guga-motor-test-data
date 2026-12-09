@@ -1,0 +1,87 @@
+{
+  "trial": "step-negative-01",
+  "case": "step",
+  "direction": -1,
+  "traceTrigger": "up",
+  "startedAt": "2026-12-09T19:04:42.101659+08:00",
+  "targets": [
+    {
+      "revPerMin": -10,
+      "sequence": 1,
+      "sendHostMs": 1796814282677.17,
+      "txAckHostMs": 1796814282694.8347
+    },
+    {
+      "revPerMin": -20,
+      "sequence": 2,
+      "sendHostMs": 1796814286648.8882,
+      "txAckHostMs": 1796814286666.9055
+    },
+    {
+      "revPerMin": -10,
+      "sequence": 3,
+      "sendHostMs": 1796814290672.9011,
+      "txAckHostMs": 1796814290689.2986
+    }
+  ],
+  "before": "OK 61 STATE now_ms=362758 motion_id=0 ready=1 running=0 stop_pending=0 trip=0 valid=3 speed_valid=3 left_count=-1 right_count=27652 left_mrpm=0 right_mrpm=0 left_target_mrpm=0 right_target_mrpm=0 left_position_ms=362754 right_position_ms=362748 left_speed_ms=362754 right_speed_ms=362748 left_sample_us=362799032 right_sample_us=362784093 left_fault=0 right_fault=0",
+  "startRequestHostMs": 1796814282694.8362,
+  "startAckHostMs": 1796814282714.7715,
+  "preStepStable": true,
+  "traceArmRequestHostMs": 1796814286622.7244,
+  "traceArmAckHostMs": 1796814286648.886,
+  "after": "OK 62 STATE now_ms=375917 motion_id=0 ready=1 running=0 stop_pending=0 trip=0 valid=3 speed_valid=3 left_count=-2 right_count=-61544 left_mrpm=0 right_mrpm=0 left_target_mrpm=0 right_target_mrpm=0 left_position_ms=375914 right_position_ms=375908 left_speed_ms=375914 right_speed_ms=375908 left_sample_us=375959032 right_sample_us=375949033 left_fault=0 right_fault=0",
+  "provenance": {
+    "port": "COM4",
+    "node": 1,
+    "firmware": "2.0.1-dev-pcb1.4",
+    "commit": "ed4f8ba",
+    "mode": "signed output speed, CAN ARM 5",
+    "maintenance": "PING about every 75 ms",
+    "supplyVoltageV": null,
+    "support": "wheels raised"
+  },
+  "nFrames": 1305,
+  "uartDrops": 0,
+  "timing": [
+    {
+      "index": 23,
+      "sequence": 1,
+      "kind": 1,
+      "result": 0,
+      "sofUs": 363297830,
+      "acceptUs": 363297949
+    },
+    {
+      "index": 24,
+      "sequence": 2,
+      "kind": 1,
+      "result": 2,
+      "sofUs": 367269813,
+      "acceptUs": 367269940,
+      "pwmUs": 367272667,
+      "sofToPwmUs": 2854
+    },
+    {
+      "index": 25,
+      "sequence": 3,
+      "kind": 1,
+      "result": 2,
+      "sofUs": 371293909,
+      "acceptUs": 371294076,
+      "pwmUs": 371295453,
+      "sofToPwmUs": 1544
+    },
+    {
+      "index": 26,
+      "sequence": 0,
+      "kind": 2,
+      "result": 2,
+      "sofUs": 375315441,
+      "acceptUs": 375315565,
+      "pwmUs": 375315597,
+      "sofToPwmUs": 156
+    }
+  ],
+  "nTraceRows": 36
+}

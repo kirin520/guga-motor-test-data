@@ -1,0 +1,530 @@
+{
+  "testedSamples": 14187,
+  "startupN": 10,
+  "completedStepGroups": 6,
+  "initialStepRestarts": 3,
+  "preStepPlateaus": {
+    "step-negative-02-retry": {
+      "windowSec": 0.85,
+      "mtMeanRpm": 10.375309523809523,
+      "mtStdRpm": 0.31131900559174097,
+      "mtMinRpm": 9.518,
+      "mtMaxRpm": 11.008,
+      "samples": 84
+    },
+    "step-negative-03-retry": {
+      "windowSec": 0.85,
+      "mtMeanRpm": 10.554517647058823,
+      "mtStdRpm": 0.44802656464740764,
+      "mtMinRpm": 9.711,
+      "mtMaxRpm": 11.668,
+      "samples": 85
+    },
+    "step-positive-01-retry": {
+      "windowSec": 0.85,
+      "mtMeanRpm": 10.257170731707317,
+      "mtStdRpm": 0.43642968882708755,
+      "mtMinRpm": 9.226,
+      "mtMaxRpm": 11.172,
+      "samples": 82
+    }
+  },
+  "configurationUnchanged": true,
+  "positive": {
+    "startup": {
+      "holdMs": {
+        "min": 5197.195,
+        "median": 5199.211,
+        "max": 5224.396,
+        "n": 5
+      },
+      "mtPeakRpm": {
+        "min": 12.507,
+        "median": 20.917,
+        "max": 21.58,
+        "n": 5
+      },
+      "gmrPeakRpm": {
+        "min": 12.4551,
+        "median": 20.856,
+        "max": 21.4709,
+        "n": 5
+      },
+      "diffPeakRpm": {
+        "min": 12.7436,
+        "median": 21.1113,
+        "max": 22.06,
+        "n": 5
+      },
+      "mtMeanRpm": {
+        "min": 10.2961,
+        "median": 10.4532,
+        "max": 10.4596,
+        "n": 5
+      },
+      "mtStdRpm": {
+        "min": 0.2703,
+        "median": 0.2878,
+        "max": 0.3477,
+        "n": 5
+      },
+      "mtMotionMs": {
+        "min": 111.869,
+        "median": 712.543,
+        "max": 729.798,
+        "n": 5
+      },
+      "gmrMotionMs": {
+        "min": 107.61,
+        "median": 113.653,
+        "max": 123.694,
+        "n": 5
+      },
+      "mtContinuousMotionMs": {
+        "min": 111.869,
+        "median": 712.543,
+        "max": 729.798,
+        "n": 5
+      },
+      "gmrContinuousMotionMs": {
+        "min": 186.936,
+        "median": 697.542,
+        "max": 723.651,
+        "n": 5
+      },
+      "mtMinusGmrMotionMs": {
+        "min": -75.067,
+        "median": 10.0,
+        "max": 15.001,
+        "n": 5
+      },
+      "settleRemain10PctMs": {
+        "min": 3816.934,
+        "median": 4281.173,
+        "max": 4532.543,
+        "n": 4
+      }
+    },
+    "steps": [
+      {
+        "stepSofToPwmUs": {
+          "min": 745,
+          "median": 773,
+          "max": 1888,
+          "n": 3
+        },
+        "timeTo90PctStepMs": {
+          "min": 79.707,
+          "median": 80.307,
+          "max": 89.669,
+          "n": 3
+        },
+        "extremeMtRpm": {
+          "min": 24.758,
+          "median": 24.863,
+          "max": 24.898,
+          "n": 3
+        },
+        "beyondNewTargetRpm": {
+          "min": 4.758,
+          "median": 4.863,
+          "max": 4.898,
+          "n": 3
+        },
+        "mtMeanRpm": {
+          "min": 20.2863,
+          "median": 20.3389,
+          "max": 20.4148,
+          "n": 3
+        },
+        "mtStdRpm": {
+          "min": 0.3534,
+          "median": 0.3698,
+          "max": 0.3819,
+          "n": 3
+        },
+        "settleRemain10PctMs": {
+          "min": 639.667,
+          "median": 1130.308,
+          "max": 1419.706,
+          "n": 3
+        },
+        "gmrExtremeRpm": {
+          "min": 24.442,
+          "median": 24.637,
+          "max": 24.6748,
+          "n": 3
+        },
+        "diffExtremeRpm": {
+          "min": 24.8438,
+          "median": 25.2067,
+          "max": 25.2686,
+          "n": 3
+        }
+      },
+      {
+        "stepSofToPwmUs": {
+          "min": 1205,
+          "median": 1519,
+          "max": 2598,
+          "n": 3
+        },
+        "timeTo90PctStepMs": {
+          "min": 94.586,
+          "median": 99.955,
+          "max": 111.02,
+          "n": 3
+        },
+        "extremeMtRpm": {
+          "min": 2.68,
+          "median": 3.315,
+          "max": 3.84,
+          "n": 3
+        },
+        "beyondNewTargetRpm": {
+          "min": 6.16,
+          "median": 6.685,
+          "max": 7.32,
+          "n": 3
+        },
+        "mtMeanRpm": {
+          "min": 9.6949,
+          "median": 9.7448,
+          "max": 9.8546,
+          "n": 3
+        },
+        "mtStdRpm": {
+          "min": 0.2789,
+          "median": 0.4119,
+          "max": 0.4934,
+          "n": 3
+        },
+        "settleRemain10PctMs": {
+          "min": 2511.02,
+          "median": 2511.02,
+          "max": 2511.02,
+          "n": 1
+        },
+        "gmrExtremeRpm": {
+          "min": 1.9115,
+          "median": 2.215,
+          "max": 3.1862,
+          "n": 3
+        },
+        "diffExtremeRpm": {
+          "min": 1.6478,
+          "median": 2.014,
+          "max": 2.436,
+          "n": 3
+        }
+      }
+    ]
+  },
+  "negative": {
+    "startup": {
+      "holdMs": {
+        "min": 5185.54,
+        "median": 5197.688,
+        "max": 5215.97,
+        "n": 5
+      },
+      "mtPeakRpm": {
+        "min": 17.663,
+        "median": 18.516,
+        "max": 19.322,
+        "n": 5
+      },
+      "gmrPeakRpm": {
+        "min": 17.8976,
+        "median": 18.3862,
+        "max": 19.2132,
+        "n": 5
+      },
+      "diffPeakRpm": {
+        "min": 18.3313,
+        "median": 18.7744,
+        "max": 19.798,
+        "n": 5
+      },
+      "mtMeanRpm": {
+        "min": 10.46,
+        "median": 10.4834,
+        "max": 10.4998,
+        "n": 5
+      },
+      "mtStdRpm": {
+        "min": 0.3287,
+        "median": 0.3508,
+        "max": 0.4099,
+        "n": 5
+      },
+      "mtMotionMs": {
+        "min": 127.063,
+        "median": 667.099,
+        "max": 701.352,
+        "n": 5
+      },
+      "gmrMotionMs": {
+        "min": 102.312,
+        "median": 107.102,
+        "max": 125.922,
+        "n": 5
+      },
+      "mtContinuousMotionMs": {
+        "min": 667.099,
+        "median": 692.312,
+        "max": 770.923,
+        "n": 5
+      },
+      "gmrContinuousMotionMs": {
+        "min": 657.099,
+        "median": 682.064,
+        "max": 755.987,
+        "n": 5
+      },
+      "mtMinusGmrMotionMs": {
+        "min": 0.0,
+        "median": 14.935,
+        "max": 20.002,
+        "n": 5
+      }
+    },
+    "steps": [
+      {
+        "stepSofToPwmUs": {
+          "min": 792,
+          "median": 2484,
+          "max": 2854,
+          "n": 3
+        },
+        "timeTo90PctStepMs": {
+          "min": 79.604,
+          "median": 80.945,
+          "max": 87.159,
+          "n": 3
+        },
+        "extremeMtRpm": {
+          "min": 24.658,
+          "median": 24.714,
+          "max": 24.796,
+          "n": 3
+        },
+        "beyondNewTargetRpm": {
+          "min": 4.658,
+          "median": 4.714,
+          "max": 4.796,
+          "n": 3
+        },
+        "mtMeanRpm": {
+          "min": 20.2749,
+          "median": 20.2774,
+          "max": 20.3151,
+          "n": 3
+        },
+        "mtStdRpm": {
+          "min": 0.3789,
+          "median": 0.4119,
+          "max": 0.4287,
+          "n": 3
+        },
+        "settleRemain10PctMs": {
+          "min": 667.156,
+          "median": 790.945,
+          "max": 989.605,
+          "n": 3
+        },
+        "gmrExtremeRpm": {
+          "min": 24.2589,
+          "median": 24.567,
+          "max": 24.6409,
+          "n": 3
+        },
+        "diffExtremeRpm": {
+          "min": 24.8944,
+          "median": 24.9711,
+          "max": 25.3296,
+          "n": 3
+        }
+      },
+      {
+        "stepSofToPwmUs": {
+          "min": 754,
+          "median": 1479,
+          "max": 1544,
+          "n": 3
+        },
+        "timeTo90PctStepMs": {
+          "min": 104.118,
+          "median": 104.902,
+          "max": 104.957,
+          "n": 3
+        },
+        "extremeMtRpm": {
+          "min": 4.031,
+          "median": 4.259,
+          "max": 4.704,
+          "n": 3
+        },
+        "beyondNewTargetRpm": {
+          "min": 5.296,
+          "median": 5.741,
+          "max": 5.969,
+          "n": 3
+        },
+        "mtMeanRpm": {
+          "min": 9.7544,
+          "median": 9.7995,
+          "max": 9.9109,
+          "n": 3
+        },
+        "mtStdRpm": {
+          "min": 0.3357,
+          "median": 0.3785,
+          "max": 0.4137,
+          "n": 3
+        },
+        "settleRemain10PctMs": {
+          "min": 3414.182,
+          "median": 3419.541,
+          "max": 3424.9,
+          "n": 2
+        },
+        "gmrExtremeRpm": {
+          "min": 3.1655,
+          "median": 3.318,
+          "max": 3.7322,
+          "n": 3
+        },
+        "diffExtremeRpm": {
+          "min": 2.7466,
+          "median": 2.9351,
+          "max": 3.3567,
+          "n": 3
+        }
+      }
+    ]
+  },
+  "allSteps": [
+    {
+      "stepSofToPwmUs": {
+        "min": 745,
+        "median": 1340.0,
+        "max": 2854,
+        "n": 6
+      },
+      "timeTo90PctStepMs": {
+        "min": 79.604,
+        "median": 80.626,
+        "max": 89.669,
+        "n": 6
+      },
+      "extremeMtRpm": {
+        "min": 24.658,
+        "median": 24.777,
+        "max": 24.898,
+        "n": 6
+      },
+      "beyondNewTargetRpm": {
+        "min": 4.658,
+        "median": 4.777,
+        "max": 4.898,
+        "n": 6
+      },
+      "mtMeanRpm": {
+        "min": 20.2749,
+        "median": 20.3007,
+        "max": 20.4148,
+        "n": 6
+      },
+      "mtStdRpm": {
+        "min": 0.3534,
+        "median": 0.3804,
+        "max": 0.4287,
+        "n": 6
+      },
+      "settleRemain10PctMs": {
+        "min": 639.667,
+        "median": 890.275,
+        "max": 1419.706,
+        "n": 6
+      }
+    },
+    {
+      "stepSofToPwmUs": {
+        "min": 754,
+        "median": 1499.0,
+        "max": 2598,
+        "n": 6
+      },
+      "timeTo90PctStepMs": {
+        "min": 94.586,
+        "median": 104.51,
+        "max": 111.02,
+        "n": 6
+      },
+      "extremeMtRpm": {
+        "min": 2.68,
+        "median": 3.9355,
+        "max": 4.704,
+        "n": 6
+      },
+      "beyondNewTargetRpm": {
+        "min": 5.296,
+        "median": 6.0645,
+        "max": 7.32,
+        "n": 6
+      },
+      "mtMeanRpm": {
+        "min": 9.6949,
+        "median": 9.7769,
+        "max": 9.9109,
+        "n": 6
+      },
+      "mtStdRpm": {
+        "min": 0.2789,
+        "median": 0.3952,
+        "max": 0.4934,
+        "n": 6
+      },
+      "settleRemain10PctMs": {
+        "min": 2511.02,
+        "median": 3414.182,
+        "max": 3424.9,
+        "n": 3
+      }
+    }
+  ],
+  "maximumStartupPeak": "startup-positive-05",
+  "startupAuxActiveRows": 0,
+  "startupAuxTotalTraceRows": 360,
+  "firstPwmAndIntegral": {
+    "startup-negative-01": {
+      "traceFirstNonzeroPwmMs": 101.918,
+      "traceFirstNonzeroPwmPermille": 67,
+      "firstNonzeroIntegralTransitionMs": null,
+      "traceFirstRefWheelRpm": 0.0,
+      "traceMaxAbsPwmPermille": 69
+    },
+    "startup-negative-03": {
+      "traceFirstNonzeroPwmMs": 481.702,
+      "traceFirstNonzeroPwmPermille": 74,
+      "firstNonzeroIntegralTransitionMs": 571.79,
+      "traceFirstRefWheelRpm": 14.5293,
+      "traceMaxAbsPwmPermille": 97
+    },
+    "startup-positive-01": {
+      "traceFirstNonzeroPwmMs": 99.689,
+      "traceFirstNonzeroPwmPermille": 66,
+      "firstNonzeroIntegralTransitionMs": null,
+      "traceFirstRefWheelRpm": 0.0,
+      "traceMaxAbsPwmPermille": 68
+    },
+    "startup-positive-03": {
+      "traceFirstNonzeroPwmMs": 484.274,
+      "traceFirstNonzeroPwmPermille": 73,
+      "firstNonzeroIntegralTransitionMs": 573.991,
+      "traceFirstRefWheelRpm": 14.5489,
+      "traceMaxAbsPwmPermille": 96
+    }
+  }
+}

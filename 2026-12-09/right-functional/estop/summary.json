@@ -1,0 +1,52 @@
+{
+  "lastSpeedBeforeAction": {
+    "outputMilliRpm": 8827,
+    "motorMilliRpm": 337879,
+    "positionMilliDeg": 52756,
+    "targetMilliDeg": -2147483648,
+    "sampleUs": 303524100,
+    "positionCount": 4802,
+    "positionValid": true,
+    "positionZeroRevision": 1,
+    "nodeUptimeMs": 303529
+  },
+  "lastPingHostUtcMs": 1796810741849.4253,
+  "actionHostUtcMs": 1796810741909.3237,
+  "afterActionState": "OK 52 STATE now_ms=304520 motion_id=7 ready=0 running=0 stop_pending=0 trip=3 valid=3 speed_valid=3 left_count=-8 right_count=5280 left_mrpm=0 right_mrpm=0 left_target_mrpm=0 right_target_mrpm=0 left_position_ms=304512 right_position_ms=304515 left_speed_ms=304512 right_speed_ms=304515 left_sample_us=304554032 right_sample_us=304559033 left_fault=32770 right_fault=32770",
+  "afterPlainStopState": "OK 53 STATE now_ms=304800 motion_id=7 ready=0 running=0 stop_pending=0 trip=3 valid=3 speed_valid=3 left_count=-8 right_count=5280 left_mrpm=0 right_mrpm=0 left_target_mrpm=0 right_target_mrpm=0 left_position_ms=304792 right_position_ms=304795 left_speed_ms=304792 right_speed_ms=304795 left_sample_us=304839032 right_sample_us=304839033 left_fault=32770 right_fault=32770",
+  "clear": "MOTOR CLEAR OK",
+  "finalState": "OK 54 STATE now_ms=305091 motion_id=7 ready=1 running=0 stop_pending=0 trip=0 valid=3 speed_valid=3 left_count=-8 right_count=5280 left_mrpm=0 right_mrpm=0 left_target_mrpm=0 right_target_mrpm=0 left_position_ms=305082 right_position_ms=305085 left_speed_ms=305082 right_speed_ms=305085 left_sample_us=305129032 right_sample_us=305129032 left_fault=0 right_fault=0",
+  "timing": [
+    {
+      "index": 14,
+      "sequence": 1,
+      "kind": 1,
+      "result": 0,
+      "sofUs": 302789608
+    },
+    {
+      "index": 15,
+      "sequence": 0,
+      "kind": 3,
+      "result": 2,
+      "sofUs": 303547493,
+      "pwmUs": 303547633,
+      "sofToPwmUs": 140
+    },
+    {
+      "index": 16,
+      "sequence": 0,
+      "kind": 2,
+      "result": 3,
+      "sofUs": 304615492
+    },
+    {
+      "index": 17,
+      "sequence": 0,
+      "kind": 2,
+      "result": 3,
+      "sofUs": 304893313
+    }
+  ],
+  "maxFinalSpeedAbsRpm": 0.0
+}

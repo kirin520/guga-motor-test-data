@@ -1,0 +1,54 @@
+{
+  "trial": "startup-negative-01",
+  "case": "startup",
+  "direction": -1,
+  "traceTrigger": "start",
+  "startedAt": "2026-12-09T19:01:52.915787+08:00",
+  "targets": [
+    {
+      "revPerMin": -10,
+      "sequence": 1,
+      "sendHostMs": 1796814113488.6865,
+      "txAckHostMs": 1796814113512.5603
+    }
+  ],
+  "before": "OK 61 STATE now_ms=193576 motion_id=0 ready=1 running=0 stop_pending=0 trip=0 valid=3 speed_valid=3 left_count=-12 right_count=29373 left_mrpm=0 right_mrpm=0 left_target_mrpm=0 right_target_mrpm=0 left_position_ms=193575 right_position_ms=193567 left_speed_ms=193575 right_speed_ms=193567 left_sample_us=193619031 right_sample_us=193604093 left_fault=0 right_fault=0",
+  "traceArmRequestHostMs": 1796814113512.5645,
+  "traceArmAckHostMs": 1796814113530.5754,
+  "startRequestHostMs": 1796814113530.5762,
+  "startAckHostMs": 1796814113551.7263,
+  "after": "OK 62 STATE now_ms=199955 motion_id=0 ready=1 running=0 stop_pending=0 trip=0 valid=3 speed_valid=3 left_count=-1 right_count=-71 left_mrpm=0 right_mrpm=0 left_target_mrpm=0 right_target_mrpm=0 left_position_ms=199954 right_position_ms=199947 left_speed_ms=199954 right_speed_ms=199947 left_sample_us=199994033 right_sample_us=199984032 left_fault=0 right_fault=0",
+  "provenance": {
+    "port": "COM4",
+    "node": 1,
+    "firmware": "2.0.1-dev-pcb1.4",
+    "commit": "ed4f8ba",
+    "mode": "signed output speed, CAN ARM 5",
+    "maintenance": "PING about every 75 ms",
+    "supplyVoltageV": null,
+    "support": "wheels raised"
+  },
+  "nFrames": 627,
+  "uartDrops": 0,
+  "timing": [
+    {
+      "index": 3,
+      "sequence": 1,
+      "kind": 1,
+      "result": 0,
+      "sofUs": 194117975,
+      "acceptUs": 194118110
+    },
+    {
+      "index": 4,
+      "sequence": 0,
+      "kind": 2,
+      "result": 2,
+      "sofUs": 199333948,
+      "acceptUs": 199334080,
+      "pwmUs": 199334111,
+      "sofToPwmUs": 163
+    }
+  ],
+  "nTraceRows": 36
+}

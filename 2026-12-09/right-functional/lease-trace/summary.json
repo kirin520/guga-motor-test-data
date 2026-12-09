@@ -1,0 +1,302 @@
+{
+  "lastSpeedBeforeAction": {
+    "outputMilliRpm": 7596,
+    "motorMilliRpm": 263652,
+    "positionMilliDeg": 103743,
+    "targetMilliDeg": -2147483648,
+    "sampleUs": 412879031,
+    "positionCount": 9443,
+    "positionValid": true,
+    "positionZeroRevision": 1,
+    "nodeUptimeMs": 412879
+  },
+  "lastPingHostUtcMs": 1796810851212.634,
+  "actionHostUtcMs": 1796810851263.629,
+  "afterActionState": "OK 52 STATE now_ms=414031 motion_id=7 ready=0 running=0 stop_pending=0 trip=3 valid=3 speed_valid=3 left_count=-7 right_count=12042 left_mrpm=0 right_mrpm=0 left_target_mrpm=0 right_target_mrpm=0 left_position_ms=414021 right_position_ms=414026 left_speed_ms=414021 right_speed_ms=414026 left_sample_us=414064089 right_sample_us=414066091 left_fault=32770 right_fault=2",
+  "clear": "MOTOR CLEAR OK",
+  "finalState": "OK 54 STATE now_ms=414294 motion_id=7 ready=1 running=0 stop_pending=0 trip=0 valid=3 speed_valid=3 left_count=-7 right_count=12042 left_mrpm=0 right_mrpm=0 left_target_mrpm=0 right_target_mrpm=0 left_position_ms=414291 right_position_ms=414286 left_speed_ms=414291 right_speed_ms=414286 left_sample_us=414339033 right_sample_us=414326032 left_fault=0 right_fault=0",
+  "timing": [
+    {
+      "index": 23,
+      "sequence": 1,
+      "kind": 1,
+      "result": 0,
+      "sofUs": 412296701
+    },
+    {
+      "index": 24,
+      "sequence": 2,
+      "kind": 1,
+      "result": 2,
+      "sofUs": 412896843,
+      "pwmUs": 412897606,
+      "sofToPwmUs": 763
+    },
+    {
+      "index": 25,
+      "sequence": 0,
+      "kind": 2,
+      "result": 3,
+      "sofUs": 414117874
+    }
+  ],
+  "controlTrace": [
+    {
+      "controlUs": 413066411,
+      "appliedPermille": 71,
+      "bridgeMode": 3,
+      "fault": 0,
+      "pwmUpdateUs": 412986656
+    },
+    {
+      "controlUs": 413071343,
+      "appliedPermille": 71,
+      "bridgeMode": 3,
+      "fault": 0,
+      "pwmUpdateUs": 412986656
+    },
+    {
+      "controlUs": 413076412,
+      "appliedPermille": 72,
+      "bridgeMode": 3,
+      "fault": 0,
+      "pwmUpdateUs": 413076656
+    },
+    {
+      "controlUs": 413081340,
+      "appliedPermille": 71,
+      "bridgeMode": 3,
+      "fault": 0,
+      "pwmUpdateUs": 413081584
+    },
+    {
+      "controlUs": 413086350,
+      "appliedPermille": 71,
+      "bridgeMode": 3,
+      "fault": 0,
+      "pwmUpdateUs": 413081584
+    },
+    {
+      "controlUs": 413091412,
+      "appliedPermille": 71,
+      "bridgeMode": 3,
+      "fault": 0,
+      "pwmUpdateUs": 413081584
+    },
+    {
+      "controlUs": 413096339,
+      "appliedPermille": 71,
+      "bridgeMode": 3,
+      "fault": 0,
+      "pwmUpdateUs": 413081584
+    },
+    {
+      "controlUs": 413101413,
+      "appliedPermille": 70,
+      "bridgeMode": 3,
+      "fault": 0,
+      "pwmUpdateUs": 413101700
+    },
+    {
+      "controlUs": 413106412,
+      "appliedPermille": 69,
+      "bridgeMode": 3,
+      "fault": 0,
+      "pwmUpdateUs": 413106658
+    },
+    {
+      "controlUs": 413111409,
+      "appliedPermille": 69,
+      "bridgeMode": 3,
+      "fault": 0,
+      "pwmUpdateUs": 413106658
+    },
+    {
+      "controlUs": 413116412,
+      "appliedPermille": 69,
+      "bridgeMode": 3,
+      "fault": 0,
+      "pwmUpdateUs": 413106658
+    },
+    {
+      "controlUs": 413121346,
+      "appliedPermille": 69,
+      "bridgeMode": 3,
+      "fault": 0,
+      "pwmUpdateUs": 413106658
+    },
+    {
+      "controlUs": 413126413,
+      "appliedPermille": 69,
+      "bridgeMode": 3,
+      "fault": 0,
+      "pwmUpdateUs": 413106658
+    },
+    {
+      "controlUs": 413131341,
+      "appliedPermille": 69,
+      "bridgeMode": 3,
+      "fault": 0,
+      "pwmUpdateUs": 413106658
+    },
+    {
+      "controlUs": 413136349,
+      "appliedPermille": 69,
+      "bridgeMode": 3,
+      "fault": 0,
+      "pwmUpdateUs": 413106658
+    },
+    {
+      "controlUs": 413141410,
+      "appliedPermille": 69,
+      "bridgeMode": 3,
+      "fault": 0,
+      "pwmUpdateUs": 413106658
+    },
+    {
+      "controlUs": 413146407,
+      "appliedPermille": 70,
+      "bridgeMode": 3,
+      "fault": 0,
+      "pwmUpdateUs": 413146651
+    },
+    {
+      "controlUs": 413151405,
+      "appliedPermille": 70,
+      "bridgeMode": 3,
+      "fault": 0,
+      "pwmUpdateUs": 413146651
+    },
+    {
+      "controlUs": 413156409,
+      "appliedPermille": 70,
+      "bridgeMode": 3,
+      "fault": 0,
+      "pwmUpdateUs": 413146651
+    },
+    {
+      "controlUs": 413161410,
+      "appliedPermille": 70,
+      "bridgeMode": 3,
+      "fault": 0,
+      "pwmUpdateUs": 413146651
+    },
+    {
+      "controlUs": 413166345,
+      "appliedPermille": 70,
+      "bridgeMode": 3,
+      "fault": 0,
+      "pwmUpdateUs": 413146651
+    },
+    {
+      "controlUs": 413171414,
+      "appliedPermille": 70,
+      "bridgeMode": 3,
+      "fault": 0,
+      "pwmUpdateUs": 413146651
+    },
+    {
+      "controlUs": 413176414,
+      "appliedPermille": 70,
+      "bridgeMode": 3,
+      "fault": 0,
+      "pwmUpdateUs": 413146651
+    },
+    {
+      "controlUs": 413181346,
+      "appliedPermille": 69,
+      "bridgeMode": 3,
+      "fault": 0,
+      "pwmUpdateUs": 413181592
+    },
+    {
+      "controlUs": 413186345,
+      "appliedPermille": 69,
+      "bridgeMode": 3,
+      "fault": 0,
+      "pwmUpdateUs": 413181592
+    },
+    {
+      "controlUs": 413191349,
+      "appliedPermille": 70,
+      "bridgeMode": 3,
+      "fault": 0,
+      "pwmUpdateUs": 413191595
+    },
+    {
+      "controlUs": 413196455,
+      "appliedPermille": 0,
+      "bridgeMode": 0,
+      "fault": 2,
+      "pwmUpdateUs": 413196043
+    },
+    {
+      "controlUs": 413201404,
+      "appliedPermille": 0,
+      "bridgeMode": 0,
+      "fault": 2,
+      "pwmUpdateUs": 413196043
+    },
+    {
+      "controlUs": 413206408,
+      "appliedPermille": 0,
+      "bridgeMode": 0,
+      "fault": 2,
+      "pwmUpdateUs": 413196043
+    },
+    {
+      "controlUs": 413211403,
+      "appliedPermille": 0,
+      "bridgeMode": 0,
+      "fault": 2,
+      "pwmUpdateUs": 413196043
+    },
+    {
+      "controlUs": 413216395,
+      "appliedPermille": 0,
+      "bridgeMode": 0,
+      "fault": 2,
+      "pwmUpdateUs": 413196043
+    },
+    {
+      "controlUs": 413221406,
+      "appliedPermille": 0,
+      "bridgeMode": 0,
+      "fault": 2,
+      "pwmUpdateUs": 413196043
+    },
+    {
+      "controlUs": 413226343,
+      "appliedPermille": 0,
+      "bridgeMode": 0,
+      "fault": 2,
+      "pwmUpdateUs": 413196043
+    },
+    {
+      "controlUs": 413231404,
+      "appliedPermille": 0,
+      "bridgeMode": 0,
+      "fault": 2,
+      "pwmUpdateUs": 413196043
+    },
+    {
+      "controlUs": 413236401,
+      "appliedPermille": 0,
+      "bridgeMode": 0,
+      "fault": 2,
+      "pwmUpdateUs": 413196043
+    },
+    {
+      "controlUs": 413241400,
+      "appliedPermille": 0,
+      "bridgeMode": 0,
+      "fault": 2,
+      "pwmUpdateUs": 413196043
+    }
+  ],
+  "lastTargetSofUs": 412896843,
+  "lastTargetAcceptedUs": 412896970,
+  "leaseTargetSofToPwmZeroUs": 299200,
+  "leaseAcceptedToPwmZeroUs": 299073,
+  "maxFinalSpeedAbsRpm": 0.0
+}
