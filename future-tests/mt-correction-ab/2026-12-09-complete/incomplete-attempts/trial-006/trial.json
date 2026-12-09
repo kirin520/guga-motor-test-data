@@ -1,0 +1,69 @@
+{
+  "id": "trial-006",
+  "phase": "comparison",
+  "condition": "A",
+  "direction": -1,
+  "trace_event": "up",
+  "platforms": [
+    {
+      "targetRpm": -10,
+      "durationMs": 10000
+    },
+    {
+      "targetRpm": -20,
+      "durationMs": 5000
+    },
+    {
+      "targetRpm": -10,
+      "durationMs": 20000
+    }
+  ],
+  "attempt": 1,
+  "targets": [
+    {
+      "sequence": 1,
+      "revPerMin": -10,
+      "sendHostMs": 1796821289143.3577,
+      "txAckHostMs": 1796821289161.483
+    }
+  ],
+  "configuration": "A",
+  "mtTrim": true,
+  "startedAt": "2026-12-09T13:01:16.859295+00:00",
+  "node": 1,
+  "firmware": "2.0.2-dev-pcb1.4",
+  "commit": "eb7935d3c8f464d4489a8187e7caebbe41f30113",
+  "busVoltageV": null,
+  "motorTemperatureC": null,
+  "status": "interrupted",
+  "verifiedStateProtocol": true,
+  "initialMtCount": 221193,
+  "startAckHostMs": 1796821289203.7747,
+  "motionError": "Output wheel exceeded 32 rpm for three successive feedback samples",
+  "wheelSamples": 371,
+  "wheelCaptureDropped": 0,
+  "timing": [
+    {
+      "index": 7,
+      "sequence": 1,
+      "kind": 1,
+      "result": 0,
+      "sofUs": 344120854,
+      "acceptUs": 344120973
+    },
+    {
+      "index": 8,
+      "sequence": 0,
+      "kind": 2,
+      "result": 2,
+      "sofUs": 345927837,
+      "acceptUs": 345927961,
+      "pwmUs": 345927994
+    }
+  ],
+  "stateSamples": 18,
+  "stateLost": 0,
+  "stateUnmatchedWheel": 0,
+  "restoredMtTrim": 1,
+  "endedAt": "2026-12-09T13:01:40.943956+00:00"
+}

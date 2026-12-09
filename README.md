@@ -7,9 +7,10 @@
 | 2026-12-09 | 右轮架空功能验证 | [正反转、滑行、制动、急停、续期超时与短距离定位](2026-12-09/right-functional/) |
 | 2026-12-09 | 右轮架空速度试验 | [10 rpm 重复起动与转动中的 10 → 20 → 10 rpm 阶跃](2026-12-09/right-startup-speed-steps/) |
 | 2026-12-09 | 右轮 MT 慢修正 A/B 试跑 | [四条有效试次、初步分析和改进方向](future-tests/mt-correction-ab/2026-12-09-pilot/) |
+| 2026-12-09 | 右轮 MT 慢修正正式对照 | [八条正式试次、角度配对、复算结果和原始数据](future-tests/mt-correction-ab/2026-12-09-complete/) |
 
 ## 分析报告与后续计划
 
 - [右轮速度控制分析：数据复算、问题假设、MT 慢修正 A/B 及下一轮测试计划](2026-12-09/right-startup-speed-steps/CONTROL_ANALYSIS_AND_TEST_PLAN.md)
 
-右轮试验均使用 PCB1.4 节点 1、前馈＋PI 和固定 GMR 测速窗口。功能验证和重复起动试验使用 Product 2.0.1-dev-pcb1.4（`ed4f8ba`），MT 慢修正 A/B 试跑使用带连续控制状态记录的 Product 2.0.2-dev-pcb1.4（`eb7935d`）。车轮架空，供电电压未记录。
+右轮试验均使用 PCB1.4 节点 1、前馈＋PI 和固定 GMR 测速窗口。功能验证和重复起动试验使用 Product 2.0.1-dev-pcb1.4（`ed4f8ba`），MT 慢修正 A/B 试跑及正式对照使用带连续控制状态记录的 Product 2.0.2-dev-pcb1.4（`eb7935d`）。车轮架空，供电电压未记录。

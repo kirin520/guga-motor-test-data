@@ -1,0 +1,99 @@
+{
+  "id": "trial-007",
+  "phase": "comparison",
+  "condition": "B",
+  "direction": -1,
+  "trace_event": "up",
+  "platforms": [
+    {
+      "targetRpm": -10,
+      "durationMs": 10000
+    },
+    {
+      "targetRpm": -20,
+      "durationMs": 5000
+    },
+    {
+      "targetRpm": -10,
+      "durationMs": 20000
+    }
+  ],
+  "attempt": 1,
+  "targets": [
+    {
+      "sequence": 1,
+      "revPerMin": -10,
+      "sendHostMs": 1796821553229.3086,
+      "txAckHostMs": 1796821553253.4192
+    },
+    {
+      "sequence": 2,
+      "revPerMin": -20,
+      "sendHostMs": 1796821563380.8293,
+      "txAckHostMs": 1796821563401.16
+    },
+    {
+      "sequence": 3,
+      "revPerMin": -10,
+      "sendHostMs": 1796821568411.4634,
+      "txAckHostMs": 1796821568432.4504
+    }
+  ],
+  "configuration": "B",
+  "mtTrim": false,
+  "startedAt": "2026-12-09T13:05:41.067700+00:00",
+  "node": 1,
+  "firmware": "2.0.2-dev-pcb1.4",
+  "commit": "eb7935d3c8f464d4489a8187e7caebbe41f30113",
+  "busVoltageV": null,
+  "motorTemperatureC": null,
+  "status": "complete",
+  "verifiedStateProtocol": true,
+  "initialMtCount": -16478,
+  "startAckHostMs": 1796821553321.3123,
+  "pingCount": 393,
+  "wheelSamples": 3633,
+  "wheelCaptureDropped": 0,
+  "timing": [
+    {
+      "index": 15,
+      "sequence": 1,
+      "kind": 1,
+      "result": 0,
+      "sofUs": 608197978,
+      "acceptUs": 608198104
+    },
+    {
+      "index": 16,
+      "sequence": 2,
+      "kind": 1,
+      "result": 2,
+      "sofUs": 618348975,
+      "acceptUs": 618349198,
+      "pwmUs": 618349816
+    },
+    {
+      "index": 17,
+      "sequence": 3,
+      "kind": 1,
+      "result": 2,
+      "sofUs": 623378940,
+      "acceptUs": 623379075,
+      "pwmUs": 623379819
+    },
+    {
+      "index": 18,
+      "sequence": 0,
+      "kind": 2,
+      "result": 2,
+      "sofUs": 643405678,
+      "acceptUs": 643405803,
+      "pwmUs": 643405835
+    }
+  ],
+  "stateSamples": 352,
+  "stateLost": 0,
+  "stateUnmatchedWheel": 0,
+  "restoredMtTrim": 1,
+  "endedAt": "2026-12-09T13:07:48.990559+00:00"
+}

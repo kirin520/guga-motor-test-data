@@ -1,0 +1,273 @@
+{
+  "schema": "guga.motor_node.mt_correction_ab.v1",
+  "createdAt": "2026-12-09T12:19:40.175253+00:00",
+  "node": 1,
+  "conditions": {
+    "A": {
+      "mt_slow_correction": true
+    },
+    "B": {
+      "mt_slow_correction": false
+    }
+  },
+  "comparisonBaselineSha256": "986222f06f879d476c9c1651fbadc7722fa0cb5158ff8dd3fbe7db860599ee45",
+  "controlRequirements": {
+    "mode": 0,
+    "gmrAdaptive": 0,
+    "periodMs": 5
+  },
+  "trials": [
+    {
+      "id": "trial-001",
+      "phase": "pilot",
+      "condition": "A",
+      "direction": 1,
+      "trace_event": "start",
+      "platforms": [
+        {
+          "targetRpm": 10,
+          "durationMs": 10000
+        },
+        {
+          "targetRpm": 20,
+          "durationMs": 5000
+        },
+        {
+          "targetRpm": 10,
+          "durationMs": 20000
+        }
+      ]
+    },
+    {
+      "id": "trial-002",
+      "phase": "pilot",
+      "condition": "B",
+      "direction": -1,
+      "trace_event": "start",
+      "platforms": [
+        {
+          "targetRpm": -10,
+          "durationMs": 10000
+        },
+        {
+          "targetRpm": -20,
+          "durationMs": 5000
+        },
+        {
+          "targetRpm": -10,
+          "durationMs": 20000
+        }
+      ]
+    },
+    {
+      "id": "trial-003",
+      "phase": "pilot",
+      "condition": "A",
+      "direction": -1,
+      "trace_event": "start",
+      "platforms": [
+        {
+          "targetRpm": -10,
+          "durationMs": 10000
+        },
+        {
+          "targetRpm": -20,
+          "durationMs": 5000
+        },
+        {
+          "targetRpm": -10,
+          "durationMs": 20000
+        }
+      ]
+    },
+    {
+      "id": "trial-004",
+      "phase": "pilot",
+      "condition": "B",
+      "direction": 1,
+      "trace_event": "start",
+      "platforms": [
+        {
+          "targetRpm": 10,
+          "durationMs": 10000
+        },
+        {
+          "targetRpm": 20,
+          "durationMs": 5000
+        },
+        {
+          "targetRpm": 10,
+          "durationMs": 20000
+        }
+      ]
+    },
+    {
+      "id": "trial-005",
+      "phase": "comparison",
+      "condition": "B",
+      "direction": 1,
+      "trace_event": "up",
+      "platforms": [
+        {
+          "targetRpm": 10,
+          "durationMs": 10000
+        },
+        {
+          "targetRpm": 20,
+          "durationMs": 5000
+        },
+        {
+          "targetRpm": 10,
+          "durationMs": 20000
+        }
+      ]
+    },
+    {
+      "id": "trial-006",
+      "phase": "comparison",
+      "condition": "A",
+      "direction": -1,
+      "trace_event": "up",
+      "platforms": [
+        {
+          "targetRpm": -10,
+          "durationMs": 10000
+        },
+        {
+          "targetRpm": -20,
+          "durationMs": 5000
+        },
+        {
+          "targetRpm": -10,
+          "durationMs": 20000
+        }
+      ]
+    },
+    {
+      "id": "trial-007",
+      "phase": "comparison",
+      "condition": "B",
+      "direction": -1,
+      "trace_event": "up",
+      "platforms": [
+        {
+          "targetRpm": -10,
+          "durationMs": 10000
+        },
+        {
+          "targetRpm": -20,
+          "durationMs": 5000
+        },
+        {
+          "targetRpm": -10,
+          "durationMs": 20000
+        }
+      ]
+    },
+    {
+      "id": "trial-008",
+      "phase": "comparison",
+      "condition": "A",
+      "direction": 1,
+      "trace_event": "up",
+      "platforms": [
+        {
+          "targetRpm": 10,
+          "durationMs": 10000
+        },
+        {
+          "targetRpm": 20,
+          "durationMs": 5000
+        },
+        {
+          "targetRpm": 10,
+          "durationMs": 20000
+        }
+      ]
+    },
+    {
+      "id": "trial-009",
+      "phase": "comparison",
+      "condition": "A",
+      "direction": 1,
+      "trace_event": "down",
+      "platforms": [
+        {
+          "targetRpm": 10,
+          "durationMs": 10000
+        },
+        {
+          "targetRpm": 20,
+          "durationMs": 5000
+        },
+        {
+          "targetRpm": 10,
+          "durationMs": 20000
+        }
+      ]
+    },
+    {
+      "id": "trial-010",
+      "phase": "comparison",
+      "condition": "B",
+      "direction": -1,
+      "trace_event": "down",
+      "platforms": [
+        {
+          "targetRpm": -10,
+          "durationMs": 10000
+        },
+        {
+          "targetRpm": -20,
+          "durationMs": 5000
+        },
+        {
+          "targetRpm": -10,
+          "durationMs": 20000
+        }
+      ]
+    },
+    {
+      "id": "trial-011",
+      "phase": "comparison",
+      "condition": "A",
+      "direction": -1,
+      "trace_event": "down",
+      "platforms": [
+        {
+          "targetRpm": -10,
+          "durationMs": 10000
+        },
+        {
+          "targetRpm": -20,
+          "durationMs": 5000
+        },
+        {
+          "targetRpm": -10,
+          "durationMs": 20000
+        }
+      ]
+    },
+    {
+      "id": "trial-012",
+      "phase": "comparison",
+      "condition": "B",
+      "direction": 1,
+      "trace_event": "down",
+      "platforms": [
+        {
+          "targetRpm": 10,
+          "durationMs": 10000
+        },
+        {
+          "targetRpm": 20,
+          "durationMs": 5000
+        },
+        {
+          "targetRpm": 10,
+          "durationMs": 20000
+        }
+      ]
+    }
+  ]
+}

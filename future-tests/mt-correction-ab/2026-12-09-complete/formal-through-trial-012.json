@@ -1,0 +1,1242 @@
+{
+  "schema": "guga.motor_node.mt_correction_ab.summary.v1",
+  "complete": [
+    {
+      "id": "trial-001",
+      "condition": "A",
+      "direction": 1,
+      "phase": "pilot",
+      "controlPeriodUs": 100000,
+      "platforms": [
+        {
+          "targetRpm": 10,
+          "durationUs": 10257712,
+          "firstStateControlUs": 51219122,
+          "wheelSamples": 1025,
+          "stateSamples": 101,
+          "wheelGapMaxUs": 15002,
+          "extremeMagnitudeRpm": 12.677,
+          "gmrEquivalentExtremeMagnitudeRpm": 12.843718083289227,
+          "mtPositionDifferenceExtremeMagnitudeRpm": 12.90724414734574,
+          "beyondTargetRpm": 2.6769999999999996,
+          "beyondTargetPctOfStep": 26.769999999999992,
+          "timeTo90PctMs": 563.495,
+          "settleOneRpmFor500Ms": 5898.559,
+          "steadyMeanRpm": 10.094081632653062,
+          "steadyStdRpm": 0.521864195202228,
+          "maxReferenceOffsetRpm": 10.0,
+          "referenceOffsetRpmRange": [
+            -10.0,
+            3.271496808890582
+          ],
+          "mtCorrectionRpmRange": [
+            0.0,
+            3.271920265903772
+          ],
+          "trackingIAERpmSecond": 9.8283299105,
+          "maxAppliedPwmPermille": 64,
+          "steadyAppliedPwmRmsPermille": 51.00196074662228,
+          "piSaturatedSampleFraction": 0.0
+        },
+        {
+          "targetRpm": 20,
+          "durationUs": 5058261,
+          "firstStateControlUs": 61323348,
+          "wheelSamples": 506,
+          "stateSamples": 51,
+          "wheelGapMaxUs": 10091,
+          "extremeMagnitudeRpm": 24.481,
+          "gmrEquivalentExtremeMagnitudeRpm": 24.40876754810628,
+          "mtPositionDifferenceExtremeMagnitudeRpm": 24.48227181450808,
+          "beyondTargetRpm": 4.481000000000002,
+          "beyondTargetPctOfStep": 44.81000000000002,
+          "timeTo90PctMs": 74.849,
+          "settleOneRpmFor500Ms": 2464.849,
+          "steadyMeanRpm": 20.082479591836734,
+          "steadyStdRpm": 0.34889347621698547,
+          "maxReferenceOffsetRpm": 3.0750032235835327,
+          "referenceOffsetRpmRange": [
+            0.1625448595518364,
+            3.0750032235835327
+          ],
+          "mtCorrectionRpmRange": [
+            0.16339177357821585,
+            3.071765343270458
+          ],
+          "trackingIAERpmSecond": 4.314393148,
+          "maxAppliedPwmPermille": 94,
+          "steadyAppliedPwmRmsPermille": 78.40153059730403,
+          "piSaturatedSampleFraction": 0.0
+        },
+        {
+          "targetRpm": 10,
+          "durationUs": 20032052,
+          "firstStateControlUs": 66421347,
+          "wheelSamples": 2003,
+          "stateSamples": 200,
+          "wheelGapMaxUs": 10090,
+          "extremeMagnitudeRpm": 4.479,
+          "gmrEquivalentExtremeMagnitudeRpm": 3.0375946770228,
+          "mtPositionDifferenceExtremeMagnitudeRpm": 3.1057532613575893,
+          "beyondTargetRpm": 5.521,
+          "beyondTargetPctOfStep": 55.21,
+          "timeTo90PctMs": 94.59,
+          "settleOneRpmFor500Ms": 4124.522,
+          "steadyMeanRpm": 10.04365306122449,
+          "steadyStdRpm": 0.4825377452094845,
+          "maxReferenceOffsetRpm": 3.0558496229258267,
+          "referenceOffsetRpmRange": [
+            -3.0558496229258267,
+            0.06493325241809522
+          ],
+          "mtCorrectionRpmRange": [
+            -3.051341371573181,
+            0.06535670943128634
+          ],
+          "trackingIAERpmSecond": 9.772756345,
+          "maxAppliedPwmPermille": 52,
+          "steadyAppliedPwmRmsPermille": 49.702112631154826,
+          "piSaturatedSampleFraction": 0.0
+        }
+      ],
+      "traceSamples": 36,
+      "wheelSamples": 3654,
+      "stateSamples": 352,
+      "sustainedMotionMs": 303.494
+    },
+    {
+      "id": "trial-002",
+      "condition": "B",
+      "direction": -1,
+      "phase": "pilot",
+      "controlPeriodUs": 100000,
+      "platforms": [
+        {
+          "targetRpm": -10,
+          "durationUs": 10059616,
+          "firstStateControlUs": 191321186,
+          "wheelSamples": 1006,
+          "stateSamples": 101,
+          "wheelGapMaxUs": 10066,
+          "extremeMagnitudeRpm": 19.125,
+          "gmrEquivalentExtremeMagnitudeRpm": 19.116164879183355,
+          "mtPositionDifferenceExtremeMagnitudeRpm": 19.530598980034,
+          "beyondTargetRpm": 9.125,
+          "beyondTargetPctOfStep": 91.25,
+          "timeTo90PctMs": 1071.114,
+          "settleOneRpmFor500Ms": 2111.114,
+          "steadyMeanRpm": -10.007071428571429,
+          "steadyStdRpm": 0.4078683073278052,
+          "maxReferenceOffsetRpm": 10.0,
+          "referenceOffsetRpmRange": [
+            -10.0,
+            -0.0004234570131895765
+          ],
+          "mtCorrectionRpmRange": [
+            0.0,
+            0.0
+          ],
+          "trackingIAERpmSecond": 17.1140495325,
+          "maxAppliedPwmPermille": 103,
+          "steadyAppliedPwmRmsPermille": 53.402247143729824,
+          "piSaturatedSampleFraction": 0.0
+        },
+        {
+          "targetRpm": -20,
+          "durationUs": 5019478,
+          "firstStateControlUs": 201424417,
+          "wheelSamples": 502,
+          "stateSamples": 50,
+          "wheelGapMaxUs": 15000,
+          "extremeMagnitudeRpm": 21.187,
+          "gmrEquivalentExtremeMagnitudeRpm": 20.971807974907378,
+          "mtPositionDifferenceExtremeMagnitudeRpm": 21.622603825899624,
+          "beyondTargetRpm": 1.1870000000000012,
+          "beyondTargetPctOfStep": 11.870000000000012,
+          "timeTo90PctMs": 109.498,
+          "settleOneRpmFor500Ms": 474.434,
+          "steadyMeanRpm": -20.151826530612244,
+          "steadyStdRpm": 0.4360338178588155,
+          "maxReferenceOffsetRpm": 0.000846914026379153,
+          "referenceOffsetRpmRange": [
+            -0.000846914026379153,
+            -0.000846914026379153
+          ],
+          "mtCorrectionRpmRange": [
+            0.0,
+            0.0
+          ],
+          "trackingIAERpmSecond": 2.3694703755,
+          "maxAppliedPwmPermille": 85,
+          "steadyAppliedPwmRmsPermille": 80.0,
+          "piSaturatedSampleFraction": 0.0
+        },
+        {
+          "targetRpm": -10,
+          "durationUs": 20020652,
+          "firstStateControlUs": 206424414,
+          "wheelSamples": 2003,
+          "stateSamples": 200,
+          "wheelGapMaxUs": 14937,
+          "extremeMagnitudeRpm": 8.391,
+          "gmrEquivalentExtremeMagnitudeRpm": 8.128302300923803,
+          "mtPositionDifferenceExtremeMagnitudeRpm": 7.99560546875,
+          "beyondTargetRpm": 1.609,
+          "beyondTargetPctOfStep": 16.09,
+          "timeTo90PctMs": 120.021,
+          "settleOneRpmFor500Ms": 930.022,
+          "steadyMeanRpm": -10.047428571428572,
+          "steadyStdRpm": 0.4481430393004776,
+          "maxReferenceOffsetRpm": 0.0004234570131895765,
+          "referenceOffsetRpmRange": [
+            -0.0004234570131895765,
+            -0.0004234570131895765
+          ],
+          "mtCorrectionRpmRange": [
+            0.0,
+            0.0
+          ],
+          "trackingIAERpmSecond": 8.429199386999999,
+          "maxAppliedPwmPermille": 54,
+          "steadyAppliedPwmRmsPermille": 52.001923041364535,
+          "piSaturatedSampleFraction": 0.0
+        }
+      ],
+      "traceSamples": 36,
+      "wheelSamples": 3633,
+      "stateSamples": 351,
+      "sustainedMotionMs": 1031.114
+    },
+    {
+      "id": "trial-003",
+      "condition": "A",
+      "direction": -1,
+      "phase": "pilot",
+      "controlPeriodUs": 100000,
+      "platforms": [
+        {
+          "targetRpm": -10,
+          "durationUs": 10071443,
+          "firstStateControlUs": 314639213,
+          "wheelSamples": 1007,
+          "stateSamples": 101,
+          "wheelGapMaxUs": 15000,
+          "extremeMagnitudeRpm": 13.479,
+          "gmrEquivalentExtremeMagnitudeRpm": 14.001879822355017,
+          "mtPositionDifferenceExtremeMagnitudeRpm": 14.281750504149862,
+          "beyondTargetRpm": 3.478999999999999,
+          "beyondTargetPctOfStep": 34.78999999999999,
+          "timeTo90PctMs": 440.465,
+          "settleOneRpmFor500Ms": 3780.464,
+          "steadyMeanRpm": -9.904673469387754,
+          "steadyStdRpm": 0.33196470723127636,
+          "maxReferenceOffsetRpm": 10.0,
+          "referenceOffsetRpmRange": [
+            -10.0,
+            4.170151563570769
+          ],
+          "mtCorrectionRpmRange": [
+            -0.020423971697276982,
+            4.17057502058396
+          ],
+          "trackingIAERpmSecond": 11.682654094,
+          "maxAppliedPwmPermille": 70,
+          "steadyAppliedPwmRmsPermille": 51.90086704478067,
+          "piSaturatedSampleFraction": 0.0
+        },
+        {
+          "targetRpm": -20,
+          "durationUs": 5021694,
+          "firstStateControlUs": 324741413,
+          "wheelSamples": 502,
+          "stateSamples": 50,
+          "wheelGapMaxUs": 10065,
+          "extremeMagnitudeRpm": 24.017,
+          "gmrEquivalentExtremeMagnitudeRpm": 24.002251538639907,
+          "mtPositionDifferenceExtremeMagnitudeRpm": 24.292801947564918,
+          "beyondTargetRpm": 4.0169999999999995,
+          "beyondTargetPctOfStep": 40.169999999999995,
+          "timeTo90PctMs": 81.022,
+          "settleOneRpmFor500Ms": 2611.022,
+          "steadyMeanRpm": -20.216714285714286,
+          "steadyStdRpm": 0.4857607540797029,
+          "maxReferenceOffsetRpm": 3.0178161028311585,
+          "referenceOffsetRpmRange": [
+            0.1502904765334705,
+            3.0178161028311585
+          ],
+          "mtCorrectionRpmRange": [
+            0.15113739055984965,
+            3.0186630168575377
+          ],
+          "trackingIAERpmSecond": 4.415318190000001,
+          "maxAppliedPwmPermille": 93,
+          "steadyAppliedPwmRmsPermille": 79.60150752341315,
+          "piSaturatedSampleFraction": 0.0
+        },
+        {
+          "targetRpm": -10,
+          "durationUs": 20040451,
+          "firstStateControlUs": 329743414,
+          "wheelSamples": 2004,
+          "stateSamples": 200,
+          "wheelGapMaxUs": 10067,
+          "extremeMagnitudeRpm": 4.637,
+          "gmrEquivalentExtremeMagnitudeRpm": 3.671601052842125,
+          "mtPositionDifferenceExtremeMagnitudeRpm": 3.6009541869437687,
+          "beyondTargetRpm": 5.363,
+          "beyondTargetPctOfStep": 53.63,
+          "timeTo90PctMs": 111.328,
+          "settleOneRpmFor500Ms": 1671.327,
+          "steadyMeanRpm": -9.919071428571428,
+          "steadyStdRpm": 0.2944961886035892,
+          "maxReferenceOffsetRpm": 2.7985075795401366,
+          "referenceOffsetRpmRange": [
+            -2.7985075795401366,
+            0.06901804675755052
+          ],
+          "mtCorrectionRpmRange": [
+            -2.793999328187491,
+            0.06944150377074174
+          ],
+          "trackingIAERpmSecond": 10.110816137,
+          "maxAppliedPwmPermille": 53,
+          "steadyAppliedPwmRmsPermille": 52.10278303507405,
+          "piSaturatedSampleFraction": 0.0
+        }
+      ],
+      "traceSamples": 36,
+      "wheelSamples": 3627,
+      "stateSamples": 351,
+      "sustainedMotionMs": 400.466
+    },
+    {
+      "id": "trial-004",
+      "condition": "B",
+      "direction": 1,
+      "phase": "pilot",
+      "controlPeriodUs": 100000,
+      "platforms": [
+        {
+          "targetRpm": 10,
+          "durationUs": 10082615,
+          "firstStateControlUs": 719257121,
+          "wheelSamples": 1008,
+          "stateSamples": 101,
+          "wheelGapMaxUs": 10083,
+          "extremeMagnitudeRpm": 11.479,
+          "gmrEquivalentExtremeMagnitudeRpm": 10.95143438234029,
+          "mtPositionDifferenceExtremeMagnitudeRpm": 11.753535593424685,
+          "beyondTargetRpm": 1.4789999999999992,
+          "beyondTargetPctOfStep": 14.789999999999992,
+          "timeTo90PctMs": 294.892,
+          "settleOneRpmFor500Ms": 854.957,
+          "steadyMeanRpm": 10.005948979591837,
+          "steadyStdRpm": 0.274781893933448,
+          "maxReferenceOffsetRpm": 10.0,
+          "referenceOffsetRpmRange": [
+            -10.0,
+            -0.0004234570131895765
+          ],
+          "mtCorrectionRpmRange": [
+            0.0,
+            0.0
+          ],
+          "trackingIAERpmSecond": 5.8110006665,
+          "maxAppliedPwmPermille": 56,
+          "steadyAppliedPwmRmsPermille": 49.80160639979397,
+          "piSaturatedSampleFraction": 0.0
+        },
+        {
+          "targetRpm": 20,
+          "durationUs": 5021815,
+          "firstStateControlUs": 729359347,
+          "wheelSamples": 502,
+          "stateSamples": 50,
+          "wheelGapMaxUs": 15002,
+          "extremeMagnitudeRpm": 21.671,
+          "gmrEquivalentExtremeMagnitudeRpm": 21.098616330381432,
+          "mtPositionDifferenceExtremeMagnitudeRpm": 21.542436496321635,
+          "beyondTargetRpm": 1.6709999999999994,
+          "beyondTargetPctOfStep": 16.709999999999994,
+          "timeTo90PctMs": 134.276,
+          "settleOneRpmFor500Ms": 489.343,
+          "steadyMeanRpm": 20.023907216494845,
+          "steadyStdRpm": 0.41078865769167516,
+          "maxReferenceOffsetRpm": 0.000846914026379153,
+          "referenceOffsetRpmRange": [
+            -0.000846914026379153,
+            -0.000846914026379153
+          ],
+          "mtCorrectionRpmRange": [
+            0.0,
+            0.0
+          ],
+          "trackingIAERpmSecond": 2.2839917995,
+          "maxAppliedPwmPermille": 81,
+          "steadyAppliedPwmRmsPermille": 77.10058365537839,
+          "piSaturatedSampleFraction": 0.0
+        },
+        {
+          "targetRpm": 10,
+          "durationUs": 20090622,
+          "firstStateControlUs": 734361348,
+          "wheelSamples": 2010,
+          "stateSamples": 201,
+          "wheelGapMaxUs": 10069,
+          "extremeMagnitudeRpm": 8.453,
+          "gmrEquivalentExtremeMagnitudeRpm": 8.223249260550103,
+          "mtPositionDifferenceExtremeMagnitudeRpm": 8.239471444701843,
+          "beyondTargetRpm": 1.5470000000000006,
+          "beyondTargetPctOfStep": 15.470000000000006,
+          "timeTo90PctMs": 139.527,
+          "settleOneRpmFor500Ms": 459.527,
+          "steadyMeanRpm": 9.976010204081632,
+          "steadyStdRpm": 0.24312055021468884,
+          "maxReferenceOffsetRpm": 0.0004234570131895765,
+          "referenceOffsetRpmRange": [
+            -0.0004234570131895765,
+            -0.0004234570131895765
+          ],
+          "mtCorrectionRpmRange": [
+            0.0,
+            0.0
+          ],
+          "trackingIAERpmSecond": 7.1720991305,
+          "maxAppliedPwmPermille": 51,
+          "steadyAppliedPwmRmsPermille": 49.702112631154826,
+          "piSaturatedSampleFraction": 0.0
+        }
+      ],
+      "traceSamples": 36,
+      "wheelSamples": 3635,
+      "stateSamples": 352,
+      "sustainedMotionMs": 234.958
+    },
+    {
+      "id": "trial-005",
+      "condition": "B",
+      "direction": 1,
+      "phase": "comparison",
+      "controlPeriodUs": 100000,
+      "platforms": [
+        {
+          "targetRpm": 10,
+          "durationUs": 10158177,
+          "firstStateControlUs": 206644122,
+          "wheelSamples": 1015,
+          "stateSamples": 101,
+          "wheelGapMaxUs": 15002,
+          "extremeMagnitudeRpm": 21.262,
+          "gmrEquivalentExtremeMagnitudeRpm": 21.275588683540224,
+          "mtPositionDifferenceExtremeMagnitudeRpm": 22.06089984939759,
+          "beyondTargetRpm": 11.262,
+          "beyondTargetPctOfStep": 112.62,
+          "timeTo90PctMs": 1072.763,
+          "settleOneRpmFor500Ms": 1877.829,
+          "steadyMeanRpm": 9.967835051546391,
+          "steadyStdRpm": 0.4839595211924572,
+          "maxReferenceOffsetRpm": 10.0,
+          "referenceOffsetRpmRange": [
+            -10.0,
+            -0.0004234570131895765
+          ],
+          "mtCorrectionRpmRange": [
+            0.0,
+            0.0
+          ],
+          "trackingIAERpmSecond": 17.4366936025,
+          "maxAppliedPwmPermille": 98,
+          "steadyAppliedPwmRmsPermille": 49.77951385861457,
+          "piSaturatedSampleFraction": 0.0
+        },
+        {
+          "targetRpm": 20,
+          "durationUs": 5019991,
+          "firstStateControlUs": 216744476,
+          "wheelSamples": 503,
+          "stateSamples": 51,
+          "wheelGapMaxUs": 15002,
+          "extremeMagnitudeRpm": 21.522,
+          "gmrEquivalentExtremeMagnitudeRpm": 21.171224911363364,
+          "mtPositionDifferenceExtremeMagnitudeRpm": 22.353097198396235,
+          "beyondTargetRpm": 1.5219999999999985,
+          "beyondTargetPctOfStep": 15.219999999999983,
+          "timeTo90PctMs": 109.586,
+          "settleOneRpmFor500Ms": 404.586,
+          "steadyMeanRpm": 20.11581818181818,
+          "steadyStdRpm": 0.3109305474313952,
+          "maxReferenceOffsetRpm": 0.000846914026379153,
+          "referenceOffsetRpmRange": [
+            -0.000846914026379153,
+            -0.000846914026379153
+          ],
+          "mtCorrectionRpmRange": [
+            0.0,
+            0.0
+          ],
+          "trackingIAERpmSecond": 2.143687936,
+          "maxAppliedPwmPermille": 84,
+          "steadyAppliedPwmRmsPermille": 77.0,
+          "piSaturatedSampleFraction": 0.0
+        },
+        {
+          "targetRpm": 10,
+          "durationUs": 20023395,
+          "firstStateControlUs": 221844424,
+          "wheelSamples": 2002,
+          "stateSamples": 200,
+          "wheelGapMaxUs": 15002,
+          "extremeMagnitudeRpm": 7.979,
+          "gmrEquivalentExtremeMagnitudeRpm": 7.915007956498574,
+          "mtPositionDifferenceExtremeMagnitudeRpm": 7.73444905582718,
+          "beyondTargetRpm": 2.021,
+          "beyondTargetPctOfStep": 20.21,
+          "timeTo90PctMs": 114.594,
+          "settleOneRpmFor500Ms": 2584.594,
+          "steadyMeanRpm": 10.019,
+          "steadyStdRpm": 0.5136550100872717,
+          "maxReferenceOffsetRpm": 0.0004234570131895765,
+          "referenceOffsetRpmRange": [
+            -0.0004234570131895765,
+            -0.0004234570131895765
+          ],
+          "mtCorrectionRpmRange": [
+            0.0,
+            0.0
+          ],
+          "trackingIAERpmSecond": 7.5466445505,
+          "maxAppliedPwmPermille": 51,
+          "steadyAppliedPwmRmsPermille": 50.2035855293225,
+          "piSaturatedSampleFraction": 0.0
+        }
+      ],
+      "traceSamples": 36,
+      "wheelSamples": 3630,
+      "stateSamples": 352,
+      "sustainedMotionMs": 1037.83
+    },
+    {
+      "id": "trial-006",
+      "condition": "A",
+      "direction": -1,
+      "phase": "comparison",
+      "controlPeriodUs": 100000,
+      "platforms": [
+        {
+          "targetRpm": -10,
+          "durationUs": 10137606,
+          "firstStateControlUs": 472959287,
+          "wheelSamples": 1013,
+          "stateSamples": 101,
+          "wheelGapMaxUs": 14939,
+          "extremeMagnitudeRpm": 12.475,
+          "gmrEquivalentExtremeMagnitudeRpm": 12.39004720796818,
+          "mtPositionDifferenceExtremeMagnitudeRpm": 12.756772882012735,
+          "beyondTargetRpm": 2.4749999999999996,
+          "beyondTargetPctOfStep": 24.749999999999996,
+          "timeTo90PctMs": 317.016,
+          "settleOneRpmFor500Ms": 6857.015,
+          "steadyMeanRpm": -10.032595959595959,
+          "steadyStdRpm": 0.4779016618170661,
+          "maxReferenceOffsetRpm": 10.0,
+          "referenceOffsetRpmRange": [
+            -10.0,
+            3.1612073617252854
+          ],
+          "mtCorrectionRpmRange": [
+            0.0,
+            3.1616308187384767
+          ],
+          "trackingIAERpmSecond": 8.1980582085,
+          "maxAppliedPwmPermille": 64,
+          "steadyAppliedPwmRmsPermille": 53.900834872940514,
+          "piSaturatedSampleFraction": 0.0
+        },
+        {
+          "targetRpm": -20,
+          "durationUs": 5019856,
+          "firstStateControlUs": 483061418,
+          "wheelSamples": 502,
+          "stateSamples": 51,
+          "wheelGapMaxUs": 10090,
+          "extremeMagnitudeRpm": 23.948,
+          "gmrEquivalentExtremeMagnitudeRpm": 23.931413035205072,
+          "mtPositionDifferenceExtremeMagnitudeRpm": 24.414876329210973,
+          "beyondTargetRpm": 3.9480000000000004,
+          "beyondTargetPctOfStep": 39.480000000000004,
+          "timeTo90PctMs": 91.409,
+          "settleOneRpmFor500Ms": 2571.41,
+          "steadyMeanRpm": -20.20584693877551,
+          "steadyStdRpm": 0.4662586510012294,
+          "maxReferenceOffsetRpm": 2.9320354217025937,
+          "referenceOffsetRpmRange": [
+            0.060425001065450346,
+            2.9320354217025937
+          ],
+          "mtCorrectionRpmRange": [
+            0.057187120752375545,
+            2.932882335728974
+          ],
+          "trackingIAERpmSecond": 4.292131338,
+          "maxAppliedPwmPermille": 95,
+          "steadyAppliedPwmRmsPermille": 80.55708810802712,
+          "piSaturatedSampleFraction": 0.0
+        },
+        {
+          "targetRpm": -10,
+          "durationUs": 20015231,
+          "firstStateControlUs": 488159519,
+          "wheelSamples": 2002,
+          "stateSamples": 200,
+          "wheelGapMaxUs": 15000,
+          "extremeMagnitudeRpm": 4.169,
+          "gmrEquivalentExtremeMagnitudeRpm": 3.1345241235018504,
+          "mtPositionDifferenceExtremeMagnitudeRpm": 3.172664814567992,
+          "beyondTargetRpm": 5.831,
+          "beyondTargetPctOfStep": 58.31000000000001,
+          "timeTo90PctMs": 99.553,
+          "settleOneRpmFor500Ms": 4149.555,
+          "steadyMeanRpm": -10.050326530612246,
+          "steadyStdRpm": 0.4229939878838971,
+          "maxReferenceOffsetRpm": 3.2233261908434976,
+          "referenceOffsetRpmRange": [
+            -3.2233261908434976,
+            0.05676366373918462
+          ],
+          "mtCorrectionRpmRange": [
+            -3.2188179394908523,
+            0.057187120752375545
+          ],
+          "trackingIAERpmSecond": 9.881770926,
+          "maxAppliedPwmPermille": 54,
+          "steadyAppliedPwmRmsPermille": 53.30196994483412,
+          "piSaturatedSampleFraction": 0.0
+        }
+      ],
+      "traceSamples": 36,
+      "wheelSamples": 3622,
+      "stateSamples": 352,
+      "sustainedMotionMs": 171.952
+    },
+    {
+      "id": "trial-007",
+      "condition": "B",
+      "direction": -1,
+      "phase": "comparison",
+      "controlPeriodUs": 100000,
+      "platforms": [
+        {
+          "targetRpm": -10,
+          "durationUs": 10151094,
+          "firstStateControlUs": 608254182,
+          "wheelSamples": 1016,
+          "stateSamples": 101,
+          "wheelGapMaxUs": 15002,
+          "extremeMagnitudeRpm": 13.174,
+          "gmrEquivalentExtremeMagnitudeRpm": 13.607754355718322,
+          "mtPositionDifferenceExtremeMagnitudeRpm": 13.64322422911885,
+          "beyondTargetRpm": 3.1739999999999995,
+          "beyondTargetPctOfStep": 31.739999999999995,
+          "timeTo90PctMs": 795.994,
+          "settleOneRpmFor500Ms": 1965.994,
+          "steadyMeanRpm": -9.977163265306123,
+          "steadyStdRpm": 0.2695084979871637,
+          "maxReferenceOffsetRpm": 10.0,
+          "referenceOffsetRpmRange": [
+            -10.0,
+            -0.0004234570131895765
+          ],
+          "mtCorrectionRpmRange": [
+            0.0,
+            0.0
+          ],
+          "trackingIAERpmSecond": 11.9253404865,
+          "maxAppliedPwmPermille": 72,
+          "steadyAppliedPwmRmsPermille": 52.40229002629561,
+          "piSaturatedSampleFraction": 0.0
+        },
+        {
+          "targetRpm": -20,
+          "durationUs": 5029877,
+          "firstStateControlUs": 618354413,
+          "wheelSamples": 503,
+          "stateSamples": 51,
+          "wheelGapMaxUs": 14936,
+          "extremeMagnitudeRpm": 21.298,
+          "gmrEquivalentExtremeMagnitudeRpm": 20.912758187936213,
+          "mtPositionDifferenceExtremeMagnitudeRpm": 21.912351505466848,
+          "beyondTargetRpm": 1.2979999999999983,
+          "beyondTargetPctOfStep": 12.979999999999983,
+          "timeTo90PctMs": 104.899,
+          "settleOneRpmFor500Ms": 634.899,
+          "steadyMeanRpm": -20.125367346938777,
+          "steadyStdRpm": 0.44737737774439484,
+          "maxReferenceOffsetRpm": 0.000846914026379153,
+          "referenceOffsetRpmRange": [
+            -0.000846914026379153,
+            -0.000846914026379153
+          ],
+          "mtCorrectionRpmRange": [
+            0.0,
+            0.0
+          ],
+          "trackingIAERpmSecond": 2.2721009029999997,
+          "maxAppliedPwmPermille": 85,
+          "steadyAppliedPwmRmsPermille": 79.80100249996863,
+          "piSaturatedSampleFraction": 0.0
+        },
+        {
+          "targetRpm": -10,
+          "durationUs": 20026728,
+          "firstStateControlUs": 623454416,
+          "wheelSamples": 2002,
+          "stateSamples": 200,
+          "wheelGapMaxUs": 15000,
+          "extremeMagnitudeRpm": 8.518,
+          "gmrEquivalentExtremeMagnitudeRpm": 8.493646306644694,
+          "mtPositionDifferenceExtremeMagnitudeRpm": 8.108799932675044,
+          "beyondTargetRpm": 1.4819999999999993,
+          "beyondTargetPctOfStep": 14.819999999999995,
+          "timeTo90PctMs": 105.022,
+          "settleOneRpmFor500Ms": 375.022,
+          "steadyMeanRpm": -10.005438775510203,
+          "steadyStdRpm": 0.3092290963131767,
+          "maxReferenceOffsetRpm": 0.0004234570131895765,
+          "referenceOffsetRpmRange": [
+            -0.0004234570131895765,
+            -0.0004234570131895765
+          ],
+          "mtCorrectionRpmRange": [
+            0.0,
+            0.0
+          ],
+          "trackingIAERpmSecond": 8.0155412055,
+          "maxAppliedPwmPermille": 54,
+          "steadyAppliedPwmRmsPermille": 52.40229002629561,
+          "piSaturatedSampleFraction": 0.0
+        }
+      ],
+      "traceSamples": 36,
+      "wheelSamples": 3633,
+      "stateSamples": 352,
+      "sustainedMotionMs": 755.993
+    },
+    {
+      "id": "trial-008",
+      "condition": "A",
+      "direction": 1,
+      "phase": "comparison",
+      "controlPeriodUs": 100000,
+      "platforms": [
+        {
+          "targetRpm": 10,
+          "durationUs": 10155139,
+          "firstStateControlUs": 742419214,
+          "wheelSamples": 1015,
+          "stateSamples": 102,
+          "wheelGapMaxUs": 15002,
+          "extremeMagnitudeRpm": 12.368,
+          "gmrEquivalentExtremeMagnitudeRpm": 12.046616762280355,
+          "mtPositionDifferenceExtremeMagnitudeRpm": 12.565989955312613,
+          "beyondTargetRpm": 2.3680000000000003,
+          "beyondTargetPctOfStep": 23.680000000000003,
+          "timeTo90PctMs": 306.921,
+          "settleOneRpmFor500Ms": 4811.988,
+          "steadyMeanRpm": 10.071343434343435,
+          "steadyStdRpm": 0.4757751179506265,
+          "maxReferenceOffsetRpm": 10.0,
+          "referenceOffsetRpmRange": [
+            -10.0,
+            3.4062950220926105
+          ],
+          "mtCorrectionRpmRange": [
+            -0.020423971697276982,
+            3.4026336847663448
+          ],
+          "trackingIAERpmSecond": 8.344266107000001,
+          "maxAppliedPwmPermille": 64,
+          "steadyAppliedPwmRmsPermille": 51.66881715954669,
+          "piSaturatedSampleFraction": 0.0
+        },
+        {
+          "targetRpm": 20,
+          "durationUs": 5025752,
+          "firstStateControlUs": 752622403,
+          "wheelSamples": 503,
+          "stateSamples": 50,
+          "wheelGapMaxUs": 10102,
+          "extremeMagnitudeRpm": 24.458,
+          "gmrEquivalentExtremeMagnitudeRpm": 24.090826219096655,
+          "mtPositionDifferenceExtremeMagnitudeRpm": 24.481626089873966,
+          "beyondTargetRpm": 4.457999999999998,
+          "beyondTargetPctOfStep": 44.579999999999984,
+          "timeTo90PctMs": 89.85,
+          "settleOneRpmFor500Ms": 2389.847,
+          "steadyMeanRpm": 20.086051020408163,
+          "steadyStdRpm": 0.32156537953468384,
+          "maxReferenceOffsetRpm": 2.8911874783080407,
+          "referenceOffsetRpmRange": [
+            0.08901856144163744,
+            2.8911874783080407
+          ],
+          "mtCorrectionRpmRange": [
+            0.08986547546801871,
+            2.8920343923344203
+          ],
+          "trackingIAERpmSecond": 4.089904789499999,
+          "maxAppliedPwmPermille": 92,
+          "steadyAppliedPwmRmsPermille": 78.2010230112113,
+          "piSaturatedSampleFraction": 0.0
+        },
+        {
+          "targetRpm": 10,
+          "durationUs": 20020070,
+          "firstStateControlUs": 757619522,
+          "wheelSamples": 2002,
+          "stateSamples": 200,
+          "wheelGapMaxUs": 15002,
+          "extremeMagnitudeRpm": 4.726,
+          "gmrEquivalentExtremeMagnitudeRpm": 4.012978208575317,
+          "mtPositionDifferenceExtremeMagnitudeRpm": 3.931101550423656,
+          "beyondTargetRpm": 5.274,
+          "beyondTargetPctOfStep": 52.739999999999995,
+          "timeTo90PctMs": 111.031,
+          "settleOneRpmFor500Ms": 2901.098,
+          "steadyMeanRpm": 10.015836734693877,
+          "steadyStdRpm": 0.509738742484165,
+          "maxReferenceOffsetRpm": 2.749490047466672,
+          "referenceOffsetRpmRange": [
+            -2.749490047466672,
+            0.0894420184548288
+          ],
+          "mtCorrectionRpmRange": [
+            -2.7449817961140264,
+            0.08986547546801871
+          ],
+          "trackingIAERpmSecond": 9.2244098765,
+          "maxAppliedPwmPermille": 52,
+          "steadyAppliedPwmRmsPermille": 50.502475186865844,
+          "piSaturatedSampleFraction": 0.0
+        }
+      ],
+      "traceSamples": 36,
+      "wheelSamples": 3635,
+      "stateSamples": 352,
+      "sustainedMotionMs": 241.988
+    },
+    {
+      "id": "trial-009",
+      "condition": "A",
+      "direction": 1,
+      "phase": "comparison",
+      "controlPeriodUs": 100000,
+      "platforms": [
+        {
+          "targetRpm": 10,
+          "durationUs": 10076946,
+          "firstStateControlUs": 878234183,
+          "wheelSamples": 1007,
+          "stateSamples": 101,
+          "wheelGapMaxUs": 15002,
+          "extremeMagnitudeRpm": 13.234,
+          "gmrEquivalentExtremeMagnitudeRpm": 13.027735345085468,
+          "mtPositionDifferenceExtremeMagnitudeRpm": 13.3056640625,
+          "beyondTargetRpm": 3.234,
+          "beyondTargetPctOfStep": 32.34,
+          "timeTo90PctMs": 224.798,
+          "settleOneRpmFor500Ms": 3294.798,
+          "steadyMeanRpm": 10.080680412371134,
+          "steadyStdRpm": 0.27365986663377495,
+          "maxReferenceOffsetRpm": 10.0,
+          "referenceOffsetRpmRange": [
+            -10.0,
+            3.046833120220535
+          ],
+          "mtCorrectionRpmRange": [
+            0.0,
+            3.0472565772337257
+          ],
+          "trackingIAERpmSecond": 7.1066100164999995,
+          "maxAppliedPwmPermille": 64,
+          "steadyAppliedPwmRmsPermille": 50.302087431835275,
+          "piSaturatedSampleFraction": 0.0
+        },
+        {
+          "targetRpm": 20,
+          "durationUs": 5017979,
+          "firstStateControlUs": 888336348,
+          "wheelSamples": 502,
+          "stateSamples": 50,
+          "wheelGapMaxUs": 10068,
+          "extremeMagnitudeRpm": 24.198,
+          "gmrEquivalentExtremeMagnitudeRpm": 23.985648211248133,
+          "mtPositionDifferenceExtremeMagnitudeRpm": 24.30118481614223,
+          "beyondTargetRpm": 4.198,
+          "beyondTargetPctOfStep": 41.980000000000004,
+          "timeTo90PctMs": 89.915,
+          "settleOneRpmFor500Ms": 1769.916,
+          "steadyMeanRpm": 20.13861224489796,
+          "steadyStdRpm": 0.39029990124427005,
+          "maxReferenceOffsetRpm": 2.9279506273631384,
+          "referenceOffsetRpmRange": [
+            0.08901856144163744,
+            2.9279506273631384
+          ],
+          "mtCorrectionRpmRange": [
+            0.08986547546801871,
+            2.9247127470500636
+          ],
+          "trackingIAERpmSecond": 4.2510268935,
+          "maxAppliedPwmPermille": 90,
+          "steadyAppliedPwmRmsPermille": 77.0,
+          "piSaturatedSampleFraction": 0.0
+        },
+        {
+          "targetRpm": 10,
+          "durationUs": 20022784,
+          "firstStateControlUs": 893334416,
+          "wheelSamples": 2003,
+          "stateSamples": 200,
+          "wheelGapMaxUs": 15002,
+          "extremeMagnitudeRpm": 3.979,
+          "gmrEquivalentExtremeMagnitudeRpm": 2.7396906258463183,
+          "mtPositionDifferenceExtremeMagnitudeRpm": 2.5569308196018192,
+          "beyondTargetRpm": 6.021,
+          "beyondTargetPctOfStep": 60.209999999999994,
+          "timeTo90PctMs": 99.939,
+          "settleOneRpmFor500Ms": 3809.938,
+          "steadyMeanRpm": 9.978,
+          "steadyStdRpm": 0.2963282102049437,
+          "maxReferenceOffsetRpm": 2.77808360784286,
+          "referenceOffsetRpmRange": [
+            -2.77808360784286,
+            0.0976116071337394
+          ],
+          "mtCorrectionRpmRange": [
+            -2.773575356490214,
+            0.0980350641469295
+          ],
+          "trackingIAERpmSecond": 9.255261063,
+          "maxAppliedPwmPermille": 52,
+          "steadyAppliedPwmRmsPermille": 49.900901795458566,
+          "piSaturatedSampleFraction": 0.0
+        }
+      ],
+      "traceSamples": 36,
+      "wheelSamples": 3621,
+      "stateSamples": 351,
+      "sustainedMotionMs": 154.89
+    },
+    {
+      "id": "trial-010",
+      "condition": "B",
+      "direction": -1,
+      "phase": "comparison",
+      "controlPeriodUs": 100000,
+      "platforms": [
+        {
+          "targetRpm": -10,
+          "durationUs": 10066192,
+          "firstStateControlUs": 1016964120,
+          "wheelSamples": 1006,
+          "stateSamples": 101,
+          "wheelGapMaxUs": 14999,
+          "extremeMagnitudeRpm": 11.407,
+          "gmrEquivalentExtremeMagnitudeRpm": 11.080402232421802,
+          "mtPositionDifferenceExtremeMagnitudeRpm": 11.754708444900878,
+          "beyondTargetRpm": 1.407,
+          "beyondTargetPctOfStep": 14.069999999999999,
+          "timeTo90PctMs": 709.487,
+          "settleOneRpmFor500Ms": 899.488,
+          "steadyMeanRpm": -10.007469387755101,
+          "steadyStdRpm": 0.568775595146556,
+          "maxReferenceOffsetRpm": 10.0,
+          "referenceOffsetRpmRange": [
+            -10.0,
+            -0.0004234570131895765
+          ],
+          "mtCorrectionRpmRange": [
+            0.0,
+            0.0
+          ],
+          "trackingIAERpmSecond": 8.463055103,
+          "maxAppliedPwmPermille": 59,
+          "steadyAppliedPwmRmsPermille": 54.20332093147061,
+          "piSaturatedSampleFraction": 0.0
+        },
+        {
+          "targetRpm": -20,
+          "durationUs": 5020334,
+          "firstStateControlUs": 1027067413,
+          "wheelSamples": 502,
+          "stateSamples": 50,
+          "wheelGapMaxUs": 10066,
+          "extremeMagnitudeRpm": 21.397,
+          "gmrEquivalentExtremeMagnitudeRpm": 21.17009206173322,
+          "mtPositionDifferenceExtremeMagnitudeRpm": 21.91162109375,
+          "beyondTargetRpm": 1.3969999999999985,
+          "beyondTargetPctOfStep": 13.969999999999985,
+          "timeTo90PctMs": 116.295,
+          "settleOneRpmFor500Ms": 666.296,
+          "steadyMeanRpm": -20.066469387755102,
+          "steadyStdRpm": 0.46189070630734125,
+          "maxReferenceOffsetRpm": 0.000846914026379153,
+          "referenceOffsetRpmRange": [
+            -0.000846914026379153,
+            -0.000846914026379153
+          ],
+          "mtCorrectionRpmRange": [
+            0.0,
+            0.0
+          ],
+          "trackingIAERpmSecond": 2.405169903,
+          "maxAppliedPwmPermille": 86,
+          "steadyAppliedPwmRmsPermille": 81.0,
+          "piSaturatedSampleFraction": 0.0
+        },
+        {
+          "targetRpm": -10,
+          "durationUs": 20023513,
+          "firstStateControlUs": 1032066409,
+          "wheelSamples": 2002,
+          "stateSamples": 200,
+          "wheelGapMaxUs": 10067,
+          "extremeMagnitudeRpm": 8.593,
+          "gmrEquivalentExtremeMagnitudeRpm": 8.390167573241383,
+          "mtPositionDifferenceExtremeMagnitudeRpm": 8.300227901473235,
+          "beyondTargetRpm": 1.407,
+          "beyondTargetPctOfStep": 14.069999999999999,
+          "timeTo90PctMs": 124.963,
+          "settleOneRpmFor500Ms": 3784.962,
+          "steadyMeanRpm": -9.92430612244898,
+          "steadyStdRpm": 0.5231808796388285,
+          "maxReferenceOffsetRpm": 0.0004234570131895765,
+          "referenceOffsetRpmRange": [
+            -0.0004234570131895765,
+            -0.0004234570131895765
+          ],
+          "mtCorrectionRpmRange": [
+            0.0,
+            0.0
+          ],
+          "trackingIAERpmSecond": 8.126637893,
+          "maxAppliedPwmPermille": 55,
+          "steadyAppliedPwmRmsPermille": 52.902740949784445,
+          "piSaturatedSampleFraction": 0.0
+        }
+      ],
+      "traceSamples": 36,
+      "wheelSamples": 3620,
+      "stateSamples": 351,
+      "sustainedMotionMs": 429.487
+    },
+    {
+      "id": "trial-011",
+      "condition": "A",
+      "direction": -1,
+      "phase": "comparison",
+      "controlPeriodUs": 100000,
+      "platforms": [
+        {
+          "targetRpm": -10,
+          "durationUs": 10098810,
+          "firstStateControlUs": 1151131186,
+          "wheelSamples": 1009,
+          "stateSamples": 101,
+          "wheelGapMaxUs": 10067,
+          "extremeMagnitudeRpm": 12.799,
+          "gmrEquivalentExtremeMagnitudeRpm": 13.090360688701772,
+          "mtPositionDifferenceExtremeMagnitudeRpm": 12.939884454481817,
+          "beyondTargetRpm": 2.7989999999999995,
+          "beyondTargetPctOfStep": 27.98999999999999,
+          "timeTo90PctMs": 247.971,
+          "settleOneRpmFor500Ms": 5227.905,
+          "steadyMeanRpm": -10.095571428571429,
+          "steadyStdRpm": 0.5524298274764989,
+          "maxReferenceOffsetRpm": 10.0,
+          "referenceOffsetRpmRange": [
+            -10.0,
+            3.128529007009643
+          ],
+          "mtCorrectionRpmRange": [
+            0.0,
+            3.1289524640228334
+          ],
+          "trackingIAERpmSecond": 7.701476009499999,
+          "maxAppliedPwmPermille": 65,
+          "steadyAppliedPwmRmsPermille": 52.502380898393554,
+          "piSaturatedSampleFraction": 0.0
+        },
+        {
+          "targetRpm": -20,
+          "durationUs": 5026494,
+          "firstStateControlUs": 1161233418,
+          "wheelSamples": 503,
+          "stateSamples": 50,
+          "wheelGapMaxUs": 10066,
+          "extremeMagnitudeRpm": 24.574,
+          "gmrEquivalentExtremeMagnitudeRpm": 24.1792238917987,
+          "mtPositionDifferenceExtremeMagnitudeRpm": 24.2919921875,
+          "beyondTargetRpm": 4.574000000000002,
+          "beyondTargetPctOfStep": 45.740000000000016,
+          "timeTo90PctMs": 81.161,
+          "settleOneRpmFor500Ms": 3281.162,
+          "steadyMeanRpm": -20.10514285714286,
+          "steadyStdRpm": 0.3852593348668409,
+          "maxReferenceOffsetRpm": 3.0341552801889797,
+          "referenceOffsetRpmRange": [
+            0.13395129917564574,
+            3.0341552801889797
+          ],
+          "mtCorrectionRpmRange": [
+            0.13479821320202806,
+            3.0350021942153593
+          ],
+          "trackingIAERpmSecond": 4.4805611265,
+          "maxAppliedPwmPermille": 93,
+          "steadyAppliedPwmRmsPermille": 80.20099750003114,
+          "piSaturatedSampleFraction": 0.0
+        },
+        {
+          "targetRpm": -10,
+          "durationUs": 20016975,
+          "firstStateControlUs": 1166233416,
+          "wheelSamples": 2002,
+          "stateSamples": 200,
+          "wheelGapMaxUs": 10066,
+          "extremeMagnitudeRpm": 2.592,
+          "gmrEquivalentExtremeMagnitudeRpm": 2.392684623513356,
+          "mtPositionDifferenceExtremeMagnitudeRpm": 1.7052895809080326,
+          "beyondTargetRpm": 7.4079999999999995,
+          "beyondTargetPctOfStep": 74.07999999999998,
+          "timeTo90PctMs": 114.667,
+          "settleOneRpmFor500Ms": 2384.667,
+          "steadyMeanRpm": -9.992836734693878,
+          "steadyStdRpm": 0.5569522328449455,
+          "maxReferenceOffsetRpm": 2.7535748418061274,
+          "referenceOffsetRpmRange": [
+            -2.7535748418061274,
+            0.04859407506027402
+          ],
+          "mtCorrectionRpmRange": [
+            -2.7490665904534817,
+            0.04901753207346475
+          ],
+          "trackingIAERpmSecond": 9.755834035,
+          "maxAppliedPwmPermille": 53,
+          "steadyAppliedPwmRmsPermille": 52.20153254455275,
+          "piSaturatedSampleFraction": 0.0
+        }
+      ],
+      "traceSamples": 36,
+      "wheelSamples": 3623,
+      "stateSamples": 351,
+      "sustainedMotionMs": 157.971
+    },
+    {
+      "id": "trial-012",
+      "condition": "B",
+      "direction": 1,
+      "phase": "comparison",
+      "controlPeriodUs": 100000,
+      "platforms": [
+        {
+          "targetRpm": 10,
+          "durationUs": 10080227,
+          "firstStateControlUs": 1290958295,
+          "wheelSamples": 1008,
+          "stateSamples": 101,
+          "wheelGapMaxUs": 10069,
+          "extremeMagnitudeRpm": 14.531,
+          "gmrEquivalentExtremeMagnitudeRpm": 14.446877317695288,
+          "mtPositionDifferenceExtremeMagnitudeRpm": 15.01564948079872,
+          "beyondTargetRpm": 4.531000000000001,
+          "beyondTargetPctOfStep": 45.31,
+          "timeTo90PctMs": 854.224,
+          "settleOneRpmFor500Ms": 2184.225,
+          "steadyMeanRpm": 9.982397959183674,
+          "steadyStdRpm": 0.3819863695558354,
+          "maxReferenceOffsetRpm": 10.0,
+          "referenceOffsetRpmRange": [
+            -10.0,
+            -0.0004234570131895765
+          ],
+          "mtCorrectionRpmRange": [
+            0.0,
+            0.0
+          ],
+          "trackingIAERpmSecond": 12.86254352,
+          "maxAppliedPwmPermille": 74,
+          "steadyAppliedPwmRmsPermille": 52.0,
+          "piSaturatedSampleFraction": 0.0
+        },
+        {
+          "targetRpm": 20,
+          "durationUs": 5028432,
+          "firstStateControlUs": 1301060415,
+          "wheelSamples": 503,
+          "stateSamples": 50,
+          "wheelGapMaxUs": 10090,
+          "extremeMagnitudeRpm": 21.411,
+          "gmrEquivalentExtremeMagnitudeRpm": 21.008979603396423,
+          "mtPositionDifferenceExtremeMagnitudeRpm": 21.421197723977603,
+          "beyondTargetRpm": 1.4110000000000014,
+          "beyondTargetPctOfStep": 14.110000000000014,
+          "timeTo90PctMs": 120.931,
+          "settleOneRpmFor500Ms": 390.996,
+          "steadyMeanRpm": 20.1055,
+          "steadyStdRpm": 0.3871899879060586,
+          "maxReferenceOffsetRpm": 0.000846914026379153,
+          "referenceOffsetRpmRange": [
+            -0.000846914026379153,
+            -0.000846914026379153
+          ],
+          "mtCorrectionRpmRange": [
+            0.0,
+            0.0
+          ],
+          "trackingIAERpmSecond": 2.2184018505,
+          "maxAppliedPwmPermille": 84,
+          "steadyAppliedPwmRmsPermille": 78.80101522188657,
+          "piSaturatedSampleFraction": 0.0
+        },
+        {
+          "targetRpm": 10,
+          "durationUs": 20033867,
+          "firstStateControlUs": 1306062352,
+          "wheelSamples": 2003,
+          "stateSamples": 200,
+          "wheelGapMaxUs": 10093,
+          "extremeMagnitudeRpm": 8.133,
+          "gmrEquivalentExtremeMagnitudeRpm": 8.283077881641994,
+          "mtPositionDifferenceExtremeMagnitudeRpm": 8.013770014115329,
+          "beyondTargetRpm": 1.8670000000000009,
+          "beyondTargetPctOfStep": 18.67000000000001,
+          "timeTo90PctMs": 124.498,
+          "settleOneRpmFor500Ms": 874.566,
+          "steadyMeanRpm": 9.961948979591837,
+          "steadyStdRpm": 0.34227272728906916,
+          "maxReferenceOffsetRpm": 0.0004234570131895765,
+          "referenceOffsetRpmRange": [
+            -0.0004234570131895765,
+            -0.0004234570131895765
+          ],
+          "mtCorrectionRpmRange": [
+            0.0,
+            0.0
+          ],
+          "trackingIAERpmSecond": 7.716023405,
+          "maxAppliedPwmPermille": 53,
+          "steadyAppliedPwmRmsPermille": 50.70207096362041,
+          "piSaturatedSampleFraction": 0.0
+        }
+      ],
+      "traceSamples": 36,
+      "wheelSamples": 3623,
+      "stateSamples": 351,
+      "sustainedMotionMs": 814.222
+    }
+  ],
+  "outstanding": []
+}
