@@ -1,0 +1,438 @@
+{
+  "baselineElfSha256": "4d6c2a744c53485912d9b328e445dff510861e42b2f1151d6ec8de484e464de8",
+  "candidateElfSha256": "2f00508de2c2182d93b6ebcce924a7064f200cb3faedf7915320fec10563d19a",
+  "shortDualAdvance2.0.7": {
+    "withdrawFromAppliedMs": 64,
+    "reason": 1,
+    "handoffPwmPermille": -55,
+    "handoffDeltaPwmPermille": 0
+  },
+  "shortDualAdvance2.0.9": {
+    "withdrawFromAppliedMs": 124,
+    "reason": 2,
+    "handoffPwmPermille": -60,
+    "handoffDeltaPwmPermille": 0
+  },
+  "sustainedDualAdvance2.0.9": {
+    "withdrawFromAppliedMs": 104,
+    "reason": 1,
+    "handoffPwmPermille": -55,
+    "handoffDeltaPwmPermille": 0
+  },
+  "compatibleOffAndForward": {
+    "direction=1,forward=0,reverse=0": {
+      "identicalSamples": 525,
+      "fieldsPerSample": 35,
+      "firstApplied": 58
+    },
+    "direction=-1,forward=0,reverse=0": {
+      "identicalSamples": 525,
+      "fieldsPerSample": 35,
+      "firstApplied": -59
+    },
+    "direction=-1,forward=75,reverse=0": {
+      "identicalSamples": 525,
+      "fieldsPerSample": 35,
+      "firstApplied": -59
+    },
+    "direction=1,forward=0,reverse=70": {
+      "identicalSamples": 525,
+      "fieldsPerSample": 35,
+      "firstApplied": 58
+    },
+    "direction=1,forward=69,reverse=70": {
+      "identicalSamples": 525,
+      "fieldsPerSample": 35,
+      "firstApplied": 69
+    },
+    "direction=1,forward=75,reverse=70": {
+      "identicalSamples": 525,
+      "fieldsPerSample": 35,
+      "firstApplied": 75
+    }
+  },
+  "configuration": {
+    "values": [
+      0,
+      70
+    ],
+    "clockedStartEditRejected": true,
+    "resetClearedBothDirections": true
+  },
+  "unconfirmedMotion": {
+    "forwardCountsBoth": [
+      [
+        302,
+        0,
+        0,
+        0
+      ],
+      [
+        305,
+        1,
+        0,
+        0
+      ],
+      [
+        320,
+        2,
+        0,
+        -70
+      ],
+      [
+        440,
+        3,
+        2,
+        -65
+      ],
+      [
+        450,
+        4,
+        2,
+        -60
+      ]
+    ],
+    "reverseGmrOnly": [
+      [
+        302,
+        0,
+        0,
+        0
+      ],
+      [
+        305,
+        1,
+        0,
+        0
+      ],
+      [
+        320,
+        2,
+        0,
+        -70
+      ],
+      [
+        440,
+        3,
+        2,
+        -65
+      ],
+      [
+        450,
+        4,
+        2,
+        -60
+      ]
+    ],
+    "reverseMTOnly": [
+      [
+        302,
+        0,
+        0,
+        0
+      ],
+      [
+        305,
+        1,
+        0,
+        0
+      ],
+      [
+        320,
+        2,
+        0,
+        -70
+      ],
+      [
+        440,
+        3,
+        2,
+        -65
+      ],
+      [
+        450,
+        4,
+        2,
+        -60
+      ]
+    ],
+    "reverseGmrForwardMT": [
+      [
+        302,
+        0,
+        0,
+        0
+      ],
+      [
+        305,
+        1,
+        0,
+        0
+      ],
+      [
+        320,
+        2,
+        0,
+        -70
+      ],
+      [
+        440,
+        3,
+        2,
+        -65
+      ],
+      [
+        450,
+        4,
+        2,
+        -60
+      ]
+    ],
+    "reportedReverseWithoutCounts": [
+      [
+        302,
+        0,
+        0,
+        0
+      ],
+      [
+        305,
+        1,
+        0,
+        0
+      ],
+      [
+        320,
+        2,
+        0,
+        -70
+      ],
+      [
+        440,
+        3,
+        2,
+        -65
+      ],
+      [
+        455,
+        4,
+        2,
+        -55
+      ]
+    ]
+  },
+  "otherTargets": {
+    "-20000": [
+      [
+        302,
+        0
+      ],
+      [
+        316,
+        -92
+      ]
+    ],
+    "-10001": [
+      [
+        302,
+        0
+      ],
+      [
+        316,
+        -59
+      ]
+    ],
+    "-9999": [
+      [
+        302,
+        0
+      ],
+      [
+        316,
+        -59
+      ]
+    ],
+    "10000": [
+      [
+        302,
+        0
+      ],
+      [
+        316,
+        58
+      ]
+    ],
+    "zeroThenReverse": [
+      [
+        331,
+        0
+      ],
+      [
+        396,
+        -59
+      ]
+    ]
+  },
+  "exitPaths": {
+    "STOP": {
+      "phases": [
+        [
+          347,
+          0,
+          0,
+          0
+        ]
+      ],
+      "pwmTransitions": [
+        [
+          347,
+          0
+        ]
+      ],
+      "lastNodeState": 1,
+      "lastFault": 0
+    },
+    "ESTOP": {
+      "phases": [
+        [
+          347,
+          0,
+          0,
+          0
+        ]
+      ],
+      "pwmTransitions": [
+        [
+          347,
+          0
+        ]
+      ],
+      "lastNodeState": 5,
+      "lastFault": 0
+    },
+    "zero": {
+      "phases": [
+        [
+          347,
+          0,
+          0,
+          0
+        ]
+      ],
+      "pwmTransitions": [
+        [
+          347,
+          0
+        ]
+      ],
+      "lastNodeState": 3,
+      "lastFault": 0
+    },
+    "directionChange": {
+      "phases": [
+        [
+          347,
+          0,
+          0,
+          0
+        ]
+      ],
+      "pwmTransitions": [
+        [
+          347,
+          0
+        ]
+      ],
+      "lastNodeState": 3,
+      "lastFault": 0
+    },
+    "sameDirectionRetarget": {
+      "phases": [
+        [
+          347,
+          2,
+          0,
+          -70
+        ],
+        [
+          350,
+          4,
+          4,
+          -70
+        ]
+      ],
+      "pwmTransitions": [
+        [
+          347,
+          -70
+        ],
+        [
+          400,
+          -43
+        ],
+        [
+          405,
+          -31
+        ]
+      ],
+      "lastNodeState": 3,
+      "lastFault": 0
+    },
+    "invalidMT": {
+      "phases": [
+        [
+          347,
+          2,
+          0,
+          -70
+        ],
+        [
+          350,
+          0,
+          0,
+          0
+        ]
+      ],
+      "pwmTransitions": [
+        [
+          347,
+          -70
+        ],
+        [
+          350,
+          0
+        ]
+      ],
+      "lastNodeState": 4,
+      "lastFault": 8
+    },
+    "wrongDirection": {
+      "phases": [
+        [
+          347,
+          2,
+          0,
+          -70
+        ],
+        [
+          350,
+          0,
+          0,
+          0
+        ]
+      ],
+      "pwmTransitions": [
+        [
+          347,
+          -70
+        ],
+        [
+          350,
+          0
+        ]
+      ],
+      "lastNodeState": 4,
+      "lastFault": 5
+    }
+  }
+}

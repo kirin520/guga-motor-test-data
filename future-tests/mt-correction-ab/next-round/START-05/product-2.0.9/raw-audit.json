@@ -1,0 +1,54 @@
+{
+  "schema": "guga.motor_node.startup.raw_audit.v1",
+  "firmwareIdentity": {
+    "firmware": "2.0.9-dev-pcb1.4",
+    "sourceCommit": "c438c892a710420b3962b3b0e18336b44714eabc",
+    "binarySha256": "8bd5c506b8cafb637ee825fae71abc812d4811d5e74bb33cee1dcc1aa35b6208"
+  },
+  "completedAudited": 1,
+  "trial": "reverse209-001",
+  "path": "campaign/captures/reverse209-001",
+  "feedbackFrames": 620,
+  "maxFeedbackGapUs": 15002,
+  "diagnosticRows": 142,
+  "validEventCount": 10,
+  "diagnosticRpcAnomalies": 0,
+  "droppedOrDuplicateFeedbackFrames": 0,
+  "summaryRecomputedByteForByteWithLf": true,
+  "archivedReferenceData": "analysis-only",
+  "reverseApproachVerified": true,
+  "candidate": {
+    "targetRpm": -10,
+    "actualMtStartDeg": 181.0107421875,
+    "initialMtRawCount": 16476,
+    "startGmrPhaseCount": 646,
+    "observedDualAxisProgressIncludingFirstTaperSampleUs": 100002,
+    "firstTaperFromPwmUs": 104332,
+    "firstTaperReasonCode": 1,
+    "pwmToSustainedMs": 24.074,
+    "peakAbs2sRpm": 10.763,
+    "screenPassed": true
+  },
+  "restoration": {
+    "path": "campaign/execution/20261210T133003-814330Z",
+    "identicalPostProgramBeforeAndRestoredParameterExports": true,
+    "identicalPostProgramBeforeAndRestoredModelAndControlSnapshots": true,
+    "flashSequence": 11,
+    "controls": {
+      "mtTrim": 1,
+      "forwardStartupDuty": 0,
+      "reverseStartupDuty": 0
+    },
+    "wheelMilliRpm": [
+      0,
+      0
+    ],
+    "wheelFaults": [
+      0,
+      0
+    ],
+    "previousBootMtSoftwareZeroCounts": 4019,
+    "currentBootMtSoftwareZeroCounts": 8879,
+    "otherParametersEqualToPreviousBoot": true
+  }
+}

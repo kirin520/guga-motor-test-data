@@ -1,0 +1,24 @@
+> A
+CAN1 FD brs=1 init=0 ready=1 nominal=500000 data=2000000 queued=0 tx_ok=0 timeout=0 errors=0 rx=0 rx_drop=0 rx_lost=0 pending=0 status=8 bus_off=0 tec=0 rec=0 lec=7 last_err=0 
+CAN2 FD brs=1 init=0 ready=1 nominal=500000 data=2000000 queued=288475 tx_ok=288475 timeout=0 errors=0 rx=4321794 rx_drop=48 rx_lost=0 pending=0 status=0 bus_off=0 tec=0 rec=0 lec=7 last_err=0 
+> 9
+CHARGER CAN2 WAIT id=0x620 frames=0 rejected=0
+CAN MOTOR FEEDBACK side=L id=2 version_ok=1 heartbeats=183383 heartbeat_age_ms=36 frames=1832900 age_ms=7 max_gap_ms=11 sample_us=1151329849 position_valid=1 speed_valid=1 protocol_minor=6 window_us=30002
+CAN MOTOR FEEDBACK side=R id=1 version_ok=1 heartbeats=181251 heartbeat_age_ms=32 frames=1811582 age_ms=2 max_gap_ms=102121 sample_us=3846804031 position_valid=1 speed_valid=1 protocol_minor=6 window_us=30000
+> #CANFD 2 201 01 51 00 00 00 00 00 00
+MOTOR CAN ready=1 run_requested=0 trip=0 L=0/0 mRPM count=-98 feedback=1 fault=0
+MOTOR CAN R=0/0 mRPM count=-151 feedback=1 fault=0
+CAN TX OK ch=2 id=0x201 dlc=8 status=0
+CAN RX ch=2 id=0x241 data=00 51 00 00 01 01 06 50
+> #CANFD 2 201 20 52 01 05 00 00 00 00
+CAN TX OK ch=2 id=0x201 dlc=8 status=0
+CAN RX ch=2 id=0x241 data=00 52 01 05 3A 07 00 00
+> #CANFD 2 202 01 53 00 00 00 00 00 00
+CAN TX OK ch=2 id=0x202 dlc=8 status=0
+CAN RX ch=2 id=0x242 data=00 53 00 00 02 01 06 95
+> #CANFD 2 202 20 54 01 05 00 00 00 00
+CAN TX OK ch=2 id=0x202 dlc=8 status=0
+CAN RX ch=2 id=0x242 data=00 54 01 05 3A 07 00 00
+> 9
+CAN MOTOR FEEDBACK side=L id=2 version_ok=1 heartbeats=183387 heartbeat_age_ms=15 frames=1832938 age_ms=6 max_gap_ms=11 sample_us=1151709847 position_valid=1 speed_valid=1 protocol_minor=6 window_us=30000
+CAN MOTOR FEEDBACK side=R id=1 version_ok=1 heartbeats=181255 heartbeat_age_ms=11 frames=1811620 age_ms=1 max_gap_ms=102121 sample_us=3847184032 position_valid=1 speed_valid=1 protocol_minor=6 window_us=25000

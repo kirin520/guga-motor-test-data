@@ -1,0 +1,97 @@
+{
+  "source_commit": "05607dfcebff11e594eac0a62c3f1d27b03ef97e",
+  "original_threshold_us": 60000,
+  "candidate_threshold_us": 100000,
+  "unchanged_hold_timeout_us": 120000,
+  "exit_reason_codes": {
+    "encoder_advance": 1,
+    "hold_timeout": 2
+  },
+  "scope": "Diagnostic rows do not carry encoder sequence numbers. Valid fresh samples within two control periods approximate consecutive encoder samples. Once measured PWM and candidate PWM diverge, the original encoder data only describe the original motor response.",
+  "trials": [
+    {
+      "trial": "p0-001",
+      "diagnostic_sha256": "6ac7f53a6e0ac8a55aea0e4d337d485aa6cc363a65edf407d65c15773431f64a",
+      "observed_taper_from_pwm_us": 120126,
+      "observed_exit_reason_code": 2,
+      "max_recorded_progress_before_timeout_us": 40002,
+      "candidate_delays_taper": false,
+      "original": {
+        "control_from_pwm_us": 120126,
+        "reason_code": 2,
+        "progress": {
+          "duration_us": 44894,
+          "intervals": 9,
+          "output_counts": 43
+        },
+        "recorded_applied_pwm_permille": -66
+      },
+      "candidate": {
+        "control_from_pwm_us": 120126,
+        "reason_code": 2,
+        "progress": {
+          "duration_us": 44894,
+          "intervals": 9,
+          "output_counts": 43
+        },
+        "recorded_applied_pwm_permille": -66
+      }
+    },
+    {
+      "trial": "p0-002",
+      "diagnostic_sha256": "19c9e897edacb8ae23cfafe843036106ef39fd969c0eecf7d990a1aecb5d0f57",
+      "observed_taper_from_pwm_us": 65324,
+      "observed_exit_reason_code": 1,
+      "max_recorded_progress_before_timeout_us": 65000,
+      "candidate_delays_taper": true,
+      "original": {
+        "control_from_pwm_us": 65324,
+        "reason_code": 1,
+        "progress": {
+          "duration_us": 60183,
+          "intervals": 12,
+          "output_counts": 71
+        },
+        "recorded_applied_pwm_permille": -65
+      },
+      "candidate": {
+        "control_from_pwm_us": 120316,
+        "reason_code": 2,
+        "progress": {
+          "duration_us": 0,
+          "intervals": 0,
+          "output_counts": 0
+        },
+        "recorded_applied_pwm_permille": -61
+      }
+    },
+    {
+      "trial": "start04r-001",
+      "diagnostic_sha256": "4b83f1c25f77be00798324d8f0e1a44981375ec8482652da1ad3f94deb0e470d",
+      "observed_taper_from_pwm_us": 124385,
+      "observed_exit_reason_code": 2,
+      "max_recorded_progress_before_timeout_us": 50001,
+      "candidate_delays_taper": false,
+      "original": {
+        "control_from_pwm_us": 124385,
+        "reason_code": 2,
+        "progress": {
+          "duration_us": 54894,
+          "intervals": 11,
+          "output_counts": 98
+        },
+        "recorded_applied_pwm_permille": -66
+      },
+      "candidate": {
+        "control_from_pwm_us": 124385,
+        "reason_code": 2,
+        "progress": {
+          "duration_us": 54894,
+          "intervals": 11,
+          "output_counts": 98
+        },
+        "recorded_applied_pwm_permille": -66
+      }
+    }
+  ]
+}

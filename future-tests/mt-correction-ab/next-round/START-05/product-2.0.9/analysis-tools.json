@@ -1,0 +1,91 @@
+{
+  "firmwareSourceCommit": "c438c892a710420b3962b3b0e18336b44714eabc",
+  "pythonForSummaryAndRawAudit": "3.13.14",
+  "pathRoot": "guga-motor-node-v2",
+  "summaryCommand": "python -B verification/start-05-reverse-209-20261210/run_reverse_209.py summarize --campaign <archive>/campaign --output <summary.json>",
+  "scripts": [
+    {
+      "path": "verification/start-05-reverse-209-20261210/run_reverse_209.py",
+      "sha256": "90543beeb33a0ee05c37c4311466f7202318fe1504498781d54b76c7a395894a",
+      "role": "2.0.9 capture and summary",
+      "matchesFirmwareCommit": false
+    },
+    {
+      "path": "verification/start-05-p0-20261210/run_p0.py",
+      "sha256": "f739bb0b79168a6c8bcea11408e6e123a063b51836213589522dcf7567b2a025",
+      "role": "startup screening checks",
+      "matchesFirmwareCommit": false
+    },
+    {
+      "path": "verification/start-05-p0-20261210/startup_motion.py",
+      "sha256": "f43d50ffe5343a4f46cfb1bb6543e4cf53545b31496c25ea248365deb2b7dfb7",
+      "role": "dual-axis interruption and handoff analysis",
+      "matchesFirmwareCommit": false
+    },
+    {
+      "path": "verification/start-05-20261210/run_start_05.py",
+      "sha256": "6281d7db62231c6aeec2388c19d6f7faf9aa48103b61bb85a5c693d11ce9a148",
+      "role": "per-trial metrics",
+      "matchesFirmwareCommit": false
+    },
+    {
+      "path": "verification/start-03-20261210/analyze_start_03.py",
+      "sha256": "efbc9505a9bc75da75aec14de582b412baecde54004d184773c1151ad9b633b2",
+      "role": "direction-aware motion interruption analysis",
+      "matchesFirmwareCommit": false
+    },
+    {
+      "path": "verification/start-02-20261210/audit_start02_raw.py",
+      "sha256": "3144c09bf18dc59427e9616d8075c3a135022da934364e67a26ba970f312b8cd",
+      "role": "separate UART decoder and triage",
+      "matchesFirmwareCommit": false
+    },
+    {
+      "path": "verification/start-05-p0-20261210/replay_reverse_confirmation.py",
+      "sha256": "66cde3aad67f3c832b4a11323591f4641026d72e195bbf737d241af07dfe94bd",
+      "role": "2.0.7 frozen-sample reverse threshold comparison",
+      "matchesFirmwareCommit": false
+    },
+    {
+      "path": "verification/ffw-01-prep/ffw01.py",
+      "sha256": "bebad7c4f6df91947af26bf6204a2c3947692fea59dad749e4d78f2fdae87dad",
+      "role": "JSONL and analysis windows",
+      "matchesFirmwareCommit": false
+    },
+    {
+      "path": "tools/mt_correction_ab.py",
+      "sha256": "acb37d8a9ddfd79b176e291cb1e5ab5626774b49235168d4383f7411090f1ded",
+      "role": "clock alignment and sustained-window detection",
+      "matchesFirmwareCommit": true
+    },
+    {
+      "path": "tools/startup_diagnostics.py",
+      "sha256": "07bbef33a359f532b847509f44ad67ff938d88e483911dfde8c6fb4069547252",
+      "role": "diagnostic event and row decoding",
+      "matchesFirmwareCommit": true
+    },
+    {
+      "path": "tools/mt_correction_ab_capture.py",
+      "sha256": "5f7e330110d6066f0f2d2d94f0d28f9482d61c1cb354a7ff3f0a7762ed466c15",
+      "role": "shared capture and metadata",
+      "matchesFirmwareCommit": false
+    }
+  ],
+  "armReplay": {
+    "result": "confirm100-arm-replay.json",
+    "sourceResult": "verification/start-05-p0-20261210/confirm100-arm-replay.json",
+    "baselineElfSha256": "4d6c2a744c53485912d9b328e445dff510861e42b2f1151d6ec8de484e464de8",
+    "candidateElfSha256": "2f00508de2c2182d93b6ebcce924a7064f200cb3faedf7915320fec10563d19a",
+    "candidateCompiler": "TI Arm Clang 5.1.1.LTS",
+    "candidateTarget": "thumbv6m / Cortex-M0+",
+    "generation": "Interactive Python invocation using the existing ARM replay helpers; no standalone invocation script retained.",
+    "sharedReplayHelpers": {
+      "path": "verification/start-04-20261210/replay_reverse_s.py",
+      "sha256": "611ebf1c198d97c185026620af100584c7678d34d62cd94521793da06c1e4f84"
+    }
+  },
+  "recordedReverseReplay": {
+    "result": "reverse-confirmation-replay.json",
+    "sourceResult": "verification/start-05-p0-20261210/reverse-confirmation-replay.json"
+  }
+}

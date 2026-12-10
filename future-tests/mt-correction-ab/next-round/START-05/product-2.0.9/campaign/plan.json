@@ -1,0 +1,35 @@
+{
+  "schema": "guga.motor_node.reverse209.v1",
+  "node": 1,
+  "mt": "off",
+  "flashSequence": 11,
+  "nominalAngleToleranceDeg": 5,
+  "trials": [
+    {
+      "id": "reverse209-001",
+      "stage": "reverse-180",
+      "angleDeg": 180,
+      "targetRpm": -10,
+      "durationMs": 5000,
+      "control": "S70",
+      "signedStartupPwmPermille": -70
+    }
+  ],
+  "sourceBase": "05607dfcebff11e594eac0a62c3f1d27b03ef97e",
+  "reverseAdvanceUs": 100000,
+  "reverseMaximumHoldUs": 120000,
+  "firmware": "2.0.9-dev-pcb1.4",
+  "sourceCommit": "c438c892a710420b3962b3b0e18336b44714eabc",
+  "binarySha256": "8bd5c506b8cafb637ee825fae71abc812d4811d5e74bb33cee1dcc1aa35b6208",
+  "reverse180ReferenceAngleDeg": 181.0107421875,
+  "reference": {
+    "trial": "p0-002",
+    "sourceCampaign": "verification/start-05-p0-20261210/campaign",
+    "approachDirection": -1,
+    "firmwareIdentity": {
+      "firmware": "2.0.7-dev-pcb1.4",
+      "sourceCommit": "05607dfcebff11e594eac0a62c3f1d27b03ef97e",
+      "binarySha256": "006509d8cd7363e75edcb9e8da7ebcb637db08da944bd2f8524aa49d94320389"
+    }
+  }
+}

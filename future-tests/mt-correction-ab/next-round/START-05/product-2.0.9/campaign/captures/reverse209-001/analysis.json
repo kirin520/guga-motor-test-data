@@ -1,0 +1,79 @@
+{
+  "status": "valid",
+  "trial": "reverse209-001",
+  "control": "S70",
+  "targetRpm": -10,
+  "path": "reverse209-001",
+  "initialAngleDeg": 181.0107421875,
+  "busVoltageV": null,
+  "firstAppliedPwmPermille": -70,
+  "startToPwmAppliedMs": 14.126,
+  "pwmToGmrMotionMs": 9.102,
+  "pwmToMtMotionMs": 14.006,
+  "pwmToSustainedMs": 24.074,
+  "firstReach90PctMs": 239.007,
+  "signedPeak2sRpm": -10.763,
+  "peakAbs2sRpm": 10.763,
+  "overshoot2sRpm": 0.7629999999999999,
+  "overshoot2sPct": 7.629999999999999,
+  "iae2sRpmSeconds": 2.150623862790621,
+  "settleWithin1RpmFor500Ms": 469.006,
+  "lateMeanRpm": -10.039376068874674,
+  "lateErrorRpm": -0.03937606887467382,
+  "lateStdRpm": 0.6121520154886008,
+  "stopToZeroPwmMs": 0.033,
+  "independentSApplicable": true,
+  "independentSActivated": true,
+  "legacyStartupAssistObserved": false,
+  "phaseStartsMs": {
+    "waitingForPwm": -10.811,
+    "holding": 4.093,
+    "withdrawing": 104.332,
+    "handoff": 114.378
+  },
+  "exitReasons": [
+    1
+  ],
+  "handoff": {
+    "pwmBeforePermille": -61,
+    "pwmAfterPermille": -61,
+    "pwmDeltaPermille": 0,
+    "exitReason": 1,
+    "msFromApplied": 114.378,
+    "piIntegralBeforePermille": 0.0,
+    "piIntegralAfterPermille": 2.5698089599609375
+  },
+  "candidate10RpmLimits": {
+    "sustainedBy300Ms": true,
+    "absolutePeakAtMost12Rpm": true,
+    "continuousHandoffPwm": true
+  },
+  "firstCorroboratedAdvanceMs": 19.006,
+  "firstBelowPointEightAfterMotionMs": null,
+  "firstStopAfterMovement": null,
+  "screenPassed": true,
+  "screeningLimits": {
+    "sustainedBy300Ms": true,
+    "absolutePeakAtMost12Rpm": true,
+    "continuousHandoffPwm": true,
+    "noMotionInterruption": true,
+    "bothAxesAdvanceFor300MsAfterHandoff": true
+  },
+  "postHandoff": {
+    "verified": true,
+    "minGmrAdvanceCountsPer90Ms": 594,
+    "minMtAdvanceCountsPer90Ms": 356,
+    "gmrAdvanceCounts": 2397,
+    "mtAdvanceCounts": 1408,
+    "observationMs": 300.012
+  },
+  "holdProgressEstimate": {
+    "longestObservedDualAxisAdvanceMs": 95.174,
+    "observedResets": [],
+    "source": "recorded encoder samples; firmware accumulation and sample sequence are not recorded"
+  },
+  "gmrPreDriveRawCountLow": 4294923942,
+  "gmrPreDrivePhaseCount": 646,
+  "initialMtRawCount": 16476,
+  "nominalAngleDeg": 180
+}
