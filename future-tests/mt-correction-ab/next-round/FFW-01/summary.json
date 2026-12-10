@@ -1,0 +1,2158 @@
+{
+  "schema": "guga.motor_node.ffw01.v1.summary",
+  "firmware": "2.0.4-dev-pcb1.4",
+  "sourceCommit": "68fcc1e0c3804e6200aaa3a83eb419761a274062",
+  "mt": "on",
+  "trialsScheduled": 36,
+  "validTrials": 36,
+  "restore": {
+    "status": "verified",
+    "flashSequence": 11
+  },
+  "pairsByStatus": {
+    "matched": 18
+  },
+  "comparisonCoverageComplete": true,
+  "groups": [
+    {
+      "direction": "forward",
+      "angleDeg": 0,
+      "original": {
+        "valid": 3,
+        "started": 3,
+        "startToWriteMs": {
+          "n": 3,
+          "median": 8.724,
+          "min": 7.248,
+          "max": 9.107
+        },
+        "pwmToMotionMs": {
+          "n": 3,
+          "median": 89.713,
+          "min": 54.712,
+          "max": 554.073
+        },
+        "peak2sRpm": {
+          "n": 3,
+          "median": 12.001,
+          "min": 11.772,
+          "max": 16.957
+        },
+        "iae2sRpmSeconds": {
+          "n": 3,
+          "median": 3.2471424617136715,
+          "min": 2.842520921219028,
+          "max": 10.696011955444572
+        },
+        "settleMs": {
+          "n": 1,
+          "median": 3644.78,
+          "min": 3644.78,
+          "max": 3644.78
+        },
+        "lateMeanRpm": {
+          "n": 3,
+          "median": 10.255929418748327,
+          "min": 10.228564328805726,
+          "max": 10.497246729197
+        },
+        "lateStdRpm": {
+          "n": 3,
+          "median": 0.38383870100775896,
+          "min": 0.36368803942969297,
+          "max": 0.4161877451143565
+        },
+        "resurgenceCount": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "candidate": {
+        "valid": 3,
+        "started": 3,
+        "startToWriteMs": {
+          "n": 3,
+          "median": 9.009,
+          "min": 8.793,
+          "max": 10.484
+        },
+        "pwmToMotionMs": {
+          "n": 3,
+          "median": 39.896,
+          "min": 39.072,
+          "max": 64.074
+        },
+        "peak2sRpm": {
+          "n": 3,
+          "median": 12.431,
+          "min": 12.246,
+          "max": 12.618
+        },
+        "iae2sRpmSeconds": {
+          "n": 3,
+          "median": 3.019822181569024,
+          "min": 2.9998487217039997,
+          "max": 3.197624030339666
+        },
+        "settleMs": {
+          "n": 2,
+          "median": 4164.0055,
+          "min": 4149.005,
+          "max": 4179.006
+        },
+        "lateMeanRpm": {
+          "n": 3,
+          "median": 10.223326128606258,
+          "min": 10.162128007958117,
+          "max": 10.257210601105301
+        },
+        "lateStdRpm": {
+          "n": 3,
+          "median": 0.41071322440367053,
+          "min": 0.4048790019909249,
+          "max": 0.4448169875617004
+        },
+        "resurgenceCount": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0
+        }
+      }
+    },
+    {
+      "direction": "reverse",
+      "angleDeg": 90,
+      "original": {
+        "valid": 3,
+        "started": 3,
+        "startToWriteMs": {
+          "n": 3,
+          "median": 8.984,
+          "min": 6.264,
+          "max": 8.994
+        },
+        "pwmToMotionMs": {
+          "n": 3,
+          "median": 94.069,
+          "min": 49.008,
+          "max": 214.073
+        },
+        "peak2sRpm": {
+          "n": 3,
+          "median": 12.607,
+          "min": 12.294,
+          "max": 12.883
+        },
+        "iae2sRpmSeconds": {
+          "n": 3,
+          "median": 3.3268423525909,
+          "min": 2.885089073002812,
+          "max": 5.23870254425575
+        },
+        "settleMs": {
+          "n": 1,
+          "median": 2874.068,
+          "min": 2874.068,
+          "max": 2874.068
+        },
+        "lateMeanRpm": {
+          "n": 3,
+          "median": 10.261564623799625,
+          "min": 10.221496105434783,
+          "max": 10.353481859730454
+        },
+        "lateStdRpm": {
+          "n": 3,
+          "median": 0.5612339974163345,
+          "min": 0.5594228330621647,
+          "max": 0.574344486773416
+        },
+        "resurgenceCount": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "candidate": {
+        "valid": 3,
+        "started": 3,
+        "startToWriteMs": {
+          "n": 3,
+          "median": 8.432,
+          "min": 8.146,
+          "max": 10.725
+        },
+        "pwmToMotionMs": {
+          "n": 3,
+          "median": 74.074,
+          "min": 59.187,
+          "max": 104.19
+        },
+        "peak2sRpm": {
+          "n": 3,
+          "median": 12.646,
+          "min": 12.38,
+          "max": 13.066
+        },
+        "iae2sRpmSeconds": {
+          "n": 3,
+          "median": 3.567637339679218,
+          "min": 3.0540023793449995,
+          "max": 3.578486599508791
+        },
+        "settleMs": {
+          "n": 3,
+          "median": 3349.005,
+          "min": 2754.073,
+          "max": 3479.073
+        },
+        "lateMeanRpm": {
+          "n": 3,
+          "median": 10.334936679818032,
+          "min": 10.303256996840837,
+          "max": 10.35569299693554
+        },
+        "lateStdRpm": {
+          "n": 3,
+          "median": 0.6407867019075467,
+          "min": 0.6075711979793694,
+          "max": 0.6683064392040723
+        },
+        "resurgenceCount": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0
+        }
+      }
+    },
+    {
+      "direction": "forward",
+      "angleDeg": 180,
+      "original": {
+        "valid": 3,
+        "started": 3,
+        "startToWriteMs": {
+          "n": 3,
+          "median": 6.01,
+          "min": 5.817,
+          "max": 7.715
+        },
+        "pwmToMotionMs": {
+          "n": 3,
+          "median": 94.713,
+          "min": 74.781,
+          "max": 754.076
+        },
+        "peak2sRpm": {
+          "n": 3,
+          "median": 12.545,
+          "min": 12.446,
+          "max": 25.354
+        },
+        "iae2sRpmSeconds": {
+          "n": 3,
+          "median": 3.2952206371312918,
+          "min": 3.169365798326147,
+          "max": 14.70388161920459
+        },
+        "settleMs": {
+          "n": 3,
+          "median": 3394.78,
+          "min": 3244.78,
+          "max": 3944.007
+        },
+        "lateMeanRpm": {
+          "n": 3,
+          "median": 10.28598061545285,
+          "min": 10.205048836896118,
+          "max": 10.443337549749842
+        },
+        "lateStdRpm": {
+          "n": 3,
+          "median": 0.2700350736036977,
+          "min": 0.230925593158201,
+          "max": 0.31916706918898047
+        },
+        "resurgenceCount": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "candidate": {
+        "valid": 3,
+        "started": 3,
+        "startToWriteMs": {
+          "n": 3,
+          "median": 7.262,
+          "min": 6.592,
+          "max": 10.437
+        },
+        "pwmToMotionMs": {
+          "n": 3,
+          "median": 54.003,
+          "min": 49.186,
+          "max": 795.003
+        },
+        "peak2sRpm": {
+          "n": 3,
+          "median": 12.998,
+          "min": 12.137,
+          "max": 28.092
+        },
+        "iae2sRpmSeconds": {
+          "n": 3,
+          "median": 3.286040327626125,
+          "min": 3.1805055500433537,
+          "max": 15.893607076004999
+        },
+        "settleMs": {
+          "n": 3,
+          "median": 3349.006,
+          "min": 2914.004,
+          "max": 3665.074
+        },
+        "lateMeanRpm": {
+          "n": 3,
+          "median": 10.243793007325118,
+          "min": 10.243682449508313,
+          "max": 10.368745360865324
+        },
+        "lateStdRpm": {
+          "n": 3,
+          "median": 0.2895127422927599,
+          "min": 0.26694242499233123,
+          "max": 0.3198095885911948
+        },
+        "resurgenceCount": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0
+        }
+      }
+    },
+    {
+      "direction": "reverse",
+      "angleDeg": 0,
+      "original": {
+        "valid": 3,
+        "started": 3,
+        "startToWriteMs": {
+          "n": 3,
+          "median": 8.408,
+          "min": 7.182,
+          "max": 10.722
+        },
+        "pwmToMotionMs": {
+          "n": 3,
+          "median": 204.069,
+          "min": 74.008,
+          "max": 294.189
+        },
+        "peak2sRpm": {
+          "n": 3,
+          "median": 12.631,
+          "min": 12.196,
+          "max": 12.9
+        },
+        "iae2sRpmSeconds": {
+          "n": 3,
+          "median": 4.767702421335633,
+          "min": 2.9631980549142223,
+          "max": 6.0500938755368034
+        },
+        "settleMs": {
+          "n": 3,
+          "median": 3699.073,
+          "min": 3544.076,
+          "max": 4119.004
+        },
+        "lateMeanRpm": {
+          "n": 3,
+          "median": 10.40493862917398,
+          "min": 10.34743067102588,
+          "max": 10.416776358449177
+        },
+        "lateStdRpm": {
+          "n": 3,
+          "median": 0.3191077658617135,
+          "min": 0.3138454355302414,
+          "max": 0.35796947398675655
+        },
+        "resurgenceCount": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "candidate": {
+        "valid": 3,
+        "started": 3,
+        "startToWriteMs": {
+          "n": 3,
+          "median": 8.85,
+          "min": 6.019,
+          "max": 9.705
+        },
+        "pwmToMotionMs": {
+          "n": 3,
+          "median": 69.188,
+          "min": 45.076,
+          "max": 400.187
+        },
+        "peak2sRpm": {
+          "n": 3,
+          "median": 12.423,
+          "min": 12.159,
+          "max": 14.429
+        },
+        "iae2sRpmSeconds": {
+          "n": 3,
+          "median": 3.078141733637764,
+          "min": 3.062060948618588,
+          "max": 7.955976762606511
+        },
+        "settleMs": {
+          "n": 3,
+          "median": 3469.005,
+          "min": 3455.073,
+          "max": 4265.074
+        },
+        "lateMeanRpm": {
+          "n": 3,
+          "median": 10.280558474166202,
+          "min": 10.25900855623985,
+          "max": 10.463357406155103
+        },
+        "lateStdRpm": {
+          "n": 3,
+          "median": 0.345070306729907,
+          "min": 0.3225056080133624,
+          "max": 0.3695022427477918
+        },
+        "resurgenceCount": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0
+        }
+      }
+    },
+    {
+      "direction": "forward",
+      "angleDeg": 90,
+      "original": {
+        "valid": 3,
+        "started": 3,
+        "startToWriteMs": {
+          "n": 3,
+          "median": 6.357,
+          "min": 5.473,
+          "max": 8.434
+        },
+        "pwmToMotionMs": {
+          "n": 3,
+          "median": 610.007,
+          "min": 95.005,
+          "max": 815.074
+        },
+        "peak2sRpm": {
+          "n": 3,
+          "median": 19.516,
+          "min": 11.898,
+          "max": 27.585
+        },
+        "iae2sRpmSeconds": {
+          "n": 3,
+          "median": 11.580026180984698,
+          "min": 3.232090428653625,
+          "max": 16.064405088665414
+        },
+        "settleMs": {
+          "n": 1,
+          "median": 2900.005,
+          "min": 2900.005,
+          "max": 2900.005
+        },
+        "lateMeanRpm": {
+          "n": 3,
+          "median": 10.535212271017741,
+          "min": 10.352042797851897,
+          "max": 10.542134335125448
+        },
+        "lateStdRpm": {
+          "n": 3,
+          "median": 0.4101297630793582,
+          "min": 0.39524087809174285,
+          "max": 0.4319476227250851
+        },
+        "resurgenceCount": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "candidate": {
+        "valid": 3,
+        "started": 3,
+        "startToWriteMs": {
+          "n": 3,
+          "median": 7.619,
+          "min": 7.259,
+          "max": 10.718
+        },
+        "pwmToMotionMs": {
+          "n": 3,
+          "median": 94.187,
+          "min": 64.005,
+          "max": 615.005
+        },
+        "peak2sRpm": {
+          "n": 3,
+          "median": 12.432,
+          "min": 12.422,
+          "max": 20.121
+        },
+        "iae2sRpmSeconds": {
+          "n": 3,
+          "median": 3.556244898116395,
+          "min": 3.121001412967559,
+          "max": 11.873623641234838
+        },
+        "settleMs": {
+          "n": 2,
+          "median": 2539.005,
+          "min": 2519.006,
+          "max": 2559.004
+        },
+        "lateMeanRpm": {
+          "n": 3,
+          "median": 10.321335744553577,
+          "min": 10.256536646692794,
+          "max": 10.575871815237416
+        },
+        "lateStdRpm": {
+          "n": 3,
+          "median": 0.43251430461702234,
+          "min": 0.4062941609364166,
+          "max": 0.4823588781140975
+        },
+        "resurgenceCount": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0
+        }
+      }
+    },
+    {
+      "direction": "reverse",
+      "angleDeg": 180,
+      "original": {
+        "valid": 3,
+        "started": 3,
+        "startToWriteMs": {
+          "n": 3,
+          "median": 7.346,
+          "min": 6.812,
+          "max": 9.978
+        },
+        "pwmToMotionMs": {
+          "n": 3,
+          "median": 584.07,
+          "min": 434.005,
+          "max": 800.076
+        },
+        "peak2sRpm": {
+          "n": 3,
+          "median": 17.728,
+          "min": 14.775,
+          "max": 26.271
+        },
+        "iae2sRpmSeconds": {
+          "n": 3,
+          "median": 11.187047101257997,
+          "min": 8.51331974320154,
+          "max": 15.721795418305012
+        },
+        "settleMs": {
+          "n": 0
+        },
+        "lateMeanRpm": {
+          "n": 3,
+          "median": 10.620222210590448,
+          "min": 10.565320990502533,
+          "max": 10.66242496970547
+        },
+        "lateStdRpm": {
+          "n": 3,
+          "median": 0.5633343466162166,
+          "min": 0.5600895154782647,
+          "max": 0.571998643378443
+        },
+        "resurgenceCount": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "candidate": {
+        "valid": 3,
+        "started": 3,
+        "startToWriteMs": {
+          "n": 3,
+          "median": 6.718,
+          "min": 6.429,
+          "max": 9.558
+        },
+        "pwmToMotionMs": {
+          "n": 3,
+          "median": 69.189,
+          "min": 50.182,
+          "max": 229.192
+        },
+        "peak2sRpm": {
+          "n": 3,
+          "median": 12.41,
+          "min": 12.137,
+          "max": 12.944
+        },
+        "iae2sRpmSeconds": {
+          "n": 3,
+          "median": 3.1337298316021696,
+          "min": 3.0423290407228003,
+          "max": 5.448883976296245
+        },
+        "settleMs": {
+          "n": 0
+        },
+        "lateMeanRpm": {
+          "n": 3,
+          "median": 10.340456722108735,
+          "min": 10.307911252313806,
+          "max": 10.42138212773079
+        },
+        "lateStdRpm": {
+          "n": 3,
+          "median": 0.567593707343546,
+          "min": 0.5667917273513029,
+          "max": 0.5832232218273343
+        },
+        "resurgenceCount": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0
+        }
+      }
+    }
+  ],
+  "pairs": [
+    {
+      "id": "forward-000-1",
+      "angleGapDeg": 1.12060546875,
+      "status": "matched",
+      "candidateMinusOriginal": {
+        "startToWriteMs": 3.2359999999999998,
+        "pwmToMotionMs": -515.001,
+        "peak2sRpm": -4.711,
+        "iae2sRpmSeconds": -7.696163233740572,
+        "settleMs": null,
+        "lateMeanRpm": -0.24003612809169894,
+        "lateStdRpm": 0.06097828655394144,
+        "resurgenceCount": 0
+      }
+    },
+    {
+      "id": "reverse-090-1",
+      "angleGapDeg": 1.263427734375,
+      "status": "matched",
+      "candidateMinusOriginal": {
+        "startToWriteMs": -0.5519999999999996,
+        "pwmToMotionMs": -19.995000000000005,
+        "peak2sRpm": -0.22699999999999854,
+        "iae2sRpmSeconds": -0.2728399732459006,
+        "settleMs": -119.99500000000035,
+        "lateMeanRpm": 0.0733720560184068,
+        "lateStdRpm": 0.03322671120595344,
+        "resurgenceCount": 0
+      }
+    },
+    {
+      "id": "forward-180-1",
+      "angleGapDeg": 1.2744140625,
+      "status": "matched",
+      "candidateMinusOriginal": {
+        "startToWriteMs": -0.4530000000000003,
+        "pwmToMotionMs": 700.2900000000001,
+        "peak2sRpm": 15.645999999999999,
+        "iae2sRpmSeconds": 12.598386438873707,
+        "settleMs": 420.29399999999987,
+        "lateMeanRpm": 0.08276474541247403,
+        "lateStdRpm": -0.0030926486113664886,
+        "resurgenceCount": 0
+      }
+    },
+    {
+      "id": "reverse-000-1",
+      "angleGapDeg": 0.867919921875,
+      "status": "matched",
+      "candidateMinusOriginal": {
+        "startToWriteMs": 1.2970000000000006,
+        "pwmToMotionMs": 326.17900000000003,
+        "peak2sRpm": 2.2330000000000005,
+        "iae2sRpmSeconds": 4.992778707692288,
+        "settleMs": 720.9979999999996,
+        "lateMeanRpm": 0.11592673512922325,
+        "lateStdRpm": 0.00866017248312101,
+        "resurgenceCount": 0
+      }
+    },
+    {
+      "id": "forward-090-1",
+      "angleGapDeg": 1.12060546875,
+      "status": "matched",
+      "candidateMinusOriginal": {
+        "startToWriteMs": -1.174999999999999,
+        "pwmToMotionMs": 520.0,
+        "peak2sRpm": 8.222999999999999,
+        "iae2sRpmSeconds": 8.641533212581212,
+        "settleMs": null,
+        "lateMeanRpm": 0.22382901738551908,
+        "lateStdRpm": -0.025653461788668452,
+        "resurgenceCount": 0
+      }
+    },
+    {
+      "id": "reverse-180-1",
+      "angleGapDeg": 1.0107421875,
+      "status": "matched",
+      "candidateMinusOriginal": {
+        "startToWriteMs": -0.41999999999999993,
+        "pwmToMotionMs": -570.884,
+        "peak2sRpm": -13.327,
+        "iae2sRpmSeconds": -10.272911442008766,
+        "settleMs": null,
+        "lateMeanRpm": -0.1439388627717424,
+        "lateStdRpm": 0.006702211873038211,
+        "resurgenceCount": 0
+      }
+    },
+    {
+      "id": "reverse-090-2",
+      "angleGapDeg": 1.23046875,
+      "status": "matched",
+      "candidateMinusOriginal": {
+        "startToWriteMs": 1.8820000000000006,
+        "pwmToMotionMs": 10.178999999999995,
+        "peak2sRpm": 0.7720000000000002,
+        "iae2sRpmSeconds": 0.6933975265059789,
+        "settleMs": null,
+        "lateMeanRpm": 0.13419689150075698,
+        "lateStdRpm": 0.07955270449121221,
+        "resurgenceCount": 0
+      }
+    },
+    {
+      "id": "forward-180-2",
+      "angleGapDeg": 1.318359375,
+      "status": "matched",
+      "candidateMinusOriginal": {
+        "startToWriteMs": 0.5819999999999999,
+        "pwmToMotionMs": -704.89,
+        "peak2sRpm": -13.216999999999999,
+        "iae2sRpmSeconds": -11.417841291578466,
+        "settleMs": -595.0010000000002,
+        "lateMeanRpm": -0.19965510024152877,
+        "lateStdRpm": 0.0006425194022143255,
+        "resurgenceCount": 0
+      }
+    },
+    {
+      "id": "reverse-000-2",
+      "angleGapDeg": 0.648193359375,
+      "status": "matched",
+      "candidateMinusOriginal": {
+        "startToWriteMs": -1.1630000000000003,
+        "pwmToMotionMs": -158.993,
+        "peak2sRpm": -0.20800000000000018,
+        "iae2sRpmSeconds": -1.705641472717045,
+        "settleMs": -663.931,
+        "lateMeanRpm": -0.14593007293412974,
+        "lateStdRpm": 0.011532768761035261,
+        "resurgenceCount": 0
+      }
+    },
+    {
+      "id": "forward-090-2",
+      "angleGapDeg": 0.933837890625,
+      "status": "matched",
+      "candidateMinusOriginal": {
+        "startToWriteMs": 5.245,
+        "pwmToMotionMs": -515.8199999999999,
+        "peak2sRpm": -7.083999999999998,
+        "iae2sRpmSeconds": -8.023781282868303,
+        "settleMs": null,
+        "lateMeanRpm": -0.2207985905718708,
+        "lateStdRpm": 0.037273426525279485,
+        "resurgenceCount": 0
+      }
+    },
+    {
+      "id": "reverse-180-2",
+      "angleGapDeg": 0.955810546875,
+      "status": "matched",
+      "candidateMinusOriginal": {
+        "startToWriteMs": -0.6280000000000001,
+        "pwmToMotionMs": -514.8810000000001,
+        "peak2sRpm": -5.318000000000001,
+        "iae2sRpmSeconds": -8.053317269655828,
+        "settleMs": null,
+        "lateMeanRpm": -0.3123109582766421,
+        "lateStdRpm": 0.019888875211117707,
+        "resurgenceCount": 0
+      }
+    },
+    {
+      "id": "forward-000-2",
+      "angleGapDeg": 0.37353515625,
+      "status": "matched",
+      "candidateMinusOriginal": {
+        "startToWriteMs": -0.31400000000000006,
+        "pwmToMotionMs": -14.816000000000003,
+        "peak2sRpm": 0.6589999999999989,
+        "iae2sRpmSeconds": 0.355103109120638,
+        "settleMs": null,
+        "lateMeanRpm": -0.005238200199467968,
+        "lateStdRpm": -0.005474520710685993,
+        "resurgenceCount": 0
+      }
+    },
+    {
+      "id": "forward-180-3",
+      "angleGapDeg": 0.966796875,
+      "status": "matched",
+      "candidateMinusOriginal": {
+        "startToWriteMs": 4.619999999999999,
+        "pwmToMotionMs": -20.778000000000006,
+        "peak2sRpm": 0.4529999999999994,
+        "iae2sRpmSeconds": 0.011139751717206714,
+        "settleMs": -480.7760000000003,
+        "lateMeanRpm": 0.038744170429000135,
+        "lateStdRpm": 0.058587149134558925,
+        "resurgenceCount": 0
+      }
+    },
+    {
+      "id": "reverse-000-3",
+      "angleGapDeg": 1.6259765625,
+      "status": "matched",
+      "candidateMinusOriginal": {
+        "startToWriteMs": -1.8719999999999999,
+        "pwmToMotionMs": -225.00100000000003,
+        "peak2sRpm": -0.7409999999999997,
+        "iae2sRpmSeconds": -2.9719521418990396,
+        "settleMs": -230.06799999999976,
+        "lateMeanRpm": -0.1362178842829742,
+        "lateStdRpm": 0.025962540868193495,
+        "resurgenceCount": 0
+      }
+    },
+    {
+      "id": "forward-090-3",
+      "angleGapDeg": 0.538330078125,
+      "status": "matched",
+      "candidateMinusOriginal": {
+        "startToWriteMs": 1.2619999999999996,
+        "pwmToMotionMs": -751.069,
+        "peak2sRpm": -15.163,
+        "iae2sRpmSeconds": -12.943403675697855,
+        "settleMs": null,
+        "lateMeanRpm": -0.2786756243249471,
+        "lateStdRpm": 0.07222911503473928,
+        "resurgenceCount": 0
+      }
+    },
+    {
+      "id": "reverse-180-3",
+      "angleGapDeg": 1.439208984375,
+      "status": "matched",
+      "candidateMinusOriginal": {
+        "startToWriteMs": -0.383,
+        "pwmToMotionMs": -383.823,
+        "peak2sRpm": -2.638,
+        "iae2sRpmSeconds": -5.4709907024787405,
+        "settleMs": null,
+        "lateMeanRpm": -0.32196824759673426,
+        "lateStdRpm": -0.004404936034897,
+        "resurgenceCount": 0
+      }
+    },
+    {
+      "id": "forward-000-3",
+      "angleGapDeg": 1.351318359375,
+      "status": "matched",
+      "candidateMinusOriginal": {
+        "startToWriteMs": 0.28500000000000014,
+        "pwmToMotionMs": -25.638999999999996,
+        "peak2sRpm": 0.6170000000000009,
+        "iae2sRpmSeconds": -0.22732028014464767,
+        "settleMs": 534.2260000000001,
+        "lateMeanRpm": -0.09380141079020987,
+        "lateStdRpm": 0.04119096256123195,
+        "resurgenceCount": 0
+      }
+    },
+    {
+      "id": "reverse-090-3",
+      "angleGapDeg": 1.439208984375,
+      "status": "matched",
+      "candidateMinusOriginal": {
+        "startToWriteMs": 1.7309999999999999,
+        "pwmToMotionMs": -109.88300000000001,
+        "peak2sRpm": -0.23699999999999832,
+        "iae2sRpmSeconds": -1.6710652045765317,
+        "settleMs": null,
+        "lateMeanRpm": -0.05022486288961758,
+        "lateStdRpm": 0.10888360614190762,
+        "resurgenceCount": 0
+      }
+    }
+  ],
+  "trials": [
+    {
+      "id": "ffw-001",
+      "pair": "forward-000-1",
+      "direction": "forward",
+      "angleDeg": 0,
+      "arm": "original",
+      "targetRpm": 10,
+      "durationMs": 5000,
+      "profile": "forward-original.json",
+      "expectedSnapshot": "expected-forward-original.json",
+      "attempts": [
+        {
+          "path": "ffw-001",
+          "status": "valid",
+          "started": true,
+          "initialAngleDeg": 359.12109375,
+          "gmrPreDrivePhaseCount": 1,
+          "baselineFirmwareSha256": "ff5ca597783338e518c5e4b507e20d674e8052a89cc513b09faf35d0b31fab84",
+          "perTrialSha256Recorded": false,
+          "busVoltageV": null,
+          "motorTemperatureC": null,
+          "startToWriteMs": 7.248,
+          "pwmToMotionMs": 554.073,
+          "gmrEquivalentPeak2sRpm": 17.171486882840338,
+          "peak2sRpm": 16.957,
+          "iae2sRpmSeconds": 10.696011955444572,
+          "settleMs": null,
+          "lateMeanRpm": 10.497246729197,
+          "lateStdRpm": 0.38383870100775896,
+          "resurgenceCount": 0
+        }
+      ],
+      "selected": "ffw-001"
+    },
+    {
+      "id": "ffw-002",
+      "pair": "forward-000-1",
+      "direction": "forward",
+      "angleDeg": 0,
+      "arm": "candidate",
+      "targetRpm": 10,
+      "durationMs": 5000,
+      "profile": "forward-candidate.json",
+      "expectedSnapshot": "expected-forward-candidate.json",
+      "attempts": [
+        {
+          "path": "ffw-002",
+          "status": "valid",
+          "started": true,
+          "initialAngleDeg": 0.24169921875,
+          "gmrPreDrivePhaseCount": 1658,
+          "baselineFirmwareSha256": "ff5ca597783338e518c5e4b507e20d674e8052a89cc513b09faf35d0b31fab84",
+          "perTrialSha256Recorded": false,
+          "busVoltageV": null,
+          "motorTemperatureC": null,
+          "startToWriteMs": 10.484,
+          "pwmToMotionMs": 39.072,
+          "gmrEquivalentPeak2sRpm": 12.373125266617931,
+          "peak2sRpm": 12.246,
+          "iae2sRpmSeconds": 2.9998487217039997,
+          "settleMs": 4149.005,
+          "lateMeanRpm": 10.257210601105301,
+          "lateStdRpm": 0.4448169875617004,
+          "resurgenceCount": 0
+        }
+      ],
+      "selected": "ffw-002"
+    },
+    {
+      "id": "ffw-003",
+      "pair": "reverse-090-1",
+      "direction": "reverse",
+      "angleDeg": 90,
+      "arm": "candidate",
+      "targetRpm": -10,
+      "durationMs": 5000,
+      "profile": "reverse-candidate.json",
+      "expectedSnapshot": "expected-reverse-candidate.json",
+      "attempts": [
+        {
+          "path": "ffw-003",
+          "status": "valid",
+          "started": true,
+          "initialAngleDeg": 91.197509765625,
+          "gmrPreDrivePhaseCount": 1347,
+          "baselineFirmwareSha256": "ff5ca597783338e518c5e4b507e20d674e8052a89cc513b09faf35d0b31fab84",
+          "perTrialSha256Recorded": false,
+          "busVoltageV": null,
+          "motorTemperatureC": null,
+          "startToWriteMs": 8.432,
+          "pwmToMotionMs": 74.074,
+          "gmrEquivalentPeak2sRpm": 12.35510587718848,
+          "peak2sRpm": 12.38,
+          "iae2sRpmSeconds": 3.0540023793449995,
+          "settleMs": 2754.073,
+          "lateMeanRpm": 10.334936679818032,
+          "lateStdRpm": 0.6075711979793694,
+          "resurgenceCount": 0
+        }
+      ],
+      "selected": "ffw-003"
+    },
+    {
+      "id": "ffw-004",
+      "pair": "reverse-090-1",
+      "direction": "reverse",
+      "angleDeg": 90,
+      "arm": "original",
+      "targetRpm": -10,
+      "durationMs": 5000,
+      "profile": "reverse-original.json",
+      "expectedSnapshot": "expected-reverse-original.json",
+      "attempts": [
+        {
+          "path": "ffw-004",
+          "status": "valid",
+          "started": true,
+          "initialAngleDeg": 92.4609375,
+          "gmrPreDrivePhaseCount": 25,
+          "baselineFirmwareSha256": "ff5ca597783338e518c5e4b507e20d674e8052a89cc513b09faf35d0b31fab84",
+          "perTrialSha256Recorded": false,
+          "busVoltageV": null,
+          "motorTemperatureC": null,
+          "startToWriteMs": 8.984,
+          "pwmToMotionMs": 94.069,
+          "gmrEquivalentPeak2sRpm": 12.259026067932037,
+          "peak2sRpm": 12.607,
+          "iae2sRpmSeconds": 3.3268423525909,
+          "settleMs": 2874.068,
+          "lateMeanRpm": 10.261564623799625,
+          "lateStdRpm": 0.574344486773416,
+          "resurgenceCount": 0
+        }
+      ],
+      "selected": "ffw-004"
+    },
+    {
+      "id": "ffw-005",
+      "pair": "forward-180-1",
+      "direction": "forward",
+      "angleDeg": 180,
+      "arm": "original",
+      "targetRpm": 10,
+      "durationMs": 5000,
+      "profile": "forward-original.json",
+      "expectedSnapshot": "expected-forward-original.json",
+      "attempts": [
+        {
+          "path": "ffw-005",
+          "status": "valid",
+          "started": true,
+          "initialAngleDeg": 180.604248046875,
+          "gmrPreDrivePhaseCount": 1981,
+          "baselineFirmwareSha256": "ff5ca597783338e518c5e4b507e20d674e8052a89cc513b09faf35d0b31fab84",
+          "perTrialSha256Recorded": false,
+          "busVoltageV": null,
+          "motorTemperatureC": null,
+          "startToWriteMs": 7.715,
+          "pwmToMotionMs": 94.713,
+          "gmrEquivalentPeak2sRpm": 12.036067100099656,
+          "peak2sRpm": 12.446,
+          "iae2sRpmSeconds": 3.2952206371312918,
+          "settleMs": 3244.78,
+          "lateMeanRpm": 10.28598061545285,
+          "lateStdRpm": 0.2700350736036977,
+          "resurgenceCount": 0
+        }
+      ],
+      "selected": "ffw-005"
+    },
+    {
+      "id": "ffw-006",
+      "pair": "forward-180-1",
+      "direction": "forward",
+      "angleDeg": 180,
+      "arm": "candidate",
+      "targetRpm": 10,
+      "durationMs": 5000,
+      "profile": "forward-candidate.json",
+      "expectedSnapshot": "expected-forward-candidate.json",
+      "attempts": [
+        {
+          "path": "ffw-006",
+          "status": "valid",
+          "started": true,
+          "initialAngleDeg": 179.329833984375,
+          "gmrPreDrivePhaseCount": 1330,
+          "baselineFirmwareSha256": "ff5ca597783338e518c5e4b507e20d674e8052a89cc513b09faf35d0b31fab84",
+          "perTrialSha256Recorded": false,
+          "busVoltageV": null,
+          "motorTemperatureC": null,
+          "startToWriteMs": 7.262,
+          "pwmToMotionMs": 795.003,
+          "gmrEquivalentPeak2sRpm": 27.82561904037016,
+          "peak2sRpm": 28.092,
+          "iae2sRpmSeconds": 15.893607076004999,
+          "settleMs": 3665.074,
+          "lateMeanRpm": 10.368745360865324,
+          "lateStdRpm": 0.26694242499233123,
+          "resurgenceCount": 0
+        }
+      ],
+      "selected": "ffw-006"
+    },
+    {
+      "id": "ffw-007",
+      "pair": "reverse-000-1",
+      "direction": "reverse",
+      "angleDeg": 0,
+      "arm": "candidate",
+      "targetRpm": -10,
+      "durationMs": 5000,
+      "profile": "reverse-candidate.json",
+      "expectedSnapshot": "expected-reverse-candidate.json",
+      "attempts": [
+        {
+          "path": "ffw-007",
+          "status": "valid",
+          "started": true,
+          "initialAngleDeg": 359.53857421875,
+          "gmrPreDrivePhaseCount": 1016,
+          "baselineFirmwareSha256": "ff5ca597783338e518c5e4b507e20d674e8052a89cc513b09faf35d0b31fab84",
+          "perTrialSha256Recorded": false,
+          "busVoltageV": null,
+          "motorTemperatureC": null,
+          "startToWriteMs": 9.705,
+          "pwmToMotionMs": 400.187,
+          "gmrEquivalentPeak2sRpm": 14.766270110293533,
+          "peak2sRpm": 14.429,
+          "iae2sRpmSeconds": 7.955976762606511,
+          "settleMs": 4265.074,
+          "lateMeanRpm": 10.463357406155103,
+          "lateStdRpm": 0.3225056080133624,
+          "resurgenceCount": 0
+        }
+      ],
+      "selected": "ffw-007"
+    },
+    {
+      "id": "ffw-008",
+      "pair": "reverse-000-1",
+      "direction": "reverse",
+      "angleDeg": 0,
+      "arm": "original",
+      "targetRpm": -10,
+      "durationMs": 5000,
+      "profile": "reverse-original.json",
+      "expectedSnapshot": "expected-reverse-original.json",
+      "attempts": [
+        {
+          "path": "ffw-008",
+          "status": "valid",
+          "started": true,
+          "initialAngleDeg": 358.670654296875,
+          "gmrPreDrivePhaseCount": 1360,
+          "baselineFirmwareSha256": "ff5ca597783338e518c5e4b507e20d674e8052a89cc513b09faf35d0b31fab84",
+          "perTrialSha256Recorded": false,
+          "busVoltageV": null,
+          "motorTemperatureC": null,
+          "startToWriteMs": 8.408,
+          "pwmToMotionMs": 74.008,
+          "gmrEquivalentPeak2sRpm": 12.354327043067757,
+          "peak2sRpm": 12.196,
+          "iae2sRpmSeconds": 2.9631980549142223,
+          "settleMs": 3544.076,
+          "lateMeanRpm": 10.34743067102588,
+          "lateStdRpm": 0.3138454355302414,
+          "resurgenceCount": 0
+        }
+      ],
+      "selected": "ffw-008"
+    },
+    {
+      "id": "ffw-009",
+      "pair": "forward-090-1",
+      "direction": "forward",
+      "angleDeg": 90,
+      "arm": "original",
+      "targetRpm": 10,
+      "durationMs": 5000,
+      "profile": "forward-original.json",
+      "expectedSnapshot": "expected-forward-original.json",
+      "attempts": [
+        {
+          "path": "ffw-009",
+          "status": "valid",
+          "started": true,
+          "initialAngleDeg": 91.142578125,
+          "gmrPreDrivePhaseCount": 1983,
+          "baselineFirmwareSha256": "ff5ca597783338e518c5e4b507e20d674e8052a89cc513b09faf35d0b31fab84",
+          "perTrialSha256Recorded": false,
+          "busVoltageV": null,
+          "motorTemperatureC": null,
+          "startToWriteMs": 8.434,
+          "pwmToMotionMs": 95.005,
+          "gmrEquivalentPeak2sRpm": 12.13689071718232,
+          "peak2sRpm": 11.898,
+          "iae2sRpmSeconds": 3.232090428653625,
+          "settleMs": 2900.005,
+          "lateMeanRpm": 10.352042797851897,
+          "lateStdRpm": 0.4319476227250851,
+          "resurgenceCount": 0
+        }
+      ],
+      "selected": "ffw-009"
+    },
+    {
+      "id": "ffw-010",
+      "pair": "forward-090-1",
+      "direction": "forward",
+      "angleDeg": 90,
+      "arm": "candidate",
+      "targetRpm": 10,
+      "durationMs": 5000,
+      "profile": "forward-candidate.json",
+      "expectedSnapshot": "expected-forward-candidate.json",
+      "attempts": [
+        {
+          "path": "ffw-010",
+          "status": "valid",
+          "started": true,
+          "initialAngleDeg": 90.02197265625,
+          "gmrPreDrivePhaseCount": 1314,
+          "baselineFirmwareSha256": "ff5ca597783338e518c5e4b507e20d674e8052a89cc513b09faf35d0b31fab84",
+          "perTrialSha256Recorded": false,
+          "busVoltageV": null,
+          "motorTemperatureC": null,
+          "startToWriteMs": 7.259,
+          "pwmToMotionMs": 615.005,
+          "gmrEquivalentPeak2sRpm": 20.071971353064978,
+          "peak2sRpm": 20.121,
+          "iae2sRpmSeconds": 11.873623641234838,
+          "settleMs": null,
+          "lateMeanRpm": 10.575871815237416,
+          "lateStdRpm": 0.4062941609364166,
+          "resurgenceCount": 0
+        }
+      ],
+      "selected": "ffw-010"
+    },
+    {
+      "id": "ffw-011",
+      "pair": "reverse-180-1",
+      "direction": "reverse",
+      "angleDeg": 180,
+      "arm": "candidate",
+      "targetRpm": -10,
+      "durationMs": 5000,
+      "profile": "reverse-candidate.json",
+      "expectedSnapshot": "expected-reverse-candidate.json",
+      "attempts": [
+        {
+          "path": "ffw-011",
+          "status": "valid",
+          "started": true,
+          "initialAngleDeg": 179.066162109375,
+          "gmrPreDrivePhaseCount": 648,
+          "baselineFirmwareSha256": "ff5ca597783338e518c5e4b507e20d674e8052a89cc513b09faf35d0b31fab84",
+          "perTrialSha256Recorded": false,
+          "busVoltageV": null,
+          "motorTemperatureC": null,
+          "startToWriteMs": 9.558,
+          "pwmToMotionMs": 229.192,
+          "gmrEquivalentPeak2sRpm": 13.090962515067785,
+          "peak2sRpm": 12.944,
+          "iae2sRpmSeconds": 5.448883976296245,
+          "settleMs": null,
+          "lateMeanRpm": 10.42138212773079,
+          "lateStdRpm": 0.5667917273513029,
+          "resurgenceCount": 0
+        }
+      ],
+      "selected": "ffw-011"
+    },
+    {
+      "id": "ffw-012",
+      "pair": "reverse-180-1",
+      "direction": "reverse",
+      "angleDeg": 180,
+      "arm": "original",
+      "targetRpm": -10,
+      "durationMs": 5000,
+      "profile": "reverse-original.json",
+      "expectedSnapshot": "expected-reverse-original.json",
+      "attempts": [
+        {
+          "path": "ffw-012",
+          "status": "valid",
+          "started": true,
+          "initialAngleDeg": 178.055419921875,
+          "gmrPreDrivePhaseCount": 994,
+          "baselineFirmwareSha256": "ff5ca597783338e518c5e4b507e20d674e8052a89cc513b09faf35d0b31fab84",
+          "perTrialSha256Recorded": false,
+          "busVoltageV": null,
+          "motorTemperatureC": null,
+          "startToWriteMs": 9.978,
+          "pwmToMotionMs": 800.076,
+          "gmrEquivalentPeak2sRpm": 26.48032470302524,
+          "peak2sRpm": 26.271,
+          "iae2sRpmSeconds": 15.721795418305012,
+          "settleMs": null,
+          "lateMeanRpm": 10.565320990502533,
+          "lateStdRpm": 0.5600895154782647,
+          "resurgenceCount": 0
+        }
+      ],
+      "selected": "ffw-012"
+    },
+    {
+      "id": "ffw-013",
+      "pair": "reverse-090-2",
+      "direction": "reverse",
+      "angleDeg": 90,
+      "arm": "original",
+      "targetRpm": -10,
+      "durationMs": 5000,
+      "profile": "reverse-original.json",
+      "expectedSnapshot": "expected-reverse-original.json",
+      "attempts": [
+        {
+          "path": "ffw-013",
+          "status": "valid",
+          "started": true,
+          "initialAngleDeg": 91.153564453125,
+          "gmrPreDrivePhaseCount": 356,
+          "baselineFirmwareSha256": "ff5ca597783338e518c5e4b507e20d674e8052a89cc513b09faf35d0b31fab84",
+          "perTrialSha256Recorded": false,
+          "busVoltageV": null,
+          "motorTemperatureC": null,
+          "startToWriteMs": 6.264,
+          "pwmToMotionMs": 49.008,
+          "gmrEquivalentPeak2sRpm": 12.343317160724812,
+          "peak2sRpm": 12.294,
+          "iae2sRpmSeconds": 2.885089073002812,
+          "settleMs": null,
+          "lateMeanRpm": 10.221496105434783,
+          "lateStdRpm": 0.5612339974163345,
+          "resurgenceCount": 0
+        }
+      ],
+      "selected": "ffw-013"
+    },
+    {
+      "id": "ffw-014",
+      "pair": "reverse-090-2",
+      "direction": "reverse",
+      "angleDeg": 90,
+      "arm": "candidate",
+      "targetRpm": -10,
+      "durationMs": 5000,
+      "profile": "reverse-candidate.json",
+      "expectedSnapshot": "expected-reverse-candidate.json",
+      "attempts": [
+        {
+          "path": "ffw-014",
+          "status": "valid",
+          "started": true,
+          "initialAngleDeg": 92.384033203125,
+          "gmrPreDrivePhaseCount": 1035,
+          "baselineFirmwareSha256": "ff5ca597783338e518c5e4b507e20d674e8052a89cc513b09faf35d0b31fab84",
+          "perTrialSha256Recorded": false,
+          "busVoltageV": null,
+          "motorTemperatureC": null,
+          "startToWriteMs": 8.146,
+          "pwmToMotionMs": 59.187,
+          "gmrEquivalentPeak2sRpm": 13.306380952549532,
+          "peak2sRpm": 13.066,
+          "iae2sRpmSeconds": 3.578486599508791,
+          "settleMs": 3349.005,
+          "lateMeanRpm": 10.35569299693554,
+          "lateStdRpm": 0.6407867019075467,
+          "resurgenceCount": 0
+        }
+      ],
+      "selected": "ffw-014"
+    },
+    {
+      "id": "ffw-015",
+      "pair": "forward-180-2",
+      "direction": "forward",
+      "angleDeg": 180,
+      "arm": "candidate",
+      "targetRpm": 10,
+      "durationMs": 5000,
+      "profile": "forward-candidate.json",
+      "expectedSnapshot": "expected-forward-candidate.json",
+      "attempts": [
+        {
+          "path": "ffw-015",
+          "status": "valid",
+          "started": true,
+          "initialAngleDeg": 180.999755859375,
+          "gmrPreDrivePhaseCount": 985,
+          "baselineFirmwareSha256": "ff5ca597783338e518c5e4b507e20d674e8052a89cc513b09faf35d0b31fab84",
+          "perTrialSha256Recorded": false,
+          "busVoltageV": null,
+          "motorTemperatureC": null,
+          "startToWriteMs": 6.592,
+          "pwmToMotionMs": 49.186,
+          "gmrEquivalentPeak2sRpm": 12.050298523578318,
+          "peak2sRpm": 12.137,
+          "iae2sRpmSeconds": 3.286040327626125,
+          "settleMs": 3349.006,
+          "lateMeanRpm": 10.243682449508313,
+          "lateStdRpm": 0.3198095885911948,
+          "resurgenceCount": 0
+        }
+      ],
+      "selected": "ffw-015"
+    },
+    {
+      "id": "ffw-016",
+      "pair": "forward-180-2",
+      "direction": "forward",
+      "angleDeg": 180,
+      "arm": "original",
+      "targetRpm": 10,
+      "durationMs": 5000,
+      "profile": "forward-original.json",
+      "expectedSnapshot": "expected-forward-original.json",
+      "attempts": [
+        {
+          "path": "ffw-016",
+          "status": "valid",
+          "started": true,
+          "initialAngleDeg": 179.681396484375,
+          "gmrPreDrivePhaseCount": 328,
+          "baselineFirmwareSha256": "ff5ca597783338e518c5e4b507e20d674e8052a89cc513b09faf35d0b31fab84",
+          "perTrialSha256Recorded": false,
+          "busVoltageV": null,
+          "motorTemperatureC": null,
+          "startToWriteMs": 6.01,
+          "pwmToMotionMs": 754.076,
+          "gmrEquivalentPeak2sRpm": 24.913275050579966,
+          "peak2sRpm": 25.354,
+          "iae2sRpmSeconds": 14.70388161920459,
+          "settleMs": 3944.007,
+          "lateMeanRpm": 10.443337549749842,
+          "lateStdRpm": 0.31916706918898047,
+          "resurgenceCount": 0
+        }
+      ],
+      "selected": "ffw-016"
+    },
+    {
+      "id": "ffw-017",
+      "pair": "reverse-000-2",
+      "direction": "reverse",
+      "angleDeg": 0,
+      "arm": "original",
+      "targetRpm": -10,
+      "durationMs": 5000,
+      "profile": "reverse-original.json",
+      "expectedSnapshot": "expected-reverse-original.json",
+      "attempts": [
+        {
+          "path": "ffw-017",
+          "status": "valid",
+          "started": true,
+          "initialAngleDeg": 359.483642578125,
+          "gmrPreDrivePhaseCount": 25,
+          "baselineFirmwareSha256": "ff5ca597783338e518c5e4b507e20d674e8052a89cc513b09faf35d0b31fab84",
+          "perTrialSha256Recorded": false,
+          "busVoltageV": null,
+          "motorTemperatureC": null,
+          "startToWriteMs": 7.182,
+          "pwmToMotionMs": 204.069,
+          "gmrEquivalentPeak2sRpm": 12.830407100135057,
+          "peak2sRpm": 12.631,
+          "iae2sRpmSeconds": 4.767702421335633,
+          "settleMs": 4119.004,
+          "lateMeanRpm": 10.40493862917398,
+          "lateStdRpm": 0.35796947398675655,
+          "resurgenceCount": 0
+        }
+      ],
+      "selected": "ffw-017"
+    },
+    {
+      "id": "ffw-018",
+      "pair": "reverse-000-2",
+      "direction": "reverse",
+      "angleDeg": 0,
+      "arm": "candidate",
+      "targetRpm": -10,
+      "durationMs": 5000,
+      "profile": "reverse-candidate.json",
+      "expectedSnapshot": "expected-reverse-candidate.json",
+      "attempts": [
+        {
+          "path": "ffw-018",
+          "status": "valid",
+          "started": true,
+          "initialAngleDeg": 358.83544921875,
+          "gmrPreDrivePhaseCount": 367,
+          "baselineFirmwareSha256": "ff5ca597783338e518c5e4b507e20d674e8052a89cc513b09faf35d0b31fab84",
+          "perTrialSha256Recorded": false,
+          "busVoltageV": null,
+          "motorTemperatureC": null,
+          "startToWriteMs": 6.019,
+          "pwmToMotionMs": 45.076,
+          "gmrEquivalentPeak2sRpm": 12.694465144517983,
+          "peak2sRpm": 12.423,
+          "iae2sRpmSeconds": 3.062060948618588,
+          "settleMs": 3455.073,
+          "lateMeanRpm": 10.25900855623985,
+          "lateStdRpm": 0.3695022427477918,
+          "resurgenceCount": 0
+        }
+      ],
+      "selected": "ffw-018"
+    },
+    {
+      "id": "ffw-019",
+      "pair": "forward-090-2",
+      "direction": "forward",
+      "angleDeg": 90,
+      "arm": "candidate",
+      "targetRpm": 10,
+      "durationMs": 5000,
+      "profile": "forward-candidate.json",
+      "expectedSnapshot": "expected-forward-candidate.json",
+      "attempts": [
+        {
+          "path": "ffw-019",
+          "status": "valid",
+          "started": true,
+          "initialAngleDeg": 91.571044921875,
+          "gmrPreDrivePhaseCount": 1019,
+          "baselineFirmwareSha256": "ff5ca597783338e518c5e4b507e20d674e8052a89cc513b09faf35d0b31fab84",
+          "perTrialSha256Recorded": false,
+          "busVoltageV": null,
+          "motorTemperatureC": null,
+          "startToWriteMs": 10.718,
+          "pwmToMotionMs": 94.187,
+          "gmrEquivalentPeak2sRpm": 12.532432245856691,
+          "peak2sRpm": 12.432,
+          "iae2sRpmSeconds": 3.556244898116395,
+          "settleMs": 2559.004,
+          "lateMeanRpm": 10.321335744553577,
+          "lateStdRpm": 0.43251430461702234,
+          "resurgenceCount": 0
+        }
+      ],
+      "selected": "ffw-019"
+    },
+    {
+      "id": "ffw-020",
+      "pair": "forward-090-2",
+      "direction": "forward",
+      "angleDeg": 90,
+      "arm": "original",
+      "targetRpm": 10,
+      "durationMs": 5000,
+      "profile": "forward-original.json",
+      "expectedSnapshot": "expected-forward-original.json",
+      "attempts": [
+        {
+          "path": "ffw-020",
+          "status": "valid",
+          "started": true,
+          "initialAngleDeg": 90.63720703125,
+          "gmrPreDrivePhaseCount": 316,
+          "baselineFirmwareSha256": "ff5ca597783338e518c5e4b507e20d674e8052a89cc513b09faf35d0b31fab84",
+          "perTrialSha256Recorded": false,
+          "busVoltageV": null,
+          "motorTemperatureC": null,
+          "startToWriteMs": 5.473,
+          "pwmToMotionMs": 610.007,
+          "gmrEquivalentPeak2sRpm": 19.2584083108681,
+          "peak2sRpm": 19.516,
+          "iae2sRpmSeconds": 11.580026180984698,
+          "settleMs": null,
+          "lateMeanRpm": 10.542134335125448,
+          "lateStdRpm": 0.39524087809174285,
+          "resurgenceCount": 0
+        }
+      ],
+      "selected": "ffw-020"
+    },
+    {
+      "id": "ffw-021",
+      "pair": "reverse-180-2",
+      "direction": "reverse",
+      "angleDeg": 180,
+      "arm": "original",
+      "targetRpm": -10,
+      "durationMs": 5000,
+      "profile": "reverse-original.json",
+      "expectedSnapshot": "expected-reverse-original.json",
+      "attempts": [
+        {
+          "path": "ffw-021",
+          "status": "valid",
+          "started": true,
+          "initialAngleDeg": 179.4287109375,
+          "gmrPreDrivePhaseCount": 1655,
+          "baselineFirmwareSha256": "ff5ca597783338e518c5e4b507e20d674e8052a89cc513b09faf35d0b31fab84",
+          "perTrialSha256Recorded": false,
+          "busVoltageV": null,
+          "motorTemperatureC": null,
+          "startToWriteMs": 7.346,
+          "pwmToMotionMs": 584.07,
+          "gmrEquivalentPeak2sRpm": 17.90613986798762,
+          "peak2sRpm": 17.728,
+          "iae2sRpmSeconds": 11.187047101257997,
+          "settleMs": null,
+          "lateMeanRpm": 10.620222210590448,
+          "lateStdRpm": 0.5633343466162166,
+          "resurgenceCount": 0
+        }
+      ],
+      "selected": "ffw-021"
+    },
+    {
+      "id": "ffw-022",
+      "pair": "reverse-180-2",
+      "direction": "reverse",
+      "angleDeg": 180,
+      "arm": "candidate",
+      "targetRpm": -10,
+      "durationMs": 5000,
+      "profile": "reverse-candidate.json",
+      "expectedSnapshot": "expected-reverse-candidate.json",
+      "attempts": [
+        {
+          "path": "ffw-022",
+          "status": "valid",
+          "started": true,
+          "initialAngleDeg": 178.472900390625,
+          "gmrPreDrivePhaseCount": 20,
+          "baselineFirmwareSha256": "ff5ca597783338e518c5e4b507e20d674e8052a89cc513b09faf35d0b31fab84",
+          "perTrialSha256Recorded": false,
+          "busVoltageV": null,
+          "motorTemperatureC": null,
+          "startToWriteMs": 6.718,
+          "pwmToMotionMs": 69.189,
+          "gmrEquivalentPeak2sRpm": 12.921530692259628,
+          "peak2sRpm": 12.41,
+          "iae2sRpmSeconds": 3.1337298316021696,
+          "settleMs": null,
+          "lateMeanRpm": 10.307911252313806,
+          "lateStdRpm": 0.5832232218273343,
+          "resurgenceCount": 0
+        }
+      ],
+      "selected": "ffw-022"
+    },
+    {
+      "id": "ffw-023",
+      "pair": "forward-000-2",
+      "direction": "forward",
+      "angleDeg": 0,
+      "arm": "candidate",
+      "targetRpm": 10,
+      "durationMs": 5000,
+      "profile": "forward-candidate.json",
+      "expectedSnapshot": "expected-forward-candidate.json",
+      "attempts": [
+        {
+          "path": "ffw-023",
+          "status": "valid",
+          "started": true,
+          "initialAngleDeg": 358.428955078125,
+          "gmrPreDrivePhaseCount": 331,
+          "baselineFirmwareSha256": "ff5ca597783338e518c5e4b507e20d674e8052a89cc513b09faf35d0b31fab84",
+          "perTrialSha256Recorded": false,
+          "busVoltageV": null,
+          "motorTemperatureC": null,
+          "startToWriteMs": 8.793,
+          "pwmToMotionMs": 39.896,
+          "gmrEquivalentPeak2sRpm": 12.39110925449644,
+          "peak2sRpm": 12.431,
+          "iae2sRpmSeconds": 3.197624030339666,
+          "settleMs": null,
+          "lateMeanRpm": 10.223326128606258,
+          "lateStdRpm": 0.41071322440367053,
+          "resurgenceCount": 0
+        }
+      ],
+      "selected": "ffw-023"
+    },
+    {
+      "id": "ffw-024",
+      "pair": "forward-000-2",
+      "direction": "forward",
+      "angleDeg": 0,
+      "arm": "original",
+      "targetRpm": 10,
+      "durationMs": 5000,
+      "profile": "forward-original.json",
+      "expectedSnapshot": "expected-forward-original.json",
+      "attempts": [
+        {
+          "path": "ffw-024",
+          "status": "valid",
+          "started": true,
+          "initialAngleDeg": 358.802490234375,
+          "gmrPreDrivePhaseCount": 17,
+          "baselineFirmwareSha256": "ff5ca597783338e518c5e4b507e20d674e8052a89cc513b09faf35d0b31fab84",
+          "perTrialSha256Recorded": false,
+          "busVoltageV": null,
+          "motorTemperatureC": null,
+          "startToWriteMs": 9.107,
+          "pwmToMotionMs": 54.712,
+          "gmrEquivalentPeak2sRpm": 12.087009931905117,
+          "peak2sRpm": 11.772,
+          "iae2sRpmSeconds": 2.842520921219028,
+          "settleMs": null,
+          "lateMeanRpm": 10.228564328805726,
+          "lateStdRpm": 0.4161877451143565,
+          "resurgenceCount": 0
+        }
+      ],
+      "selected": "ffw-024"
+    },
+    {
+      "id": "ffw-025",
+      "pair": "forward-180-3",
+      "direction": "forward",
+      "angleDeg": 180,
+      "arm": "original",
+      "targetRpm": 10,
+      "durationMs": 5000,
+      "profile": "forward-original.json",
+      "expectedSnapshot": "expected-forward-original.json",
+      "attempts": [
+        {
+          "path": "ffw-025",
+          "status": "valid",
+          "started": true,
+          "initialAngleDeg": 181.4501953125,
+          "gmrPreDrivePhaseCount": 1639,
+          "baselineFirmwareSha256": "ff5ca597783338e518c5e4b507e20d674e8052a89cc513b09faf35d0b31fab84",
+          "perTrialSha256Recorded": false,
+          "busVoltageV": null,
+          "motorTemperatureC": null,
+          "startToWriteMs": 5.817,
+          "pwmToMotionMs": 74.781,
+          "gmrEquivalentPeak2sRpm": 12.399393217416856,
+          "peak2sRpm": 12.545,
+          "iae2sRpmSeconds": 3.169365798326147,
+          "settleMs": 3394.78,
+          "lateMeanRpm": 10.205048836896118,
+          "lateStdRpm": 0.230925593158201,
+          "resurgenceCount": 0
+        }
+      ],
+      "selected": "ffw-025"
+    },
+    {
+      "id": "ffw-026",
+      "pair": "forward-180-3",
+      "direction": "forward",
+      "angleDeg": 180,
+      "arm": "candidate",
+      "targetRpm": 10,
+      "durationMs": 5000,
+      "profile": "forward-candidate.json",
+      "expectedSnapshot": "expected-forward-candidate.json",
+      "attempts": [
+        {
+          "path": "ffw-026",
+          "status": "valid",
+          "started": true,
+          "initialAngleDeg": 180.4833984375,
+          "gmrPreDrivePhaseCount": 978,
+          "baselineFirmwareSha256": "ff5ca597783338e518c5e4b507e20d674e8052a89cc513b09faf35d0b31fab84",
+          "perTrialSha256Recorded": false,
+          "busVoltageV": null,
+          "motorTemperatureC": null,
+          "startToWriteMs": 10.437,
+          "pwmToMotionMs": 54.003,
+          "gmrEquivalentPeak2sRpm": 13.012194064221955,
+          "peak2sRpm": 12.998,
+          "iae2sRpmSeconds": 3.1805055500433537,
+          "settleMs": 2914.004,
+          "lateMeanRpm": 10.243793007325118,
+          "lateStdRpm": 0.2895127422927599,
+          "resurgenceCount": 0
+        }
+      ],
+      "selected": "ffw-026"
+    },
+    {
+      "id": "ffw-027",
+      "pair": "reverse-000-3",
+      "direction": "reverse",
+      "angleDeg": 0,
+      "arm": "candidate",
+      "targetRpm": -10,
+      "durationMs": 5000,
+      "profile": "reverse-candidate.json",
+      "expectedSnapshot": "expected-reverse-candidate.json",
+      "attempts": [
+        {
+          "path": "ffw-027",
+          "status": "valid",
+          "started": true,
+          "initialAngleDeg": 358.57177734375,
+          "gmrPreDrivePhaseCount": 351,
+          "baselineFirmwareSha256": "ff5ca597783338e518c5e4b507e20d674e8052a89cc513b09faf35d0b31fab84",
+          "perTrialSha256Recorded": false,
+          "busVoltageV": null,
+          "motorTemperatureC": null,
+          "startToWriteMs": 8.85,
+          "pwmToMotionMs": 69.188,
+          "gmrEquivalentPeak2sRpm": 12.354681058577176,
+          "peak2sRpm": 12.159,
+          "iae2sRpmSeconds": 3.078141733637764,
+          "settleMs": 3469.005,
+          "lateMeanRpm": 10.280558474166202,
+          "lateStdRpm": 0.345070306729907,
+          "resurgenceCount": 0
+        }
+      ],
+      "selected": "ffw-027"
+    },
+    {
+      "id": "ffw-028",
+      "pair": "reverse-000-3",
+      "direction": "reverse",
+      "angleDeg": 0,
+      "arm": "original",
+      "targetRpm": -10,
+      "durationMs": 5000,
+      "profile": "reverse-original.json",
+      "expectedSnapshot": "expected-reverse-original.json",
+      "attempts": [
+        {
+          "path": "ffw-028",
+          "status": "valid",
+          "started": true,
+          "initialAngleDeg": 356.94580078125,
+          "gmrPreDrivePhaseCount": 660,
+          "baselineFirmwareSha256": "ff5ca597783338e518c5e4b507e20d674e8052a89cc513b09faf35d0b31fab84",
+          "perTrialSha256Recorded": false,
+          "busVoltageV": null,
+          "motorTemperatureC": null,
+          "startToWriteMs": 10.722,
+          "pwmToMotionMs": 294.189,
+          "gmrEquivalentPeak2sRpm": 13.095847929097774,
+          "peak2sRpm": 12.9,
+          "iae2sRpmSeconds": 6.0500938755368034,
+          "settleMs": 3699.073,
+          "lateMeanRpm": 10.416776358449177,
+          "lateStdRpm": 0.3191077658617135,
+          "resurgenceCount": 0
+        }
+      ],
+      "selected": "ffw-028"
+    },
+    {
+      "id": "ffw-029",
+      "pair": "forward-090-3",
+      "direction": "forward",
+      "angleDeg": 90,
+      "arm": "original",
+      "targetRpm": 10,
+      "durationMs": 5000,
+      "profile": "forward-original.json",
+      "expectedSnapshot": "expected-forward-original.json",
+      "attempts": [
+        {
+          "path": "ffw-029",
+          "status": "valid",
+          "started": true,
+          "initialAngleDeg": 90.823974609375,
+          "gmrPreDrivePhaseCount": 1311,
+          "baselineFirmwareSha256": "ff5ca597783338e518c5e4b507e20d674e8052a89cc513b09faf35d0b31fab84",
+          "perTrialSha256Recorded": false,
+          "busVoltageV": null,
+          "motorTemperatureC": null,
+          "startToWriteMs": 6.357,
+          "pwmToMotionMs": 815.074,
+          "gmrEquivalentPeak2sRpm": 27.584180462946083,
+          "peak2sRpm": 27.585,
+          "iae2sRpmSeconds": 16.064405088665414,
+          "settleMs": null,
+          "lateMeanRpm": 10.535212271017741,
+          "lateStdRpm": 0.4101297630793582,
+          "resurgenceCount": 0
+        }
+      ],
+      "selected": "ffw-029"
+    },
+    {
+      "id": "ffw-030",
+      "pair": "forward-090-3",
+      "direction": "forward",
+      "angleDeg": 90,
+      "arm": "candidate",
+      "targetRpm": 10,
+      "durationMs": 5000,
+      "profile": "forward-candidate.json",
+      "expectedSnapshot": "expected-forward-candidate.json",
+      "attempts": [
+        {
+          "path": "ffw-030",
+          "status": "valid",
+          "started": true,
+          "initialAngleDeg": 91.3623046875,
+          "gmrPreDrivePhaseCount": 996,
+          "baselineFirmwareSha256": "ff5ca597783338e518c5e4b507e20d674e8052a89cc513b09faf35d0b31fab84",
+          "perTrialSha256Recorded": false,
+          "busVoltageV": null,
+          "motorTemperatureC": null,
+          "startToWriteMs": 7.619,
+          "pwmToMotionMs": 64.005,
+          "gmrEquivalentPeak2sRpm": 12.843859689492998,
+          "peak2sRpm": 12.422,
+          "iae2sRpmSeconds": 3.121001412967559,
+          "settleMs": 2519.006,
+          "lateMeanRpm": 10.256536646692794,
+          "lateStdRpm": 0.4823588781140975,
+          "resurgenceCount": 0
+        }
+      ],
+      "selected": "ffw-030"
+    },
+    {
+      "id": "ffw-031",
+      "pair": "reverse-180-3",
+      "direction": "reverse",
+      "angleDeg": 180,
+      "arm": "candidate",
+      "targetRpm": -10,
+      "durationMs": 5000,
+      "profile": "reverse-candidate.json",
+      "expectedSnapshot": "expected-reverse-candidate.json",
+      "attempts": [
+        {
+          "path": "ffw-031",
+          "status": "valid",
+          "started": true,
+          "initialAngleDeg": 180.02197265625,
+          "gmrPreDrivePhaseCount": 329,
+          "baselineFirmwareSha256": "ff5ca597783338e518c5e4b507e20d674e8052a89cc513b09faf35d0b31fab84",
+          "perTrialSha256Recorded": false,
+          "busVoltageV": null,
+          "motorTemperatureC": null,
+          "startToWriteMs": 6.429,
+          "pwmToMotionMs": 50.182,
+          "gmrEquivalentPeak2sRpm": 12.573781257356885,
+          "peak2sRpm": 12.137,
+          "iae2sRpmSeconds": 3.0423290407228003,
+          "settleMs": null,
+          "lateMeanRpm": 10.340456722108735,
+          "lateStdRpm": 0.567593707343546,
+          "resurgenceCount": 0
+        }
+      ],
+      "selected": "ffw-031"
+    },
+    {
+      "id": "ffw-032",
+      "pair": "reverse-180-3",
+      "direction": "reverse",
+      "angleDeg": 180,
+      "arm": "original",
+      "targetRpm": -10,
+      "durationMs": 5000,
+      "profile": "reverse-original.json",
+      "expectedSnapshot": "expected-reverse-original.json",
+      "attempts": [
+        {
+          "path": "ffw-032",
+          "status": "valid",
+          "started": true,
+          "initialAngleDeg": 178.582763671875,
+          "gmrPreDrivePhaseCount": 665,
+          "baselineFirmwareSha256": "ff5ca597783338e518c5e4b507e20d674e8052a89cc513b09faf35d0b31fab84",
+          "perTrialSha256Recorded": false,
+          "busVoltageV": null,
+          "motorTemperatureC": null,
+          "startToWriteMs": 6.812,
+          "pwmToMotionMs": 434.005,
+          "gmrEquivalentPeak2sRpm": 14.948481892991733,
+          "peak2sRpm": 14.775,
+          "iae2sRpmSeconds": 8.51331974320154,
+          "settleMs": null,
+          "lateMeanRpm": 10.66242496970547,
+          "lateStdRpm": 0.571998643378443,
+          "resurgenceCount": 0
+        }
+      ],
+      "selected": "ffw-032"
+    },
+    {
+      "id": "ffw-033",
+      "pair": "forward-000-3",
+      "direction": "forward",
+      "angleDeg": 0,
+      "arm": "original",
+      "targetRpm": 10,
+      "durationMs": 5000,
+      "profile": "forward-original.json",
+      "expectedSnapshot": "expected-forward-original.json",
+      "attempts": [
+        {
+          "path": "ffw-033",
+          "status": "valid",
+          "started": true,
+          "initialAngleDeg": 358.8134765625,
+          "gmrPreDrivePhaseCount": 1007,
+          "baselineFirmwareSha256": "ff5ca597783338e518c5e4b507e20d674e8052a89cc513b09faf35d0b31fab84",
+          "perTrialSha256Recorded": false,
+          "busVoltageV": null,
+          "motorTemperatureC": null,
+          "startToWriteMs": 8.724,
+          "pwmToMotionMs": 89.713,
+          "gmrEquivalentPeak2sRpm": 11.836083738828599,
+          "peak2sRpm": 12.001,
+          "iae2sRpmSeconds": 3.2471424617136715,
+          "settleMs": 3644.78,
+          "lateMeanRpm": 10.255929418748327,
+          "lateStdRpm": 0.36368803942969297,
+          "resurgenceCount": 0
+        }
+      ],
+      "selected": "ffw-033"
+    },
+    {
+      "id": "ffw-034",
+      "pair": "forward-000-3",
+      "direction": "forward",
+      "angleDeg": 0,
+      "arm": "candidate",
+      "targetRpm": 10,
+      "durationMs": 5000,
+      "profile": "forward-candidate.json",
+      "expectedSnapshot": "expected-forward-candidate.json",
+      "attempts": [
+        {
+          "path": "ffw-034",
+          "status": "valid",
+          "started": true,
+          "initialAngleDeg": 357.462158203125,
+          "gmrPreDrivePhaseCount": 338,
+          "baselineFirmwareSha256": "ff5ca597783338e518c5e4b507e20d674e8052a89cc513b09faf35d0b31fab84",
+          "perTrialSha256Recorded": false,
+          "busVoltageV": null,
+          "motorTemperatureC": null,
+          "startToWriteMs": 9.009,
+          "pwmToMotionMs": 64.074,
+          "gmrEquivalentPeak2sRpm": 12.586915232756347,
+          "peak2sRpm": 12.618,
+          "iae2sRpmSeconds": 3.019822181569024,
+          "settleMs": 4179.006,
+          "lateMeanRpm": 10.162128007958117,
+          "lateStdRpm": 0.4048790019909249,
+          "resurgenceCount": 0
+        }
+      ],
+      "selected": "ffw-034"
+    },
+    {
+      "id": "ffw-035",
+      "pair": "reverse-090-3",
+      "direction": "reverse",
+      "angleDeg": 90,
+      "arm": "candidate",
+      "targetRpm": -10,
+      "durationMs": 5000,
+      "profile": "reverse-candidate.json",
+      "expectedSnapshot": "expected-reverse-candidate.json",
+      "attempts": [
+        {
+          "path": "ffw-035",
+          "status": "valid",
+          "started": true,
+          "initialAngleDeg": 88.8134765625,
+          "gmrPreDrivePhaseCount": 12,
+          "baselineFirmwareSha256": "ff5ca597783338e518c5e4b507e20d674e8052a89cc513b09faf35d0b31fab84",
+          "perTrialSha256Recorded": false,
+          "busVoltageV": null,
+          "motorTemperatureC": null,
+          "startToWriteMs": 10.725,
+          "pwmToMotionMs": 104.19,
+          "gmrEquivalentPeak2sRpm": 12.476320787613705,
+          "peak2sRpm": 12.646,
+          "iae2sRpmSeconds": 3.567637339679218,
+          "settleMs": 3479.073,
+          "lateMeanRpm": 10.303256996840837,
+          "lateStdRpm": 0.6683064392040723,
+          "resurgenceCount": 0
+        }
+      ],
+      "selected": "ffw-035"
+    },
+    {
+      "id": "ffw-036",
+      "pair": "reverse-090-3",
+      "direction": "reverse",
+      "angleDeg": 90,
+      "arm": "original",
+      "targetRpm": -10,
+      "durationMs": 5000,
+      "profile": "reverse-original.json",
+      "expectedSnapshot": "expected-reverse-original.json",
+      "attempts": [
+        {
+          "path": "ffw-036",
+          "status": "valid",
+          "started": true,
+          "initialAngleDeg": 90.252685546875,
+          "gmrPreDrivePhaseCount": 654,
+          "baselineFirmwareSha256": "ff5ca597783338e518c5e4b507e20d674e8052a89cc513b09faf35d0b31fab84",
+          "perTrialSha256Recorded": false,
+          "busVoltageV": null,
+          "motorTemperatureC": null,
+          "startToWriteMs": 8.994,
+          "pwmToMotionMs": 214.073,
+          "gmrEquivalentPeak2sRpm": 12.726715957426096,
+          "peak2sRpm": 12.883,
+          "iae2sRpmSeconds": 5.23870254425575,
+          "settleMs": null,
+          "lateMeanRpm": 10.353481859730454,
+          "lateStdRpm": 0.5594228330621647,
+          "resurgenceCount": 0
+        }
+      ],
+      "selected": "ffw-036"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "status": "valid",
+  "started": true,
+  "initialAngleDeg": 357.462158203125,
+  "gmrPreDrivePhaseCount": 338,
+  "baselineFirmwareSha256": "ff5ca597783338e518c5e4b507e20d674e8052a89cc513b09faf35d0b31fab84",
+  "perTrialSha256Recorded": false,
+  "busVoltageV": null,
+  "motorTemperatureC": null,
+  "startToWriteMs": 9.009,
+  "pwmToMotionMs": 64.074,
+  "gmrEquivalentPeak2sRpm": 12.586915232756347,
+  "peak2sRpm": 12.618,
+  "iae2sRpmSeconds": 3.019822181569024,
+  "settleMs": 4179.006,
+  "lateMeanRpm": 10.162128007958117,
+  "lateStdRpm": 0.4048790019909249,
+  "resurgenceCount": 0
+}
