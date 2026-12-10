@@ -1,6 +1,8 @@
 # 本机 Codex 任务书：定位与优化首次 START → PWM 的约 58 ms 等待
 
-> 状态：**待本机源码核查、修复与重新上板验收**。本文件是具体任务，不代表问题已解决。
+> **历史任务入口，更新于 2026-12-10：**后续 Product 2.0.4/2.0.5 的记录已显示首次 PWM 写入等待明显缩短，原约 58 ms 不再列为当前 P0。当前开发请先读 [Product 2.0.7 / START-05 后续计划](next-round/START-05/NEXT_DEVELOPMENT_PLAN.md)。下文保留 2.0.3 当时的证据、排查方法和原任务，不代表现在仍需从头执行。
+>
+> 原始制定状态：待本机源码核查、修复与重新上板验收。
 >
 > 证据：[Product 2.0.3 实验报告](../../2026-12-09/right-startup-product-2.0.3/README.md) · [实测时间戳与汇总](../../2026-12-09/right-startup-product-2.0.3/bench-summary.json)。
 >
@@ -96,4 +98,4 @@ Codex 需输出：
 
 **明确任务边界**：本文件当前阶段只负责启动时序的核查和修复；以上属于后续工作项，不能在 LATENCY-01 的同一个未经验证改动中顺手调整前馈、PI 或 MT 修正。Codex 对每一项分别输出：源码改动／实测与离线结果／剩余未验证问题。
 
-**本机 Codex 请优先回答：`runAuthorizedUs→bridgePrepareUs` 的 56～59 ms 具体是哪段源码造成的？在保持原有功能的前提下，能缩短多少？**
+**上述为历史延迟任务。当前本机 Codex 的优先任务见 [START-05 后续开发计划](next-round/START-05/NEXT_DEVELOPMENT_PLAN.md)，不再因本文件重新把 56～59 ms 等待列为首要开发事项。**
