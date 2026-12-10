@@ -1,7 +1,8 @@
 # 右轮电机控制下一轮实验操作规程（起动 S 与 MT 慢修正 C）
 
 > 制定日期：2026-12-09；依据 [正式 8 次 A/B 分析](2026-12-09-complete/CONTROL_ANALYSIS_REVIEW.md)、[正式结果](2026-12-09-complete/formal-comparison/comparison.md) 和 [历史试跑](2026-12-09-pilot/)。  
-> 原始数据版本：`46d7661`；试验节点：右轮 PCB1.4，Node 1；现有固件：`2.0.2-dev-pcb1.4`（`eb7935d`）。  
+> 原始 A/B 数据版本：`46d7661`；试验节点：右轮 PCB1.4，Node 1；A/B 固件：`2.0.2-dev-pcb1.4`（`eb7935d`）。
+> **2026-12-10 补充：**现已有 Product `2.0.3-dev-pcb1.4`（`848f303`）起动事件与前馈标定数据；MEAS-01 的主要事件时间戳已落地、START-01 完成初步筛选，新增 **LATENCY-01：优先核查并优化 START→PWM 约 58 ms 等待**。见[本机 Codex 排查与修复任务书](CODEX_STARTUP_LATENCY_TASK.md)。  
 > 目的：**分离并优化（1）静止起动驱动力/PI 积分接管，（2）MT 慢修正的目标阶跃放大**，而不是继续重复已经得到一致结果的旧 A/B。  
 > 范围：仅测控制性能、模型和标定；不将 STOP、ESTOP、失联等独立安全测试纳入本轮。
 
@@ -56,6 +57,32 @@
 **软件自检：**`r_inner ≈ r_before_trim + trim_total`，修正 OFF 时 `trim_total=0`；日志中的所有节点微秒时刻处于一致时间基准。把 `target_accept→START_rx`、`START_rx→first_pwm_write`、`first_pwm_write→sustained_motion` 分开汇报。要求明确 `first_pwm_write` 是软件写寄存器时间，真实引脚在 PWM 周期边界才变化。
 
 **通过条件：**每个事件字段含单位和来源、可在同一次试次中完整配对；控制分项可解释一次起动和一次阶跃，无状态记录缺失。不根据当前 100 ms 状态流断言“节点有固定 100 ms PWM 启动延迟”。
+
+### MEAS-01 最新验收结果（Product 2.0.3）
+
+[Product 2.0.3 报告](../../2026-12-09/right-startup-product-2.0.3/README.md)已在四条闭环试次中记录了 `targetAcceptUs`、`startRxUs`、`runAuthorizedUs`、`bridgePrepareUs`、`firstPwmWriteUs`、`firstPwmAppliedUs` 等节点时间戳，起动输出和维持输出也有 55 条有效开环采集。
+
+- `targetAccept→START_rx`：约 **30～56 ms**（主控/工具目标预置至 START 的等待，与节点收到 START 后处理不同）。
+- `START_rx→runAuthorized`：约 **0.18～0.19 ms**。
+- **`runAuthorized→bridgePrepare`：约 56～59 ms。**这是接下来 LATENCY-01 首要查证的代码路径。
+- `bridgePrepare→firstPwmWrite`：约 0.013～0.014 ms。
+- `firstPwmWrite→firstPwmApplied`：约 **4.7～5.0 ms**，仍需核对“applied”字段是否指软件下一控制拍而非真实引脚时序。
+
+MEAS-01 已经提供定位依据，但**不能因此认为上述延时根因已找到、可删除或已经优化**；原 MEAS-01 的连续控制分项/枚举补齐仍按实际代码覆盖情况完成。
+
+## 三-A、LATENCY-01：立即安排本机 Codex 查证和修复首次 PWM 启动等待（P0）
+
+**完整任务书：**[CODEX_STARTUP_LATENCY_TASK.md](CODEX_STARTUP_LATENCY_TASK.md)。本阶段是现有 MEAS-01 的直接后续；可先与起动 S 的算法设计并行分析，但固件改动与 S/C 实验应**分开提交、分开测试**。
+
+**执行步骤：**
+
+1. 本机 Codex 在真实 `guga-motor-node-v2`（以及必要时 `gugapi-can-dual-motor`）源码工作树中，先核对当前源码版本和未提交改动，再追踪 START、运行授权、非零速度参考、第一次非零 PWM 请求、桥准备、首次寄存器写入这一条实际代码路径。
+2. 以现有 2.0.3 原始记录为对照，找出 `runAuthorized→bridgePrepare` 为什么平均约 57～58 ms；检查是否来自固定定时器、参考斜坡/量化、速度估计有效性、主循环调度或驱动状态。只在有代码证据时确认根因。
+3. 如果需要，额外记录 `first_nonzero_reference_us`、`first_nonzero_pwm_request_us` 和阻塞原因，再采用**最小且可回退**的改动；不绕过启动授权、驱动硬件必要时序、参考变化限幅或既有状态机。
+4. 分别对比 `targetAccept→START_rx`（主控/脚本侧）与 `START_rx→firstPwmWrite`（节点侧），再区分软件 `firstPwmAppliedUs` 和真实 PWM 引脚。参考研发目标是后者 **≤15 ms**；如硬件约束不允许，优先写出合理下限而非硬删延时。
+5. 在同样的 10 rpm 正反起动条件下执行至少 3 次/方向的时间戳对照，另核对运行中的 10→20→10 rpm 没有新增等待。保存源码提交、固件哈希、参数快照及一份简短的“修复前后”报告，旧数据保持不变。
+
+**验收出口：**必须回答“延迟源头在哪个源码函数/条件、哪些毫秒可去掉、修改后实测/离线分别达到多少”；源码修复提交至真实节点工程，而不是仅修改测试数据仓库文档。如果没有实机接入，标记“待上板验收”。
 
 ## 四、START-01：新电机起动占空比与维持占空比分离标定（P0）
 
@@ -168,7 +195,7 @@ python analyze_mt_ab.py --trials . --pilots ../2026-12-09-pilot --validated form
 
 **推荐固定顺序**：
 
-`MEAS-01（精确事件）→START-01（起动/维持输出标定）→START-02（独立起动 S）→TRIM-01（慢修正 C）→COMBO-01（组合）→PI/测速优化→当前电机实际 PWM→GMR 速度模型辨识→DOB 只观测→PI+DOB→LADRC`。
+`MEAS-01（2.0.3 关键时间戳已具备）→LATENCY-01（查证并优化首次 START→PWM 等待）→START-01（2.0.3 已初步标定，补重复性）→START-02（独立起动 S）→TRIM-01（慢修正 C）→COMBO-01（组合）→PI/测速优化→GMR 速度与实际 PWM 模型辨识→DOB 只观测→PI+DOB→LADRC`。
 
 在准备下一步先进算法前，至少要满足：
 
