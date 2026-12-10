@@ -13,6 +13,7 @@
 | 2026-12-10 | 右轮 Product 2.0.5 独立起动策略 | [START-02 的 4 条试跑、27 条正式对照及双轴和 PI 交接分析](future-tests/mt-correction-ab/next-round/START-02/) |
 | 2026-12-10 | 右轮正向 +10 rpm 起动筛查 | [START-03 的十二个起始角、原始采集和逐条分析](future-tests/mt-correction-ab/next-round/START-03/) |
 | 2026-12-10 | 右轮反向 −10 rpm 起动对照 | [START-04 的前馈＋PI 与 −70‰ 起动策略对照、原始采集和逐条分析](future-tests/mt-correction-ab/next-round/START-04/) |
+| 2026-12-10 | 右轮 Product 2.0.7 起动筛查 | [180° 反向复测及 START-05 的 ±10、±20 rpm 报告](future-tests/mt-correction-ab/next-round/START-05/) |
 
 ## 分析报告与后续计划
 
@@ -22,4 +23,4 @@
 - [更新实验计划：LATENCY-01 启动时序、FFW-01 前馈复验、START-02 起动 S、TRIM-01 慢修正 C 和组合验收](future-tests/mt-correction-ab/NEXT_EXPERIMENT_PROTOCOL.md)
 - [给本机 Codex 的任务书：START→PWM 延迟修复及后续前馈、起动 S、慢修正 C 开发交接](future-tests/mt-correction-ab/CODEX_STARTUP_LATENCY_TASK.md)
 
-右轮试验均使用架空的 PCB1.4 节点 1。闭环试次使用前馈＋PI 和固定 GMR 测速窗口。功能验证和重复起动试验使用 Product 2.0.1-dev-pcb1.4（`ed4f8ba`），MT 慢修正 A/B 使用 Product 2.0.2-dev-pcb1.4（`eb7935d`），起动标定和前馈验证使用 Product 2.0.3-dev-pcb1.4（`848f303`），FFW-01 使用 Product 2.0.4-dev-pcb1.4（`68fcc1e`），START-02 和 START-03 使用 Product 2.0.5-dev-pcb1.4（`b95d968`），START-04 使用 Product 2.0.6-dev-pcb1.4（`d60fd9f`）。供电电压未记录。
+右轮试验均使用架空的 PCB1.4 节点 1。闭环试次使用前馈＋PI 和固定 GMR 测速窗口。功能验证和重复起动试验使用 Product 2.0.1-dev-pcb1.4（`ed4f8ba`），MT 慢修正 A/B 使用 Product 2.0.2-dev-pcb1.4（`eb7935d`），起动标定和前馈验证使用 Product 2.0.3-dev-pcb1.4（`848f303`），FFW-01 使用 Product 2.0.4-dev-pcb1.4（`68fcc1e`），START-02 和 START-03 使用 Product 2.0.5-dev-pcb1.4（`b95d968`），START-04 三角筛查使用 Product 2.0.6-dev-pcb1.4（`d60fd9f`），180° 反向复测和 START-05 使用 Product 2.0.7-dev-pcb1.4（`05607df`）。供电电压未记录。
