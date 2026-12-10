@@ -1,0 +1,1298 @@
+{
+  "schema": "guga.motor_node.start03.report.v1",
+  "firmware": "2.0.5-dev-pcb1.4",
+  "sourceCommit": "b95d968840b3260370fe183db17648dc924e738a",
+  "firmwareSha256": "0db37a850048acf57bb96c8f0ce95c691a0a2f7807b03c6639b6f2c0f482818c",
+  "plannedCount": 12,
+  "firstStageStatus": "通过",
+  "extendedStageStatus": "通过",
+  "groups": [
+    {
+      "angleDeg": 0,
+      "valid": 1,
+      "passed": 1,
+      "maxAngleGapDeg": null,
+      "pwmToMotionMs": {
+        "min": 49.005,
+        "median": 49.005,
+        "max": 49.005
+      },
+      "peak2sRpm": {
+        "min": 10.77,
+        "median": 10.77,
+        "max": 10.77
+      },
+      "iae2sRpmSeconds": {
+        "min": 2.0367406546764855,
+        "median": 2.0367406546764855,
+        "max": 2.0367406546764855
+      },
+      "startToWriteMs": {
+        "min": 6.716,
+        "median": 6.716,
+        "max": 6.716
+      },
+      "piIntegralPeakAbsPermille": {
+        "min": 4.431915283203125,
+        "median": 4.431915283203125,
+        "max": 4.431915283203125
+      },
+      "final1sMeanRpm": {
+        "min": 10.040732673267327,
+        "median": 10.040732673267327,
+        "max": 10.040732673267327
+      },
+      "final1sStdRpm": {
+        "min": 0.5047739400133647,
+        "median": 0.5047739400133647,
+        "max": 0.5047739400133647
+      }
+    },
+    {
+      "angleDeg": 30,
+      "valid": 1,
+      "passed": 1,
+      "maxAngleGapDeg": null,
+      "pwmToMotionMs": {
+        "min": 24.188,
+        "median": 24.188,
+        "max": 24.188
+      },
+      "peak2sRpm": {
+        "min": 10.888,
+        "median": 10.888,
+        "max": 10.888
+      },
+      "iae2sRpmSeconds": {
+        "min": 1.9280561667383538,
+        "median": 1.9280561667383538,
+        "max": 1.9280561667383538
+      },
+      "startToWriteMs": {
+        "min": 9.051,
+        "median": 9.051,
+        "max": 9.051
+      },
+      "piIntegralPeakAbsPermille": {
+        "min": 4.0267181396484375,
+        "median": 4.0267181396484375,
+        "max": 4.0267181396484375
+      },
+      "final1sMeanRpm": {
+        "min": 10.091767676767677,
+        "median": 10.091767676767677,
+        "max": 10.091767676767677
+      },
+      "final1sStdRpm": {
+        "min": 0.49542600438803713,
+        "median": 0.49542600438803713,
+        "max": 0.49542600438803713
+      }
+    },
+    {
+      "angleDeg": 60,
+      "valid": 1,
+      "passed": 1,
+      "maxAngleGapDeg": null,
+      "pwmToMotionMs": {
+        "min": 34.008,
+        "median": 34.008,
+        "max": 34.008
+      },
+      "peak2sRpm": {
+        "min": 11.058,
+        "median": 11.058,
+        "max": 11.058
+      },
+      "iae2sRpmSeconds": {
+        "min": 1.8321712317417098,
+        "median": 1.8321712317417098,
+        "max": 1.8321712317417098
+      },
+      "startToWriteMs": {
+        "min": 9.728,
+        "median": 9.728,
+        "max": 9.728
+      },
+      "piIntegralPeakAbsPermille": {
+        "min": 2.9063873291015625,
+        "median": 2.9063873291015625,
+        "max": 2.9063873291015625
+      },
+      "final1sMeanRpm": {
+        "min": 10.12077,
+        "median": 10.12077,
+        "max": 10.12077
+      },
+      "final1sStdRpm": {
+        "min": 0.5036847993537229,
+        "median": 0.5036847993537229,
+        "max": 0.5036847993537229
+      }
+    },
+    {
+      "angleDeg": 90,
+      "valid": 1,
+      "passed": 1,
+      "maxAngleGapDeg": null,
+      "pwmToMotionMs": {
+        "min": 45.184,
+        "median": 45.184,
+        "max": 45.184
+      },
+      "peak2sRpm": {
+        "min": 10.908,
+        "median": 10.908,
+        "max": 10.908
+      },
+      "iae2sRpmSeconds": {
+        "min": 1.4505428662,
+        "median": 1.4505428662,
+        "max": 1.4505428662
+      },
+      "startToWriteMs": {
+        "min": 6.693,
+        "median": 6.693,
+        "max": 6.693
+      },
+      "piIntegralPeakAbsPermille": {
+        "min": 3.0326995849609375,
+        "median": 3.0326995849609375,
+        "max": 3.0326995849609375
+      },
+      "final1sMeanRpm": {
+        "min": 10.03591,
+        "median": 10.03591,
+        "max": 10.03591
+      },
+      "final1sStdRpm": {
+        "min": 0.48797104616974973,
+        "median": 0.48797104616974973,
+        "max": 0.48797104616974973
+      }
+    },
+    {
+      "angleDeg": 120,
+      "valid": 1,
+      "passed": 1,
+      "maxAngleGapDeg": null,
+      "pwmToMotionMs": {
+        "min": 29.195,
+        "median": 29.195,
+        "max": 29.195
+      },
+      "peak2sRpm": {
+        "min": 11.051,
+        "median": 11.051,
+        "max": 11.051
+      },
+      "iae2sRpmSeconds": {
+        "min": 2.222789787900654,
+        "median": 2.222789787900654,
+        "max": 2.222789787900654
+      },
+      "startToWriteMs": {
+        "min": 9.453,
+        "median": 9.453,
+        "max": 9.453
+      },
+      "piIntegralPeakAbsPermille": {
+        "min": 3.232574462890625,
+        "median": 3.232574462890625,
+        "max": 3.232574462890625
+      },
+      "final1sMeanRpm": {
+        "min": 9.988919191919193,
+        "median": 9.988919191919193,
+        "max": 9.988919191919193
+      },
+      "final1sStdRpm": {
+        "min": 0.4055521906347442,
+        "median": 0.4055521906347442,
+        "max": 0.4055521906347442
+      }
+    },
+    {
+      "angleDeg": 150,
+      "valid": 1,
+      "passed": 1,
+      "maxAngleGapDeg": null,
+      "pwmToMotionMs": {
+        "min": 49.19,
+        "median": 49.19,
+        "max": 49.19
+      },
+      "peak2sRpm": {
+        "min": 11.062,
+        "median": 11.062,
+        "max": 11.062
+      },
+      "iae2sRpmSeconds": {
+        "min": 1.4154731169066308,
+        "median": 1.4154731169066308,
+        "max": 1.4154731169066308
+      },
+      "startToWriteMs": {
+        "min": 9.24,
+        "median": 9.24,
+        "max": 9.24
+      },
+      "piIntegralPeakAbsPermille": {
+        "min": 3.414520263671875,
+        "median": 3.414520263671875,
+        "max": 3.414520263671875
+      },
+      "final1sMeanRpm": {
+        "min": 10.026555555555555,
+        "median": 10.026555555555555,
+        "max": 10.026555555555555
+      },
+      "final1sStdRpm": {
+        "min": 0.38587382724142344,
+        "median": 0.38587382724142344,
+        "max": 0.38587382724142344
+      }
+    },
+    {
+      "angleDeg": 180,
+      "valid": 1,
+      "passed": 1,
+      "maxAngleGapDeg": null,
+      "pwmToMotionMs": {
+        "min": 59.901,
+        "median": 59.901,
+        "max": 59.901
+      },
+      "peak2sRpm": {
+        "min": 10.988,
+        "median": 10.988,
+        "max": 10.988
+      },
+      "iae2sRpmSeconds": {
+        "min": 1.6060941140476548,
+        "median": 1.6060941140476548,
+        "max": 1.6060941140476548
+      },
+      "startToWriteMs": {
+        "min": 7.554,
+        "median": 7.554,
+        "max": 7.554
+      },
+      "piIntegralPeakAbsPermille": {
+        "min": 2.5865936279296875,
+        "median": 2.5865936279296875,
+        "max": 2.5865936279296875
+      },
+      "final1sMeanRpm": {
+        "min": 10.105747474747474,
+        "median": 10.105747474747474,
+        "max": 10.105747474747474
+      },
+      "final1sStdRpm": {
+        "min": 0.2851188780400822,
+        "median": 0.2851188780400822,
+        "max": 0.2851188780400822
+      }
+    },
+    {
+      "angleDeg": 210,
+      "valid": 1,
+      "passed": 1,
+      "maxAngleGapDeg": null,
+      "pwmToMotionMs": {
+        "min": 45.075,
+        "median": 45.075,
+        "max": 45.075
+      },
+      "peak2sRpm": {
+        "min": 11.486,
+        "median": 11.486,
+        "max": 11.486
+      },
+      "iae2sRpmSeconds": {
+        "min": 1.62050581790626,
+        "median": 1.62050581790626,
+        "max": 1.62050581790626
+      },
+      "startToWriteMs": {
+        "min": 5.481,
+        "median": 5.481,
+        "max": 5.481
+      },
+      "piIntegralPeakAbsPermille": {
+        "min": 3.186737060546875,
+        "median": 3.186737060546875,
+        "max": 3.186737060546875
+      },
+      "final1sMeanRpm": {
+        "min": 10.053287128712872,
+        "median": 10.053287128712872,
+        "max": 10.053287128712872
+      },
+      "final1sStdRpm": {
+        "min": 0.2555176976154998,
+        "median": 0.2555176976154998,
+        "max": 0.2555176976154998
+      }
+    },
+    {
+      "angleDeg": 240,
+      "valid": 1,
+      "passed": 1,
+      "maxAngleGapDeg": null,
+      "pwmToMotionMs": {
+        "min": 29.908,
+        "median": 29.908,
+        "max": 29.908
+      },
+      "peak2sRpm": {
+        "min": 11.29,
+        "median": 11.29,
+        "max": 11.29
+      },
+      "iae2sRpmSeconds": {
+        "min": 1.4682210982205517,
+        "median": 1.4682210982205517,
+        "max": 1.4682210982205517
+      },
+      "startToWriteMs": {
+        "min": 7.078,
+        "median": 7.078,
+        "max": 7.078
+      },
+      "piIntegralPeakAbsPermille": {
+        "min": 2.78900146484375,
+        "median": 2.78900146484375,
+        "max": 2.78900146484375
+      },
+      "final1sMeanRpm": {
+        "min": 9.9917,
+        "median": 9.9917,
+        "max": 9.9917
+      },
+      "final1sStdRpm": {
+        "min": 0.29077109553736596,
+        "median": 0.29077109553736596,
+        "max": 0.29077109553736596
+      }
+    },
+    {
+      "angleDeg": 270,
+      "valid": 1,
+      "passed": 1,
+      "maxAngleGapDeg": null,
+      "pwmToMotionMs": {
+        "min": 24.004,
+        "median": 24.004,
+        "max": 24.004
+      },
+      "peak2sRpm": {
+        "min": 11.361,
+        "median": 11.361,
+        "max": 11.361
+      },
+      "iae2sRpmSeconds": {
+        "min": 1.6293494708144471,
+        "median": 1.6293494708144471,
+        "max": 1.6293494708144471
+      },
+      "startToWriteMs": {
+        "min": 9.458,
+        "median": 9.458,
+        "max": 9.458
+      },
+      "piIntegralPeakAbsPermille": {
+        "min": 2.556915283203125,
+        "median": 2.556915283203125,
+        "max": 2.556915283203125
+      },
+      "final1sMeanRpm": {
+        "min": 9.95036,
+        "median": 9.95036,
+        "max": 9.95036
+      },
+      "final1sStdRpm": {
+        "min": 0.34902428339586916,
+        "median": 0.34902428339586916,
+        "max": 0.34902428339586916
+      }
+    },
+    {
+      "angleDeg": 300,
+      "valid": 1,
+      "passed": 1,
+      "maxAngleGapDeg": null,
+      "pwmToMotionMs": {
+        "min": 44.007,
+        "median": 44.007,
+        "max": 44.007
+      },
+      "peak2sRpm": {
+        "min": 10.999,
+        "median": 10.999,
+        "max": 10.999
+      },
+      "iae2sRpmSeconds": {
+        "min": 1.7644080879636121,
+        "median": 1.7644080879636121,
+        "max": 1.7644080879636121
+      },
+      "startToWriteMs": {
+        "min": 7.179,
+        "median": 7.179,
+        "max": 7.179
+      },
+      "piIntegralPeakAbsPermille": {
+        "min": 3.227935791015625,
+        "median": 3.227935791015625,
+        "max": 3.227935791015625
+      },
+      "final1sMeanRpm": {
+        "min": 10.04143,
+        "median": 10.04143,
+        "max": 10.04143
+      },
+      "final1sStdRpm": {
+        "min": 0.4247310738573292,
+        "median": 0.4247310738573292,
+        "max": 0.4247310738573292
+      }
+    },
+    {
+      "angleDeg": 330,
+      "valid": 1,
+      "passed": 1,
+      "maxAngleGapDeg": null,
+      "pwmToMotionMs": {
+        "min": 45.191,
+        "median": 45.191,
+        "max": 45.191
+      },
+      "peak2sRpm": {
+        "min": 10.859,
+        "median": 10.859,
+        "max": 10.859
+      },
+      "iae2sRpmSeconds": {
+        "min": 1.18104594707635,
+        "median": 1.18104594707635,
+        "max": 1.18104594707635
+      },
+      "startToWriteMs": {
+        "min": 7.752,
+        "median": 7.752,
+        "max": 7.752
+      },
+      "piIntegralPeakAbsPermille": {
+        "min": 2.368011474609375,
+        "median": 2.368011474609375,
+        "max": 2.368011474609375
+      },
+      "final1sMeanRpm": {
+        "min": 10.015383838383839,
+        "median": 10.015383838383839,
+        "max": 10.015383838383839
+      },
+      "final1sStdRpm": {
+        "min": 0.42624599780865163,
+        "median": 0.42624599780865163,
+        "max": 0.42624599780865163
+      }
+    }
+  ],
+  "measurements": [
+    {
+      "status": "valid",
+      "started": true,
+      "initialAngleDeg": 0.791015625,
+      "gmrPreDrivePhaseCount": 1340,
+      "baselineFirmwareSha256": "0db37a850048acf57bb96c8f0ce95c691a0a2f7807b03c6639b6f2c0f482818c",
+      "perTrialSha256Recorded": false,
+      "busVoltageV": null,
+      "motorTemperatureC": null,
+      "startToWriteMs": 6.716,
+      "pwmToMotionMs": 49.005,
+      "gmrEquivalentPeak2sRpm": 11.01706885778666,
+      "peak2sRpm": 10.77,
+      "iae2sRpmSeconds": 2.0367406546764855,
+      "settleMs": 689.073,
+      "lateMeanRpm": 10.070846128535925,
+      "lateStdRpm": 0.5110007145340926,
+      "resurgenceCount": 0,
+      "trial": "start03-001",
+      "path": "start03-001",
+      "arm": "S75",
+      "block": "angle-000",
+      "stage": "first",
+      "nominalAngleDeg": 0,
+      "firstAppliedPwmPermille": 75,
+      "firstSPhaseMsFromPwm": {
+        "waitingForPwm": -10.905,
+        "holding": 4.471,
+        "withdrawing": 59.401,
+        "handoff": 84.512
+      },
+      "sExitReasons": [
+        1
+      ],
+      "handoff": {
+        "pwmBeforePermille": 52,
+        "pwmAfterPermille": 52,
+        "msFromApplied": 84.512,
+        "reason": 1,
+        "piIntegralBeforePermille": 0.0,
+        "piIntegralAfterPermille": 1.355560302734375
+      },
+      "firstCorroboratedAdvanceMs": 44.005,
+      "firstBelowPointEightAfterMotionMs": null,
+      "firstStopAfterMovement": null,
+      "motionInterrupted": false,
+      "motionEventsUsFromPwm": {
+        "firstGmrMotionUs": 9004,
+        "firstMtMotionUs": 39074,
+        "sustainedMotionUs": 49005,
+        "sustainedMotionConfirmedUs": 139074
+      },
+      "initialMtRawCount": 72,
+      "gmrPreDriveRawCountLow": 4294660636,
+      "handoffDeltaPwmPermille": 0,
+      "piIntegralPeakAbsPermille": 4.431915283203125,
+      "piIntegralPeakSignedPermille": 4.431915283203125,
+      "piIntegralPeakAtMs": 914.521,
+      "piObservedThroughMs": 2729.413,
+      "final1sMeanRpm": 10.040732673267327,
+      "final1sStdRpm": 0.5047739400133647,
+      "final1sSamples": 101,
+      "screenPassed": true,
+      "screenFailures": [],
+      "anomalyReplay": []
+    },
+    {
+      "status": "valid",
+      "started": true,
+      "initialAngleDeg": 31.102294921875,
+      "gmrPreDrivePhaseCount": 1981,
+      "baselineFirmwareSha256": "0db37a850048acf57bb96c8f0ce95c691a0a2f7807b03c6639b6f2c0f482818c",
+      "perTrialSha256Recorded": false,
+      "busVoltageV": null,
+      "motorTemperatureC": null,
+      "startToWriteMs": 9.051,
+      "pwmToMotionMs": 24.188,
+      "gmrEquivalentPeak2sRpm": 11.009103508824722,
+      "peak2sRpm": 10.888,
+      "iae2sRpmSeconds": 1.9280561667383538,
+      "settleMs": 659.006,
+      "lateMeanRpm": 10.125403911806044,
+      "lateStdRpm": 0.4880454332434605,
+      "resurgenceCount": 0,
+      "trial": "start03-002",
+      "path": "start03-002",
+      "arm": "S75",
+      "block": "angle-030",
+      "stage": "first",
+      "nominalAngleDeg": 30,
+      "firstAppliedPwmPermille": 75,
+      "firstSPhaseMsFromPwm": {
+        "waitingForPwm": -10.905,
+        "holding": 4.225,
+        "withdrawing": 39.332,
+        "handoff": 59.331
+      },
+      "sExitReasons": [
+        1
+      ],
+      "handoff": {
+        "pwmBeforePermille": 57,
+        "pwmAfterPermille": 57,
+        "msFromApplied": 59.331,
+        "reason": 1,
+        "piIntegralBeforePermille": 0.0,
+        "piIntegralAfterPermille": 1.8451080322265625
+      },
+      "firstCorroboratedAdvanceMs": 19.072,
+      "firstBelowPointEightAfterMotionMs": null,
+      "firstStopAfterMovement": null,
+      "motionInterrupted": false,
+      "motionEventsUsFromPwm": {
+        "firstGmrMotionUs": 9073,
+        "firstMtMotionUs": 19072,
+        "sustainedMotionUs": 24188,
+        "sustainedMotionConfirmedUs": 114192
+      },
+      "initialMtRawCount": 2831,
+      "gmrPreDriveRawCountLow": 4294665277,
+      "handoffDeltaPwmPermille": 0,
+      "piIntegralPeakAbsPermille": 4.0267181396484375,
+      "piIntegralPeakSignedPermille": 4.0267181396484375,
+      "piIntegralPeakAtMs": 1004.516,
+      "piObservedThroughMs": 2689.405,
+      "final1sMeanRpm": 10.091767676767677,
+      "final1sStdRpm": 0.49542600438803713,
+      "final1sSamples": 99,
+      "screenPassed": true,
+      "screenFailures": [],
+      "anomalyReplay": []
+    },
+    {
+      "status": "valid",
+      "started": true,
+      "initialAngleDeg": 60.985107421875,
+      "gmrPreDrivePhaseCount": 634,
+      "baselineFirmwareSha256": "0db37a850048acf57bb96c8f0ce95c691a0a2f7807b03c6639b6f2c0f482818c",
+      "perTrialSha256Recorded": false,
+      "busVoltageV": null,
+      "motorTemperatureC": null,
+      "startToWriteMs": 9.728,
+      "pwmToMotionMs": 34.008,
+      "gmrEquivalentPeak2sRpm": 10.69647241245639,
+      "peak2sRpm": 11.058,
+      "iae2sRpmSeconds": 1.8321712317417098,
+      "settleMs": 654.008,
+      "lateMeanRpm": 10.104367304770477,
+      "lateStdRpm": 0.4993450248993347,
+      "resurgenceCount": 0,
+      "trial": "start03-003",
+      "path": "start03-003",
+      "arm": "S75",
+      "block": "angle-060",
+      "stage": "first",
+      "nominalAngleDeg": 60,
+      "firstAppliedPwmPermille": 75,
+      "firstSPhaseMsFromPwm": {
+        "waitingForPwm": -10.902,
+        "holding": 4.132,
+        "withdrawing": 39.409,
+        "handoff": 59.404
+      },
+      "sExitReasons": [
+        1
+      ],
+      "handoff": {
+        "pwmBeforePermille": 56,
+        "pwmAfterPermille": 56,
+        "msFromApplied": 59.404,
+        "reason": 1,
+        "piIntegralBeforePermille": 0.0,
+        "piIntegralAfterPermille": 0.633941650390625
+      },
+      "firstCorroboratedAdvanceMs": 34.008,
+      "firstBelowPointEightAfterMotionMs": null,
+      "firstStopAfterMovement": null,
+      "motionInterrupted": false,
+      "motionEventsUsFromPwm": {
+        "firstGmrMotionUs": 9077,
+        "firstMtMotionUs": 24194,
+        "sustainedMotionUs": 34008,
+        "sustainedMotionConfirmedUs": 124194
+      },
+      "initialMtRawCount": 5551,
+      "gmrPreDriveRawCountLow": 4294669930,
+      "handoffDeltaPwmPermille": 0,
+      "piIntegralPeakAbsPermille": 2.9063873291015625,
+      "piIntegralPeakSignedPermille": 2.9063873291015625,
+      "piIntegralPeakAtMs": 854.52,
+      "piObservedThroughMs": 2704.523,
+      "final1sMeanRpm": 10.12077,
+      "final1sStdRpm": 0.5036847993537229,
+      "final1sSamples": 100,
+      "screenPassed": true,
+      "screenFailures": [],
+      "anomalyReplay": []
+    },
+    {
+      "status": "valid",
+      "started": true,
+      "initialAngleDeg": 90.296630859375,
+      "gmrPreDrivePhaseCount": 1340,
+      "baselineFirmwareSha256": "0db37a850048acf57bb96c8f0ce95c691a0a2f7807b03c6639b6f2c0f482818c",
+      "perTrialSha256Recorded": false,
+      "busVoltageV": null,
+      "motorTemperatureC": null,
+      "startToWriteMs": 6.693,
+      "pwmToMotionMs": 45.184,
+      "gmrEquivalentPeak2sRpm": 10.832874588235711,
+      "peak2sRpm": 10.908,
+      "iae2sRpmSeconds": 1.4505428662,
+      "settleMs": 530.074,
+      "lateMeanRpm": 10.002838284204401,
+      "lateStdRpm": 0.4961407458442281,
+      "resurgenceCount": 0,
+      "trial": "start03-004",
+      "path": "start03-004",
+      "arm": "S75",
+      "block": "angle-090",
+      "stage": "first",
+      "nominalAngleDeg": 90,
+      "firstAppliedPwmPermille": 75,
+      "firstSPhaseMsFromPwm": {
+        "waitingForPwm": -9.904,
+        "holding": 0.17,
+        "withdrawing": 50.403,
+        "handoff": 75.518
+      },
+      "sExitReasons": [
+        1
+      ],
+      "handoff": {
+        "pwmBeforePermille": 53,
+        "pwmAfterPermille": 53,
+        "msFromApplied": 75.518,
+        "reason": 1,
+        "piIntegralBeforePermille": 0.0,
+        "piIntegralAfterPermille": 2.134368896484375
+      },
+      "firstCorroboratedAdvanceMs": 40.072,
+      "firstBelowPointEightAfterMotionMs": null,
+      "firstStopAfterMovement": null,
+      "motionInterrupted": false,
+      "motionEventsUsFromPwm": {
+        "firstGmrMotionUs": 5100,
+        "firstMtMotionUs": 40072,
+        "sustainedMotionUs": 45184,
+        "sustainedMotionConfirmedUs": 135191
+      },
+      "initialMtRawCount": 8219,
+      "gmrPreDriveRawCountLow": 4294674636,
+      "handoffDeltaPwmPermille": 0,
+      "piIntegralPeakAbsPermille": 3.0326995849609375,
+      "piIntegralPeakSignedPermille": 3.0326995849609375,
+      "piIntegralPeakAtMs": 750.402,
+      "piObservedThroughMs": 2685.524,
+      "final1sMeanRpm": 10.03591,
+      "final1sStdRpm": 0.48797104616974973,
+      "final1sSamples": 100,
+      "screenPassed": true,
+      "screenFailures": [],
+      "anomalyReplay": []
+    },
+    {
+      "status": "valid",
+      "started": true,
+      "initialAngleDeg": 122.18994140625,
+      "gmrPreDrivePhaseCount": 285,
+      "baselineFirmwareSha256": "0db37a850048acf57bb96c8f0ce95c691a0a2f7807b03c6639b6f2c0f482818c",
+      "perTrialSha256Recorded": false,
+      "busVoltageV": null,
+      "motorTemperatureC": null,
+      "startToWriteMs": 9.453,
+      "pwmToMotionMs": 29.195,
+      "gmrEquivalentPeak2sRpm": 10.83248517117535,
+      "peak2sRpm": 11.051,
+      "iae2sRpmSeconds": 2.222789787900654,
+      "settleMs": 1319.007,
+      "lateMeanRpm": 9.965953957280071,
+      "lateStdRpm": 0.4109951542678594,
+      "resurgenceCount": 0,
+      "trial": "start03-005",
+      "path": "start03-005",
+      "arm": "S75",
+      "block": "angle-120",
+      "stage": "first",
+      "nominalAngleDeg": 120,
+      "firstAppliedPwmPermille": 75,
+      "firstSPhaseMsFromPwm": {
+        "waitingForPwm": -10.807,
+        "holding": 4.132,
+        "withdrawing": 39.334,
+        "handoff": 59.513
+      },
+      "sExitReasons": [
+        1
+      ],
+      "handoff": {
+        "pwmBeforePermille": 57,
+        "pwmAfterPermille": 57,
+        "msFromApplied": 59.513,
+        "reason": 1,
+        "piIntegralBeforePermille": 0.0,
+        "piIntegralAfterPermille": 0.6731109619140625
+      },
+      "firstCorroboratedAdvanceMs": 24.074,
+      "firstBelowPointEightAfterMotionMs": null,
+      "firstStopAfterMovement": null,
+      "motionInterrupted": false,
+      "motionEventsUsFromPwm": {
+        "firstGmrMotionUs": 9182,
+        "firstMtMotionUs": 19196,
+        "sustainedMotionUs": 29195,
+        "sustainedMotionConfirmedUs": 124079
+      },
+      "initialMtRawCount": 11122,
+      "gmrPreDriveRawCountLow": 4294679581,
+      "handoffDeltaPwmPermille": 0,
+      "piIntegralPeakAbsPermille": 3.232574462890625,
+      "piIntegralPeakSignedPermille": 3.232574462890625,
+      "piIntegralPeakAtMs": 849.519,
+      "piObservedThroughMs": 2699.338,
+      "final1sMeanRpm": 9.988919191919193,
+      "final1sStdRpm": 0.4055521906347442,
+      "final1sSamples": 99,
+      "screenPassed": true,
+      "screenFailures": [],
+      "anomalyReplay": []
+    },
+    {
+      "status": "valid",
+      "started": true,
+      "initialAngleDeg": 151.270751953125,
+      "gmrPreDrivePhaseCount": 972,
+      "baselineFirmwareSha256": "0db37a850048acf57bb96c8f0ce95c691a0a2f7807b03c6639b6f2c0f482818c",
+      "perTrialSha256Recorded": false,
+      "busVoltageV": null,
+      "motorTemperatureC": null,
+      "startToWriteMs": 9.24,
+      "pwmToMotionMs": 49.19,
+      "gmrEquivalentPeak2sRpm": 10.722563355500606,
+      "peak2sRpm": 11.062,
+      "iae2sRpmSeconds": 1.4154731169066308,
+      "settleMs": 244.076,
+      "lateMeanRpm": 10.04185702231516,
+      "lateStdRpm": 0.3871805280316705,
+      "resurgenceCount": 0,
+      "trial": "start03-006",
+      "path": "start03-006",
+      "arm": "S75",
+      "block": "angle-150",
+      "stage": "first",
+      "nominalAngleDeg": 150,
+      "firstAppliedPwmPermille": 75,
+      "firstSPhaseMsFromPwm": {
+        "waitingForPwm": -10.808,
+        "holding": 4.247,
+        "withdrawing": 54.405,
+        "handoff": 79.523
+      },
+      "sExitReasons": [
+        1
+      ],
+      "handoff": {
+        "pwmBeforePermille": 53,
+        "pwmAfterPermille": 53,
+        "msFromApplied": 79.523,
+        "reason": 1,
+        "piIntegralBeforePermille": 0.0,
+        "piIntegralAfterPermille": 3.414520263671875
+      },
+      "firstCorroboratedAdvanceMs": 54.073,
+      "firstBelowPointEightAfterMotionMs": null,
+      "firstStopAfterMovement": null,
+      "motionInterrupted": false,
+      "motionEventsUsFromPwm": {
+        "firstGmrMotionUs": 9191,
+        "firstMtMotionUs": 44075,
+        "sustainedMotionUs": 49190,
+        "sustainedMotionConfirmedUs": 144074
+      },
+      "initialMtRawCount": 13769,
+      "gmrPreDriveRawCountLow": 4294684268,
+      "handoffDeltaPwmPermille": 0,
+      "piIntegralPeakAbsPermille": 3.414520263671875,
+      "piIntegralPeakSignedPermille": 3.414520263671875,
+      "piIntegralPeakAtMs": 79.523,
+      "piObservedThroughMs": 2719.524,
+      "final1sMeanRpm": 10.026555555555555,
+      "final1sStdRpm": 0.38587382724142344,
+      "final1sSamples": 99,
+      "screenPassed": true,
+      "screenFailures": [],
+      "anomalyReplay": []
+    },
+    {
+      "status": "valid",
+      "started": true,
+      "initialAngleDeg": 181.03271484375,
+      "gmrPreDrivePhaseCount": 1618,
+      "baselineFirmwareSha256": "0db37a850048acf57bb96c8f0ce95c691a0a2f7807b03c6639b6f2c0f482818c",
+      "perTrialSha256Recorded": false,
+      "busVoltageV": null,
+      "motorTemperatureC": null,
+      "startToWriteMs": 7.554,
+      "pwmToMotionMs": 59.901,
+      "gmrEquivalentPeak2sRpm": 10.83138772309615,
+      "peak2sRpm": 10.988,
+      "iae2sRpmSeconds": 1.6060941140476548,
+      "settleMs": 639.723,
+      "lateMeanRpm": 10.118046604373287,
+      "lateStdRpm": 0.28767218798010924,
+      "resurgenceCount": 0,
+      "trial": "start03-007",
+      "path": "start03-007",
+      "arm": "S75",
+      "block": "angle-180",
+      "stage": "first",
+      "nominalAngleDeg": 180,
+      "firstAppliedPwmPermille": 75,
+      "firstSPhaseMsFromPwm": {
+        "waitingForPwm": -10.187,
+        "holding": 4.929,
+        "withdrawing": 60.224,
+        "handoff": 85.118
+      },
+      "sExitReasons": [
+        1
+      ],
+      "handoff": {
+        "pwmBeforePermille": 52,
+        "pwmAfterPermille": 52,
+        "msFromApplied": 85.118,
+        "reason": 1,
+        "piIntegralBeforePermille": 0.0,
+        "piIntegralAfterPermille": 1.3923187255859375
+      },
+      "firstCorroboratedAdvanceMs": 54.789,
+      "firstBelowPointEightAfterMotionMs": null,
+      "firstStopAfterMovement": null,
+      "motionInterrupted": false,
+      "motionEventsUsFromPwm": {
+        "firstGmrMotionUs": 9832,
+        "firstMtMotionUs": 49892,
+        "sustainedMotionUs": 59901,
+        "sustainedMotionConfirmedUs": 149906
+      },
+      "initialMtRawCount": 16478,
+      "gmrPreDriveRawCountLow": 4294688914,
+      "handoffDeltaPwmPermille": 0,
+      "piIntegralPeakAbsPermille": 2.5865936279296875,
+      "piIntegralPeakSignedPermille": 2.5865936279296875,
+      "piIntegralPeakAtMs": 910.236,
+      "piObservedThroughMs": 2705.113,
+      "final1sMeanRpm": 10.105747474747474,
+      "final1sStdRpm": 0.2851188780400822,
+      "final1sSamples": 99,
+      "screenPassed": true,
+      "screenFailures": [],
+      "anomalyReplay": []
+    },
+    {
+      "status": "valid",
+      "started": true,
+      "initialAngleDeg": 211.00341796875,
+      "gmrPreDrivePhaseCount": 318,
+      "baselineFirmwareSha256": "0db37a850048acf57bb96c8f0ce95c691a0a2f7807b03c6639b6f2c0f482818c",
+      "perTrialSha256Recorded": false,
+      "busVoltageV": null,
+      "motorTemperatureC": null,
+      "startToWriteMs": 5.481,
+      "pwmToMotionMs": 45.075,
+      "gmrEquivalentPeak2sRpm": 10.984924249531373,
+      "peak2sRpm": 11.486,
+      "iae2sRpmSeconds": 1.62050581790626,
+      "settleMs": 1435.078,
+      "lateMeanRpm": 10.049200771943962,
+      "lateStdRpm": 0.2527011073313657,
+      "resurgenceCount": 0,
+      "trial": "start03-008",
+      "path": "start03-008",
+      "arm": "S75",
+      "block": "angle-210",
+      "stage": "extended",
+      "nominalAngleDeg": 210,
+      "firstAppliedPwmPermille": 75,
+      "firstSPhaseMsFromPwm": {
+        "waitingForPwm": -9.752,
+        "holding": 0.2,
+        "withdrawing": 55.405,
+        "handoff": 80.52
+      },
+      "sExitReasons": [
+        1
+      ],
+      "handoff": {
+        "pwmBeforePermille": 53,
+        "pwmAfterPermille": 53,
+        "msFromApplied": 80.52,
+        "reason": 1,
+        "piIntegralBeforePermille": 0.0,
+        "piIntegralAfterPermille": 2.9685821533203125
+      },
+      "firstCorroboratedAdvanceMs": 45.075,
+      "firstBelowPointEightAfterMotionMs": null,
+      "firstStopAfterMovement": null,
+      "motionInterrupted": false,
+      "motionEventsUsFromPwm": {
+        "firstGmrMotionUs": 10191,
+        "firstMtMotionUs": 5009,
+        "sustainedMotionUs": 45075,
+        "sustainedMotionConfirmedUs": 135076
+      },
+      "initialMtRawCount": 19206,
+      "gmrPreDriveRawCountLow": 4294693614,
+      "handoffDeltaPwmPermille": 0,
+      "piIntegralPeakAbsPermille": 3.186737060546875,
+      "piIntegralPeakSignedPermille": 3.186737060546875,
+      "piIntegralPeakAtMs": 645.409,
+      "piObservedThroughMs": 2720.519,
+      "final1sMeanRpm": 10.053287128712872,
+      "final1sStdRpm": 0.2555176976154998,
+      "final1sSamples": 101,
+      "screenPassed": true,
+      "screenFailures": [],
+      "anomalyReplay": []
+    },
+    {
+      "status": "valid",
+      "started": true,
+      "initialAngleDeg": 241.50146484375,
+      "gmrPreDrivePhaseCount": 965,
+      "baselineFirmwareSha256": "0db37a850048acf57bb96c8f0ce95c691a0a2f7807b03c6639b6f2c0f482818c",
+      "perTrialSha256Recorded": false,
+      "busVoltageV": null,
+      "motorTemperatureC": null,
+      "startToWriteMs": 7.078,
+      "pwmToMotionMs": 29.908,
+      "gmrEquivalentPeak2sRpm": 10.762036084800876,
+      "peak2sRpm": 11.29,
+      "iae2sRpmSeconds": 1.4682210982205517,
+      "settleMs": 299.723,
+      "lateMeanRpm": 9.990407171055297,
+      "lateStdRpm": 0.2955515416637986,
+      "resurgenceCount": 0,
+      "trial": "start03-009",
+      "path": "start03-009",
+      "arm": "S75",
+      "block": "angle-240",
+      "stage": "extended",
+      "nominalAngleDeg": 240,
+      "firstAppliedPwmPermille": 75,
+      "firstSPhaseMsFromPwm": {
+        "waitingForPwm": -10.187,
+        "holding": 4.989,
+        "withdrawing": 40.048,
+        "handoff": 60.241
+      },
+      "sExitReasons": [
+        1
+      ],
+      "handoff": {
+        "pwmBeforePermille": 57,
+        "pwmAfterPermille": 57,
+        "msFromApplied": 60.241,
+        "reason": 1,
+        "piIntegralBeforePermille": 0.0,
+        "piIntegralAfterPermille": 2.68243408203125
+      },
+      "firstCorroboratedAdvanceMs": 24.79,
+      "firstBelowPointEightAfterMotionMs": null,
+      "firstStopAfterMovement": null,
+      "motionInterrupted": false,
+      "motionEventsUsFromPwm": {
+        "firstGmrMotionUs": 9895,
+        "firstMtMotionUs": 4788,
+        "sustainedMotionUs": 29908,
+        "sustainedMotionConfirmedUs": 124790
+      },
+      "initialMtRawCount": 21982,
+      "gmrPreDriveRawCountLow": 4294698261,
+      "handoffDeltaPwmPermille": 0,
+      "piIntegralPeakAbsPermille": 2.78900146484375,
+      "piIntegralPeakSignedPermille": 2.78900146484375,
+      "piIntegralPeakAtMs": 585.123,
+      "piObservedThroughMs": 2695.123,
+      "final1sMeanRpm": 9.9917,
+      "final1sStdRpm": 0.29077109553736596,
+      "final1sSamples": 100,
+      "screenPassed": true,
+      "screenFailures": [],
+      "anomalyReplay": []
+    },
+    {
+      "status": "valid",
+      "started": true,
+      "initialAngleDeg": 269.1650390625,
+      "gmrPreDrivePhaseCount": 1303,
+      "baselineFirmwareSha256": "0db37a850048acf57bb96c8f0ce95c691a0a2f7807b03c6639b6f2c0f482818c",
+      "perTrialSha256Recorded": false,
+      "busVoltageV": null,
+      "motorTemperatureC": null,
+      "startToWriteMs": 9.458,
+      "pwmToMotionMs": 24.004,
+      "gmrEquivalentPeak2sRpm": 10.93907924106155,
+      "peak2sRpm": 11.361,
+      "iae2sRpmSeconds": 1.6293494708144471,
+      "settleMs": 1764.005,
+      "lateMeanRpm": 9.976373182111326,
+      "lateStdRpm": 0.33863726585897863,
+      "resurgenceCount": 0,
+      "trial": "start03-010",
+      "path": "start03-010",
+      "arm": "S75",
+      "block": "angle-270",
+      "stage": "extended",
+      "nominalAngleDeg": 270,
+      "firstAppliedPwmPermille": 75,
+      "firstSPhaseMsFromPwm": {
+        "waitingForPwm": -10.838,
+        "holding": 4.284,
+        "withdrawing": 34.513,
+        "handoff": 54.511
+      },
+      "sExitReasons": [
+        1
+      ],
+      "handoff": {
+        "pwmBeforePermille": 57,
+        "pwmAfterPermille": 57,
+        "msFromApplied": 54.511,
+        "reason": 1,
+        "piIntegralBeforePermille": 0.0,
+        "piIntegralAfterPermille": 1.8283233642578125
+      },
+      "firstCorroboratedAdvanceMs": 9.006,
+      "firstBelowPointEightAfterMotionMs": null,
+      "firstStopAfterMovement": null,
+      "motionInterrupted": false,
+      "motionEventsUsFromPwm": {
+        "firstGmrMotionUs": 9006,
+        "firstMtMotionUs": 4101,
+        "sustainedMotionUs": 24004,
+        "sustainedMotionConfirmedUs": 114006
+      },
+      "initialMtRawCount": 24500,
+      "gmrPreDriveRawCountLow": 4294702599,
+      "handoffDeltaPwmPermille": 0,
+      "piIntegralPeakAbsPermille": 2.556915283203125,
+      "piIntegralPeakSignedPermille": 2.556915283203125,
+      "piIntegralPeakAtMs": 639.405,
+      "piObservedThroughMs": 2689.408,
+      "final1sMeanRpm": 9.95036,
+      "final1sStdRpm": 0.34902428339586916,
+      "final1sSamples": 100,
+      "screenPassed": true,
+      "screenFailures": [],
+      "anomalyReplay": []
+    },
+    {
+      "status": "valid",
+      "started": true,
+      "initialAngleDeg": 302.3876953125,
+      "gmrPreDrivePhaseCount": 659,
+      "baselineFirmwareSha256": "0db37a850048acf57bb96c8f0ce95c691a0a2f7807b03c6639b6f2c0f482818c",
+      "perTrialSha256Recorded": false,
+      "busVoltageV": null,
+      "motorTemperatureC": null,
+      "startToWriteMs": 7.179,
+      "pwmToMotionMs": 44.007,
+      "gmrEquivalentPeak2sRpm": 10.974445390452557,
+      "peak2sRpm": 10.999,
+      "iae2sRpmSeconds": 1.7644080879636121,
+      "settleMs": 584.074,
+      "lateMeanRpm": 10.020223547423601,
+      "lateStdRpm": 0.4173329911772001,
+      "resurgenceCount": 0,
+      "trial": "start03-011",
+      "path": "start03-011",
+      "arm": "S75",
+      "block": "angle-300",
+      "stage": "extended",
+      "nominalAngleDeg": 300,
+      "firstAppliedPwmPermille": 75,
+      "firstSPhaseMsFromPwm": {
+        "waitingForPwm": -10.807,
+        "holding": 4.411,
+        "withdrawing": 54.404,
+        "handoff": 79.335
+      },
+      "sExitReasons": [
+        1
+      ],
+      "handoff": {
+        "pwmBeforePermille": 53,
+        "pwmAfterPermille": 53,
+        "msFromApplied": 79.335,
+        "reason": 1,
+        "piIntegralBeforePermille": 0.0,
+        "piIntegralAfterPermille": 1.213958740234375
+      },
+      "firstCorroboratedAdvanceMs": 44.007,
+      "firstBelowPointEightAfterMotionMs": null,
+      "firstStopAfterMovement": null,
+      "motionInterrupted": false,
+      "motionEventsUsFromPwm": {
+        "firstGmrMotionUs": 9007,
+        "firstMtMotionUs": 4008,
+        "sustainedMotionUs": 44007,
+        "sustainedMotionConfirmedUs": 134078
+      },
+      "initialMtRawCount": 27524,
+      "gmrPreDriveRawCountLow": 4294707955,
+      "handoffDeltaPwmPermille": 0,
+      "piIntegralPeakAbsPermille": 3.227935791015625,
+      "piIntegralPeakSignedPermille": 3.227935791015625,
+      "piIntegralPeakAtMs": 794.331,
+      "piObservedThroughMs": 2694.404,
+      "final1sMeanRpm": 10.04143,
+      "final1sStdRpm": 0.4247310738573292,
+      "final1sSamples": 100,
+      "screenPassed": true,
+      "screenFailures": [],
+      "anomalyReplay": []
+    },
+    {
+      "status": "valid",
+      "started": true,
+      "initialAngleDeg": 330.040283203125,
+      "gmrPreDrivePhaseCount": 988,
+      "baselineFirmwareSha256": "0db37a850048acf57bb96c8f0ce95c691a0a2f7807b03c6639b6f2c0f482818c",
+      "perTrialSha256Recorded": false,
+      "busVoltageV": null,
+      "motorTemperatureC": null,
+      "startToWriteMs": 7.752,
+      "pwmToMotionMs": 45.191,
+      "gmrEquivalentPeak2sRpm": 10.903288273059243,
+      "peak2sRpm": 10.859,
+      "iae2sRpmSeconds": 1.18104594707635,
+      "settleMs": 90.073,
+      "lateMeanRpm": 10.021158731417616,
+      "lateStdRpm": 0.42672875954362344,
+      "resurgenceCount": 0,
+      "trial": "start03-012",
+      "path": "start03-012",
+      "arm": "S75",
+      "block": "angle-330",
+      "stage": "extended",
+      "nominalAngleDeg": 330,
+      "firstAppliedPwmPermille": 75,
+      "firstSPhaseMsFromPwm": {
+        "waitingForPwm": -9.839,
+        "holding": 0.171,
+        "withdrawing": 50.406,
+        "handoff": 75.329
+      },
+      "sExitReasons": [
+        1
+      ],
+      "handoff": {
+        "pwmBeforePermille": 53,
+        "pwmAfterPermille": 53,
+        "msFromApplied": 75.329,
+        "reason": 1,
+        "piIntegralBeforePermille": 0.0,
+        "piIntegralAfterPermille": 2.1331634521484375
+      },
+      "firstCorroboratedAdvanceMs": 40.074,
+      "firstBelowPointEightAfterMotionMs": null,
+      "firstStopAfterMovement": null,
+      "motionInterrupted": false,
+      "motionEventsUsFromPwm": {
+        "firstGmrMotionUs": 5101,
+        "firstMtMotionUs": 35189,
+        "sustainedMotionUs": 45191,
+        "sustainedMotionConfirmedUs": 140073
+      },
+      "initialMtRawCount": 30041,
+      "gmrPreDriveRawCountLow": 4294712284,
+      "handoffDeltaPwmPermille": 0,
+      "piIntegralPeakAbsPermille": 2.368011474609375,
+      "piIntegralPeakSignedPermille": 2.368011474609375,
+      "piIntegralPeakAtMs": 590.406,
+      "piObservedThroughMs": 2710.407,
+      "final1sMeanRpm": 10.015383838383839,
+      "final1sStdRpm": 0.42624599780865163,
+      "final1sSamples": 99,
+      "screenPassed": true,
+      "screenFailures": [],
+      "anomalyReplay": []
+    }
+  ],
+  "failedAttempts": {}
+}

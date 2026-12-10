@@ -1,0 +1,361 @@
+{
+  "schema": "guga.motor_node.start04.v1",
+  "purpose": "three-angle screening, one pair per angle",
+  "firmware": "2.0.6-dev-pcb1.4",
+  "sourceCommit": "d60fd9fb2432f2c64922a2562e2ec57a685c181a",
+  "binarySha256": "9ddda0b266615049c8df2cc3df8f874831726162ae552267d8d64b47d860b8f3",
+  "plannedTrials": 6,
+  "measurements": [
+    {
+      "status": "valid",
+      "started": true,
+      "initialAngleDeg": 90.626220703125,
+      "gmrPreDrivePhaseCount": 1346,
+      "baselineFirmwareSha256": "9ddda0b266615049c8df2cc3df8f874831726162ae552267d8d64b47d860b8f3",
+      "perTrialSha256Recorded": false,
+      "busVoltageV": null,
+      "motorTemperatureC": null,
+      "startToWriteMs": 9.676,
+      "pwmToMotionMs": 609.184,
+      "gmrEquivalentPeak2sRpm": 13.30599153548917,
+      "peak2sRpm": 12.977,
+      "iae2sRpmSeconds": 7.864676336148824,
+      "settleMs": 1894.071,
+      "lateMeanRpm": 10.019523849983333,
+      "lateStdRpm": 0.5236691580938418,
+      "resurgenceCount": 0,
+      "trial": "start04-001",
+      "path": "start04-001",
+      "arm": "B",
+      "nominalAngleDeg": 90,
+      "targetRpm": -10,
+      "firstAppliedPwmPermille": -59,
+      "holdPwmPermille": [],
+      "signedReversePeak2sRpm": -12.977,
+      "peakAbs2sRpm": 12.977,
+      "signedLateMeanRpm": -10.019523849983333,
+      "firstSPhaseMsFromPwm": {},
+      "sExitReasons": [],
+      "handoff": null,
+      "firmwareIdentity": {
+        "firmware": "2.0.6-dev-pcb1.4",
+        "sourceCommit": "d60fd9fb2432f2c64922a2562e2ec57a685c181a",
+        "binarySha256": "9ddda0b266615049c8df2cc3df8f874831726162ae552267d8d64b47d860b8f3"
+      },
+      "screeningLimits": {
+        "sustainedBy300Ms": false,
+        "peakAbsAtMost12Rpm": false,
+        "continuousHandoffPwm": null
+      }
+    },
+    {
+      "status": "valid",
+      "started": true,
+      "initialAngleDeg": 91.58203125,
+      "gmrPreDrivePhaseCount": 1364,
+      "baselineFirmwareSha256": "9ddda0b266615049c8df2cc3df8f874831726162ae552267d8d64b47d860b8f3",
+      "perTrialSha256Recorded": false,
+      "busVoltageV": null,
+      "motorTemperatureC": null,
+      "startToWriteMs": 6.352,
+      "pwmToMotionMs": 64.072,
+      "gmrEquivalentPeak2sRpm": 11.448330551361456,
+      "peak2sRpm": 11.762,
+      "iae2sRpmSeconds": 1.906058699922327,
+      "settleMs": 1444.074,
+      "lateMeanRpm": 10.051573390091805,
+      "lateStdRpm": 0.5499389191992183,
+      "resurgenceCount": 0,
+      "trial": "start04-002",
+      "path": "start04-002",
+      "arm": "S70",
+      "nominalAngleDeg": 90,
+      "targetRpm": -10,
+      "firstAppliedPwmPermille": -70,
+      "holdPwmPermille": [
+        -70
+      ],
+      "signedReversePeak2sRpm": -11.762,
+      "peakAbs2sRpm": 11.762,
+      "signedLateMeanRpm": -10.051573390091805,
+      "firstSPhaseMsFromPwm": {
+        "waitingForPwm": -10.903,
+        "holding": 4.272,
+        "withdrawing": 74.398,
+        "handoff": 89.518
+      },
+      "sExitReasons": [
+        1
+      ],
+      "handoff": {
+        "msFromApplied": 89.518,
+        "reason": 1,
+        "pwmBeforePermille": -57,
+        "pwmAfterPermille": -57,
+        "pwmDeltaPermille": 0,
+        "piIntegralBeforePermille": 0.0,
+        "piIntegralAfterPermille": 4.2956085205078125
+      },
+      "firmwareIdentity": {
+        "firmware": "2.0.6-dev-pcb1.4",
+        "sourceCommit": "d60fd9fb2432f2c64922a2562e2ec57a685c181a",
+        "binarySha256": "9ddda0b266615049c8df2cc3df8f874831726162ae552267d8d64b47d860b8f3"
+      },
+      "screeningLimits": {
+        "sustainedBy300Ms": true,
+        "peakAbsAtMost12Rpm": true,
+        "continuousHandoffPwm": true
+      }
+    },
+    {
+      "status": "valid",
+      "started": true,
+      "initialAngleDeg": 358.4619140625,
+      "gmrPreDrivePhaseCount": 1366,
+      "baselineFirmwareSha256": "9ddda0b266615049c8df2cc3df8f874831726162ae552267d8d64b47d860b8f3",
+      "perTrialSha256Recorded": false,
+      "busVoltageV": null,
+      "motorTemperatureC": null,
+      "startToWriteMs": 10.285,
+      "pwmToMotionMs": 604.191,
+      "gmrEquivalentPeak2sRpm": 13.393893586478024,
+      "peak2sRpm": 13.021,
+      "iae2sRpmSeconds": 7.795596801641502,
+      "settleMs": 3529.074,
+      "lateMeanRpm": 9.978614390329309,
+      "lateStdRpm": 0.430479981444034,
+      "resurgenceCount": 0,
+      "trial": "start04-003",
+      "path": "start04-003",
+      "arm": "B",
+      "nominalAngleDeg": 0,
+      "targetRpm": -10,
+      "firstAppliedPwmPermille": -59,
+      "holdPwmPermille": [],
+      "signedReversePeak2sRpm": -13.021,
+      "peakAbs2sRpm": 13.021,
+      "signedLateMeanRpm": -9.978614390329309,
+      "firstSPhaseMsFromPwm": {},
+      "sExitReasons": [],
+      "handoff": null,
+      "firmwareIdentity": {
+        "firmware": "2.0.6-dev-pcb1.4",
+        "sourceCommit": "d60fd9fb2432f2c64922a2562e2ec57a685c181a",
+        "binarySha256": "9ddda0b266615049c8df2cc3df8f874831726162ae552267d8d64b47d860b8f3"
+      },
+      "screeningLimits": {
+        "sustainedBy300Ms": false,
+        "peakAbsAtMost12Rpm": false,
+        "continuousHandoffPwm": null
+      }
+    },
+    {
+      "status": "valid",
+      "started": true,
+      "initialAngleDeg": 359.23095703125,
+      "gmrPreDrivePhaseCount": 1366,
+      "baselineFirmwareSha256": "9ddda0b266615049c8df2cc3df8f874831726162ae552267d8d64b47d860b8f3",
+      "perTrialSha256Recorded": false,
+      "busVoltageV": null,
+      "motorTemperatureC": null,
+      "startToWriteMs": 6.091,
+      "pwmToMotionMs": 69.187,
+      "gmrEquivalentPeak2sRpm": 11.296741110228039,
+      "peak2sRpm": 11.561,
+      "iae2sRpmSeconds": 2.047229935390133,
+      "settleMs": 3114.004,
+      "lateMeanRpm": 10.007159450476854,
+      "lateStdRpm": 0.35567178129149807,
+      "resurgenceCount": 0,
+      "trial": "start04-004",
+      "path": "start04-004",
+      "arm": "S70",
+      "nominalAngleDeg": 0,
+      "targetRpm": -10,
+      "firstAppliedPwmPermille": -70,
+      "holdPwmPermille": [
+        -70
+      ],
+      "signedReversePeak2sRpm": -11.561,
+      "peakAbs2sRpm": 11.561,
+      "signedLateMeanRpm": -10.007159450476854,
+      "firstSPhaseMsFromPwm": {
+        "waitingForPwm": -10.702,
+        "holding": 4.164,
+        "withdrawing": 74.398,
+        "handoff": 89.512
+      },
+      "sExitReasons": [
+        1
+      ],
+      "handoff": {
+        "msFromApplied": 89.512,
+        "reason": 1,
+        "pwmBeforePermille": -57,
+        "pwmAfterPermille": -57,
+        "pwmDeltaPermille": 0,
+        "piIntegralBeforePermille": 0.0,
+        "piIntegralAfterPermille": 3.625732421875
+      },
+      "firmwareIdentity": {
+        "firmware": "2.0.6-dev-pcb1.4",
+        "sourceCommit": "d60fd9fb2432f2c64922a2562e2ec57a685c181a",
+        "binarySha256": "9ddda0b266615049c8df2cc3df8f874831726162ae552267d8d64b47d860b8f3"
+      },
+      "screeningLimits": {
+        "sustainedBy300Ms": true,
+        "peakAbsAtMost12Rpm": true,
+        "continuousHandoffPwm": true
+      }
+    },
+    {
+      "status": "valid",
+      "started": true,
+      "initialAngleDeg": 180.98876953125,
+      "gmrPreDrivePhaseCount": 20,
+      "baselineFirmwareSha256": "9ddda0b266615049c8df2cc3df8f874831726162ae552267d8d64b47d860b8f3",
+      "perTrialSha256Recorded": false,
+      "busVoltageV": null,
+      "motorTemperatureC": null,
+      "startToWriteMs": 7.877,
+      "pwmToMotionMs": 714.071,
+      "gmrEquivalentPeak2sRpm": 17.04970554760004,
+      "peak2sRpm": 17.0,
+      "iae2sRpmSeconds": 10.008110269964796,
+      "settleMs": 1584.07,
+      "lateMeanRpm": 9.948379700064775,
+      "lateStdRpm": 0.6622017461017553,
+      "resurgenceCount": 0,
+      "trial": "start04-005",
+      "path": "start04-005",
+      "arm": "S70",
+      "nominalAngleDeg": 180,
+      "targetRpm": -10,
+      "firstAppliedPwmPermille": -70,
+      "holdPwmPermille": [
+        -70
+      ],
+      "signedReversePeak2sRpm": -17.0,
+      "peakAbs2sRpm": 17.0,
+      "signedLateMeanRpm": -9.948379700064775,
+      "firstSPhaseMsFromPwm": {
+        "waitingForPwm": -10.81,
+        "holding": 4.164,
+        "withdrawing": 39.508,
+        "handoff": 49.516
+      },
+      "sExitReasons": [
+        1
+      ],
+      "handoff": {
+        "msFromApplied": 49.516,
+        "reason": 1,
+        "pwmBeforePermille": -61,
+        "pwmAfterPermille": -61,
+        "pwmDeltaPermille": 0,
+        "piIntegralBeforePermille": 0.0,
+        "piIntegralAfterPermille": 4.054962158203125
+      },
+      "firmwareIdentity": {
+        "firmware": "2.0.6-dev-pcb1.4",
+        "sourceCommit": "d60fd9fb2432f2c64922a2562e2ec57a685c181a",
+        "binarySha256": "9ddda0b266615049c8df2cc3df8f874831726162ae552267d8d64b47d860b8f3"
+      },
+      "screeningLimits": {
+        "sustainedBy300Ms": false,
+        "peakAbsAtMost12Rpm": false,
+        "continuousHandoffPwm": true
+      }
+    },
+    {
+      "status": "valid",
+      "started": true,
+      "initialAngleDeg": 181.07666015625,
+      "gmrPreDrivePhaseCount": 21,
+      "baselineFirmwareSha256": "9ddda0b266615049c8df2cc3df8f874831726162ae552267d8d64b47d860b8f3",
+      "perTrialSha256Recorded": false,
+      "busVoltageV": null,
+      "motorTemperatureC": null,
+      "startToWriteMs": 7.264,
+      "pwmToMotionMs": 704.181,
+      "gmrEquivalentPeak2sRpm": 16.001465624208997,
+      "peak2sRpm": 15.824,
+      "iae2sRpmSeconds": 9.548225910269773,
+      "settleMs": 1589.003,
+      "lateMeanRpm": 10.02732713999139,
+      "lateStdRpm": 0.6626708804020608,
+      "resurgenceCount": 0,
+      "trial": "start04-006",
+      "path": "start04-006",
+      "arm": "B",
+      "nominalAngleDeg": 180,
+      "targetRpm": -10,
+      "firstAppliedPwmPermille": -59,
+      "holdPwmPermille": [],
+      "signedReversePeak2sRpm": -15.824,
+      "peakAbs2sRpm": 15.824,
+      "signedLateMeanRpm": -10.02732713999139,
+      "firstSPhaseMsFromPwm": {},
+      "sExitReasons": [],
+      "handoff": null,
+      "firmwareIdentity": {
+        "firmware": "2.0.6-dev-pcb1.4",
+        "sourceCommit": "d60fd9fb2432f2c64922a2562e2ec57a685c181a",
+        "binarySha256": "9ddda0b266615049c8df2cc3df8f874831726162ae552267d8d64b47d860b8f3"
+      },
+      "screeningLimits": {
+        "sustainedBy300Ms": false,
+        "peakAbsAtMost12Rpm": false,
+        "continuousHandoffPwm": null
+      }
+    }
+  ],
+  "failedAttempts": {},
+  "pairs": [
+    {
+      "nominalAngleDeg": 90,
+      "actualAngleGapDeg": 0.955810546875,
+      "candidateMinusBaseline": {
+        "pwmToMotionMs": -545.112,
+        "peakAbs2sRpm": -1.2149999999999999,
+        "iae2sRpmSeconds": -5.958617636226497,
+        "settleMs": -449.99699999999984
+      },
+      "candidateLimits": {
+        "sustainedBy300Ms": true,
+        "peakAbsAtMost12Rpm": true,
+        "continuousHandoffPwm": true
+      }
+    },
+    {
+      "nominalAngleDeg": 0,
+      "actualAngleGapDeg": 0.76904296875,
+      "candidateMinusBaseline": {
+        "pwmToMotionMs": -535.004,
+        "peakAbs2sRpm": -1.4600000000000009,
+        "iae2sRpmSeconds": -5.748366866251369,
+        "settleMs": -415.07000000000016
+      },
+      "candidateLimits": {
+        "sustainedBy300Ms": true,
+        "peakAbsAtMost12Rpm": true,
+        "continuousHandoffPwm": true
+      }
+    },
+    {
+      "nominalAngleDeg": 180,
+      "actualAngleGapDeg": 0.087890625,
+      "candidateMinusBaseline": {
+        "pwmToMotionMs": 9.889999999999986,
+        "peakAbs2sRpm": 1.1760000000000002,
+        "iae2sRpmSeconds": 0.45988435969502284,
+        "settleMs": -4.932999999999993
+      },
+      "candidateLimits": {
+        "sustainedBy300Ms": false,
+        "peakAbsAtMost12Rpm": false,
+        "continuousHandoffPwm": true
+      }
+    }
+  ]
+}

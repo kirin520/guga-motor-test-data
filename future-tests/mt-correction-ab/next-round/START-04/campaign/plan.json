@@ -1,0 +1,67 @@
+{
+  "schema": "guga.motor_node.start04.v1",
+  "node": 1,
+  "mt": "off",
+  "flashSequence": 11,
+  "nominalAngleToleranceDeg": 5,
+  "maxPairAngleGapDeg": 2,
+  "trials": [
+    {
+      "id": "start04-001",
+      "angleDeg": 90,
+      "stage": "pilot",
+      "arm": "B",
+      "reverseDutyMagnitude": 0,
+      "targetRpm": -10,
+      "durationMs": 5000
+    },
+    {
+      "id": "start04-002",
+      "angleDeg": 90,
+      "stage": "pilot",
+      "arm": "S70",
+      "reverseDutyMagnitude": 70,
+      "targetRpm": -10,
+      "durationMs": 5000
+    },
+    {
+      "id": "start04-003",
+      "angleDeg": 0,
+      "stage": "screening",
+      "arm": "B",
+      "reverseDutyMagnitude": 0,
+      "targetRpm": -10,
+      "durationMs": 5000
+    },
+    {
+      "id": "start04-004",
+      "angleDeg": 0,
+      "stage": "screening",
+      "arm": "S70",
+      "reverseDutyMagnitude": 70,
+      "targetRpm": -10,
+      "durationMs": 5000
+    },
+    {
+      "id": "start04-005",
+      "angleDeg": 180,
+      "stage": "screening",
+      "arm": "S70",
+      "reverseDutyMagnitude": 70,
+      "targetRpm": -10,
+      "durationMs": 5000
+    },
+    {
+      "id": "start04-006",
+      "angleDeg": 180,
+      "stage": "screening",
+      "arm": "B",
+      "reverseDutyMagnitude": 0,
+      "targetRpm": -10,
+      "durationMs": 5000
+    }
+  ],
+  "firmware": "2.0.6-dev-pcb1.4",
+  "sourceCommit": "d60fd9fb2432f2c64922a2562e2ec57a685c181a",
+  "binarySha256": "9ddda0b266615049c8df2cc3df8f874831726162ae552267d8d64b47d860b8f3"
+}

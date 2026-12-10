@@ -1,0 +1,15 @@
+{
+  "node": 1,
+  "sourceCommit": "d60fd9fb2432f2c64922a2562e2ec57a685c181a",
+  "sourceBase": "b95d968840b3260370fe183db17648dc924e738a",
+  "nodeSettingsFlashBase": 129024,
+  "settingsSha256": "f5efa412b382c8b5e6ab35a7af8c3bb3905bf818d8986650f7bbdfce700cf7ae",
+  "flashSequence": 11,
+  "readbackStatus": "programmed_verified",
+  "product": {
+    "sha256": "9ddda0b266615049c8df2cc3df8f874831726162ae552267d8d64b47d860b8f3",
+    "bytes": 109616,
+    "version": "2.0.6-dev-pcb1.4",
+    "sramFreeBytes": 1300
+  }
+}

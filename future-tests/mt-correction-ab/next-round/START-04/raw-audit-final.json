@@ -1,0 +1,66 @@
+{
+  "schema": "guga.motor_node.startup.raw_audit.v1",
+  "completedAudited": 6,
+  "feedbackFrames": 3696,
+  "diagnosticRows": 852,
+  "diagnosticWords": 19596,
+  "maxFeedbackGapUs": 15002,
+  "summaryRecomputed": true,
+  "parametersRestored": true,
+  "trials": [
+    {
+      "trial": "start04-001",
+      "path": "start04-001",
+      "feedbackFrames": 615,
+      "maxFeedbackGapUs": 15002,
+      "diagnosticRows": 142,
+      "validEventCount": 10,
+      "diagnosticRpcAnomalies": 0
+    },
+    {
+      "trial": "start04-002",
+      "path": "start04-002",
+      "feedbackFrames": 615,
+      "maxFeedbackGapUs": 15002,
+      "diagnosticRows": 142,
+      "validEventCount": 10,
+      "diagnosticRpcAnomalies": 0
+    },
+    {
+      "trial": "start04-003",
+      "path": "start04-003",
+      "feedbackFrames": 621,
+      "maxFeedbackGapUs": 15002,
+      "diagnosticRows": 142,
+      "validEventCount": 10,
+      "diagnosticRpcAnomalies": 0
+    },
+    {
+      "trial": "start04-004",
+      "path": "start04-004",
+      "feedbackFrames": 615,
+      "maxFeedbackGapUs": 15001,
+      "diagnosticRows": 142,
+      "validEventCount": 10,
+      "diagnosticRpcAnomalies": 0
+    },
+    {
+      "trial": "start04-005",
+      "path": "start04-005",
+      "feedbackFrames": 614,
+      "maxFeedbackGapUs": 15002,
+      "diagnosticRows": 142,
+      "validEventCount": 10,
+      "diagnosticRpcAnomalies": 0
+    },
+    {
+      "trial": "start04-006",
+      "path": "start04-006",
+      "feedbackFrames": 616,
+      "maxFeedbackGapUs": 15002,
+      "diagnosticRows": 142,
+      "validEventCount": 10,
+      "diagnosticRpcAnomalies": 0
+    }
+  ]
+}

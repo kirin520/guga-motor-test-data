@@ -1,0 +1,108 @@
+{
+  "schema": "guga.motor_node.startup.raw_audit.v1",
+  "completedAudited": 12,
+  "feedbackFrames": 7410,
+  "diagnosticRows": 1704,
+  "diagnosticWords": 39192,
+  "maxFeedbackGapUs": 15002,
+  "summaryRecomputed": true,
+  "parametersRestored": true,
+  "trials": [
+    {
+      "trial": "start03-001",
+      "feedbackFrames": 621,
+      "maxFeedbackGapUs": 15002,
+      "diagnosticRows": 142,
+      "validEventCount": 10,
+      "diagnosticRpcAnomalies": 0
+    },
+    {
+      "trial": "start03-002",
+      "feedbackFrames": 616,
+      "maxFeedbackGapUs": 15002,
+      "diagnosticRows": 142,
+      "validEventCount": 10,
+      "diagnosticRpcAnomalies": 0
+    },
+    {
+      "trial": "start03-003",
+      "feedbackFrames": 617,
+      "maxFeedbackGapUs": 15002,
+      "diagnosticRows": 142,
+      "validEventCount": 10,
+      "diagnosticRpcAnomalies": 0
+    },
+    {
+      "trial": "start03-004",
+      "feedbackFrames": 616,
+      "maxFeedbackGapUs": 15001,
+      "diagnosticRows": 142,
+      "validEventCount": 10,
+      "diagnosticRpcAnomalies": 0
+    },
+    {
+      "trial": "start03-005",
+      "feedbackFrames": 617,
+      "maxFeedbackGapUs": 15002,
+      "diagnosticRows": 142,
+      "validEventCount": 10,
+      "diagnosticRpcAnomalies": 0
+    },
+    {
+      "trial": "start03-006",
+      "feedbackFrames": 615,
+      "maxFeedbackGapUs": 15002,
+      "diagnosticRows": 142,
+      "validEventCount": 10,
+      "diagnosticRpcAnomalies": 0
+    },
+    {
+      "trial": "start03-007",
+      "feedbackFrames": 615,
+      "maxFeedbackGapUs": 15002,
+      "diagnosticRows": 142,
+      "validEventCount": 10,
+      "diagnosticRpcAnomalies": 0
+    },
+    {
+      "trial": "start03-008",
+      "feedbackFrames": 620,
+      "maxFeedbackGapUs": 15001,
+      "diagnosticRows": 142,
+      "validEventCount": 10,
+      "diagnosticRpcAnomalies": 0
+    },
+    {
+      "trial": "start03-009",
+      "feedbackFrames": 618,
+      "maxFeedbackGapUs": 15002,
+      "diagnosticRows": 142,
+      "validEventCount": 10,
+      "diagnosticRpcAnomalies": 0
+    },
+    {
+      "trial": "start03-010",
+      "feedbackFrames": 618,
+      "maxFeedbackGapUs": 15002,
+      "diagnosticRows": 142,
+      "validEventCount": 10,
+      "diagnosticRpcAnomalies": 0
+    },
+    {
+      "trial": "start03-011",
+      "feedbackFrames": 620,
+      "maxFeedbackGapUs": 15002,
+      "diagnosticRows": 142,
+      "validEventCount": 10,
+      "diagnosticRpcAnomalies": 0
+    },
+    {
+      "trial": "start03-012",
+      "feedbackFrames": 617,
+      "maxFeedbackGapUs": 15002,
+      "diagnosticRows": 142,
+      "validEventCount": 10,
+      "diagnosticRpcAnomalies": 0
+    }
+  ]
+}
