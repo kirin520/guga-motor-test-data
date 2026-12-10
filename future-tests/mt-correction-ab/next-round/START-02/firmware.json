@@ -1,0 +1,12 @@
+{
+  "node": 1,
+  "sourceCommit": "b95d968840b3260370fe183db17648dc924e738a",
+  "sourceBase": "68fcc1e0c3804e6200aaa3a83eb419761a274062",
+  "readbackStatus": "programmed_verified",
+  "product": {
+    "version": "2.0.5-dev-pcb1.4",
+    "sha256": "0db37a850048acf57bb96c8f0ce95c691a0a2f7807b03c6639b6f2c0f482818c",
+    "bytes": 109376
+  },
+  "flashSequence": 11
+}

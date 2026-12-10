@@ -1,0 +1,618 @@
+{
+  "priorElfSha256": "d5294805fb29eb66cc0e6ae5fc787006501fa1ffaaa5b703e29176cfaad097f7",
+  "candidateElfSha256": "51e72d56a427ed1f45c1d3d85e6502fd1c73f6283c4b6c5d291b899ac833c2a9",
+  "disabledComparison": {
+    "identicalSamples": 330,
+    "fieldsPerSample": 35,
+    "firstApplied": 58
+  },
+  "configurationGate": {
+    "trimOnRejectStatus": 3,
+    "runningEditRejectStatus": 7
+  },
+  "dualAxisAndRelease": [
+    {
+      "candidate": 69,
+      "preDriveMs": 15,
+      "nodeStartToPwmWriteUs": 9910,
+      "nodePwmWriteToAppliedUs": 5000,
+      "gmrOnlySamples": 45,
+      "pwmTransitions": [
+        [
+          302,
+          0
+        ],
+        [
+          316,
+          69
+        ],
+        [
+          385,
+          64
+        ],
+        [
+          390,
+          59
+        ],
+        [
+          420,
+          54
+        ],
+        [
+          485,
+          53
+        ]
+      ],
+      "phases": [
+        [
+          302,
+          0,
+          0,
+          0
+        ],
+        [
+          305,
+          1,
+          0,
+          0
+        ],
+        [
+          320,
+          2,
+          0,
+          69
+        ],
+        [
+          385,
+          3,
+          1,
+          64
+        ],
+        [
+          395,
+          4,
+          1,
+          59
+        ]
+      ],
+      "handoffDuty": 59,
+      "lastBeforeStop": 53,
+      "diagnosticPhaseCounts": [
+        [
+          1,
+          0,
+          3
+        ],
+        [
+          2,
+          0,
+          13
+        ],
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          4,
+          1,
+          54
+        ]
+      ]
+    },
+    {
+      "candidate": 75,
+      "preDriveMs": 15,
+      "nodeStartToPwmWriteUs": 9910,
+      "nodePwmWriteToAppliedUs": 5000,
+      "gmrOnlySamples": 45,
+      "pwmTransitions": [
+        [
+          302,
+          0
+        ],
+        [
+          316,
+          75
+        ],
+        [
+          385,
+          70
+        ],
+        [
+          390,
+          65
+        ],
+        [
+          395,
+          60
+        ],
+        [
+          420,
+          55
+        ],
+        [
+          485,
+          54
+        ]
+      ],
+      "phases": [
+        [
+          302,
+          0,
+          0,
+          0
+        ],
+        [
+          305,
+          1,
+          0,
+          0
+        ],
+        [
+          320,
+          2,
+          0,
+          75
+        ],
+        [
+          385,
+          3,
+          1,
+          70
+        ],
+        [
+          400,
+          4,
+          1,
+          60
+        ]
+      ],
+      "handoffDuty": 60,
+      "lastBeforeStop": 54,
+      "diagnosticPhaseCounts": [
+        [
+          1,
+          0,
+          3
+        ],
+        [
+          2,
+          0,
+          13
+        ],
+        [
+          3,
+          1,
+          3
+        ],
+        [
+          4,
+          1,
+          53
+        ]
+      ]
+    }
+  ],
+  "unconfirmedMotion": {
+    "gmrOnly": {
+      "phases": [
+        [
+          302,
+          0,
+          0,
+          0
+        ],
+        [
+          305,
+          1,
+          0,
+          0
+        ],
+        [
+          320,
+          2,
+          0,
+          75
+        ],
+        [
+          440,
+          3,
+          2,
+          70
+        ],
+        [
+          455,
+          4,
+          2,
+          60
+        ]
+      ],
+      "timeToTimeoutMs": 124
+    },
+    "mtOnly": {
+      "phases": [
+        [
+          302,
+          0,
+          0,
+          0
+        ],
+        [
+          305,
+          1,
+          0,
+          0
+        ],
+        [
+          320,
+          2,
+          0,
+          75
+        ],
+        [
+          440,
+          3,
+          2,
+          70
+        ],
+        [
+          455,
+          4,
+          2,
+          60
+        ]
+      ],
+      "timeToTimeoutMs": 124
+    },
+    "measuredSpeedWithoutCounts": {
+      "phases": [
+        [
+          302,
+          0,
+          0,
+          0
+        ],
+        [
+          305,
+          1,
+          0,
+          0
+        ],
+        [
+          320,
+          2,
+          0,
+          75
+        ],
+        [
+          440,
+          3,
+          2,
+          70
+        ],
+        [
+          460,
+          4,
+          2,
+          55
+        ]
+      ],
+      "timeToTimeoutMs": 124
+    }
+  },
+  "lostProgress": {
+    "pwmTransitions": [
+      [
+        302,
+        0
+      ],
+      [
+        316,
+        75
+      ],
+      [
+        345,
+        70
+      ],
+      [
+        350,
+        65
+      ],
+      [
+        355,
+        60
+      ],
+      [
+        360,
+        55
+      ],
+      [
+        365,
+        50
+      ],
+      [
+        370,
+        45
+      ],
+      [
+        375,
+        40
+      ]
+    ],
+    "phases": [
+      [
+        302,
+        0,
+        0,
+        0
+      ],
+      [
+        305,
+        1,
+        0,
+        0
+      ],
+      [
+        320,
+        2,
+        0,
+        75
+      ],
+      [
+        345,
+        3,
+        1,
+        70
+      ],
+      [
+        365,
+        3,
+        3,
+        50
+      ],
+      [
+        380,
+        4,
+        3,
+        40
+      ]
+    ]
+  },
+  "outsidePilotScope": {
+    "target-10000": {
+      "pwmTransitions": [
+        [
+          302,
+          0
+        ],
+        [
+          316,
+          -59
+        ]
+      ]
+    },
+    "target20000": {
+      "pwmTransitions": [
+        [
+          302,
+          0
+        ],
+        [
+          316,
+          92
+        ]
+      ]
+    },
+    "zeroStartThenPositive": {
+      "pwmTransitions": [
+        [
+          331,
+          0
+        ],
+        [
+          396,
+          58
+        ]
+      ]
+    }
+  },
+  "aborts": {
+    "STOP": {
+      "pwmTransitions": [
+        [
+          347,
+          0
+        ]
+      ],
+      "phases": [
+        [
+          347,
+          0,
+          0,
+          0
+        ]
+      ],
+      "fault": 0
+    },
+    "ESTOP": {
+      "pwmTransitions": [
+        [
+          347,
+          0
+        ]
+      ],
+      "phases": [
+        [
+          347,
+          0,
+          0,
+          0
+        ]
+      ],
+      "fault": 0
+    },
+    "zero": {
+      "pwmTransitions": [
+        [
+          347,
+          0
+        ]
+      ],
+      "phases": [
+        [
+          347,
+          0,
+          0,
+          0
+        ]
+      ],
+      "fault": 0
+    },
+    "reverse": {
+      "pwmTransitions": [
+        [
+          347,
+          0
+        ]
+      ],
+      "phases": [
+        [
+          347,
+          0,
+          0,
+          0
+        ]
+      ],
+      "fault": 0
+    },
+    "changedReference": {
+      "pwmTransitions": [
+        [
+          347,
+          75
+        ]
+      ],
+      "phases": [
+        [
+          347,
+          2,
+          0,
+          75
+        ],
+        [
+          350,
+          4,
+          4,
+          75
+        ]
+      ],
+      "fault": 0
+    },
+    "invalidMT": {
+      "pwmTransitions": [
+        [
+          347,
+          75
+        ],
+        [
+          350,
+          0
+        ]
+      ],
+      "phases": [
+        [
+          347,
+          2,
+          0,
+          75
+        ],
+        [
+          350,
+          0,
+          0,
+          0
+        ]
+      ],
+      "fault": 8
+    },
+    "stale": {
+      "pwmTransitions": [
+        [
+          347,
+          75
+        ],
+        [
+          375,
+          0
+        ]
+      ],
+      "phases": [
+        [
+          347,
+          2,
+          0,
+          75
+        ],
+        [
+          375,
+          0,
+          0,
+          0
+        ]
+      ],
+      "fault": 3
+    },
+    "leaseExpiry": {
+      "pwmTransitions": [
+        [
+          347,
+          75
+        ],
+        [
+          440,
+          70
+        ],
+        [
+          445,
+          65
+        ],
+        [
+          450,
+          60
+        ],
+        [
+          601,
+          0
+        ]
+      ],
+      "phases": [
+        [
+          347,
+          2,
+          0,
+          75
+        ],
+        [
+          440,
+          3,
+          2,
+          70
+        ],
+        [
+          455,
+          4,
+          2,
+          60
+        ],
+        [
+          601,
+          0,
+          0,
+          0
+        ]
+      ],
+      "fault": 2
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "trial": "forward-180-pwm69",
+  "actualStartAngleDeg": 181.812744140625,
+  "dutyPermille": 69,
+  "effectivePulseMs": 344.48,
+  "validDrivenSamples": 17,
+  "rawSamplePeriodMs": 20.0,
+  "firstGmrForwardDetectionMs": 14.812,
+  "firstMtForwardDetectionMs": 34.878,
+  "response": "sustained",
+  "sustained32": {
+    "started": true,
+    "first_progress_ms": 14.812,
+    "confirmed_ms": 94.878,
+    "output_progress_counts": 253,
+    "motor_progress_counts": 486
+  },
+  "sustained46": {
+    "started": true,
+    "first_progress_ms": 14.812,
+    "confirmed_ms": 94.878,
+    "output_progress_counts": 253,
+    "motor_progress_counts": 486
+  },
+  "minimumMtForwardCountsFirst100ms": 0,
+  "peakOutputRpmDuringPulse": 16.582,
+  "peakMotorEquivalentRpmDuringPulse": 16.324221564146725,
+  "gmrOriginModuloRevCounts": 1936,
+  "checkpoints": {
+    "50": {
+      "sampleMs": 34.878,
+      "gmrForwardCounts": 103,
+      "mtForwardCounts": 25,
+      "gmrEquivalentMinusMtCounts": 34.741958095184145
+    },
+    "100": {
+      "sampleMs": 94.878,
+      "gmrForwardCounts": 509,
+      "mtForwardCounts": 255,
+      "gmrEquivalentMinusMtCounts": 40.22967641212358
+    },
+    "200": {
+      "sampleMs": 194.878,
+      "gmrForwardCounts": 1799,
+      "mtForwardCounts": 1022,
+      "gmrEquivalentMinusMtCounts": 21.454200128507637
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "status": "verified",
+  "hostUtcMs": 1796894623617.018,
+  "requestId": 61,
+  "state": {
+    "now_ms": 3624464,
+    "motion_id": 77,
+    "ready": 1,
+    "running": 0,
+    "stop_pending": 0,
+    "trip": 0,
+    "valid": 3,
+    "speed_valid": 3,
+    "left_count": -86,
+    "right_count": 137285,
+    "left_mrpm": 0,
+    "right_mrpm": 0,
+    "left_target_mrpm": 0,
+    "right_target_mrpm": 0,
+    "left_position_ms": 3624458,
+    "right_position_ms": 3624460,
+    "left_speed_ms": 3624458,
+    "right_speed_ms": 3624460,
+    "left_sample_us": 3624524090,
+    "right_sample_us": 2162879033,
+    "left_fault": 0,
+    "right_fault": 0
+  }
+}

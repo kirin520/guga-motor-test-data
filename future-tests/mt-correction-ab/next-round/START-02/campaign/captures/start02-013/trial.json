@@ -1,0 +1,60 @@
+{
+  "id": "startup-forward",
+  "phase": "measurement",
+  "condition": "B",
+  "direction": 1,
+  "trace_event": "start",
+  "platforms": [
+    {
+      "targetRpm": 10,
+      "durationMs": 5000
+    }
+  ],
+  "targets": [
+    {
+      "sequence": 1,
+      "revPerMin": 10,
+      "sendHostMs": 1796893700027.7507,
+      "txAckHostMs": 1796893700047.437
+    }
+  ],
+  "startedAt": "2026-12-10T09:08:09.544864+00:00",
+  "node": 1,
+  "firmware": "2.0.5-dev-pcb1.4",
+  "commit": "b95d968840b3260370fe183db17648dc924e738a",
+  "busVoltageV": null,
+  "motorTemperatureC": null,
+  "status": "complete",
+  "verifiedStateProtocol": true,
+  "initialMtCount": 63036,
+  "startAckHostMs": 1796893700088.2185,
+  "pingCount": 57,
+  "wheelSamples": 620,
+  "wheelCaptureDropped": 0,
+  "diagnosticSamples": 142,
+  "diagnosticSpanUs": 2710329,
+  "diagnosticMaxLogGapUs": 55123,
+  "diagnosticTriggerMode": 1,
+  "diagnosticMissingDriveEvents": [],
+  "timing": [
+    {
+      "index": 51,
+      "sequence": 1,
+      "kind": 1,
+      "result": 0,
+      "sofUs": 1239368473,
+      "acceptUs": 1239368600
+    },
+    {
+      "index": 52,
+      "sequence": 0,
+      "kind": 2,
+      "result": 2,
+      "sofUs": 1244439012,
+      "acceptUs": 1244439377,
+      "pwmUs": 1244439411
+    }
+  ],
+  "restoredMtTrim": 0,
+  "endedAt": "2026-12-10T09:09:28.133057+00:00"
+}

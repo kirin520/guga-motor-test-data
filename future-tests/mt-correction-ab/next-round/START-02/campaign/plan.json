@@ -1,0 +1,323 @@
+{
+  "schema": "guga.motor_node.start02.v1",
+  "node": 1,
+  "firmware": "2.0.5-dev-pcb1.4",
+  "sourceCommit": "b95d968840b3260370fe183db17648dc924e738a",
+  "binarySha256": "0db37a850048acf57bb96c8f0ce95c691a0a2f7807b03c6639b6f2c0f482818c",
+  "mt": "off",
+  "flashSequence": 11,
+  "nominalAngleToleranceDeg": 5,
+  "maxPairAngleGapDeg": 2,
+  "trials": [
+    {
+      "id": "start02-001",
+      "stage": "pilot",
+      "block": "pilot-180-01",
+      "angleDeg": 180,
+      "arm": "B",
+      "startupDuty": 0,
+      "targetRpm": 10,
+      "durationMs": 5000
+    },
+    {
+      "id": "start02-002",
+      "stage": "pilot",
+      "block": "pilot-180-01",
+      "angleDeg": 180,
+      "arm": "S69",
+      "startupDuty": 69,
+      "targetRpm": 10,
+      "durationMs": 5000
+    },
+    {
+      "id": "start02-003",
+      "stage": "pilot",
+      "block": "pilot-180-01",
+      "angleDeg": 180,
+      "arm": "S75",
+      "startupDuty": 75,
+      "targetRpm": 10,
+      "durationMs": 5000
+    },
+    {
+      "id": "start02-004",
+      "stage": "pilot",
+      "block": "pilot-180-01",
+      "angleDeg": 180,
+      "arm": "B",
+      "startupDuty": 0,
+      "targetRpm": 10,
+      "durationMs": 5000
+    },
+    {
+      "id": "start02-005",
+      "stage": "comparison",
+      "block": "comparison-000-01",
+      "angleDeg": 0,
+      "arm": "B",
+      "startupDuty": 0,
+      "targetRpm": 10,
+      "durationMs": 5000
+    },
+    {
+      "id": "start02-006",
+      "stage": "comparison",
+      "block": "comparison-000-01",
+      "angleDeg": 0,
+      "arm": "S69",
+      "startupDuty": 69,
+      "targetRpm": 10,
+      "durationMs": 5000
+    },
+    {
+      "id": "start02-007",
+      "stage": "comparison",
+      "block": "comparison-000-01",
+      "angleDeg": 0,
+      "arm": "S75",
+      "startupDuty": 75,
+      "targetRpm": 10,
+      "durationMs": 5000
+    },
+    {
+      "id": "start02-008",
+      "stage": "comparison",
+      "block": "comparison-090-01",
+      "angleDeg": 90,
+      "arm": "S75",
+      "startupDuty": 75,
+      "targetRpm": 10,
+      "durationMs": 5000
+    },
+    {
+      "id": "start02-009",
+      "stage": "comparison",
+      "block": "comparison-090-01",
+      "angleDeg": 90,
+      "arm": "S69",
+      "startupDuty": 69,
+      "targetRpm": 10,
+      "durationMs": 5000
+    },
+    {
+      "id": "start02-010",
+      "stage": "comparison",
+      "block": "comparison-090-01",
+      "angleDeg": 90,
+      "arm": "B",
+      "startupDuty": 0,
+      "targetRpm": 10,
+      "durationMs": 5000
+    },
+    {
+      "id": "start02-011",
+      "stage": "comparison",
+      "block": "comparison-180-01",
+      "angleDeg": 180,
+      "arm": "S75",
+      "startupDuty": 75,
+      "targetRpm": 10,
+      "durationMs": 5000
+    },
+    {
+      "id": "start02-012",
+      "stage": "comparison",
+      "block": "comparison-180-01",
+      "angleDeg": 180,
+      "arm": "B",
+      "startupDuty": 0,
+      "targetRpm": 10,
+      "durationMs": 5000
+    },
+    {
+      "id": "start02-013",
+      "stage": "comparison",
+      "block": "comparison-180-01",
+      "angleDeg": 180,
+      "arm": "S69",
+      "startupDuty": 69,
+      "targetRpm": 10,
+      "durationMs": 5000
+    },
+    {
+      "id": "start02-014",
+      "stage": "comparison",
+      "block": "comparison-090-02",
+      "angleDeg": 90,
+      "arm": "S69",
+      "startupDuty": 69,
+      "targetRpm": 10,
+      "durationMs": 5000
+    },
+    {
+      "id": "start02-015",
+      "stage": "comparison",
+      "block": "comparison-090-02",
+      "angleDeg": 90,
+      "arm": "B",
+      "startupDuty": 0,
+      "targetRpm": 10,
+      "durationMs": 5000
+    },
+    {
+      "id": "start02-016",
+      "stage": "comparison",
+      "block": "comparison-090-02",
+      "angleDeg": 90,
+      "arm": "S75",
+      "startupDuty": 75,
+      "targetRpm": 10,
+      "durationMs": 5000
+    },
+    {
+      "id": "start02-017",
+      "stage": "comparison",
+      "block": "comparison-180-02",
+      "angleDeg": 180,
+      "arm": "B",
+      "startupDuty": 0,
+      "targetRpm": 10,
+      "durationMs": 5000
+    },
+    {
+      "id": "start02-018",
+      "stage": "comparison",
+      "block": "comparison-180-02",
+      "angleDeg": 180,
+      "arm": "S69",
+      "startupDuty": 69,
+      "targetRpm": 10,
+      "durationMs": 5000
+    },
+    {
+      "id": "start02-019",
+      "stage": "comparison",
+      "block": "comparison-180-02",
+      "angleDeg": 180,
+      "arm": "S75",
+      "startupDuty": 75,
+      "targetRpm": 10,
+      "durationMs": 5000
+    },
+    {
+      "id": "start02-020",
+      "stage": "comparison",
+      "block": "comparison-000-02",
+      "angleDeg": 0,
+      "arm": "S69",
+      "startupDuty": 69,
+      "targetRpm": 10,
+      "durationMs": 5000
+    },
+    {
+      "id": "start02-021",
+      "stage": "comparison",
+      "block": "comparison-000-02",
+      "angleDeg": 0,
+      "arm": "S75",
+      "startupDuty": 75,
+      "targetRpm": 10,
+      "durationMs": 5000
+    },
+    {
+      "id": "start02-022",
+      "stage": "comparison",
+      "block": "comparison-000-02",
+      "angleDeg": 0,
+      "arm": "B",
+      "startupDuty": 0,
+      "targetRpm": 10,
+      "durationMs": 5000
+    },
+    {
+      "id": "start02-023",
+      "stage": "comparison",
+      "block": "comparison-180-03",
+      "angleDeg": 180,
+      "arm": "S69",
+      "startupDuty": 69,
+      "targetRpm": 10,
+      "durationMs": 5000
+    },
+    {
+      "id": "start02-024",
+      "stage": "comparison",
+      "block": "comparison-180-03",
+      "angleDeg": 180,
+      "arm": "S75",
+      "startupDuty": 75,
+      "targetRpm": 10,
+      "durationMs": 5000
+    },
+    {
+      "id": "start02-025",
+      "stage": "comparison",
+      "block": "comparison-180-03",
+      "angleDeg": 180,
+      "arm": "B",
+      "startupDuty": 0,
+      "targetRpm": 10,
+      "durationMs": 5000
+    },
+    {
+      "id": "start02-026",
+      "stage": "comparison",
+      "block": "comparison-000-03",
+      "angleDeg": 0,
+      "arm": "S75",
+      "startupDuty": 75,
+      "targetRpm": 10,
+      "durationMs": 5000
+    },
+    {
+      "id": "start02-027",
+      "stage": "comparison",
+      "block": "comparison-000-03",
+      "angleDeg": 0,
+      "arm": "B",
+      "startupDuty": 0,
+      "targetRpm": 10,
+      "durationMs": 5000
+    },
+    {
+      "id": "start02-028",
+      "stage": "comparison",
+      "block": "comparison-000-03",
+      "angleDeg": 0,
+      "arm": "S69",
+      "startupDuty": 69,
+      "targetRpm": 10,
+      "durationMs": 5000
+    },
+    {
+      "id": "start02-029",
+      "stage": "comparison",
+      "block": "comparison-090-03",
+      "angleDeg": 90,
+      "arm": "B",
+      "startupDuty": 0,
+      "targetRpm": 10,
+      "durationMs": 5000
+    },
+    {
+      "id": "start02-030",
+      "stage": "comparison",
+      "block": "comparison-090-03",
+      "angleDeg": 90,
+      "arm": "S75",
+      "startupDuty": 75,
+      "targetRpm": 10,
+      "durationMs": 5000
+    },
+    {
+      "id": "start02-031",
+      "stage": "comparison",
+      "block": "comparison-090-03",
+      "angleDeg": 90,
+      "arm": "S69",
+      "startupDuty": 69,
+      "targetRpm": 10,
+      "durationMs": 5000
+    }
+  ]
+}

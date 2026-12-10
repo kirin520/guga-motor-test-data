@@ -1,0 +1,1745 @@
+{
+  "productSha256": "0db37a850048acf57bb96c8f0ce95c691a0a2f7807b03c6639b6f2c0f482818c",
+  "completedAudited": 31,
+  "feedbackFrames": 19098,
+  "maxFeedbackGapUs": 15002,
+  "diagnosticRows": 4402,
+  "diagnosticWords": 101246,
+  "controlIssueCount": 0,
+  "batchStatusCounts": {
+    "verified": 10
+  },
+  "angleMismatches": [],
+  "candidatePerformanceAboveTarget": [
+    {
+      "trial": "start02-031",
+      "arm": "S69",
+      "sustainedMotionUs": 2929424100,
+      "appliedToSustainedMs": 715.075,
+      "canPeakRpmFirst2s": 16.899,
+      "peakSampleUs": 2929604033,
+      "peakAfterAppliedMs": 895.008
+    }
+  ],
+  "errors": [],
+  "pendingOrExcluded": [],
+  "maxBlockAngleGaps": [
+    {
+      "block": "pilot-180-01",
+      "degrees": 0.977783203125,
+      "captures": [
+        "start02-001",
+        "start02-002"
+      ]
+    },
+    {
+      "block": "comparison-000-01",
+      "degrees": 1.77978515625,
+      "captures": [
+        "start02-006",
+        "start02-007"
+      ]
+    },
+    {
+      "block": "comparison-090-01",
+      "degrees": 0.889892578125,
+      "captures": [
+        "start02-008",
+        "start02-010"
+      ]
+    },
+    {
+      "block": "comparison-180-01",
+      "degrees": 0.15380859375,
+      "captures": [
+        "start02-011",
+        "start02-012"
+      ]
+    },
+    {
+      "block": "comparison-090-02",
+      "degrees": 0.54931640625,
+      "captures": [
+        "start02-014",
+        "start02-016"
+      ]
+    },
+    {
+      "block": "comparison-180-02",
+      "degrees": 0.85693359375,
+      "captures": [
+        "start02-018",
+        "start02-019"
+      ]
+    },
+    {
+      "block": "comparison-000-02",
+      "degrees": 1.944580078125,
+      "captures": [
+        "start02-021",
+        "start02-022"
+      ]
+    },
+    {
+      "block": "comparison-180-03",
+      "degrees": 1.2744140625,
+      "captures": [
+        "start02-023",
+        "start02-025"
+      ]
+    },
+    {
+      "block": "comparison-000-03",
+      "degrees": 1.812744140625,
+      "captures": [
+        "start02-026",
+        "start02-027"
+      ]
+    },
+    {
+      "block": "comparison-090-03",
+      "degrees": 1.8896484375,
+      "captures": [
+        "start02-029",
+        "start02-031"
+      ]
+    }
+  ],
+  "batchRestoration": [
+    {
+      "batch": "20261210T084808-885769Z",
+      "before": {
+        "leftMilliRpm": 0,
+        "rightMilliRpm": 0
+      },
+      "restored": {
+        "leftMilliRpm": 0,
+        "rightMilliRpm": 0
+      },
+      "status": "verified"
+    },
+    {
+      "batch": "20261210T085456-070288Z",
+      "before": {
+        "leftMilliRpm": 0,
+        "rightMilliRpm": 0
+      },
+      "restored": {
+        "leftMilliRpm": 0,
+        "rightMilliRpm": 0
+      },
+      "status": "verified"
+    },
+    {
+      "batch": "20261210T090012-713344Z",
+      "before": {
+        "leftMilliRpm": 0,
+        "rightMilliRpm": 0
+      },
+      "restored": {
+        "leftMilliRpm": 0,
+        "rightMilliRpm": 0
+      },
+      "status": "verified"
+    },
+    {
+      "batch": "20261210T090459-180385Z",
+      "before": {
+        "leftMilliRpm": 0,
+        "rightMilliRpm": 0
+      },
+      "restored": {
+        "leftMilliRpm": 0,
+        "rightMilliRpm": 0
+      },
+      "status": "verified"
+    },
+    {
+      "batch": "20261210T090939-347514Z",
+      "before": {
+        "leftMilliRpm": 0,
+        "rightMilliRpm": 0
+      },
+      "restored": {
+        "leftMilliRpm": 0,
+        "rightMilliRpm": 0
+      },
+      "status": "verified"
+    },
+    {
+      "batch": "20261210T091421-530476Z",
+      "before": {
+        "leftMilliRpm": 0,
+        "rightMilliRpm": 0
+      },
+      "restored": {
+        "leftMilliRpm": 0,
+        "rightMilliRpm": 0
+      },
+      "status": "verified"
+    },
+    {
+      "batch": "20261210T091902-217493Z",
+      "before": {
+        "leftMilliRpm": 0,
+        "rightMilliRpm": 0
+      },
+      "restored": {
+        "leftMilliRpm": 0,
+        "rightMilliRpm": 0
+      },
+      "status": "verified"
+    },
+    {
+      "batch": "20261210T092343-568170Z",
+      "before": {
+        "leftMilliRpm": 0,
+        "rightMilliRpm": 0
+      },
+      "restored": {
+        "leftMilliRpm": 0,
+        "rightMilliRpm": 0
+      },
+      "status": "verified"
+    },
+    {
+      "batch": "20261210T092825-321677Z",
+      "before": {
+        "leftMilliRpm": 0,
+        "rightMilliRpm": 0
+      },
+      "restored": {
+        "leftMilliRpm": 0,
+        "rightMilliRpm": 0
+      },
+      "status": "verified"
+    },
+    {
+      "batch": "20261210T093306-831285Z",
+      "before": {
+        "leftMilliRpm": 0,
+        "rightMilliRpm": 0
+      },
+      "restored": {
+        "leftMilliRpm": 0,
+        "rightMilliRpm": 0
+      },
+      "status": "verified"
+    }
+  ],
+  "records": [
+    {
+      "trial": "start02-001",
+      "path": "start02-001",
+      "arm": "B",
+      "block": "pilot-180-01",
+      "actualInitialAngleDeg": 179.066162109375,
+      "feedbackFrames": 619,
+      "maxFeedbackGapUs": 15002,
+      "diagnosticRows": 142,
+      "diagnosticWords": 3266,
+      "diagnosticErrorReplies": [],
+      "busVoltageV": null,
+      "control": {
+        "phaseCounts": {
+          "0": 142
+        },
+        "phaseStartMs": {},
+        "firstApplied": 58,
+        "taperDropsPermille": [],
+        "progressAtFirstDualAxis": null,
+        "handoff": null,
+        "issues": []
+      },
+      "performance": {
+        "sustainedMotionUs": 55974101,
+        "appliedToSustainedMs": 794.072,
+        "canPeakRpmFirst2s": 17.554,
+        "peakSampleUs": 56114032,
+        "peakAfterAppliedMs": 934.003
+      }
+    },
+    {
+      "trial": "start02-002",
+      "path": "start02-002",
+      "arm": "S69",
+      "block": "pilot-180-01",
+      "actualInitialAngleDeg": 178.08837890625,
+      "feedbackFrames": 613,
+      "maxFeedbackGapUs": 15002,
+      "diagnosticRows": 142,
+      "diagnosticWords": 3266,
+      "diagnosticErrorReplies": [],
+      "busVoltageV": null,
+      "control": {
+        "phaseCounts": {
+          "1": 3,
+          "2": 15,
+          "3": 3,
+          "4": 121
+        },
+        "phaseStartMs": {
+          "1": -10.808,
+          "2": 4.271,
+          "3": 79.337,
+          "4": 94.406
+        },
+        "firstApplied": 69,
+        "taperDropsPermille": [
+          5,
+          5,
+          5
+        ],
+        "progressAtFirstDualAxis": {
+          "sampleIntervals": 5,
+          "mtCounts": 64,
+          "atMs": 79.337
+        },
+        "handoff": {
+          "afterAppliedMs": 94.406,
+          "controlUs": 150094433,
+          "reason": 1,
+          "previousApplied": 54,
+          "controllerRequest": 54,
+          "driverRequest": 54,
+          "applied": 54,
+          "piIntegralBefore": 0.0,
+          "piIntegralAt": 1.885284423828125,
+          "nextControlApplied": 53
+        },
+        "issues": []
+      },
+      "performance": {
+        "sustainedMotionUs": 150074032,
+        "appliedToSustainedMs": 74.005,
+        "canPeakRpmFirst2s": 11.095,
+        "peakSampleUs": 150954103,
+        "peakAfterAppliedMs": 954.076
+      }
+    },
+    {
+      "trial": "start02-003",
+      "path": "start02-003",
+      "arm": "S75",
+      "block": "pilot-180-01",
+      "actualInitialAngleDeg": 178.9892578125,
+      "feedbackFrames": 613,
+      "maxFeedbackGapUs": 15002,
+      "diagnosticRows": 142,
+      "diagnosticWords": 3266,
+      "diagnosticErrorReplies": [],
+      "busVoltageV": null,
+      "control": {
+        "phaseCounts": {
+          "1": 3,
+          "2": 6,
+          "3": 4,
+          "4": 129
+        },
+        "phaseStartMs": {
+          "1": -10.775,
+          "2": 4.163,
+          "3": 34.332,
+          "4": 54.404
+        },
+        "firstApplied": 75,
+        "taperDropsPermille": [
+          4,
+          5,
+          4,
+          5
+        ],
+        "progressAtFirstDualAxis": {
+          "sampleIntervals": 6,
+          "mtCounts": 49,
+          "atMs": 34.332
+        },
+        "handoff": {
+          "afterAppliedMs": 54.404,
+          "controlUs": 243664430,
+          "reason": 1,
+          "previousApplied": 57,
+          "controllerRequest": 57,
+          "driverRequest": 57,
+          "applied": 57,
+          "piIntegralBefore": 0.0,
+          "piIntegralAt": 1.633941650390625,
+          "nextControlApplied": 57
+        },
+        "issues": []
+      },
+      "performance": {
+        "sustainedMotionUs": 243634101,
+        "appliedToSustainedMs": 24.075,
+        "canPeakRpmFirst2s": 11.315,
+        "peakSampleUs": 244554033,
+        "peakAfterAppliedMs": 944.007
+      }
+    },
+    {
+      "trial": "start02-004",
+      "path": "start02-004",
+      "arm": "B",
+      "block": "pilot-180-01",
+      "actualInitialAngleDeg": 179.000244140625,
+      "feedbackFrames": 612,
+      "maxFeedbackGapUs": 15002,
+      "diagnosticRows": 142,
+      "diagnosticWords": 3266,
+      "diagnosticErrorReplies": [],
+      "busVoltageV": null,
+      "control": {
+        "phaseCounts": {
+          "0": 142
+        },
+        "phaseStartMs": {},
+        "firstApplied": 58,
+        "taperDropsPermille": [],
+        "progressAtFirstDualAxis": null,
+        "handoff": null,
+        "issues": []
+      },
+      "performance": {
+        "sustainedMotionUs": 336804103,
+        "appliedToSustainedMs": 704.074,
+        "canPeakRpmFirst2s": 15.955,
+        "peakSampleUs": 336954100,
+        "peakAfterAppliedMs": 854.071
+      }
+    },
+    {
+      "trial": "start02-005",
+      "path": "start02-005",
+      "arm": "B",
+      "block": "comparison-000-01",
+      "actualInitialAngleDeg": 358.41796875,
+      "feedbackFrames": 618,
+      "maxFeedbackGapUs": 15002,
+      "diagnosticRows": 142,
+      "diagnosticWords": 3266,
+      "diagnosticErrorReplies": [],
+      "busVoltageV": null,
+      "control": {
+        "phaseCounts": {
+          "0": 142
+        },
+        "phaseStartMs": {},
+        "firstApplied": 58,
+        "taperDropsPermille": [],
+        "progressAtFirstDualAxis": null,
+        "handoff": null,
+        "issues": []
+      },
+      "performance": {
+        "sustainedMotionUs": 465929032,
+        "appliedToSustainedMs": 979.007,
+        "canPeakRpmFirst2s": 22.888,
+        "peakSampleUs": 466074100,
+        "peakAfterAppliedMs": 1124.075
+      }
+    },
+    {
+      "trial": "start02-006",
+      "path": "start02-006",
+      "arm": "S69",
+      "block": "comparison-000-01",
+      "actualInitialAngleDeg": 357.769775390625,
+      "feedbackFrames": 620,
+      "maxFeedbackGapUs": 15002,
+      "diagnosticRows": 142,
+      "diagnosticWords": 3266,
+      "diagnosticErrorReplies": [],
+      "busVoltageV": null,
+      "control": {
+        "phaseCounts": {
+          "1": 3,
+          "2": 11,
+          "3": 3,
+          "4": 125
+        },
+        "phaseStartMs": {
+          "1": -10.812,
+          "2": 4.212,
+          "3": 59.509,
+          "4": 74.4
+        },
+        "firstApplied": 69,
+        "taperDropsPermille": [
+          5,
+          4,
+          5
+        ],
+        "progressAtFirstDualAxis": {
+          "sampleIntervals": 5,
+          "mtCounts": 60,
+          "atMs": 59.509
+        },
+        "handoff": {
+          "afterAppliedMs": 74.4,
+          "controlUs": 563454429,
+          "reason": 1,
+          "previousApplied": 55,
+          "controllerRequest": 55,
+          "driverRequest": 55,
+          "applied": 55,
+          "piIntegralBefore": 0.0,
+          "piIntegralAt": 2.039947509765625,
+          "nextControlApplied": 53
+        },
+        "issues": []
+      },
+      "performance": {
+        "sustainedMotionUs": 563429216,
+        "appliedToSustainedMs": 49.187,
+        "canPeakRpmFirst2s": 10.848,
+        "peakSampleUs": 564144101,
+        "peakAfterAppliedMs": 764.072
+      }
+    },
+    {
+      "trial": "start02-007",
+      "path": "start02-007",
+      "arm": "S75",
+      "block": "comparison-000-01",
+      "actualInitialAngleDeg": 359.549560546875,
+      "feedbackFrames": 617,
+      "maxFeedbackGapUs": 15002,
+      "diagnosticRows": 142,
+      "diagnosticWords": 3266,
+      "diagnosticErrorReplies": [],
+      "busVoltageV": null,
+      "control": {
+        "phaseCounts": {
+          "1": 2,
+          "2": 13,
+          "3": 5,
+          "4": 122
+        },
+        "phaseStartMs": {
+          "1": -9.905,
+          "2": 0.171,
+          "3": 65.519,
+          "4": 90.4
+        },
+        "firstApplied": 75,
+        "taperDropsPermille": [
+          5,
+          4,
+          5,
+          4,
+          5
+        ],
+        "progressAtFirstDualAxis": {
+          "sampleIntervals": 6,
+          "mtCounts": 66,
+          "atMs": 65.519
+        },
+        "handoff": {
+          "afterAppliedMs": 90.4,
+          "controlUs": 663954427,
+          "reason": 1,
+          "previousApplied": 52,
+          "controllerRequest": 52,
+          "driverRequest": 52,
+          "applied": 52,
+          "piIntegralBefore": 0.0,
+          "piIntegralAt": 2.0613250732421875,
+          "nextControlApplied": 51
+        },
+        "issues": []
+      },
+      "performance": {
+        "sustainedMotionUs": 663919216,
+        "appliedToSustainedMs": 55.189,
+        "canPeakRpmFirst2s": 11.61,
+        "peakSampleUs": 663984100,
+        "peakAfterAppliedMs": 120.073
+      }
+    },
+    {
+      "trial": "start02-008",
+      "path": "start02-008",
+      "arm": "S75",
+      "block": "comparison-090-01",
+      "actualInitialAngleDeg": 91.93359375,
+      "feedbackFrames": 620,
+      "maxFeedbackGapUs": 15002,
+      "diagnosticRows": 142,
+      "diagnosticWords": 3266,
+      "diagnosticErrorReplies": [],
+      "busVoltageV": null,
+      "control": {
+        "phaseCounts": {
+          "1": 2,
+          "2": 13,
+          "3": 5,
+          "4": 122
+        },
+        "phaseStartMs": {
+          "1": -9.904,
+          "2": 0.199,
+          "3": 65.333,
+          "4": 90.514
+        },
+        "firstApplied": 75,
+        "taperDropsPermille": [
+          4,
+          5,
+          4,
+          5,
+          4
+        ],
+        "progressAtFirstDualAxis": {
+          "sampleIntervals": 4,
+          "mtCounts": 67,
+          "atMs": 65.333
+        },
+        "handoff": {
+          "afterAppliedMs": 90.514,
+          "controlUs": 780739541,
+          "reason": 1,
+          "previousApplied": 53,
+          "controllerRequest": 53,
+          "driverRequest": 53,
+          "applied": 53,
+          "piIntegralBefore": 0.0,
+          "piIntegralAt": 3.5047149658203125,
+          "nextControlApplied": 52
+        },
+        "issues": []
+      },
+      "performance": {
+        "sustainedMotionUs": 780709216,
+        "appliedToSustainedMs": 60.189,
+        "canPeakRpmFirst2s": 11.751,
+        "peakSampleUs": 780764100,
+        "peakAfterAppliedMs": 115.073
+      }
+    },
+    {
+      "trial": "start02-009",
+      "path": "start02-009",
+      "arm": "S69",
+      "block": "comparison-090-01",
+      "actualInitialAngleDeg": 92.0654296875,
+      "feedbackFrames": 615,
+      "maxFeedbackGapUs": 15002,
+      "diagnosticRows": 142,
+      "diagnosticWords": 3266,
+      "diagnosticErrorReplies": [],
+      "busVoltageV": null,
+      "control": {
+        "phaseCounts": {
+          "1": 3,
+          "2": 14,
+          "3": 3,
+          "4": 122
+        },
+        "phaseStartMs": {
+          "1": -10.838,
+          "2": 4.301,
+          "3": 74.516,
+          "4": 89.4
+        },
+        "firstApplied": 69,
+        "taperDropsPermille": [
+          5,
+          4,
+          5
+        ],
+        "progressAtFirstDualAxis": {
+          "sampleIntervals": 4,
+          "mtCounts": 70,
+          "atMs": 74.516
+        },
+        "handoff": {
+          "afterAppliedMs": 89.4,
+          "controlUs": 871104427,
+          "reason": 1,
+          "previousApplied": 55,
+          "controllerRequest": 55,
+          "driverRequest": 55,
+          "applied": 55,
+          "piIntegralBefore": 0.0,
+          "piIntegralAt": 3.34429931640625,
+          "nextControlApplied": 54
+        },
+        "issues": []
+      },
+      "performance": {
+        "sustainedMotionUs": 871079216,
+        "appliedToSustainedMs": 64.189,
+        "canPeakRpmFirst2s": 11.159,
+        "peakSampleUs": 872214102,
+        "peakAfterAppliedMs": 1199.075
+      }
+    },
+    {
+      "trial": "start02-010",
+      "path": "start02-010",
+      "arm": "B",
+      "block": "comparison-090-01",
+      "actualInitialAngleDeg": 92.823486328125,
+      "feedbackFrames": 611,
+      "maxFeedbackGapUs": 15002,
+      "diagnosticRows": 142,
+      "diagnosticWords": 3266,
+      "diagnosticErrorReplies": [],
+      "busVoltageV": null,
+      "control": {
+        "phaseCounts": {
+          "0": 142
+        },
+        "phaseStartMs": {},
+        "firstApplied": 58,
+        "taperDropsPermille": [],
+        "progressAtFirstDualAxis": null,
+        "handoff": null,
+        "issues": []
+      },
+      "performance": {
+        "sustainedMotionUs": 959989033,
+        "appliedToSustainedMs": 679.006,
+        "canPeakRpmFirst2s": 15.517,
+        "peakSampleUs": 960199031,
+        "peakAfterAppliedMs": 889.004
+      }
+    },
+    {
+      "trial": "start02-011",
+      "path": "start02-011",
+      "arm": "S75",
+      "block": "comparison-180-01",
+      "actualInitialAngleDeg": 182.449951171875,
+      "feedbackFrames": 614,
+      "maxFeedbackGapUs": 15002,
+      "diagnosticRows": 142,
+      "diagnosticWords": 3266,
+      "diagnosticErrorReplies": [],
+      "busVoltageV": null,
+      "control": {
+        "phaseCounts": {
+          "1": 3,
+          "2": 9,
+          "3": 5,
+          "4": 125
+        },
+        "phaseStartMs": {
+          "1": -10.807,
+          "2": 4.169,
+          "3": 49.513,
+          "4": 74.405
+        },
+        "firstApplied": 75,
+        "taperDropsPermille": [
+          5,
+          4,
+          5,
+          4,
+          4
+        ],
+        "progressAtFirstDualAxis": {
+          "sampleIntervals": 5,
+          "mtCounts": 58,
+          "atMs": 49.513
+        },
+        "handoff": {
+          "afterAppliedMs": 74.405,
+          "controlUs": 1063064430,
+          "reason": 1,
+          "previousApplied": 53,
+          "controllerRequest": 53,
+          "driverRequest": 53,
+          "applied": 53,
+          "piIntegralBefore": 0.0,
+          "piIntegralAt": 2.2924346923828125,
+          "nextControlApplied": 52
+        },
+        "issues": []
+      },
+      "performance": {
+        "sustainedMotionUs": 1063029214,
+        "appliedToSustainedMs": 39.189,
+        "canPeakRpmFirst2s": 11.683,
+        "peakSampleUs": 1063394102,
+        "peakAfterAppliedMs": 404.077
+      }
+    },
+    {
+      "trial": "start02-012",
+      "path": "start02-012",
+      "arm": "B",
+      "block": "comparison-180-01",
+      "actualInitialAngleDeg": 182.603759765625,
+      "feedbackFrames": 621,
+      "maxFeedbackGapUs": 15002,
+      "diagnosticRows": 142,
+      "diagnosticWords": 3266,
+      "diagnosticErrorReplies": [],
+      "busVoltageV": null,
+      "control": {
+        "phaseCounts": {
+          "0": 142
+        },
+        "phaseStartMs": {},
+        "firstApplied": 58,
+        "taperDropsPermille": [],
+        "progressAtFirstDualAxis": null,
+        "handoff": null,
+        "issues": []
+      },
+      "performance": {
+        "sustainedMotionUs": 1152139215,
+        "appliedToSustainedMs": 709.187,
+        "canPeakRpmFirst2s": 16.141,
+        "peakSampleUs": 1152274101,
+        "peakAfterAppliedMs": 844.073
+      }
+    },
+    {
+      "trial": "start02-013",
+      "path": "start02-013",
+      "arm": "S69",
+      "block": "comparison-180-01",
+      "actualInitialAngleDeg": 182.48291015625,
+      "feedbackFrames": 620,
+      "maxFeedbackGapUs": 15002,
+      "diagnosticRows": 142,
+      "diagnosticWords": 3266,
+      "diagnosticErrorReplies": [],
+      "busVoltageV": null,
+      "control": {
+        "phaseCounts": {
+          "1": 3,
+          "2": 11,
+          "3": 3,
+          "4": 125
+        },
+        "phaseStartMs": {
+          "1": -10.807,
+          "2": 4.17,
+          "3": 59.518,
+          "4": 74.335
+        },
+        "firstApplied": 69,
+        "taperDropsPermille": [
+          5,
+          4,
+          4
+        ],
+        "progressAtFirstDualAxis": {
+          "sampleIntervals": 5,
+          "mtCounts": 52,
+          "atMs": 59.518
+        },
+        "handoff": {
+          "afterAppliedMs": 74.335,
+          "controlUs": 1239494360,
+          "reason": 1,
+          "previousApplied": 56,
+          "controllerRequest": 56,
+          "driverRequest": 56,
+          "applied": 56,
+          "piIntegralBefore": 0.0,
+          "piIntegralAt": 2.8969268798828125,
+          "nextControlApplied": 54
+        },
+        "issues": []
+      },
+      "performance": {
+        "sustainedMotionUs": 1239469214,
+        "appliedToSustainedMs": 49.189,
+        "canPeakRpmFirst2s": 11.15,
+        "peakSampleUs": 1239644103,
+        "peakAfterAppliedMs": 224.078
+      }
+    },
+    {
+      "trial": "start02-014",
+      "path": "start02-014",
+      "arm": "S69",
+      "block": "comparison-090-02",
+      "actualInitialAngleDeg": 89.747314453125,
+      "feedbackFrames": 616,
+      "maxFeedbackGapUs": 15002,
+      "diagnosticRows": 142,
+      "diagnosticWords": 3266,
+      "diagnosticErrorReplies": [],
+      "busVoltageV": null,
+      "control": {
+        "phaseCounts": {
+          "1": 2,
+          "2": 8,
+          "3": 2,
+          "4": 130
+        },
+        "phaseStartMs": {
+          "1": -9.805,
+          "2": 0.199,
+          "3": 40.515,
+          "4": 50.517
+        },
+        "firstApplied": 69,
+        "taperDropsPermille": [
+          5,
+          4
+        ],
+        "progressAtFirstDualAxis": {
+          "sampleIntervals": 6,
+          "mtCounts": 51,
+          "atMs": 40.515
+        },
+        "handoff": {
+          "afterAppliedMs": 50.517,
+          "controlUs": 1346429542,
+          "reason": 1,
+          "previousApplied": 60,
+          "controllerRequest": 60,
+          "driverRequest": 60,
+          "applied": 60,
+          "piIntegralBefore": 0.0,
+          "piIntegralAt": 4.1641693115234375,
+          "nextControlApplied": 60
+        },
+        "issues": []
+      },
+      "performance": {
+        "sustainedMotionUs": 1346409218,
+        "appliedToSustainedMs": 30.193,
+        "canPeakRpmFirst2s": 11.678,
+        "peakSampleUs": 1346979032,
+        "peakAfterAppliedMs": 600.007
+      }
+    },
+    {
+      "trial": "start02-015",
+      "path": "start02-015",
+      "arm": "B",
+      "block": "comparison-090-02",
+      "actualInitialAngleDeg": 89.725341796875,
+      "feedbackFrames": 617,
+      "maxFeedbackGapUs": 15002,
+      "diagnosticRows": 142,
+      "diagnosticWords": 3266,
+      "diagnosticErrorReplies": [],
+      "busVoltageV": null,
+      "control": {
+        "phaseCounts": {
+          "0": 142
+        },
+        "phaseStartMs": {},
+        "firstApplied": 58,
+        "taperDropsPermille": [],
+        "progressAtFirstDualAxis": null,
+        "handoff": null,
+        "issues": []
+      },
+      "performance": {
+        "sustainedMotionUs": 1435659217,
+        "appliedToSustainedMs": 640.189,
+        "canPeakRpmFirst2s": 14.509,
+        "peakSampleUs": 1435864102,
+        "peakAfterAppliedMs": 845.074
+      }
+    },
+    {
+      "trial": "start02-016",
+      "path": "start02-016",
+      "arm": "S75",
+      "block": "comparison-090-02",
+      "actualInitialAngleDeg": 89.197998046875,
+      "feedbackFrames": 614,
+      "maxFeedbackGapUs": 15002,
+      "diagnosticRows": 142,
+      "diagnosticWords": 3266,
+      "diagnosticErrorReplies": [],
+      "busVoltageV": null,
+      "control": {
+        "phaseCounts": {
+          "1": 3,
+          "2": 9,
+          "3": 5,
+          "4": 125
+        },
+        "phaseStartMs": {
+          "1": -10.806,
+          "2": 4.472,
+          "3": 49.512,
+          "4": 74.404
+        },
+        "firstApplied": 75,
+        "taperDropsPermille": [
+          5,
+          4,
+          5,
+          4,
+          5
+        ],
+        "progressAtFirstDualAxis": {
+          "sampleIntervals": 4,
+          "mtCounts": 58,
+          "atMs": 49.512
+        },
+        "handoff": {
+          "afterAppliedMs": 74.404,
+          "controlUs": 1522204429,
+          "reason": 1,
+          "previousApplied": 52,
+          "controllerRequest": 52,
+          "driverRequest": 52,
+          "applied": 52,
+          "piIntegralBefore": 0.0,
+          "piIntegralAt": 1.676849365234375,
+          "nextControlApplied": 51
+        },
+        "issues": []
+      },
+      "performance": {
+        "sustainedMotionUs": 1522174099,
+        "appliedToSustainedMs": 44.074,
+        "canPeakRpmFirst2s": 11.202,
+        "peakSampleUs": 1522724100,
+        "peakAfterAppliedMs": 594.075
+      }
+    },
+    {
+      "trial": "start02-017",
+      "path": "start02-017",
+      "arm": "B",
+      "block": "comparison-180-02",
+      "actualInitialAngleDeg": 179.912109375,
+      "feedbackFrames": 611,
+      "maxFeedbackGapUs": 15001,
+      "diagnosticRows": 142,
+      "diagnosticWords": 3266,
+      "diagnosticErrorReplies": [],
+      "busVoltageV": null,
+      "control": {
+        "phaseCounts": {
+          "0": 142
+        },
+        "phaseStartMs": {},
+        "firstApplied": 58,
+        "taperDropsPermille": [],
+        "progressAtFirstDualAxis": null,
+        "handoff": null,
+        "issues": []
+      },
+      "performance": {
+        "sustainedMotionUs": 1626749219,
+        "appliedToSustainedMs": 1019.193,
+        "canPeakRpmFirst2s": 24.816,
+        "peakSampleUs": 1626874100,
+        "peakAfterAppliedMs": 1144.074
+      }
+    },
+    {
+      "trial": "start02-018",
+      "path": "start02-018",
+      "arm": "S69",
+      "block": "comparison-180-02",
+      "actualInitialAngleDeg": 179.1650390625,
+      "feedbackFrames": 611,
+      "maxFeedbackGapUs": 15002,
+      "diagnosticRows": 142,
+      "diagnosticWords": 3266,
+      "diagnosticErrorReplies": [],
+      "busVoltageV": null,
+      "control": {
+        "phaseCounts": {
+          "1": 3,
+          "2": 14,
+          "3": 3,
+          "4": 122
+        },
+        "phaseStartMs": {
+          "1": -10.811,
+          "2": 4.162,
+          "3": 74.396,
+          "4": 89.327
+        },
+        "firstApplied": 69,
+        "taperDropsPermille": [
+          4,
+          4,
+          5
+        ],
+        "progressAtFirstDualAxis": {
+          "sampleIntervals": 4,
+          "mtCounts": 56,
+          "atMs": 74.396
+        },
+        "handoff": {
+          "afterAppliedMs": 89.327,
+          "controlUs": 1714519356,
+          "reason": 1,
+          "previousApplied": 56,
+          "controllerRequest": 56,
+          "driverRequest": 56,
+          "applied": 56,
+          "piIntegralBefore": 0.0,
+          "piIntegralAt": 3.77386474609375,
+          "nextControlApplied": 55
+        },
+        "issues": []
+      },
+      "performance": {
+        "sustainedMotionUs": 1714499217,
+        "appliedToSustainedMs": 69.188,
+        "canPeakRpmFirst2s": 11.708,
+        "peakSampleUs": 1714759033,
+        "peakAfterAppliedMs": 329.004
+      }
+    },
+    {
+      "trial": "start02-019",
+      "path": "start02-019",
+      "arm": "S75",
+      "block": "comparison-180-02",
+      "actualInitialAngleDeg": 180.02197265625,
+      "feedbackFrames": 619,
+      "maxFeedbackGapUs": 15002,
+      "diagnosticRows": 142,
+      "diagnosticWords": 3266,
+      "diagnosticErrorReplies": [],
+      "busVoltageV": null,
+      "control": {
+        "phaseCounts": {
+          "1": 2,
+          "2": 7,
+          "3": 4,
+          "4": 129
+        },
+        "phaseStartMs": {
+          "1": -9.904,
+          "2": 0.199,
+          "3": 35.401,
+          "4": 55.331
+        },
+        "firstApplied": 75,
+        "taperDropsPermille": [
+          4,
+          4,
+          5,
+          5
+        ],
+        "progressAtFirstDualAxis": {
+          "sampleIntervals": 6,
+          "mtCounts": 49,
+          "atMs": 35.401
+        },
+        "handoff": {
+          "afterAppliedMs": 55.331,
+          "controlUs": 1803024358,
+          "reason": 1,
+          "previousApplied": 57,
+          "controllerRequest": 57,
+          "driverRequest": 57,
+          "applied": 57,
+          "piIntegralBefore": 0.0,
+          "piIntegralAt": 1.1522216796875,
+          "nextControlApplied": 57
+        },
+        "issues": []
+      },
+      "performance": {
+        "sustainedMotionUs": 1802994099,
+        "appliedToSustainedMs": 25.072,
+        "canPeakRpmFirst2s": 11.176,
+        "peakSampleUs": 1804184100,
+        "peakAfterAppliedMs": 1215.073
+      }
+    },
+    {
+      "trial": "start02-020",
+      "path": "start02-020",
+      "arm": "S69",
+      "block": "comparison-000-02",
+      "actualInitialAngleDeg": 0.582275390625,
+      "feedbackFrames": 619,
+      "maxFeedbackGapUs": 15002,
+      "diagnosticRows": 142,
+      "diagnosticWords": 3266,
+      "diagnosticErrorReplies": [],
+      "busVoltageV": null,
+      "control": {
+        "phaseCounts": {
+          "1": 3,
+          "2": 12,
+          "3": 3,
+          "4": 124
+        },
+        "phaseStartMs": {
+          "1": -10.907,
+          "2": 4.138,
+          "3": 64.398,
+          "4": 79.514
+        },
+        "firstApplied": 69,
+        "taperDropsPermille": [
+          4,
+          5,
+          4
+        ],
+        "progressAtFirstDualAxis": {
+          "sampleIntervals": 6,
+          "mtCounts": 47,
+          "atMs": 64.398
+        },
+        "handoff": {
+          "afterAppliedMs": 79.514,
+          "controlUs": 1907939544,
+          "reason": 1,
+          "previousApplied": 56,
+          "controllerRequest": 56,
+          "driverRequest": 56,
+          "applied": 56,
+          "piIntegralBefore": 0.0,
+          "piIntegralAt": 4.181488037109375,
+          "nextControlApplied": 55
+        },
+        "issues": []
+      },
+      "performance": {
+        "sustainedMotionUs": 1907919208,
+        "appliedToSustainedMs": 59.178,
+        "canPeakRpmFirst2s": 11.241,
+        "peakSampleUs": 1908494102,
+        "peakAfterAppliedMs": 634.072
+      }
+    },
+    {
+      "trial": "start02-021",
+      "path": "start02-021",
+      "arm": "S75",
+      "block": "comparison-000-02",
+      "actualInitialAngleDeg": 359.36279296875,
+      "feedbackFrames": 616,
+      "maxFeedbackGapUs": 15002,
+      "diagnosticRows": 142,
+      "diagnosticWords": 3266,
+      "diagnosticErrorReplies": [],
+      "busVoltageV": null,
+      "control": {
+        "phaseCounts": {
+          "1": 3,
+          "2": 6,
+          "3": 4,
+          "4": 129
+        },
+        "phaseStartMs": {
+          "1": -10.812,
+          "2": 4.189,
+          "3": 34.398,
+          "4": 54.399
+        },
+        "firstApplied": 75,
+        "taperDropsPermille": [
+          5,
+          5,
+          4,
+          5
+        ],
+        "progressAtFirstDualAxis": {
+          "sampleIntervals": 5,
+          "mtCounts": 50,
+          "atMs": 34.398
+        },
+        "handoff": {
+          "afterAppliedMs": 54.399,
+          "controlUs": 1995064428,
+          "reason": 1,
+          "previousApplied": 56,
+          "controllerRequest": 56,
+          "driverRequest": 56,
+          "applied": 56,
+          "piIntegralBefore": 0.0,
+          "piIntegralAt": 1.52447509765625,
+          "nextControlApplied": 55
+        },
+        "issues": []
+      },
+      "performance": {
+        "sustainedMotionUs": 1995034033,
+        "appliedToSustainedMs": 24.004,
+        "canPeakRpmFirst2s": 10.841,
+        "peakSampleUs": 1995654102,
+        "peakAfterAppliedMs": 644.073
+      }
+    },
+    {
+      "trial": "start02-022",
+      "path": "start02-022",
+      "arm": "B",
+      "block": "comparison-000-02",
+      "actualInitialAngleDeg": 1.307373046875,
+      "feedbackFrames": 621,
+      "maxFeedbackGapUs": 15002,
+      "diagnosticRows": 142,
+      "diagnosticWords": 3266,
+      "diagnosticErrorReplies": [],
+      "busVoltageV": null,
+      "control": {
+        "phaseCounts": {
+          "0": 142
+        },
+        "phaseStartMs": {},
+        "firstApplied": 58,
+        "taperDropsPermille": [],
+        "progressAtFirstDualAxis": null,
+        "handoff": null,
+        "issues": []
+      },
+      "performance": {
+        "sustainedMotionUs": 2084254032,
+        "appliedToSustainedMs": 1110.006,
+        "canPeakRpmFirst2s": 25.539,
+        "peakSampleUs": 2084364100,
+        "peakAfterAppliedMs": 1220.074
+      }
+    },
+    {
+      "trial": "start02-023",
+      "path": "start02-023",
+      "arm": "S69",
+      "block": "comparison-180-03",
+      "actualInitialAngleDeg": 180.02197265625,
+      "feedbackFrames": 618,
+      "maxFeedbackGapUs": 15002,
+      "diagnosticRows": 142,
+      "diagnosticWords": 3266,
+      "diagnosticErrorReplies": [],
+      "busVoltageV": null,
+      "control": {
+        "phaseCounts": {
+          "1": 3,
+          "2": 20,
+          "3": 3,
+          "4": 116
+        },
+        "phaseStartMs": {
+          "1": -10.905,
+          "2": 4.163,
+          "3": 104.429,
+          "4": 119.519
+        },
+        "firstApplied": 69,
+        "taperDropsPermille": [
+          5,
+          5,
+          4
+        ],
+        "progressAtFirstDualAxis": {
+          "sampleIntervals": 3,
+          "mtCounts": 62,
+          "atMs": 104.429
+        },
+        "handoff": {
+          "afterAppliedMs": 119.519,
+          "controlUs": 2189519546,
+          "reason": 1,
+          "previousApplied": 55,
+          "controllerRequest": 55,
+          "driverRequest": 55,
+          "applied": 55,
+          "piIntegralBefore": 0.0,
+          "piIntegralAt": 3.866729736328125,
+          "nextControlApplied": 54
+        },
+        "issues": []
+      },
+      "performance": {
+        "sustainedMotionUs": 2189499032,
+        "appliedToSustainedMs": 99.005,
+        "canPeakRpmFirst2s": 11.47,
+        "peakSampleUs": 2190354100,
+        "peakAfterAppliedMs": 954.073
+      }
+    },
+    {
+      "trial": "start02-024",
+      "path": "start02-024",
+      "arm": "S75",
+      "block": "comparison-180-03",
+      "actualInitialAngleDeg": 178.780517578125,
+      "feedbackFrames": 616,
+      "maxFeedbackGapUs": 15002,
+      "diagnosticRows": 142,
+      "diagnosticWords": 3266,
+      "diagnosticErrorReplies": [],
+      "busVoltageV": null,
+      "control": {
+        "phaseCounts": {
+          "1": 2,
+          "2": 6,
+          "3": 4,
+          "4": 130
+        },
+        "phaseStartMs": {
+          "1": -9.807,
+          "2": 0.199,
+          "3": 30.515,
+          "4": 50.522
+        },
+        "firstApplied": 75,
+        "taperDropsPermille": [
+          5,
+          4,
+          4,
+          4
+        ],
+        "progressAtFirstDualAxis": {
+          "sampleIntervals": 6,
+          "mtCounts": 54,
+          "atMs": 30.515
+        },
+        "handoff": {
+          "afterAppliedMs": 50.522,
+          "controlUs": 2277179547,
+          "reason": 1,
+          "previousApplied": 58,
+          "controllerRequest": 58,
+          "driverRequest": 58,
+          "applied": 58,
+          "piIntegralBefore": 0.0,
+          "piIntegralAt": 3.2356719970703125,
+          "nextControlApplied": 57
+        },
+        "issues": []
+      },
+      "performance": {
+        "sustainedMotionUs": 2277149217,
+        "appliedToSustainedMs": 20.192,
+        "canPeakRpmFirst2s": 11.503,
+        "peakSampleUs": 2278034103,
+        "peakAfterAppliedMs": 905.078
+      }
+    },
+    {
+      "trial": "start02-025",
+      "path": "start02-025",
+      "arm": "B",
+      "block": "comparison-180-03",
+      "actualInitialAngleDeg": 178.74755859375,
+      "feedbackFrames": 615,
+      "maxFeedbackGapUs": 15002,
+      "diagnosticRows": 142,
+      "diagnosticWords": 3266,
+      "diagnosticErrorReplies": [],
+      "busVoltageV": null,
+      "control": {
+        "phaseCounts": {
+          "0": 142
+        },
+        "phaseStartMs": {},
+        "firstApplied": 58,
+        "taperDropsPermille": [],
+        "progressAtFirstDualAxis": null,
+        "handoff": null,
+        "issues": []
+      },
+      "performance": {
+        "sustainedMotionUs": 2365894103,
+        "appliedToSustainedMs": 669.076,
+        "canPeakRpmFirst2s": 14.385,
+        "peakSampleUs": 2366074101,
+        "peakAfterAppliedMs": 849.074
+      }
+    },
+    {
+      "trial": "start02-026",
+      "path": "start02-026",
+      "arm": "S75",
+      "block": "comparison-000-03",
+      "actualInitialAngleDeg": 0.560302734375,
+      "feedbackFrames": 616,
+      "maxFeedbackGapUs": 15002,
+      "diagnosticRows": 142,
+      "diagnosticWords": 3266,
+      "diagnosticErrorReplies": [],
+      "busVoltageV": null,
+      "control": {
+        "phaseCounts": {
+          "1": 3,
+          "2": 6,
+          "3": 4,
+          "4": 129
+        },
+        "phaseStartMs": {
+          "1": -10.809,
+          "2": 4.189,
+          "3": 34.399,
+          "4": 54.4
+        },
+        "firstApplied": 75,
+        "taperDropsPermille": [
+          4,
+          5,
+          4,
+          4
+        ],
+        "progressAtFirstDualAxis": {
+          "sampleIntervals": 5,
+          "mtCounts": 46,
+          "atMs": 34.399
+        },
+        "handoff": {
+          "afterAppliedMs": 54.4,
+          "controlUs": 2470534427,
+          "reason": 1,
+          "previousApplied": 58,
+          "controllerRequest": 58,
+          "driverRequest": 58,
+          "applied": 58,
+          "piIntegralBefore": 0.0,
+          "piIntegralAt": 2.6578216552734375,
+          "nextControlApplied": 57
+        },
+        "issues": []
+      },
+      "performance": {
+        "sustainedMotionUs": 2470509208,
+        "appliedToSustainedMs": 29.181,
+        "canPeakRpmFirst2s": 10.824,
+        "peakSampleUs": 2471704032,
+        "peakAfterAppliedMs": 1224.005
+      }
+    },
+    {
+      "trial": "start02-027",
+      "path": "start02-027",
+      "arm": "B",
+      "block": "comparison-000-03",
+      "actualInitialAngleDeg": 2.373046875,
+      "feedbackFrames": 617,
+      "maxFeedbackGapUs": 15002,
+      "diagnosticRows": 142,
+      "diagnosticWords": 3266,
+      "diagnosticErrorReplies": [],
+      "busVoltageV": null,
+      "control": {
+        "phaseCounts": {
+          "0": 142
+        },
+        "phaseStartMs": {},
+        "firstApplied": 58,
+        "taperDropsPermille": [],
+        "progressAtFirstDualAxis": null,
+        "handoff": null,
+        "issues": []
+      },
+      "performance": {
+        "sustainedMotionUs": 2559274100,
+        "appliedToSustainedMs": 794.072,
+        "canPeakRpmFirst2s": 17.655,
+        "peakSampleUs": 2559399031,
+        "peakAfterAppliedMs": 919.003
+      }
+    },
+    {
+      "trial": "start02-028",
+      "path": "start02-028",
+      "arm": "S69",
+      "block": "comparison-000-03",
+      "actualInitialAngleDeg": 1.571044921875,
+      "feedbackFrames": 617,
+      "maxFeedbackGapUs": 15002,
+      "diagnosticRows": 142,
+      "diagnosticWords": 3266,
+      "diagnosticErrorReplies": [],
+      "busVoltageV": null,
+      "control": {
+        "phaseCounts": {
+          "1": 3,
+          "2": 4,
+          "3": 3,
+          "4": 132
+        },
+        "phaseStartMs": {
+          "1": -10.904,
+          "2": 4.477,
+          "3": 24.505,
+          "4": 39.406
+        },
+        "firstApplied": 69,
+        "taperDropsPermille": [
+          5,
+          4,
+          5
+        ],
+        "progressAtFirstDualAxis": {
+          "sampleIntervals": 4,
+          "mtCounts": 49,
+          "atMs": 24.505
+        },
+        "handoff": {
+          "afterAppliedMs": 39.406,
+          "controlUs": 2645744432,
+          "reason": 1,
+          "previousApplied": 55,
+          "controllerRequest": 55,
+          "driverRequest": 55,
+          "applied": 55,
+          "piIntegralBefore": 0.0,
+          "piIntegralAt": 2.6136322021484375,
+          "nextControlApplied": 54
+        },
+        "issues": []
+      },
+      "performance": {
+        "sustainedMotionUs": 2645724099,
+        "appliedToSustainedMs": 19.073,
+        "canPeakRpmFirst2s": 10.849,
+        "peakSampleUs": 2646514102,
+        "peakAfterAppliedMs": 809.076
+      }
+    },
+    {
+      "trial": "start02-029",
+      "path": "start02-029",
+      "arm": "B",
+      "block": "comparison-090-03",
+      "actualInitialAngleDeg": 90.911865234375,
+      "feedbackFrames": 612,
+      "maxFeedbackGapUs": 15002,
+      "diagnosticRows": 142,
+      "diagnosticWords": 3266,
+      "diagnosticErrorReplies": [],
+      "busVoltageV": null,
+      "control": {
+        "phaseCounts": {
+          "0": 142
+        },
+        "phaseStartMs": {},
+        "firstApplied": 58,
+        "taperDropsPermille": [],
+        "progressAtFirstDualAxis": null,
+        "handoff": null,
+        "issues": []
+      },
+      "performance": {
+        "sustainedMotionUs": 2752224033,
+        "appliedToSustainedMs": 1004.711,
+        "canPeakRpmFirst2s": 24.264,
+        "peakSampleUs": 2752354100,
+        "peakAfterAppliedMs": 1134.778
+      }
+    },
+    {
+      "trial": "start02-030",
+      "path": "start02-030",
+      "arm": "S75",
+      "block": "comparison-090-03",
+      "actualInitialAngleDeg": 92.669677734375,
+      "feedbackFrames": 615,
+      "maxFeedbackGapUs": 15002,
+      "diagnosticRows": 142,
+      "diagnosticWords": 3266,
+      "diagnosticErrorReplies": [],
+      "busVoltageV": null,
+      "control": {
+        "phaseCounts": {
+          "1": 3,
+          "2": 9,
+          "3": 4,
+          "4": 126
+        },
+        "phaseStartMs": {
+          "1": -10.806,
+          "2": 4.132,
+          "3": 49.515,
+          "4": 69.526
+        },
+        "firstApplied": 75,
+        "taperDropsPermille": [
+          5,
+          4,
+          5,
+          4
+        ],
+        "progressAtFirstDualAxis": {
+          "sampleIntervals": 6,
+          "mtCounts": 51,
+          "atMs": 49.515
+        },
+        "handoff": {
+          "afterAppliedMs": 69.526,
+          "controlUs": 2839819550,
+          "reason": 1,
+          "previousApplied": 57,
+          "controllerRequest": 57,
+          "driverRequest": 57,
+          "applied": 57,
+          "piIntegralBefore": 0.0,
+          "piIntegralAt": 2.7158966064453125,
+          "nextControlApplied": 56
+        },
+        "issues": []
+      },
+      "performance": {
+        "sustainedMotionUs": 2839789032,
+        "appliedToSustainedMs": 39.008,
+        "canPeakRpmFirst2s": 11.028,
+        "peakSampleUs": 2840444100,
+        "peakAfterAppliedMs": 694.076
+      }
+    },
+    {
+      "trial": "start02-031",
+      "path": "start02-031",
+      "arm": "S69",
+      "block": "comparison-090-03",
+      "actualInitialAngleDeg": 92.801513671875,
+      "feedbackFrames": 615,
+      "maxFeedbackGapUs": 15002,
+      "diagnosticRows": 142,
+      "diagnosticWords": 3266,
+      "diagnosticErrorReplies": [],
+      "busVoltageV": null,
+      "control": {
+        "phaseCounts": {
+          "1": 2,
+          "2": 9,
+          "3": 2,
+          "4": 129
+        },
+        "phaseStartMs": {
+          "1": -9.902,
+          "2": 0.2,
+          "3": 45.404,
+          "4": 55.42
+        },
+        "firstApplied": 69,
+        "taperDropsPermille": [
+          4,
+          5
+        ],
+        "progressAtFirstDualAxis": {
+          "sampleIntervals": 6,
+          "mtCounts": 48,
+          "atMs": 45.404
+        },
+        "handoff": {
+          "afterAppliedMs": 55.42,
+          "controlUs": 2928764445,
+          "reason": 1,
+          "previousApplied": 60,
+          "controllerRequest": 60,
+          "driverRequest": 60,
+          "applied": 60,
+          "piIntegralBefore": 0.0,
+          "piIntegralAt": 3.2114715576171875,
+          "nextControlApplied": 60
+        },
+        "issues": []
+      },
+      "performance": {
+        "sustainedMotionUs": 2929424100,
+        "appliedToSustainedMs": 715.075,
+        "canPeakRpmFirst2s": 16.899,
+        "peakSampleUs": 2929604033,
+        "peakAfterAppliedMs": 895.008
+      }
+    }
+  ]
+}
