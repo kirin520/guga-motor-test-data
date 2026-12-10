@@ -1,0 +1,29 @@
+{
+  "sourceCommit": "7f3463b8ad45e105a77bd5eccaffa4114c2ac27d",
+  "sourceBase": "a0e4e9deb430b2604c1daf6dedf427516d85882d",
+  "node": 1,
+  "status": "programmed_verified",
+  "nodeSettingsFlashBase": 129024,
+  "settingsSha256": "f5efa412b382c8b5e6ab35a7af8c3bb3905bf818d8986650f7bbdfce700cf7ae",
+  "flashSequence": 11,
+  "mtCorrectionSelector": {
+    "key": 8,
+    "legacy": 0,
+    "candidateC": 1,
+    "enableKey": 2
+  },
+  "product": {
+    "path": "product/guga_motor_node_v2_trim_c_product.bin",
+    "sha256": "4c8020a23f1226a1df4b7e3095fb5cb806605c981d5c62efbdc6bc8a59933a50",
+    "bytes": 111584,
+    "version": "2.0.11-dev-pcb1.4",
+    "sramFreeBytes": 1244
+  },
+  "service": {
+    "path": "service/guga_motor_node_v2_trim_c_service.bin",
+    "sha256": "8989668cbedea0203078442b09dbec8252cf5d57de6113a132612901ea8f7076",
+    "bytes": 115296,
+    "version": "2.0.1-dev-pcb1.4",
+    "sramFreeBytes": 1560
+  }
+}

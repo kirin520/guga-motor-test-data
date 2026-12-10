@@ -1,0 +1,92 @@
+{
+  "id": "zero-001",
+  "node": 1,
+  "firmware": "2.0.10-dev-pcb1.4",
+  "commit": "a0e4e9deb430b2604c1daf6dedf427516d85882d",
+  "status": "complete",
+  "targets": [
+    {
+      "sequence": 1,
+      "targetMilliRpm": -10000,
+      "revPerMin": -10,
+      "sendHostMs": 1796912419138.418,
+      "txAckHostMs": 1796912419161.829
+    },
+    {
+      "sequence": 2,
+      "targetMilliRpm": 0,
+      "revPerMin": 0,
+      "sendHostMs": 1796912420446.661,
+      "txAckHostMs": 1796912420470.5012
+    },
+    {
+      "sequence": 3,
+      "targetMilliRpm": 10000,
+      "revPerMin": 10,
+      "sendHostMs": 1796912421229.0798,
+      "txAckHostMs": 1796912421251.5823
+    }
+  ],
+  "direction": 1,
+  "startCommandsSent": 1,
+  "busVoltageV": null,
+  "startedAt": "2026-12-10T14:20:13.374854+00:00",
+  "bus": "CAN2 FD 500000/2000000 BRS=1 rx_drop=48 rx_lost=0",
+  "sessionToken": 33648,
+  "initialMotionLastSampleUs": 547279033,
+  "quietDwell": {
+    "startSampleUs": 547614031,
+    "endSampleUs": 548064031,
+    "durationUs": 450000,
+    "samples": 46,
+    "maxAbsOutputMilliRpm": 0,
+    "maxAbsMotorMilliRpm": 857,
+    "maxAbsMotorOutputEquivalentMilliRpm": 30.33912915724838,
+    "mtPositionCountSpan": 0,
+    "endPositionCount": -1745
+  },
+  "initialMtCount": -1745,
+  "wheelSamples": 836,
+  "wheelCaptureDropped": 0,
+  "pingCount": 83,
+  "stateSamples": 71,
+  "stateLost": 0,
+  "stateUnmatchedWheel": 0,
+  "timing": [
+    {
+      "index": 19,
+      "sequence": 1,
+      "kind": 1,
+      "result": 0,
+      "sofUs": 545999647,
+      "acceptUs": 545999774
+    },
+    {
+      "index": 20,
+      "sequence": 2,
+      "kind": 1,
+      "result": 2,
+      "sofUs": 547306631,
+      "acceptUs": 547306766,
+      "pwmUs": 547306798
+    },
+    {
+      "index": 21,
+      "sequence": 3,
+      "kind": 1,
+      "result": 3,
+      "sofUs": 548088184,
+      "acceptUs": 548088311
+    },
+    {
+      "index": 22,
+      "sequence": 0,
+      "kind": 2,
+      "result": 2,
+      "sofUs": 553119146,
+      "acceptUs": 553119567,
+      "pwmUs": 553119601
+    }
+  ],
+  "endedAt": "2026-12-10T14:20:58.363878+00:00"
+}

@@ -1,0 +1,44 @@
+{
+  "schema": "guga.motor_node.startscope.v1",
+  "node": 1,
+  "mt": "off",
+  "flashSequence": 11,
+  "nominalAngleToleranceDeg": 5,
+  "trials": [
+    {
+      "id": "scope-001",
+      "stage": "10.5-rpm",
+      "angleDeg": 90,
+      "targetRpm": 10.5,
+      "durationMs": 5000,
+      "signedStartupPwmPermille": 75
+    },
+    {
+      "id": "scope-002",
+      "stage": "10.5-rpm",
+      "angleDeg": 90,
+      "targetRpm": -10.5,
+      "durationMs": 5000,
+      "signedStartupPwmPermille": -70
+    },
+    {
+      "id": "scope-003",
+      "stage": "15-rpm",
+      "angleDeg": 90,
+      "targetRpm": 15,
+      "durationMs": 5000,
+      "signedStartupPwmPermille": 75
+    },
+    {
+      "id": "scope-004",
+      "stage": "15-rpm",
+      "angleDeg": 90,
+      "targetRpm": -15,
+      "durationMs": 5000,
+      "signedStartupPwmPermille": -70
+    }
+  ],
+  "firmware": "2.0.10-dev-pcb1.4",
+  "sourceCommit": "a0e4e9deb430b2604c1daf6dedf427516d85882d",
+  "binarySha256": "8789ddbeaeb0a6678a06ff7ac48385a199d101e4706c4d9432da7584f1deeb0e"
+}

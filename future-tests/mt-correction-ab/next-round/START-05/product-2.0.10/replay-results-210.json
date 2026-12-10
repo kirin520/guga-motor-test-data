@@ -1,0 +1,970 @@
+{
+  "baselineElfSha256": "2f00508de2c2182d93b6ebcce924a7064f200cb3faedf7915320fec10563d19a",
+  "candidateElfSha256": "801429f18998819c730b364d9a83b64b20fe9ad6a6df10a49c4e43fc7bd6db2a",
+  "coldStart": {
+    "9999": {
+      "baselineAppliedPermille": 58,
+      "ordinaryAppliedPermille": 58,
+      "candidateAppliedPermille": 58,
+      "sActivated": false,
+      "phaseChanges": [
+        [
+          302,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "10000": {
+      "baselineAppliedPermille": 75,
+      "ordinaryAppliedPermille": 58,
+      "candidateAppliedPermille": 75,
+      "sActivated": true,
+      "phaseChanges": [
+        [
+          302,
+          0,
+          0,
+          0
+        ],
+        [
+          310,
+          1,
+          0,
+          0
+        ],
+        [
+          320,
+          2,
+          0,
+          75
+        ],
+        [
+          340,
+          3,
+          1,
+          70
+        ],
+        [
+          360,
+          4,
+          1,
+          55
+        ]
+      ]
+    },
+    "10001": {
+      "baselineAppliedPermille": 58,
+      "ordinaryAppliedPermille": 58,
+      "candidateAppliedPermille": 75,
+      "sActivated": true,
+      "phaseChanges": [
+        [
+          302,
+          0,
+          0,
+          0
+        ],
+        [
+          310,
+          1,
+          0,
+          0
+        ],
+        [
+          320,
+          2,
+          0,
+          75
+        ],
+        [
+          340,
+          3,
+          1,
+          70
+        ],
+        [
+          360,
+          4,
+          1,
+          55
+        ]
+      ]
+    },
+    "10500": {
+      "baselineAppliedPermille": 60,
+      "ordinaryAppliedPermille": 60,
+      "candidateAppliedPermille": 75,
+      "sActivated": true,
+      "phaseChanges": [
+        [
+          302,
+          0,
+          0,
+          0
+        ],
+        [
+          310,
+          1,
+          0,
+          0
+        ],
+        [
+          320,
+          2,
+          0,
+          75
+        ],
+        [
+          340,
+          3,
+          1,
+          70
+        ],
+        [
+          360,
+          4,
+          1,
+          55
+        ]
+      ]
+    },
+    "15000": {
+      "baselineAppliedPermille": 75,
+      "ordinaryAppliedPermille": 75,
+      "candidateAppliedPermille": 75,
+      "sActivated": false,
+      "phaseChanges": [
+        [
+          302,
+          0,
+          0,
+          0
+        ],
+        [
+          310,
+          1,
+          0,
+          0
+        ],
+        [
+          315,
+          4,
+          7,
+          0
+        ]
+      ]
+    },
+    "15001": {
+      "baselineAppliedPermille": 75,
+      "ordinaryAppliedPermille": 75,
+      "candidateAppliedPermille": 75,
+      "sActivated": false,
+      "phaseChanges": [
+        [
+          302,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "20000": {
+      "baselineAppliedPermille": 92,
+      "ordinaryAppliedPermille": 92,
+      "candidateAppliedPermille": 92,
+      "sActivated": false,
+      "phaseChanges": [
+        [
+          302,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "-9999": {
+      "baselineAppliedPermille": -59,
+      "ordinaryAppliedPermille": -59,
+      "candidateAppliedPermille": -59,
+      "sActivated": false,
+      "phaseChanges": [
+        [
+          302,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "-10000": {
+      "baselineAppliedPermille": -70,
+      "ordinaryAppliedPermille": -59,
+      "candidateAppliedPermille": -70,
+      "sActivated": true,
+      "phaseChanges": [
+        [
+          302,
+          0,
+          0,
+          0
+        ],
+        [
+          310,
+          1,
+          0,
+          0
+        ],
+        [
+          320,
+          2,
+          0,
+          -70
+        ],
+        [
+          425,
+          3,
+          1,
+          -65
+        ],
+        [
+          440,
+          4,
+          1,
+          -55
+        ]
+      ]
+    },
+    "-10001": {
+      "baselineAppliedPermille": -59,
+      "ordinaryAppliedPermille": -59,
+      "candidateAppliedPermille": -70,
+      "sActivated": true,
+      "phaseChanges": [
+        [
+          302,
+          0,
+          0,
+          0
+        ],
+        [
+          310,
+          1,
+          0,
+          0
+        ],
+        [
+          320,
+          2,
+          0,
+          -70
+        ],
+        [
+          425,
+          3,
+          1,
+          -65
+        ],
+        [
+          440,
+          4,
+          1,
+          -55
+        ]
+      ]
+    },
+    "-10500": {
+      "baselineAppliedPermille": -60,
+      "ordinaryAppliedPermille": -60,
+      "candidateAppliedPermille": -70,
+      "sActivated": true,
+      "phaseChanges": [
+        [
+          302,
+          0,
+          0,
+          0
+        ],
+        [
+          310,
+          1,
+          0,
+          0
+        ],
+        [
+          320,
+          2,
+          0,
+          -70
+        ],
+        [
+          425,
+          3,
+          1,
+          -65
+        ],
+        [
+          440,
+          4,
+          1,
+          -55
+        ]
+      ]
+    },
+    "-15000": {
+      "baselineAppliedPermille": -75,
+      "ordinaryAppliedPermille": -75,
+      "candidateAppliedPermille": -75,
+      "sActivated": false,
+      "phaseChanges": [
+        [
+          302,
+          0,
+          0,
+          0
+        ],
+        [
+          310,
+          1,
+          0,
+          0
+        ],
+        [
+          315,
+          4,
+          7,
+          0
+        ]
+      ]
+    },
+    "-15001": {
+      "baselineAppliedPermille": -75,
+      "ordinaryAppliedPermille": -75,
+      "candidateAppliedPermille": -75,
+      "sActivated": false,
+      "phaseChanges": [
+        [
+          302,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "-20000": {
+      "baselineAppliedPermille": -92,
+      "ordinaryAppliedPermille": -92,
+      "candidateAppliedPermille": -92,
+      "sActivated": false,
+      "phaseChanges": [
+        [
+          302,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "liveRetargetAndQuietZero": {
+    "1:shortZero": [
+      [
+        552,
+        0
+      ],
+      [
+        766,
+        60
+      ]
+    ],
+    "1:motorOnlyMovingAtZero": [
+      [
+        652,
+        0
+      ],
+      [
+        766,
+        60
+      ]
+    ],
+    "1:wheelOnlyMovingAtZero": [
+      [
+        652,
+        0
+      ],
+      [
+        906,
+        60
+      ]
+    ],
+    "1:quietZeroRestart": [
+      [
+        832,
+        0
+      ],
+      [
+        846,
+        75
+      ]
+    ],
+    "1:movingReversal": [
+      [
+        622,
+        0
+      ],
+      [
+        871,
+        -60
+      ]
+    ],
+    "1:zeroStartDwell20ms": [
+      [
+        322,
+        0
+      ],
+      [
+        386,
+        60
+      ]
+    ],
+    "1:zeroStartDwell100ms": [
+      [
+        402,
+        0
+      ],
+      [
+        416,
+        75
+      ]
+    ],
+    "-1:shortZero": [
+      [
+        552,
+        0
+      ],
+      [
+        766,
+        -60
+      ]
+    ],
+    "-1:motorOnlyMovingAtZero": [
+      [
+        652,
+        0
+      ],
+      [
+        766,
+        -60
+      ]
+    ],
+    "-1:wheelOnlyMovingAtZero": [
+      [
+        652,
+        0
+      ],
+      [
+        906,
+        -60
+      ]
+    ],
+    "-1:quietZeroRestart": [
+      [
+        832,
+        0
+      ],
+      [
+        846,
+        -70
+      ]
+    ],
+    "-1:movingReversal": [
+      [
+        622,
+        0
+      ],
+      [
+        871,
+        60
+      ]
+    ],
+    "-1:zeroStartDwell20ms": [
+      [
+        322,
+        0
+      ],
+      [
+        386,
+        -60
+      ]
+    ],
+    "-1:zeroStartDwell100ms": [
+      [
+        402,
+        0
+      ],
+      [
+        416,
+        -70
+      ]
+    ]
+  },
+  "normalDutyTakesOver": {
+    "15000": {
+      "pwmTransitions": [
+        [
+          302,
+          0
+        ],
+        [
+          316,
+          75
+        ]
+      ],
+      "phaseChanges": [
+        [
+          302,
+          0,
+          0,
+          0
+        ],
+        [
+          310,
+          1,
+          0,
+          0
+        ],
+        [
+          320,
+          2,
+          0,
+          75
+        ],
+        [
+          380,
+          4,
+          7,
+          75
+        ]
+      ]
+    },
+    "-15000": {
+      "pwmTransitions": [
+        [
+          302,
+          0
+        ],
+        [
+          316,
+          -70
+        ],
+        [
+          375,
+          -72
+        ],
+        [
+          380,
+          -75
+        ]
+      ],
+      "phaseChanges": [
+        [
+          302,
+          0,
+          0,
+          0
+        ],
+        [
+          310,
+          1,
+          0,
+          0
+        ],
+        [
+          320,
+          2,
+          0,
+          -70
+        ],
+        [
+          375,
+          4,
+          7,
+          -72
+        ]
+      ]
+    }
+  },
+  "configurationGate": {
+    "values": [
+      0,
+      70
+    ],
+    "clockedStartEditRejected": true,
+    "resetClearedBothDirections": true
+  },
+  "unconfirmedMotion": {
+    "forwardCountsBoth": [
+      [
+        302,
+        0,
+        0,
+        0
+      ],
+      [
+        310,
+        1,
+        0,
+        0
+      ],
+      [
+        320,
+        2,
+        0,
+        -70
+      ],
+      [
+        440,
+        3,
+        2,
+        -65
+      ],
+      [
+        450,
+        4,
+        2,
+        -60
+      ]
+    ],
+    "reverseGmrOnly": [
+      [
+        302,
+        0,
+        0,
+        0
+      ],
+      [
+        310,
+        1,
+        0,
+        0
+      ],
+      [
+        320,
+        2,
+        0,
+        -70
+      ],
+      [
+        440,
+        3,
+        2,
+        -65
+      ],
+      [
+        450,
+        4,
+        2,
+        -60
+      ]
+    ],
+    "reverseMTOnly": [
+      [
+        302,
+        0,
+        0,
+        0
+      ],
+      [
+        310,
+        1,
+        0,
+        0
+      ],
+      [
+        320,
+        2,
+        0,
+        -70
+      ],
+      [
+        440,
+        3,
+        2,
+        -65
+      ],
+      [
+        450,
+        4,
+        2,
+        -60
+      ]
+    ],
+    "reverseGmrForwardMT": [
+      [
+        302,
+        0,
+        0,
+        0
+      ],
+      [
+        310,
+        1,
+        0,
+        0
+      ],
+      [
+        320,
+        2,
+        0,
+        -70
+      ],
+      [
+        440,
+        3,
+        2,
+        -65
+      ],
+      [
+        450,
+        4,
+        2,
+        -60
+      ]
+    ],
+    "reportedReverseWithoutCounts": [
+      [
+        302,
+        0,
+        0,
+        0
+      ],
+      [
+        310,
+        1,
+        0,
+        0
+      ],
+      [
+        320,
+        2,
+        0,
+        -70
+      ],
+      [
+        440,
+        3,
+        2,
+        -65
+      ],
+      [
+        455,
+        4,
+        2,
+        -55
+      ]
+    ]
+  },
+  "originalForwardAborts": {
+    "STOP": {
+      "pwmTransitions": [
+        [
+          347,
+          0
+        ]
+      ],
+      "phases": [
+        [
+          347,
+          0,
+          0,
+          0
+        ]
+      ],
+      "fault": 0
+    },
+    "ESTOP": {
+      "pwmTransitions": [
+        [
+          347,
+          0
+        ]
+      ],
+      "phases": [
+        [
+          347,
+          0,
+          0,
+          0
+        ]
+      ],
+      "fault": 0
+    },
+    "zero": {
+      "pwmTransitions": [
+        [
+          347,
+          0
+        ]
+      ],
+      "phases": [
+        [
+          347,
+          0,
+          0,
+          0
+        ]
+      ],
+      "fault": 0
+    },
+    "reverse": {
+      "pwmTransitions": [
+        [
+          347,
+          0
+        ]
+      ],
+      "phases": [
+        [
+          347,
+          0,
+          0,
+          0
+        ]
+      ],
+      "fault": 0
+    },
+    "changedReference": {
+      "pwmTransitions": [
+        [
+          347,
+          75
+        ],
+        [
+          350,
+          89
+        ]
+      ],
+      "phases": [
+        [
+          347,
+          2,
+          0,
+          75
+        ],
+        [
+          350,
+          4,
+          4,
+          89
+        ]
+      ],
+      "fault": 0
+    },
+    "invalidMT": {
+      "pwmTransitions": [
+        [
+          347,
+          75
+        ],
+        [
+          350,
+          0
+        ]
+      ],
+      "phases": [
+        [
+          347,
+          2,
+          0,
+          75
+        ],
+        [
+          350,
+          0,
+          0,
+          0
+        ]
+      ],
+      "fault": 8
+    },
+    "stale": {
+      "pwmTransitions": [
+        [
+          347,
+          75
+        ],
+        [
+          375,
+          0
+        ]
+      ],
+      "phases": [
+        [
+          347,
+          2,
+          0,
+          75
+        ],
+        [
+          375,
+          0,
+          0,
+          0
+        ]
+      ],
+      "fault": 3
+    },
+    "leaseExpiry": {
+      "pwmTransitions": [
+        [
+          347,
+          75
+        ],
+        [
+          440,
+          70
+        ],
+        [
+          445,
+          65
+        ],
+        [
+          450,
+          60
+        ],
+        [
+          601,
+          0
+        ]
+      ],
+      "phases": [
+        [
+          347,
+          2,
+          0,
+          75
+        ],
+        [
+          440,
+          3,
+          2,
+          70
+        ],
+        [
+          455,
+          4,
+          2,
+          60
+        ],
+        [
+          601,
+          0,
+          0,
+          0
+        ]
+      ],
+      "fault": 2
+    }
+  }
+}

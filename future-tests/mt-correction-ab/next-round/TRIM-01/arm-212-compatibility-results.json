@@ -1,0 +1,84 @@
+{
+  "baselineElfSha256": "d793a6cecefd0053aa8b5c6c0eafc601dd4f218c1a21c428f379cc95fc9a112c",
+  "candidateElfSha256": "3f870110124bfebde037301fb550a517a1fe6220479618fa2aa8ab942d7c75c1",
+  "compatibility": {
+    "1:off": 3695,
+    "1:legacy": 3695,
+    "-1:off": 3695,
+    "-1:legacy": 3695
+  },
+  "c": {
+    "1": {
+      "firstActuation": 316,
+      "startupRecovery": 1180,
+      "wireRows": 142,
+      "up": {
+        "anchorRpm": 0.1460499903807614,
+        "recoveryDelayMs": 1085,
+        "maxProtectedDriftRpm": 0.3547438067175954,
+        "maximumIntermediatePrelimitRpm": 2.6207920797770856,
+        "lastAppliedTrimRpm": -0.18619381660310358
+      },
+      "down": {
+        "anchorRpm": -0.18619381660310358,
+        "recoveryDelayMs": 1015,
+        "maxProtectedDriftRpm": 0.3197489187343282,
+        "maximumIntermediatePrelimitRpm": 2.7199354049238758,
+        "lastAppliedTrimRpm": 0.19430426938227308
+      }
+    },
+    "-1": {
+      "firstActuation": 316,
+      "startupRecovery": 1175,
+      "wireRows": 142,
+      "up": {
+        "anchorRpm": 0.13014584337077578,
+        "recoveryDelayMs": 845,
+        "maxProtectedDriftRpm": 0.28749999659766684,
+        "maximumIntermediatePrelimitRpm": 2.612444802295092,
+        "lastAppliedTrimRpm": -0.03485415467658083
+      },
+      "down": {
+        "anchorRpm": -0.03485415467658083,
+        "recoveryDelayMs": 830,
+        "maxProtectedDriftRpm": 0.2599999969231074,
+        "maximumIntermediatePrelimitRpm": 2.572343541803803,
+        "lastAppliedTrimRpm": 0.35564910512200465
+      }
+    }
+  },
+  "selector": {
+    "invalidRejected": true,
+    "incompatibleModesRejected": true,
+    "blockedWhileRunning": true,
+    "resetRestoredLegacy": true
+  },
+  "reset": {
+    "zero": {
+      "applied": 0,
+      "trim": 0,
+      "fault": 0
+    },
+    "STOP": {
+      "applied": 0,
+      "trim": 0,
+      "fault": 0
+    },
+    "ESTOP": {
+      "applied": 0,
+      "trim": 0,
+      "fault": 0
+    },
+    "invalidMT": {
+      "applied": 0,
+      "trim": 0,
+      "fault": 8
+    },
+    "reversal": {
+      "applied": 0,
+      "trim": 0,
+      "fault": 0
+    }
+  },
+  "unmovingStartupSamplesWithZeroTrim": 950
+}

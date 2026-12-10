@@ -1,0 +1,138 @@
+{
+  "id": "trim-high-004",
+  "pair": 1,
+  "arm": "C",
+  "condition": "A",
+  "direction": -1,
+  "trace_event": "down",
+  "platforms": [
+    {
+      "targetRpm": -60,
+      "durationMs": 10000
+    },
+    {
+      "targetRpm": -100,
+      "durationMs": 5000
+    },
+    {
+      "targetRpm": -60,
+      "durationMs": 20000
+    }
+  ],
+  "firmware": "2.0.12-dev-pcb1.4",
+  "sourceCommit": "201f51b0f0df09f41978d1e6f09a4baafd97b454",
+  "binarySha256": "84ae2c6442e31486e3b78587988fcb4e13fd03537384db583bbc14697565bffa",
+  "node": 1,
+  "attempt": "trim-high-004",
+  "status": "complete",
+  "busVoltageV": null,
+  "targets": [
+    {
+      "sequence": 1,
+      "revPerMin": -60,
+      "sendHostMs": 1796914466508.9805,
+      "txAckHostMs": 1796914466525.325
+    },
+    {
+      "sequence": 2,
+      "revPerMin": -100,
+      "sendHostMs": 1796914476568.7876,
+      "txAckHostMs": 1796914476585.8984
+    },
+    {
+      "sequence": 3,
+      "revPerMin": -60,
+      "sendHostMs": 1796914481587.6174,
+      "txAckHostMs": 1796914481609.714
+    }
+  ],
+  "startedAt": "2026-12-10T14:54:15.134310+00:00",
+  "highSpeedGuardSha256": "3e0b1595167eae8331eee6176feadf138fbf14ce63759e5327b51bd847efc422",
+  "verifiedStateProtocol": true,
+  "configurationAtEntry": {
+    "2": 1,
+    "6": 0,
+    "7": 0,
+    "8": 0
+  },
+  "configurationBeforeDrive": {
+    "2": 1,
+    "6": 0,
+    "7": 0,
+    "8": 1
+  },
+  "initialMtCount": 3718810,
+  "startAckHostMs": 1796914466563.1584,
+  "initialStability": {
+    "firstSampleUs": 920915033,
+    "lastSampleUs": 921425103,
+    "sampleCount": 52
+  },
+  "pingCount": 391,
+  "highSpeedGuardTrip": null,
+  "returnGuardAppliedUs": 926588033,
+  "wheelSamples": 3629,
+  "wheelCaptureDropped": 0,
+  "diagnosticSamples": 142,
+  "diagnosticSpanUs": 704478,
+  "diagnosticMaxLogGapUs": 5085,
+  "diagnosticTriggerMode": 3,
+  "diagnosticMissingDriveEvents": [
+    "startRxUs",
+    "runAuthorizedUs",
+    "bridgePrepareUs",
+    "firstPwmWriteUs",
+    "firstPwmAppliedUs"
+  ],
+  "configurationAfterDrive": {
+    "2": 1,
+    "6": 0,
+    "7": 0,
+    "8": 1
+  },
+  "timing": [
+    {
+      "index": 29,
+      "sequence": 1,
+      "kind": 1,
+      "result": 0,
+      "sofUs": 911401297,
+      "acceptUs": 911401424
+    },
+    {
+      "index": 30,
+      "sequence": 2,
+      "kind": 1,
+      "result": 2,
+      "sofUs": 921459710,
+      "acceptUs": 921459837,
+      "pwmUs": 921460545
+    },
+    {
+      "index": 31,
+      "sequence": 3,
+      "kind": 1,
+      "result": 2,
+      "sofUs": 926478419,
+      "acceptUs": 926478538,
+      "pwmUs": 926479255
+    },
+    {
+      "index": 32,
+      "sequence": 0,
+      "kind": 2,
+      "result": 2,
+      "sofUs": 946505414,
+      "acceptUs": 946505539,
+      "pwmUs": 946505575
+    }
+  ],
+  "configurationRestored": {
+    "2": 1,
+    "6": 0,
+    "7": 0,
+    "8": 0
+  },
+  "restoredMtTrim": 1,
+  "endedAt": "2026-12-10T14:56:12.081818+00:00"
+}

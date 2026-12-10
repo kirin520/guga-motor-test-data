@@ -1,0 +1,23 @@
+{"type":"tx","hostUtcMs":1796912577846.5693,"line":"#GUGA 61 STATE GET"}
+{"type":"rx","hostUtcMs":1796912577889.0752,"line":"OK 61 STATE now_ms=21578275 motion_id=164 ready=1 running=0 stop_pending=0 trip=0 valid=3 speed_valid=3 left_count=-89 right_count=-4833 left_mrpm=0 right_mrpm=0 left_target_mrpm=0 right_target_mrpm=0 left_position_ms=21578268 right_position_ms=21578266 left_speed_ms=21578268 right_speed_ms=21578266 left_sample_us=103582551 right_sample_us=704684032 left_fault=0 right_fault=0"}
+{"type":"tx","hostUtcMs":1796912577889.1685,"line":"#CANFD 2 201 42 81 FF FF 00 00 00 00"}
+{"type":"rx","hostUtcMs":1796912577910.5242,"line":"CAN TX OK ch=2 id=0x201 dlc=8 status=0"}
+{"type":"rx","hostUtcMs":1796912577910.5603,"line":"CAN RX ch=2 id=0x241 data=00 81 FF FF 09 00 00 00"}
+{"type":"tx","hostUtcMs":1796912577910.5784,"line":"#CANFD 2 201 3E 82 02 00 00 00 00 00"}
+{"type":"rx","hostUtcMs":1796912577928.2542,"line":"CAN TX OK ch=2 id=0x201 dlc=8 status=0"}
+{"type":"rx","hostUtcMs":1796912577928.2878,"line":"CAN RX ch=2 id=0x241 data=00 82 02 00 01 00 00 00"}
+{"type":"tx","hostUtcMs":1796912577928.3037,"line":"#CANFD 2 201 20 83 04 08 00 00 00 00"}
+{"type":"rx","hostUtcMs":1796912577950.75,"line":"CAN TX OK ch=2 id=0x201 dlc=8 status=0"}
+{"type":"rx","hostUtcMs":1796912577950.7847,"line":"CAN RX ch=2 id=0x241 data=00 83 04 08 FF FF FF FF"}
+{"type":"tx","hostUtcMs":1796912577950.8008,"line":"#CANFD 2 201 3A 84 05 00 00 00 00 00"}
+{"type":"rx","hostUtcMs":1796912577969.5552,"line":"CAN TX OK ch=2 id=0x201 dlc=8 status=0"}
+{"type":"rx","hostUtcMs":1796912577969.5886,"line":"CAN RX ch=2 id=0x241 data=00 84 05 00 BA 3B 00 00"}
+{"type":"tx","hostUtcMs":1796912577969.6104,"line":"Vp 0 r4 10 12000"}
+{"type":"rx","hostUtcMs":1796912577979.1462,"line":"BENCH OK ms=21578398 id=165 lease_ms=12000 "}
+{"type":"rx","hostUtcMs":1796912578888.184,"line":"MOTOR BRAKE OK"}
+{"type":"rx","hostUtcMs":1796912578897.3174,"line":"BENCH EVENT id=165 result=completed elapsed_ms=911 left_count=-94 right_count=-6150 valid=3 settled=1 trip=0"}
+{"type":"tx","hostUtcMs":1796912579147.4626,"line":"#GUGA 61 STATE GET"}
+{"type":"rx","hostUtcMs":1796912579190.1836,"line":"OK 61 STATE now_ms=21579576 motion_id=165 ready=1 running=0 stop_pending=0 trip=0 valid=3 speed_valid=3 left_count=-94 right_count=-6150 left_mrpm=0 right_mrpm=0 left_target_mrpm=0 right_target_mrpm=0 left_position_ms=21579568 right_position_ms=21579566 left_speed_ms=21579568 right_speed_ms=21579566 left_sample_us=104877612 right_sample_us=705984100 left_fault=0 right_fault=0"}
+{"type":"tx","hostUtcMs":1796912579190.2888,"line":"#CANFD 2 201 3A 85 05 00 00 00 00 00"}
+{"type":"rx","hostUtcMs":1796912579206.3657,"line":"CAN TX OK ch=2 id=0x201 dlc=8 status=0"}
+{"type":"rx","hostUtcMs":1796912579206.4023,"line":"CAN RX ch=2 id=0x241 data=00 85 05 00 DF 40 00 00"}

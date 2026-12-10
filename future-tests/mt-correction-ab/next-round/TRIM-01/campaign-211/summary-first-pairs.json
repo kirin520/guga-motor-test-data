@@ -1,0 +1,38 @@
+{
+  "schema": "guga.motor_node.trim_c_comparison.v1",
+  "firmwareIdentity": {
+    "firmware": "2.0.11-dev-pcb1.4",
+    "sourceCommit": "7f3463b8ad45e105a77bd5eccaffa4114c2ac27d",
+    "binarySha256": "4c8020a23f1226a1df4b7e3095fb5cb806605c981d5c62efbdc6bc8a59933a50"
+  },
+  "methods": {
+    "clock": "All times use the node's wrap-aware microsecond clock.",
+    "settling": "First entry into a 500 ms uninterrupted run within ±1 rpm.",
+    "integration": "First-second IAE and last-10-second mean, standard deviation and outside-band time use linear interpolation.",
+    "pwm": "Requested and applied PWM are recorded at the selected step edge in each arm. CAN speed covers both edges."
+  },
+  "measurements": [],
+  "pairs": [],
+  "failedAttempts": {
+    "trim-c-001": [
+      {
+        "attempt": "trim-c-001",
+        "error": "'initialStability'"
+      }
+    ]
+  },
+  "pending": [
+    "trim-c-001",
+    "trim-c-002",
+    "trim-c-003",
+    "trim-c-004",
+    "trim-c-005",
+    "trim-c-006",
+    "trim-c-007",
+    "trim-c-008",
+    "trim-c-009",
+    "trim-c-010",
+    "trim-c-011",
+    "trim-c-012"
+  ]
+}

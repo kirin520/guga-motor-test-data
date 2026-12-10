@@ -1,0 +1,99 @@
+{
+  "schema": "guga.motor_node.trim_c_comparison.v1",
+  "node": 1,
+  "firmware": "2.0.12-dev-pcb1.4",
+  "sourceCommit": "201f51b0f0df09f41978d1e6f09a4baafd97b454",
+  "binarySha256": "84ae2c6442e31486e3b78587988fcb4e13fd03537384db583bbc14697565bffa",
+  "flashSequence": 11,
+  "pairsPerDirection": 1,
+  "trials": [
+    {
+      "id": "trim-c-001",
+      "pair": 1,
+      "arm": "OFF",
+      "condition": "B",
+      "direction": 1,
+      "trace_event": "up",
+      "platforms": [
+        {
+          "targetRpm": 10,
+          "durationMs": 10000
+        },
+        {
+          "targetRpm": 20,
+          "durationMs": 5000
+        },
+        {
+          "targetRpm": 10,
+          "durationMs": 20000
+        }
+      ]
+    },
+    {
+      "id": "trim-c-002",
+      "pair": 1,
+      "arm": "C",
+      "condition": "A",
+      "direction": 1,
+      "trace_event": "up",
+      "platforms": [
+        {
+          "targetRpm": 10,
+          "durationMs": 10000
+        },
+        {
+          "targetRpm": 20,
+          "durationMs": 5000
+        },
+        {
+          "targetRpm": 10,
+          "durationMs": 20000
+        }
+      ]
+    },
+    {
+      "id": "trim-c-003",
+      "pair": 1,
+      "arm": "C",
+      "condition": "A",
+      "direction": -1,
+      "trace_event": "down",
+      "platforms": [
+        {
+          "targetRpm": -10,
+          "durationMs": 10000
+        },
+        {
+          "targetRpm": -20,
+          "durationMs": 5000
+        },
+        {
+          "targetRpm": -10,
+          "durationMs": 20000
+        }
+      ]
+    },
+    {
+      "id": "trim-c-004",
+      "pair": 1,
+      "arm": "OFF",
+      "condition": "B",
+      "direction": -1,
+      "trace_event": "down",
+      "platforms": [
+        {
+          "targetRpm": -10,
+          "durationMs": 10000
+        },
+        {
+          "targetRpm": -20,
+          "durationMs": 5000
+        },
+        {
+          "targetRpm": -10,
+          "durationMs": 20000
+        }
+      ]
+    }
+  ]
+}

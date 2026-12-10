@@ -15,6 +15,8 @@
 | 2026-12-10 | 右轮反向 −10 rpm 起动对照 | [START-04 的前馈＋PI 与 −70‰ 起动策略对照、原始采集和逐条分析](future-tests/mt-correction-ab/next-round/START-04/) |
 | 2026-12-10 | 右轮 Product 2.0.7 起动筛查 | [180° 反向复测及 START-05 的 ±10、±20 rpm 报告](future-tests/mt-correction-ab/next-round/START-05/) |
 | 2026-12-10 | 右轮 Product 2.0.9 反向起动复测 | [181.011° 单点 S70 原始数据、100 ms 推进确认及对照分析](future-tests/mt-correction-ab/next-round/START-05/product-2.0.9/) |
+| 2026-12-10 | 右轮 Product 2.0.10 起动策略 S | [±10.5、±15 rpm 静止起动、反向换角复测和同会话零速再起动](future-tests/mt-correction-ab/next-round/START-05/product-2.0.10/) |
+| 2026-12-10 | 右轮 Product 2.0.11／2.0.12 MT 慢修正 C | [正反向 10→20→10 rpm、60 rpm 起步和 60→100→60 rpm 对照](future-tests/mt-correction-ab/next-round/TRIM-01/) |
 
 ## 分析报告与后续计划
 

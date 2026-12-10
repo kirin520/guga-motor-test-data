@@ -1,0 +1,67 @@
+{
+  "candidateElfSha256": "3f870110124bfebde037301fb550a517a1fe6220479618fa2aa8ab942d7c75c1",
+  "motorGearRatio": 28.24735,
+  "feedbackIsSimulated": true,
+  "profiles": [
+    {
+      "direction": 1,
+      "mode": "off",
+      "stepsWheelRpm": [
+        60,
+        100,
+        60
+      ],
+      "firstAppliedPwmPermille": 112,
+      "peakAbsAppliedPwmPermille": 347,
+      "maximumTransientTrimDriftRpm": [
+        0,
+        0
+      ]
+    },
+    {
+      "direction": 1,
+      "mode": "c",
+      "stepsWheelRpm": [
+        60,
+        100,
+        60
+      ],
+      "firstAppliedPwmPermille": 112,
+      "peakAbsAppliedPwmPermille": 347,
+      "maximumTransientTrimDriftRpm": [
+        0.45025564336331,
+        0.429999994911293
+      ]
+    },
+    {
+      "direction": -1,
+      "mode": "off",
+      "stepsWheelRpm": [
+        -60,
+        -100,
+        -60
+      ],
+      "firstAppliedPwmPermille": -112,
+      "peakAbsAppliedPwmPermille": 345,
+      "maximumTransientTrimDriftRpm": [
+        0,
+        0
+      ]
+    },
+    {
+      "direction": -1,
+      "mode": "c",
+      "stepsWheelRpm": [
+        -60,
+        -100,
+        -60
+      ],
+      "firstAppliedPwmPermille": -112,
+      "peakAbsAppliedPwmPermille": 345,
+      "maximumTransientTrimDriftRpm": [
+        0.4999999996925102,
+        0.49500668204539966
+      ]
+    }
+  ]
+}

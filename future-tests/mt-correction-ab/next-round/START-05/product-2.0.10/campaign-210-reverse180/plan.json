@@ -1,0 +1,27 @@
+{
+  "schema": "guga.motor_node.startscope.reverse180followup.v1",
+  "node": 1,
+  "mt": "off",
+  "flashSequence": 11,
+  "nominalAngleToleranceDeg": 5,
+  "trials": [
+    {
+      "id": "scope180-001",
+      "stage": "reverse-180",
+      "angleDeg": 180,
+      "referenceAngleDeg": 181.0107421875,
+      "targetRpm": -10.5,
+      "durationMs": 5000,
+      "signedStartupPwmPermille": -70
+    }
+  ],
+  "firmware": "2.0.10-dev-pcb1.4",
+  "sourceCommit": "a0e4e9deb430b2604c1daf6dedf427516d85882d",
+  "binarySha256": "8789ddbeaeb0a6678a06ff7ac48385a199d101e4706c4d9432da7584f1deeb0e",
+  "reference": {
+    "failed90Trial": "scope-002",
+    "reference180Trial": "p0-002",
+    "initialAngleDeg": 181.0107421875,
+    "approachDirection": -1
+  }
+}

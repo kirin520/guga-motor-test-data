@@ -1,0 +1,56 @@
+{
+  "trial": "zero-001",
+  "path": "zero-001",
+  "initialTargetRpm": -10,
+  "targetRpm": 10,
+  "busVoltageV": null,
+  "initialNominalAngleDeg": 90,
+  "actualRestartAngleDeg": 134.05517578125,
+  "wireSession": {
+    "startCount": 1,
+    "targetSequences": [
+      1,
+      2,
+      3
+    ],
+    "keepaliveCommands": 83,
+    "maximumHostKeepaliveGapMs": 103.55712890625
+  },
+  "quietDwell": {
+    "startSampleUs": 547614031,
+    "endSampleUs": 548064031,
+    "durationUs": 450000,
+    "samples": 46,
+    "maxAbsOutputMilliRpm": 0,
+    "maxAbsMotorMilliRpm": 857,
+    "maxAbsMotorOutputEquivalentMilliRpm": 30.33912915724838,
+    "mtPositionCountSpan": 0,
+    "endPositionCount": -1745
+  },
+  "rawZeroPwmLeadSamples": 11,
+  "rawZeroGmrRangeCounts": 0,
+  "rawZeroMtRangeCounts": 0,
+  "firstAppliedPwmPermille": 75,
+  "configuredStartupPwmPermille": 75,
+  "firstPwmMatchesConfiguredFloor": true,
+  "assistObservedStateLogMs": [
+    55.335
+  ],
+  "signedSPhaseAvailable": false,
+  "targetAcceptToFirstAppliedPwmMs": 10.714,
+  "pwmToSustainedMs": 35.075,
+  "signedPeak2sRpm": 11.21,
+  "peakAbs2sRpm": 11.21,
+  "overshoot2sRpm": 1.2100000000000009,
+  "stopToZeroPwmMs": 0.034,
+  "firstCorroboratedAdvanceMs": 35.075,
+  "firstBelowPointEightAfterMotionMs": null,
+  "firstStopAfterMovement": null,
+  "screeningLimits": {
+    "sustainedBy300Ms": true,
+    "peakAbsAtMost12Rpm": true,
+    "noPauseAfterFirstMotion": true,
+    "firstPwmReachedConfiguredFloor": true
+  },
+  "screenPassed": true
+}

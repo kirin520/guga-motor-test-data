@@ -1,0 +1,92 @@
+{
+  "id": "zero-002",
+  "node": 1,
+  "firmware": "2.0.10-dev-pcb1.4",
+  "commit": "a0e4e9deb430b2604c1daf6dedf427516d85882d",
+  "status": "complete",
+  "targets": [
+    {
+      "sequence": 1,
+      "targetMilliRpm": 10000,
+      "revPerMin": 10,
+      "sendHostMs": 1796912494230.4092,
+      "txAckHostMs": 1796912494251.235
+    },
+    {
+      "sequence": 2,
+      "targetMilliRpm": 0,
+      "revPerMin": 0,
+      "sendHostMs": 1796912495522.6401,
+      "txAckHostMs": 1796912495540.5237
+    },
+    {
+      "sequence": 3,
+      "targetMilliRpm": -10000,
+      "revPerMin": -10,
+      "sendHostMs": 1796912496297.0623,
+      "txAckHostMs": 1796912496311.9434
+    }
+  ],
+  "direction": -1,
+  "startCommandsSent": 1,
+  "busVoltageV": null,
+  "startedAt": "2026-12-10T14:21:28.426526+00:00",
+  "bus": "CAN2 FD 500000/2000000 BRS=1 rx_drop=48 rx_lost=0",
+  "sessionToken": 33651,
+  "initialMotionLastSampleUs": 622354100,
+  "quietDwell": {
+    "startSampleUs": 622674031,
+    "endSampleUs": 623124100,
+    "durationUs": 450069,
+    "samples": 46,
+    "maxAbsOutputMilliRpm": 0,
+    "maxAbsMotorMilliRpm": 0,
+    "maxAbsMotorOutputEquivalentMilliRpm": 0.0,
+    "mtPositionCountSpan": 0,
+    "endPositionCount": 6387
+  },
+  "initialMtCount": 6387,
+  "wheelSamples": 825,
+  "wheelCaptureDropped": 0,
+  "pingCount": 83,
+  "stateSamples": 71,
+  "stateLost": 0,
+  "stateUnmatchedWheel": 0,
+  "timing": [
+    {
+      "index": 25,
+      "sequence": 1,
+      "kind": 1,
+      "result": 0,
+      "sofUs": 621088270,
+      "acceptUs": 621088397
+    },
+    {
+      "index": 26,
+      "sequence": 2,
+      "kind": 1,
+      "result": 2,
+      "sofUs": 622379500,
+      "acceptUs": 622379667,
+      "pwmUs": 622379699
+    },
+    {
+      "index": 27,
+      "sequence": 3,
+      "kind": 1,
+      "result": 3,
+      "sofUs": 623153590,
+      "acceptUs": 623153717
+    },
+    {
+      "index": 28,
+      "sequence": 0,
+      "kind": 2,
+      "result": 2,
+      "sofUs": 628178022,
+      "acceptUs": 628178147,
+      "pwmUs": 628178181
+    }
+  ],
+  "endedAt": "2026-12-10T14:22:13.815133+00:00"
+}

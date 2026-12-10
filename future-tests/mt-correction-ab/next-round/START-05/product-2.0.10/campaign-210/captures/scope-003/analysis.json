@@ -1,0 +1,60 @@
+{
+  "trial": "scope-003",
+  "path": "scope-003",
+  "targetRpm": 15,
+  "nominalAngleDeg": 90,
+  "initialAngleDeg": 90.626220703125,
+  "gmrPreDrivePhaseCount": 679,
+  "busVoltageV": null,
+  "armedSignedPwmPermille": 75,
+  "startupPathObserved": "signedStartupAssist",
+  "firstAppliedPwmPermille": 75,
+  "holdPwmPermille": [],
+  "phaseStartsMs": {
+    "waitingForPwm": -5.803,
+    "handoff": -0.905
+  },
+  "exitReasons": [
+    7
+  ],
+  "handoff": {
+    "msFromApplied": -0.905,
+    "exitReason": 7,
+    "pwmBeforePermille": 0,
+    "pwmAfterPermille": 0,
+    "piIntegralBeforePermille": 0.0,
+    "piIntegralAfterPermille": 0.0
+  },
+  "holdProgressEstimate": {
+    "longestObservedDualAxisAdvanceMs": 0.0,
+    "observedResets": [],
+    "source": "recorded encoder samples; firmware accumulation and sample sequence are not recorded"
+  },
+  "firstCorroboratedAdvanceMs": 39.005,
+  "firstBelowPointEightAfterMotionMs": 84.005,
+  "firstStopAfterMovement": {
+    "startMs": 84.005,
+    "confirmedMs": 184.005,
+    "mtCountSpan": 0,
+    "mtTravelAtConfirmationCounts": 24,
+    "rawGmrSpanCounts": 1,
+    "rawMtSpanCounts": 0
+  },
+  "pwmToSustainedMs": 824.188,
+  "signedPeak2sRpm": 26.948,
+  "peakAbs2sRpm": 26.948,
+  "overshoot2sRpm": 11.948,
+  "overshoot2sPct": 79.65333333333334,
+  "iae2sRpmSeconds": 17.522781858762134,
+  "settleWithin1RpmFor500Ms": 1934.006,
+  "lateMeanRpm": 15.043166726455254,
+  "lateStdRpm": 0.38228877422673724,
+  "stopToZeroPwmMs": 0.034,
+  "screeningLimits": {
+    "sustainedBy300Ms": false,
+    "absolutePeakWithinTargetPlus2Rpm": false,
+    "noPauseAfterFirstMovement": false,
+    "startupDutyFloorObserved": true
+  },
+  "screenPassed": false
+}

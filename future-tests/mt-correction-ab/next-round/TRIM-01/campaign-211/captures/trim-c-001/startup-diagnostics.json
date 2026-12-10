@@ -1,0 +1,29 @@
+{
+  "schema": "guga.motor_node.startup_diagnostics.v1",
+  "node": 1,
+  "mode": 2,
+  "periodUs": 5000,
+  "eventValidMask": 0,
+  "events": {
+    "targetAcceptUs": null,
+    "startRxUs": null,
+    "runAuthorizedUs": null,
+    "bridgePrepareUs": null,
+    "firstPwmWriteUs": null,
+    "firstPwmAppliedUs": null,
+    "firstGmrMotionUs": null,
+    "firstMtMotionUs": null,
+    "sustainedMotionUs": null,
+    "sustainedMotionConfirmedUs": null
+  },
+  "sampleSpanUs": 0,
+  "maxLoggedControlGapUs": null,
+  "startupSampling": null,
+  "motionCriteria": null,
+  "delaysUs": {
+    "targetAcceptToStartRx": null,
+    "startRxToFirstPwmWrite": null,
+    "firstPwmAppliedToSustainedMotion": null
+  },
+  "samples": []
+}

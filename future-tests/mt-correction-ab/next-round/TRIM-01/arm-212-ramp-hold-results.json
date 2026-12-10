@@ -1,0 +1,102 @@
+{
+  "baselineElfSha256": "d793a6cecefd0053aa8b5c6c0eafc601dd4f218c1a21c428f379cc95fc9a112c",
+  "candidateElfSha256": "3f870110124bfebde037301fb550a517a1fe6220479618fa2aa8ab942d7c75c1",
+  "directions": {
+    "1": {
+      "baseline": {
+        "up": {
+          "firstControlMs": 1620,
+          "finalControlMs": 1820,
+          "trueRampHeldSamples": 41,
+          "settledTrimSteps": 236,
+          "integralDecisions": {
+            "4": 236
+          },
+          "integralChanged": 0
+        },
+        "down": {
+          "firstControlMs": 3020,
+          "finalControlMs": 3220,
+          "trueRampHeldSamples": 41,
+          "settledTrimSteps": 205,
+          "integralDecisions": {
+            "4": 205
+          },
+          "integralChanged": 0
+        }
+      },
+      "candidate": {
+        "up": {
+          "firstControlMs": 1620,
+          "finalControlMs": 1820,
+          "trueRampHeldSamples": 41,
+          "settledTrimSteps": 236,
+          "integralDecisions": {
+            "1": 236
+          },
+          "integralChanged": 236
+        },
+        "down": {
+          "firstControlMs": 3020,
+          "finalControlMs": 3220,
+          "trueRampHeldSamples": 41,
+          "settledTrimSteps": 205,
+          "integralDecisions": {
+            "1": 205
+          },
+          "integralChanged": 205
+        }
+      },
+      "identicalStartupHoldSamples": 99,
+      "saturatedDutySamplesWithFrozenIntegral": 239
+    },
+    "-1": {
+      "baseline": {
+        "up": {
+          "firstControlMs": 1620,
+          "finalControlMs": 1820,
+          "trueRampHeldSamples": 41,
+          "settledTrimSteps": 222,
+          "integralDecisions": {
+            "4": 222
+          },
+          "integralChanged": 0
+        },
+        "down": {
+          "firstControlMs": 3020,
+          "finalControlMs": 3220,
+          "trueRampHeldSamples": 41,
+          "settledTrimSteps": 205,
+          "integralDecisions": {
+            "4": 205
+          },
+          "integralChanged": 0
+        }
+      },
+      "candidate": {
+        "up": {
+          "firstControlMs": 1620,
+          "finalControlMs": 1820,
+          "trueRampHeldSamples": 41,
+          "settledTrimSteps": 222,
+          "integralDecisions": {
+            "1": 222
+          },
+          "integralChanged": 222
+        },
+        "down": {
+          "firstControlMs": 3020,
+          "finalControlMs": 3220,
+          "trueRampHeldSamples": 41,
+          "settledTrimSteps": 205,
+          "integralDecisions": {
+            "1": 205
+          },
+          "integralChanged": 205
+        }
+      },
+      "identicalStartupHoldSamples": 99,
+      "saturatedDutySamplesWithFrozenIntegral": 239
+    }
+  }
+}

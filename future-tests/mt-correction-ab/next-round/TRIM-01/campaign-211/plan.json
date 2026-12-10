@@ -1,0 +1,275 @@
+{
+  "schema": "guga.motor_node.trim_c_comparison.v1",
+  "node": 1,
+  "firmware": "2.0.11-dev-pcb1.4",
+  "sourceCommit": "7f3463b8ad45e105a77bd5eccaffa4114c2ac27d",
+  "binarySha256": "4c8020a23f1226a1df4b7e3095fb5cb806605c981d5c62efbdc6bc8a59933a50",
+  "flashSequence": 11,
+  "pairsPerDirection": 3,
+  "trials": [
+    {
+      "id": "trim-c-001",
+      "pair": 1,
+      "arm": "OFF",
+      "condition": "B",
+      "direction": 1,
+      "trace_event": "up",
+      "platforms": [
+        {
+          "targetRpm": 10,
+          "durationMs": 10000
+        },
+        {
+          "targetRpm": 20,
+          "durationMs": 5000
+        },
+        {
+          "targetRpm": 10,
+          "durationMs": 20000
+        }
+      ]
+    },
+    {
+      "id": "trim-c-002",
+      "pair": 1,
+      "arm": "C",
+      "condition": "A",
+      "direction": 1,
+      "trace_event": "up",
+      "platforms": [
+        {
+          "targetRpm": 10,
+          "durationMs": 10000
+        },
+        {
+          "targetRpm": 20,
+          "durationMs": 5000
+        },
+        {
+          "targetRpm": 10,
+          "durationMs": 20000
+        }
+      ]
+    },
+    {
+      "id": "trim-c-003",
+      "pair": 1,
+      "arm": "C",
+      "condition": "A",
+      "direction": -1,
+      "trace_event": "down",
+      "platforms": [
+        {
+          "targetRpm": -10,
+          "durationMs": 10000
+        },
+        {
+          "targetRpm": -20,
+          "durationMs": 5000
+        },
+        {
+          "targetRpm": -10,
+          "durationMs": 20000
+        }
+      ]
+    },
+    {
+      "id": "trim-c-004",
+      "pair": 1,
+      "arm": "OFF",
+      "condition": "B",
+      "direction": -1,
+      "trace_event": "down",
+      "platforms": [
+        {
+          "targetRpm": -10,
+          "durationMs": 10000
+        },
+        {
+          "targetRpm": -20,
+          "durationMs": 5000
+        },
+        {
+          "targetRpm": -10,
+          "durationMs": 20000
+        }
+      ]
+    },
+    {
+      "id": "trim-c-005",
+      "pair": 2,
+      "arm": "C",
+      "condition": "A",
+      "direction": 1,
+      "trace_event": "down",
+      "platforms": [
+        {
+          "targetRpm": 10,
+          "durationMs": 10000
+        },
+        {
+          "targetRpm": 20,
+          "durationMs": 5000
+        },
+        {
+          "targetRpm": 10,
+          "durationMs": 20000
+        }
+      ]
+    },
+    {
+      "id": "trim-c-006",
+      "pair": 2,
+      "arm": "OFF",
+      "condition": "B",
+      "direction": 1,
+      "trace_event": "down",
+      "platforms": [
+        {
+          "targetRpm": 10,
+          "durationMs": 10000
+        },
+        {
+          "targetRpm": 20,
+          "durationMs": 5000
+        },
+        {
+          "targetRpm": 10,
+          "durationMs": 20000
+        }
+      ]
+    },
+    {
+      "id": "trim-c-007",
+      "pair": 2,
+      "arm": "OFF",
+      "condition": "B",
+      "direction": -1,
+      "trace_event": "up",
+      "platforms": [
+        {
+          "targetRpm": -10,
+          "durationMs": 10000
+        },
+        {
+          "targetRpm": -20,
+          "durationMs": 5000
+        },
+        {
+          "targetRpm": -10,
+          "durationMs": 20000
+        }
+      ]
+    },
+    {
+      "id": "trim-c-008",
+      "pair": 2,
+      "arm": "C",
+      "condition": "A",
+      "direction": -1,
+      "trace_event": "up",
+      "platforms": [
+        {
+          "targetRpm": -10,
+          "durationMs": 10000
+        },
+        {
+          "targetRpm": -20,
+          "durationMs": 5000
+        },
+        {
+          "targetRpm": -10,
+          "durationMs": 20000
+        }
+      ]
+    },
+    {
+      "id": "trim-c-009",
+      "pair": 3,
+      "arm": "OFF",
+      "condition": "B",
+      "direction": 1,
+      "trace_event": "up",
+      "platforms": [
+        {
+          "targetRpm": 10,
+          "durationMs": 10000
+        },
+        {
+          "targetRpm": 20,
+          "durationMs": 5000
+        },
+        {
+          "targetRpm": 10,
+          "durationMs": 20000
+        }
+      ]
+    },
+    {
+      "id": "trim-c-010",
+      "pair": 3,
+      "arm": "C",
+      "condition": "A",
+      "direction": 1,
+      "trace_event": "up",
+      "platforms": [
+        {
+          "targetRpm": 10,
+          "durationMs": 10000
+        },
+        {
+          "targetRpm": 20,
+          "durationMs": 5000
+        },
+        {
+          "targetRpm": 10,
+          "durationMs": 20000
+        }
+      ]
+    },
+    {
+      "id": "trim-c-011",
+      "pair": 3,
+      "arm": "C",
+      "condition": "A",
+      "direction": -1,
+      "trace_event": "down",
+      "platforms": [
+        {
+          "targetRpm": -10,
+          "durationMs": 10000
+        },
+        {
+          "targetRpm": -20,
+          "durationMs": 5000
+        },
+        {
+          "targetRpm": -10,
+          "durationMs": 20000
+        }
+      ]
+    },
+    {
+      "id": "trim-c-012",
+      "pair": 3,
+      "arm": "OFF",
+      "condition": "B",
+      "direction": -1,
+      "trace_event": "down",
+      "platforms": [
+        {
+          "targetRpm": -10,
+          "durationMs": 10000
+        },
+        {
+          "targetRpm": -20,
+          "durationMs": 5000
+        },
+        {
+          "targetRpm": -10,
+          "durationMs": 20000
+        }
+      ]
+    }
+  ]
+}

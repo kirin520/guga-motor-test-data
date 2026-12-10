@@ -1,0 +1,146 @@
+{
+  "schema": "guga.motor_node.trim_c_comparison.v1",
+  "node": 1,
+  "firmware": "2.0.12-dev-pcb1.4",
+  "sourceCommit": "201f51b0f0df09f41978d1e6f09a4baafd97b454",
+  "binarySha256": "84ae2c6442e31486e3b78587988fcb4e13fd03537384db583bbc14697565bffa",
+  "flashSequence": 11,
+  "pairsPerDirection": 1,
+  "trials": [
+    {
+      "id": "trim-high-001",
+      "pair": 0,
+      "arm": "OFF",
+      "condition": "B",
+      "direction": 1,
+      "trace_event": "start",
+      "platforms": [
+        {
+          "targetRpm": 60,
+          "durationMs": 10000
+        },
+        {
+          "targetRpm": 80,
+          "durationMs": 5000
+        },
+        {
+          "targetRpm": 60,
+          "durationMs": 20000
+        }
+      ]
+    },
+    {
+      "id": "trim-high-002",
+      "pair": 1,
+      "arm": "OFF",
+      "condition": "B",
+      "direction": 1,
+      "trace_event": "up",
+      "platforms": [
+        {
+          "targetRpm": 60,
+          "durationMs": 10000
+        },
+        {
+          "targetRpm": 100,
+          "durationMs": 5000
+        },
+        {
+          "targetRpm": 60,
+          "durationMs": 20000
+        }
+      ]
+    },
+    {
+      "id": "trim-high-003",
+      "pair": 1,
+      "arm": "C",
+      "condition": "A",
+      "direction": 1,
+      "trace_event": "up",
+      "platforms": [
+        {
+          "targetRpm": 60,
+          "durationMs": 10000
+        },
+        {
+          "targetRpm": 100,
+          "durationMs": 5000
+        },
+        {
+          "targetRpm": 60,
+          "durationMs": 20000
+        }
+      ]
+    },
+    {
+      "id": "trim-high-004",
+      "pair": 1,
+      "arm": "C",
+      "condition": "A",
+      "direction": -1,
+      "trace_event": "down",
+      "platforms": [
+        {
+          "targetRpm": -60,
+          "durationMs": 10000
+        },
+        {
+          "targetRpm": -100,
+          "durationMs": 5000
+        },
+        {
+          "targetRpm": -60,
+          "durationMs": 20000
+        }
+      ]
+    },
+    {
+      "id": "trim-high-005",
+      "pair": 1,
+      "arm": "OFF",
+      "condition": "B",
+      "direction": -1,
+      "trace_event": "down",
+      "platforms": [
+        {
+          "targetRpm": -60,
+          "durationMs": 10000
+        },
+        {
+          "targetRpm": -100,
+          "durationMs": 5000
+        },
+        {
+          "targetRpm": -60,
+          "durationMs": 20000
+        }
+      ]
+    }
+  ],
+  "profile": "high",
+  "highSpeedGuard": {
+    "gearRatio": 28.24735,
+    "nodeOutputTargetCapMilliRpm": 100000,
+    "installedAxisCapMilliRpm": 100000,
+    "effectiveAxisCapMilliRpm": 100000,
+    "nodeMotorTargetCapAsWheelMilliRpm": 113284.94939824851,
+    "nodeMotorProtectionMilliRpm": 3600000,
+    "initialStableBandMilliRpm": 2000,
+    "limits": {
+      "60": {
+        "wheelMilliRpm": 72000,
+        "motorMilliRpm": 2033810
+      },
+      "80": {
+        "wheelMilliRpm": 90000,
+        "motorMilliRpm": 2600000
+      },
+      "100": {
+        "wheelMilliRpm": 110000,
+        "motorMilliRpm": 3200000
+      }
+    }
+  },
+  "highSpeedGuardSha256": "3e0b1595167eae8331eee6176feadf138fbf14ce63759e5327b51bd847efc422"
+}
