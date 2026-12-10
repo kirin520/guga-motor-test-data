@@ -1,0 +1,54 @@
+{
+  "status": "valid",
+  "trial": "start05-004",
+  "control": "S70",
+  "targetRpm": -10,
+  "path": "start04r-001",
+  "initialAngleDeg": 181.95556640625,
+  "busVoltageV": null,
+  "firstAppliedPwmPermille": -70,
+  "startToPwmAppliedMs": 12.921,
+  "pwmToGmrMotionMs": 9.004,
+  "pwmToMtMotionMs": 44.071,
+  "pwmToSustainedMs": 99.179,
+  "firstReach90PctMs": 174.005,
+  "signedPeak2sRpm": -11.095,
+  "peakAbs2sRpm": 11.095,
+  "overshoot2sRpm": 1.0950000000000006,
+  "overshoot2sPct": 10.950000000000006,
+  "iae2sRpmSeconds": 2.1014687909847325,
+  "settleWithin1RpmFor500Ms": 204.071,
+  "lateMeanRpm": -10.029830877261293,
+  "lateErrorRpm": -0.02983087726129341,
+  "lateStdRpm": 0.7570943698422595,
+  "stopToZeroPwmMs": 0.034,
+  "independentSApplicable": true,
+  "independentSActivated": true,
+  "legacyStartupAssistObserved": false,
+  "phaseStartsMs": {
+    "waitingForPwm": -10.813,
+    "holding": 4.16,
+    "withdrawing": 124.385,
+    "handoff": 139.491
+  },
+  "exitReasons": [
+    2
+  ],
+  "handoff": {
+    "pwmBeforePermille": -57,
+    "pwmAfterPermille": -57,
+    "pwmDeltaPermille": 0,
+    "exitReason": 2
+  },
+  "candidate10RpmLimits": {
+    "sustainedBy300Ms": true,
+    "absolutePeakAtMost12Rpm": true,
+    "continuousHandoffPwm": true
+  },
+  "nominalAngleDeg": 180,
+  "sourceCampaign": "START-04 retune 2.0.7",
+  "sourceTrial": "start04r-001",
+  "sourcePairAngleGapDeg": 0.90087890625,
+  "gmrPreDrivePhaseCount": 1024,
+  "reusedCapture": true
+}

@@ -1,0 +1,54 @@
+{
+  "schema": "guga.motor_node.start04.retune.v1",
+  "node": 1,
+  "mt": "off",
+  "flashSequence": 11,
+  "nominalAngleToleranceDeg": 5,
+  "maxPairAngleGapDeg": 2,
+  "trials": [
+    {
+      "id": "start04r-001",
+      "stage": "retune",
+      "arm": "S70",
+      "reverseDutyMagnitude": 70,
+      "angleDeg": 180,
+      "targetRpm": -10,
+      "durationMs": 5000
+    },
+    {
+      "id": "start04r-002",
+      "stage": "retune",
+      "arm": "B",
+      "reverseDutyMagnitude": 0,
+      "angleDeg": 180,
+      "targetRpm": -10,
+      "durationMs": 5000
+    }
+  ],
+  "firmware": "2.0.7-dev-pcb1.4",
+  "sourceCommit": "05607dfcebff11e594eac0a62c3f1d27b03ef97e",
+  "binarySha256": "006509d8cd7363e75edcb9e8da7ebcb637db08da944bd2f8524aa49d94320389",
+  "reference": {
+    "trial": "start04-005",
+    "capture": "start04-005",
+    "nominalAngleDeg": 180,
+    "initialAngleDeg": 180.98876953125,
+    "approachDirection": -1,
+    "gmrPreDrivePhaseCount": 20,
+    "gmrCountsPerTurn": 2000,
+    "firmwareIdentity": {
+      "firmware": "2.0.6-dev-pcb1.4",
+      "sourceCommit": "d60fd9fb2432f2c64922a2562e2ec57a685c181a",
+      "binarySha256": "9ddda0b266615049c8df2cc3df8f874831726162ae552267d8d64b47d860b8f3"
+    },
+    "pwmToMotionMs": 714.071,
+    "signedReversePeak2sRpm": -17.0,
+    "peakAbs2sRpm": 17.0,
+    "firstSPhaseMsFromPwm": {
+      "waitingForPwm": -10.81,
+      "holding": 4.164,
+      "withdrawing": 39.508,
+      "handoff": 49.516
+    }
+  }
+}

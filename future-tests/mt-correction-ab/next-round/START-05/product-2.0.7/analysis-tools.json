@@ -1,0 +1,67 @@
+{
+  "firmwareSourceCommit": "05607dfcebff11e594eac0a62c3f1d27b03ef97e",
+  "python": "3.13.14",
+  "pathRoot": "guga-motor-node-v2",
+  "scripts": [
+    {
+      "path": "verification/start-04-retune-20261210/run_retune.py",
+      "sha256": "a76417ae4f874baeb0b34528f6220895e7ce9ff75071d85b761af00e8b813e5c",
+      "role": "retune pairing and summary",
+      "matchesFirmwareCommit": false
+    },
+    {
+      "path": "verification/start-04-20261210/run_start_04.py",
+      "sha256": "5c9c34736e4b1c25145468af3eb1abb68a055dce78a12e35d27d19ea6e2686ea",
+      "role": "retune per-trial metrics",
+      "matchesFirmwareCommit": false
+    },
+    {
+      "path": "verification/start-05-20261210/run_start_05_207.py",
+      "sha256": "5f87e3298c0d1ee46250e66403822c76155d175c144de43f8d51d9e692403dbb",
+      "role": "2.0.7 speed-screen review and retune reuse",
+      "matchesFirmwareCommit": false
+    },
+    {
+      "path": "verification/start-05-20261210/run_start_05.py",
+      "sha256": "6281d7db62231c6aeec2388c19d6f7faf9aa48103b61bb85a5c693d11ce9a148",
+      "role": "speed-screen per-trial metrics",
+      "matchesFirmwareCommit": false
+    },
+    {
+      "path": "verification/start-02-20261210/run_start_02.py",
+      "sha256": "7395202cdafb94c20d8a4895d8acbf61898e0b985abe11f483fde1c030041b82",
+      "role": "shared startup measurements and readback handling",
+      "matchesFirmwareCommit": false
+    },
+    {
+      "path": "verification/start-02-20261210/audit_start02_raw.py",
+      "sha256": "3144c09bf18dc59427e9616d8075c3a135022da934364e67a26ba970f312b8cd",
+      "role": "independent UART, feedback, diagnostics and event check",
+      "matchesFirmwareCommit": false
+    },
+    {
+      "path": "verification/ffw-01-prep/ffw01.py",
+      "sha256": "bebad7c4f6df91947af26bf6204a2c3947692fea59dad749e4d78f2fdae87dad",
+      "role": "JSONL and analysis windows",
+      "matchesFirmwareCommit": false
+    },
+    {
+      "path": "tools/mt_correction_ab.py",
+      "sha256": "acb37d8a9ddfd79b176e291cb1e5ab5626774b49235168d4383f7411090f1ded",
+      "role": "clock alignment and sustained-window detection",
+      "matchesFirmwareCommit": true
+    },
+    {
+      "path": "tools/startup_diagnostics.py",
+      "sha256": "07bbef33a359f532b847509f44ad67ff938d88e483911dfde8c6fb4069547252",
+      "role": "diagnostic event and row decoding",
+      "matchesFirmwareCommit": true
+    },
+    {
+      "path": "tools/mt_correction_ab_capture.py",
+      "sha256": "5f7e330110d6066f0f2d2d94f0d28f9482d61c1cb354a7ff3f0a7762ed466c15",
+      "role": "trial capture and metadata",
+      "matchesFirmwareCommit": false
+    }
+  ]
+}

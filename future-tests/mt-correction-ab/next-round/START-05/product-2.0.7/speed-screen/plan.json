@@ -1,0 +1,46 @@
+{
+  "schema": "guga.motor_node.start05.product207.v1",
+  "node": 1,
+  "mt": "off",
+  "flashSequence": 11,
+  "nominalAngleToleranceDeg": 5,
+  "trials": [
+    {
+      "id": "start05-003",
+      "angleDeg": 90,
+      "targetRpm": 10,
+      "durationMs": 5000,
+      "signedStartupPwmPermille": 75,
+      "control": "S75"
+    },
+    {
+      "id": "start05-004",
+      "angleDeg": 180,
+      "targetRpm": -10,
+      "durationMs": 5000,
+      "signedStartupPwmPermille": -70,
+      "control": "S70",
+      "reusedFromRetune": true
+    },
+    {
+      "id": "start05-005",
+      "angleDeg": 90,
+      "targetRpm": 20,
+      "durationMs": 5000,
+      "signedStartupPwmPermille": null,
+      "control": "FF+PI"
+    },
+    {
+      "id": "start05-006",
+      "angleDeg": 90,
+      "targetRpm": -20,
+      "durationMs": 5000,
+      "signedStartupPwmPermille": null,
+      "control": "FF+PI"
+    }
+  ],
+  "firmware": "2.0.7-dev-pcb1.4",
+  "sourceCommit": "05607dfcebff11e594eac0a62c3f1d27b03ef97e",
+  "binarySha256": "006509d8cd7363e75edcb9e8da7ebcb637db08da944bd2f8524aa49d94320389",
+  "sourceRetune": "../retune-180"
+}

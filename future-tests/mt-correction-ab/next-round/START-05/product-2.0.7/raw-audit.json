@@ -1,0 +1,125 @@
+{
+  "schema": "guga.motor_node.startup.raw_audit.v1",
+  "firmwareIdentity": {
+    "firmware": "2.0.7-dev-pcb1.4",
+    "sourceCommit": "05607dfcebff11e594eac0a62c3f1d27b03ef97e",
+    "binarySha256": "006509d8cd7363e75edcb9e8da7ebcb637db08da944bd2f8524aa49d94320389"
+  },
+  "completedAudited": 5,
+  "feedbackFrames": 3097,
+  "diagnosticRows": 710,
+  "validEventCount": 50,
+  "maxFeedbackGapUs": 15002,
+  "summaryRecomputed": true,
+  "parametersRestored": true,
+  "reusedCapture": {
+    "trial": "start05-004",
+    "sourceTrial": "start04r-001"
+  },
+  "trials": [
+    {
+      "trial": "start04r-001",
+      "path": "retune-180/captures/start04r-001",
+      "feedbackFrames": 612,
+      "maxFeedbackGapUs": 15001,
+      "diagnosticRows": 142,
+      "validEventCount": 10,
+      "diagnosticRpcAnomalies": 0
+    },
+    {
+      "trial": "start04r-002",
+      "path": "retune-180/captures/start04r-002",
+      "feedbackFrames": 628,
+      "maxFeedbackGapUs": 15002,
+      "diagnosticRows": 142,
+      "validEventCount": 10,
+      "diagnosticRpcAnomalies": 0
+    },
+    {
+      "trial": "start05-003",
+      "path": "speed-screen/captures/start05-003",
+      "feedbackFrames": 614,
+      "maxFeedbackGapUs": 15002,
+      "diagnosticRows": 142,
+      "validEventCount": 10,
+      "diagnosticRpcAnomalies": 0
+    },
+    {
+      "trial": "start05-005",
+      "path": "speed-screen/captures/start05-005",
+      "feedbackFrames": 626,
+      "maxFeedbackGapUs": 15002,
+      "diagnosticRows": 142,
+      "validEventCount": 10,
+      "diagnosticRpcAnomalies": 0
+    },
+    {
+      "trial": "start05-006",
+      "path": "speed-screen/captures/start05-006",
+      "feedbackFrames": 617,
+      "maxFeedbackGapUs": 15001,
+      "diagnosticRows": 142,
+      "validEventCount": 10,
+      "diagnosticRpcAnomalies": 0
+    }
+  ],
+  "restoration": [
+    {
+      "path": "retune-180/execution/20261210T122504-043211Z",
+      "identicalParameterExport": true,
+      "identicalModelAndControlSnapshot": true,
+      "flashSequence": 11,
+      "controls": {
+        "mtTrim": 1,
+        "forwardStartupDuty": 0,
+        "reverseStartupDuty": 0
+      },
+      "wheelMilliRpm": [
+        0,
+        0
+      ],
+      "wheelFaults": [
+        0,
+        0
+      ]
+    },
+    {
+      "path": "speed-screen/execution/20261210T123208-819633Z",
+      "identicalParameterExport": true,
+      "identicalModelAndControlSnapshot": true,
+      "flashSequence": 11,
+      "controls": {
+        "mtTrim": 1,
+        "forwardStartupDuty": 0,
+        "reverseStartupDuty": 0
+      },
+      "wheelMilliRpm": [
+        0,
+        0
+      ],
+      "wheelFaults": [
+        0,
+        0
+      ]
+    },
+    {
+      "path": "speed-screen/execution/20261210T123401-915452Z",
+      "identicalParameterExport": true,
+      "identicalModelAndControlSnapshot": true,
+      "flashSequence": 11,
+      "controls": {
+        "mtTrim": 1,
+        "forwardStartupDuty": 0,
+        "reverseStartupDuty": 0
+      },
+      "wheelMilliRpm": [
+        0,
+        0
+      ],
+      "wheelFaults": [
+        0,
+        0
+      ]
+    }
+  ]
+}

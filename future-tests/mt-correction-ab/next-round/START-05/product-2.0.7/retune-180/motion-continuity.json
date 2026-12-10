@@ -1,0 +1,21 @@
+[
+  {
+    "capture": "start04r-001",
+    "arm": "S70",
+    "firstCorroboratedAdvanceMs": 84.006,
+    "firstBelowPointEightAfterMotionMs": null,
+    "firstStopAfterMovement": null
+  },
+  {
+    "capture": "start04r-002",
+    "arm": "B",
+    "firstCorroboratedAdvanceMs": 34.07,
+    "firstBelowPointEightAfterMotionMs": 94.003,
+    "firstStopAfterMovement": {
+      "startMs": 94.003,
+      "confirmedMs": 184.07,
+      "mtCountSpan": 0,
+      "mtTravelAtConfirmationCounts": 41
+    }
+  }
+]
