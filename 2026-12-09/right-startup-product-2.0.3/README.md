@@ -31,6 +31,12 @@
 
 试验结束后恢复原 RAM 参数。控制开关、模型、参数和 Flash 保存序号 11 均已读回核对。两轮转速为 0 rpm，故障码为零。[恢复后参数](parameters-after-candidate-final-restore.json) · [最终停车状态](stationary-final.json)
 
+## 下一步：处理 START → PWM 的等待
+
+本轮精确时间戳把等待拆分为：`targetAccept→START_rx` 约 30～56 ms；`START_rx→runAuthorized` 约 0.18 ms；**`runAuthorized→bridgePrepare` 约 56～59 ms**；`bridgePrepare→firstPwmWrite` 约 0.014 ms。`firstPwmWrite→firstPwmApplied` 约 4.7～5.0 ms，仍需核对 `applied` 事件是否为软件下一控制拍而非物理 PWM 引脚。
+
+已将首要代码排查点写入[本机 Codex 修复任务书](../../future-tests/mt-correction-ab/CODEX_STARTUP_LATENCY_TASK.md)，并纳入[下一轮实验计划 LATENCY-01](../../future-tests/mt-correction-ab/NEXT_EXPERIMENT_PROTOCOL.md)。此项**尚未完成固件修复或上板复验**。
+
 ## 原始记录与时间定义
 
 - 四个完整闭环目录均有 `trial.json`、参数快照、`feedback.jsonl`、`startup-diagnostics.json` 和 `measurement-summary.json`。合计 2,480 条轮端反馈和 568 行控制分项。每条记录包含 10 个起动事件和 142 行控制分项。起动日志前 100 行按约 5 ms 采样，余下 42 行间隔至少 50 ms。[原参数正向](meas-forward/) · [原参数反向](meas-reverse/) · [候选正向](maintenance-calibration/candidate-forward/) · [候选反向](maintenance-calibration/candidate-reverse-retry-02/)
