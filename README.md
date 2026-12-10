@@ -16,6 +16,7 @@
 
 - [右轮速度控制分析：数据复算、问题假设、MT 慢修正 A/B 及下一轮测试计划](2026-12-09/right-startup-speed-steps/CONTROL_ANALYSIS_AND_TEST_PLAN.md)
 - [正式 8 条 MT 慢修正 A/B 数据独立复核与异常起动分析](future-tests/mt-correction-ab/2026-12-09-complete/CONTROL_ANALYSIS_REVIEW.md)
+- **[START-02 最新结论与后续计划：S75 扩展、反向、多速度、慢修正 C、联合验收](future-tests/mt-correction-ab/next-round/START-02/NEXT_DEVELOPMENT_PLAN.md)**
 - [更新实验计划：LATENCY-01 启动时序、FFW-01 前馈复验、START-02 起动 S、TRIM-01 慢修正 C 和组合验收](future-tests/mt-correction-ab/NEXT_EXPERIMENT_PROTOCOL.md)
 - [给本机 Codex 的任务书：START→PWM 延迟修复及后续前馈、起动 S、慢修正 C 开发交接](future-tests/mt-correction-ab/CODEX_STARTUP_LATENCY_TASK.md)
 
