@@ -14,7 +14,7 @@
 
 - [右轮速度控制分析：数据复算、问题假设、MT 慢修正 A/B 及下一轮测试计划](2026-12-09/right-startup-speed-steps/CONTROL_ANALYSIS_AND_TEST_PLAN.md)
 - [正式 8 条 MT 慢修正 A/B 数据独立复核与异常起动分析](future-tests/mt-correction-ab/2026-12-09-complete/CONTROL_ANALYSIS_REVIEW.md)
-- [更新实验计划：LATENCY-01 首次启动延迟、起动 S、慢修正 C 及后续验收](future-tests/mt-correction-ab/NEXT_EXPERIMENT_PROTOCOL.md)
-- [给本机 Codex 的任务书：定位并修复 START 后约 58 ms 的 PWM 启动等待](future-tests/mt-correction-ab/CODEX_STARTUP_LATENCY_TASK.md)
+- [更新实验计划：LATENCY-01 启动时序、FFW-01 前馈复验、START-02 起动 S、TRIM-01 慢修正 C 和组合验收](future-tests/mt-correction-ab/NEXT_EXPERIMENT_PROTOCOL.md)
+- [给本机 Codex 的任务书：START→PWM 延迟修复及后续前馈、起动 S、慢修正 C 开发交接](future-tests/mt-correction-ab/CODEX_STARTUP_LATENCY_TASK.md)
 
 右轮试验均使用架空的 PCB1.4 节点 1。闭环试次使用前馈＋PI 和固定 GMR 测速窗口。功能验证和重复起动试验使用 Product 2.0.1-dev-pcb1.4（`ed4f8ba`），MT 慢修正 A/B 使用 Product 2.0.2-dev-pcb1.4（`eb7935d`），起动标定和前馈验证使用 Product 2.0.3-dev-pcb1.4（`848f303`）。供电电压未记录。
