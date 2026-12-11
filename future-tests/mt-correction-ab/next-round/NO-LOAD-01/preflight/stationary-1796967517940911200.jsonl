@@ -1,0 +1,5 @@
+{"type":"tx","hostUtcMs":1796967517942.9746,"line":"#GUGA 61 STATE GET"}
+{"type":"rx","hostUtcMs":1796967518019.6313,"line":"BMS poll paused after read errors; automatic probe scheduled"}
+{"type":"rx","hostUtcMs":1796967518026.2598,"line":"BMOK 61 STATE now_ms=341379 motion_id=0 ready=0 running=0 stop_penount=1 left_mrpm=0 right_mrpm=0 left_target_mrpm=0 right_target_mrpm=0 left_position_ms=341373 right_position_ms=228826 left_speed_ms=341373 right_speed_ms=228826 left_sample_us=341419033 right_sample_us=228864097 left_fault=0 right_fault=0"}
+{"type":"tx","hostUtcMs":1796967519946.7292,"line":"#GUGA 62 STATE GET"}
+{"type":"rx","hostUtcMs":1796967520076.9543,"line":"OK 62 STATE now_ms=343429 motion_id=0 ready=0 running=0 stop_pending=0 trip=0 valid=1 speed_valid=1 left_count=0 right_count=1 left_mrpm=0 right_mrpm=0 left_target_mrpm=0 right_target_mrpm=0 left_position_ms=343423 right_position_ms=228826 left_speed_ms=343423 right_speed_ms=228826 left_sample_us=343469033 right_sample_us=228864097 left_fault=0 right_fault=0"}

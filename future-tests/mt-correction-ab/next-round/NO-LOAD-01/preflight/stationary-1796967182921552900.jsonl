@@ -1,0 +1,8 @@
+{"type":"tx","hostUtcMs":1796967182926.6182,"line":"#GUGA 61 STATE GET"}
+{"type":"tx","hostUtcMs":1796967184939.1619,"line":"#GUGA 62 STATE GET"}
+{"type":"rx","hostUtcMs":1796967185017.2434,"line":"LCD_INIT=0 "}
+{"type":"rx","hostUtcMs":1796967185017.313,"line":"MENU_DRAW=0 "}
+{"type":"rx","hostUtcMs":1796967185017.329,"line":"APP READY"}
+{"type":"rx","hostUtcMs":1796967185018.5635,"line":"STATUS ms=1546 stage=5 lcdOK 62 STATE now_ms=8362 motion_id=0 ready=1 running=0 stop_pendint=0 left_mrpm=0 right_mrpm=0 left_target_mrpm=0 right_target_mrpm=0 left_position_ms=8354 right_position_ms=8355 left_speed_ms=8354 right_speed_ms=8355 left_sample_us=8394031 right_sample_us=8394031 left_fault=0 right_fault=0"}
+{"type":"tx","hostUtcMs":1796967186943.2285,"line":"#GUGA 63 STATE GET"}
+{"type":"rx","hostUtcMs":1796967187073.6235,"line":"OK 63 STATE now_ms=10432 motion_id=0 ready=1 running=0 stop_pending=0 trip=0 valid=3 speed_valid=3 left_count=0 right_count=0 left_mrpm=0 right_mrpm=0 left_target_mrpm=0 right_target_mrpm=0 left_position_ms=10424 right_position_ms=10425 left_speed_ms=10424 right_speed_ms=10425 left_sample_us=10469031 right_sample_us=10464032 left_fault=0 right_fault=0"}

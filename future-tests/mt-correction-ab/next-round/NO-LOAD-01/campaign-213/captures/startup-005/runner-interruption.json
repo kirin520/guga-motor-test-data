@@ -1,0 +1,3 @@
+{
+  "error": "Wheels are not ready and fault-free: OK 61 STATE now_ms=858383 motion_id=10 ready=0 running=0 stop_pending=0 trip=3 valid=3 speed_valid=3 left_count=-1 right_count=84921 left_mrpm=0 right_mrpm=0 left_target_mrpm=0 right_target_mrpm=0 left_position_ms=858380 right_position_ms=858377 left_speed_ms=858380 right_speed_ms=858377 left_sample_us=858429033 right_sample_us=420554032 left_fault=32770 right_fault=7"
+}

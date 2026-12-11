@@ -1,0 +1,635 @@
+{
+  "description": "Local differential simulations around recorded N0 trajectories, not new motor trials. Each axis fit uses measured PWM and both 20 ms raw count differences and firmware velocity. Dynamic N2 adds a nonnegative bias to the proportional setpoint on declining references only. Full-error I uses the N0 hold decisions. First 705 ms preserve original control times, then nominal 5 ms. Prediction omits integer PWM quantisation, voltage drift, gear nonlinearity and saturation changes.",
+  "models": {
+    "gmr": {
+      "tauMs": 72,
+      "delayMs": 2,
+      "gainRpmPerPermille": 0.3718733329921957,
+      "jointRmseRpm": 0.5156015639602313
+    },
+    "mt": {
+      "tauMs": 66,
+      "delayMs": 6,
+      "gainRpmPerPermille": 0.3704659184661601,
+      "jointRmseRpm": 1.2347258507800145
+    }
+  },
+  "heldOutFits": {
+    "decel-001": {
+      "gmr": {
+        "tauMs": 72,
+        "delayMs": 2,
+        "gainRpmPerPermille": 0.37276490839519416,
+        "jointRmseRpm": 0.4615550786865442
+      },
+      "mt": {
+        "tauMs": 66,
+        "delayMs": 6,
+        "gainRpmPerPermille": 0.3716741252561624,
+        "jointRmseRpm": 1.1593329433116757
+      }
+    },
+    "decel-002": {
+      "gmr": {
+        "tauMs": 72,
+        "delayMs": 2,
+        "gainRpmPerPermille": 0.3727944830947511,
+        "jointRmseRpm": 0.5116354592813562
+      },
+      "mt": {
+        "tauMs": 66,
+        "delayMs": 6,
+        "gainRpmPerPermille": 0.37148674859548425,
+        "jointRmseRpm": 1.2293652241621793
+      }
+    },
+    "decel-003": {
+      "gmr": {
+        "tauMs": 75,
+        "delayMs": 2,
+        "gainRpmPerPermille": 0.37264533476581,
+        "jointRmseRpm": 0.5246402935169406
+      },
+      "mt": {
+        "tauMs": 69,
+        "delayMs": 6,
+        "gainRpmPerPermille": 0.37112962620230916,
+        "jointRmseRpm": 1.303545770531508
+      }
+    },
+    "decel-004": {
+      "gmr": {
+        "tauMs": 75,
+        "delayMs": 2,
+        "gainRpmPerPermille": 0.37228339288665635,
+        "jointRmseRpm": 0.4527682431691255
+      },
+      "mt": {
+        "tauMs": 72,
+        "delayMs": 4,
+        "gainRpmPerPermille": 0.371404942200377,
+        "jointRmseRpm": 1.1678684899534628
+      }
+    }
+  },
+  "records": {
+    "decel-001": {
+      "arm": "N0",
+      "hash": "a80a6db97f8e2b5100bc8ab530c49489946e2ed05247b3ec50d347e2915aaf82",
+      "metrics": {
+        "iae": 4.720904895526256,
+        "iae0to200": 3.4486090854574494,
+        "iae200to1000": 1.2722958100688049,
+        "undershoot": 4.200000000000003,
+        "t90Ms": 144.11599999999999
+      },
+      "minimumRecordedI": -0.9439239501953125,
+      "minP": -31.921524047851562,
+      "matchedMtWindowEndpoints": 130,
+      "gmr": {
+        "windowMs": 34.888000000000005,
+        "approximateCombinedDelayMs": 19.444000000000003,
+        "forwardRmseRpm": 0.6192716078162884,
+        "leaveOneRunOutRmseRpm": 0.660527594826956
+      },
+      "mt": {
+        "windowMs": 55.10799999999999,
+        "approximateCombinedDelayMs": 33.553999999999995,
+        "forwardRmseRpm": 1.026703333670364,
+        "leaveOneRunOutRmseRpm": 1.0717967619618196
+      },
+      "predictions": {
+        "N0": {
+          "iae": 4.720904895526256,
+          "iae0to200": 3.4486090854574494,
+          "iae200to1000": 1.2722958100688049,
+          "undershoot": 4.200000000000003,
+          "t90Ms": 144.11599999999999,
+          "peakPBiasPermille": 0.0,
+          "extraIAt200ms": 0.0,
+          "minimumITo700ms": -0.9439239501953125,
+          "extraIAt1s": 0.0,
+          "leaveOneRunOutRange": {
+            "undershoot": [
+              4.200000000000003,
+              4.200000000000003
+            ],
+            "t90Ms": [
+              144.11599999999999,
+              144.11599999999999
+            ],
+            "iae": [
+              4.720904895526256,
+              4.720904895526256
+            ]
+          }
+        },
+        "beta=0.5;tauMs=80": {
+          "iae": 5.192601209558672,
+          "iae0to200": 3.707431817704812,
+          "iae200to1000": 1.4851693918538602,
+          "undershoot": 4.818459927677608,
+          "t90Ms": 169.184,
+          "peakPBiasPermille": 14.07892065137166,
+          "extraIAt200ms": -2.8094494313559295,
+          "minimumITo700ms": -3.5171620165862083,
+          "extraIAt1s": -0.22769494864991846,
+          "leaveOneRunOutRange": {
+            "undershoot": [
+              4.801855529062706,
+              4.821147125393644
+            ],
+            "t90Ms": [
+              169.184,
+              169.184
+            ],
+            "iae": [
+              5.183562418362821,
+              5.194138205088169
+            ]
+          }
+        },
+        "beta=0.5;tauMs=160": {
+          "iae": 5.301232462316454,
+          "iae0to200": 3.7983070127319998,
+          "iae200to1000": 1.5029254495844535,
+          "undershoot": 4.685343476039407,
+          "t90Ms": 169.184,
+          "peakPBiasPermille": 15.3501636111229,
+          "extraIAt200ms": -3.888887178869963,
+          "minimumITo700ms": -4.4948012789193355,
+          "extraIAt1s": -0.7297681910229316,
+          "leaveOneRunOutRange": {
+            "undershoot": [
+              4.651622649730207,
+              4.688675216013472
+            ],
+            "t90Ms": [
+              169.184,
+              169.184
+            ],
+            "iae": [
+              5.288274397910796,
+              5.303405854599974
+            ]
+          }
+        },
+        "beta=0.5;tauMs=300": {
+          "iae": 5.257408984787648,
+          "iae0to200": 3.859979606389333,
+          "iae200to1000": 1.3974293783983134,
+          "undershoot": 4.13510211963839,
+          "t90Ms": 179.18300000000002,
+          "peakPBiasPermille": 16.008503250576872,
+          "extraIAt200ms": -4.641570948902645,
+          "minimumITo700ms": -5.2539848692520215,
+          "extraIAt1s": -2.28312075241678,
+          "leaveOneRunOutRange": {
+            "undershoot": [
+              4.092349037562798,
+              4.137948526060619
+            ],
+            "t90Ms": [
+              179.18300000000002,
+              179.18300000000002
+            ],
+            "iae": [
+              5.241574442149498,
+              5.259986103357431
+            ]
+          }
+        },
+        "beta=0.5;tauMs=hold": {
+          "iae": 4.458981810744634,
+          "iae0to200": 3.953632836054042,
+          "iae200to1000": 0.5053489746905914,
+          "undershoot": 2.0792402982339127,
+          "t90Ms": 204.11599999999999,
+          "peakPBiasPermille": 16.817268308003744,
+          "extraIAt200ms": -5.809761398006764,
+          "minimumITo700ms": -6.781257189368144,
+          "extraIAt1s": -16.37798152476995,
+          "leaveOneRunOutRange": {
+            "undershoot": [
+              2.0356085042474135,
+              2.0791627087782416
+            ],
+            "t90Ms": [
+              204.11599999999999,
+              204.11599999999999
+            ],
+            "iae": [
+              4.443124991028516,
+              4.460827198679404
+            ]
+          }
+        },
+        "beta=0.75;tauMs=80": {
+          "iae": 4.954162940244403,
+          "iae0to200": 3.5767871925685997,
+          "iae200to1000": 1.377375747675804,
+          "undershoot": 4.509229963838806,
+          "t90Ms": 159.116,
+          "peakPBiasPermille": 7.03946032568583,
+          "extraIAt200ms": -1.4047247156779648,
+          "minimumITo700ms": -2.214862959814359,
+          "extraIAt1s": -0.11384747432495923,
+          "leaveOneRunOutRange": {
+            "undershoot": [
+              4.500927764531355,
+              4.510573562696827
+            ],
+            "t90Ms": [
+              159.116,
+              159.116
+            ],
+            "iae": [
+              4.949511856495635,
+              4.954928626799292
+            ]
+          }
+        },
+        "beta=0.75;tauMs=160": {
+          "iae": 5.001222491124976,
+          "iae0to200": 3.622205109436862,
+          "iae200to1000": 1.3790173816881148,
+          "undershoot": 4.442671738019705,
+          "t90Ms": 169.184,
+          "peakPBiasPermille": 7.67508180556145,
+          "extraIAt200ms": -1.9444435894349814,
+          "minimumITo700ms": -2.638053657707425,
+          "extraIAt1s": -0.3648840955114658,
+          "leaveOneRunOutRange": {
+            "undershoot": [
+              4.425811324865101,
+              4.444337608006734
+            ],
+            "t90Ms": [
+              169.184,
+              169.184
+            ],
+            "iae": [
+              4.994494234104074,
+              5.002286052394135
+            ]
+          }
+        },
+        "beta=0.75;tauMs=300": {
+          "iae": 4.964299426219406,
+          "iae0to200": 3.6530414062655288,
+          "iae200to1000": 1.3112580199538773,
+          "undershoot": 4.167551059819196,
+          "t90Ms": 169.184,
+          "peakPBiasPermille": 8.004251625288436,
+          "extraIAt200ms": -2.3207854744513225,
+          "minimumITo700ms": -2.9566877211254576,
+          "extraIAt1s": -1.14156037620839,
+          "leaveOneRunOutRange": {
+            "undershoot": [
+              4.1461745187814,
+              4.168974263030314
+            ],
+            "t90Ms": [
+              169.184,
+              169.184
+            ],
+            "iae": [
+              4.955824254662238,
+              4.9654959389079085
+            ]
+          }
+        },
+        "beta=0.75;tauMs=hold": {
+          "iae": 4.5165991807130235,
+          "iae0to200": 3.6998680210978825,
+          "iae200to1000": 0.8167311596151404,
+          "undershoot": 3.1396201491169577,
+          "t90Ms": 169.184,
+          "peakPBiasPermille": 8.408634154001872,
+          "extraIAt200ms": -2.904880699003382,
+          "minimumITo700ms": -3.4964925963527516,
+          "extraIAt1s": -8.188990762384975,
+          "leaveOneRunOutRange": {
+            "undershoot": [
+              3.1178042521237117,
+              3.1395813543891222
+            ],
+            "t90Ms": [
+              169.184,
+              169.184
+            ],
+            "iae": [
+              4.505955055864113,
+              4.51729335596251
+            ]
+          }
+        }
+      }
+    },
+    "decel-002": {
+      "arm": "N1-400",
+      "hash": "8a6f0984673ed229ff8002a76aebcfd2fb84b9228973c970eee315e431207c6d",
+      "metrics": {
+        "iae": 5.865015507929328,
+        "iae0to200": 5.220908338708663,
+        "iae200to1000": 0.644107169220663,
+        "undershoot": 2.5349999999999966,
+        "t90Ms": 209.668
+      },
+      "minimumRecordedI": 5.9603424072265625,
+      "minP": -22.622482299804688,
+      "matchedMtWindowEndpoints": 131,
+      "gmr": {
+        "windowMs": 34.998000000000005,
+        "approximateCombinedDelayMs": 19.499000000000002,
+        "forwardRmseRpm": 0.48232903446302156,
+        "leaveOneRunOutRmseRpm": 0.5388722481927544
+      },
+      "mt": {
+        "windowMs": 54.999999999999936,
+        "approximateCombinedDelayMs": 33.49999999999997,
+        "forwardRmseRpm": 0.932811877054781,
+        "leaveOneRunOutRmseRpm": 0.9700587680621967
+      }
+    },
+    "decel-003": {
+      "arm": "N1-200",
+      "hash": "c80db3ceb2cb9109222e46229ccc27280d376e6781916f4475842fbced7f7013",
+      "metrics": {
+        "iae": 7.692808925614944,
+        "iae0to200": 6.282862038364939,
+        "iae200to1000": 1.4099468872500034,
+        "undershoot": 1.8930000000000007,
+        "t90Ms": 300.088
+      },
+      "minimumRecordedI": 8.183944702148438,
+      "minP": -12.966629028320312,
+      "matchedMtWindowEndpoints": 131,
+      "gmr": {
+        "windowMs": 34.999,
+        "approximateCombinedDelayMs": 19.4995,
+        "forwardRmseRpm": 0.38539838256736053,
+        "leaveOneRunOutRmseRpm": 0.5633086092846504
+      },
+      "mt": {
+        "windowMs": 55.00000000000005,
+        "approximateCombinedDelayMs": 33.50000000000003,
+        "forwardRmseRpm": 0.6724000115937018,
+        "leaveOneRunOutRmseRpm": 0.7983105140179285
+      }
+    },
+    "decel-004": {
+      "arm": "N0",
+      "hash": "5c32647bcff4f0928de43f9c35b2d7ab6f90ae6bad305612a8da912bf820b79d",
+      "metrics": {
+        "iae": 4.38358904649977,
+        "iae0to200": 3.3590006346618586,
+        "iae200to1000": 1.0245884118379103,
+        "undershoot": 3.7040000000000006,
+        "t90Ms": 134.911
+      },
+      "minimumRecordedI": -3.82733154296875,
+      "minP": -31.651687622070312,
+      "matchedMtWindowEndpoints": 130,
+      "gmr": {
+        "windowMs": 34.998000000000005,
+        "approximateCombinedDelayMs": 19.499000000000002,
+        "forwardRmseRpm": 0.49064093270656683,
+        "leaveOneRunOutRmseRpm": 0.743064496025409
+      },
+      "mt": {
+        "windowMs": 54.99999999999999,
+        "approximateCombinedDelayMs": 33.5,
+        "forwardRmseRpm": 0.9618709855549604,
+        "leaveOneRunOutRmseRpm": 1.2217528675335159
+      },
+      "predictions": {
+        "N0": {
+          "iae": 4.38358904649977,
+          "iae0to200": 3.3590006346618586,
+          "iae200to1000": 1.0245884118379103,
+          "undershoot": 3.7040000000000006,
+          "t90Ms": 134.911,
+          "peakPBiasPermille": 0.0,
+          "extraIAt200ms": 0.0,
+          "minimumITo700ms": -3.82733154296875,
+          "extraIAt1s": 0.0,
+          "leaveOneRunOutRange": {
+            "undershoot": [
+              3.7040000000000006,
+              3.7040000000000006
+            ],
+            "t90Ms": [
+              134.911,
+              134.911
+            ],
+            "iae": [
+              4.38358904649977,
+              4.38358904649977
+            ]
+          }
+        },
+        "beta=0.5;tauMs=80": {
+          "iae": 4.783668873514888,
+          "iae0to200": 3.56320692264972,
+          "iae200to1000": 1.2204619508651682,
+          "undershoot": 4.004675168647829,
+          "t90Ms": 144.97899999999998,
+          "peakPBiasPermille": 14.11361822989521,
+          "extraIAt200ms": -2.808973526587373,
+          "minimumITo700ms": -6.342796056176098,
+          "extraIAt1s": -0.22810634493269957,
+          "leaveOneRunOutRange": {
+            "undershoot": [
+              3.96104573936784,
+              4.0072002313924315
+            ],
+            "t90Ms": [
+              144.97899999999998,
+              144.97899999999998
+            ],
+            "iae": [
+              4.773564365519997,
+              4.785085754957819
+            ]
+          }
+        },
+        "beta=0.5;tauMs=160": {
+          "iae": 4.863794634816021,
+          "iae0to200": 3.6222531901393067,
+          "iae200to1000": 1.2415414446767121,
+          "undershoot": 3.8138798847658535,
+          "t90Ms": 164.912,
+          "peakPBiasPermille": 15.370073760206362,
+          "extraIAt200ms": -3.876597340882429,
+          "minimumITo700ms": -7.259222534747746,
+          "extraIAt1s": -0.7314804202289458,
+          "leaveOneRunOutRange": {
+            "undershoot": [
+              3.7970873519702337,
+              3.817225529870889
+            ],
+            "t90Ms": [
+              164.912,
+              164.912
+            ],
+            "iae": [
+              4.851143542593503,
+              4.865848046792921
+            ]
+          }
+        },
+        "beta=0.5;tauMs=300": {
+          "iae": 4.839870538657678,
+          "iae0to200": 3.681782949103775,
+          "iae200to1000": 1.1580875895539033,
+          "undershoot": 3.455535087594278,
+          "t90Ms": 174.97899999999998,
+          "peakPBiasPermille": 16.019561185692613,
+          "extraIAt200ms": -4.62015287144483,
+          "minimumITo700ms": -7.958510989379757,
+          "extraIAt1s": -2.2877137222142685,
+          "leaveOneRunOutRange": {
+            "undershoot": [
+              3.427482833254416,
+              3.458893685926931
+            ],
+            "t90Ms": [
+              174.97899999999998,
+              174.97899999999998
+            ],
+            "iae": [
+              4.82502511411303,
+              4.842473809675238
+            ]
+          }
+        },
+        "beta=0.5;tauMs=hold": {
+          "iae": 4.196890112745339,
+          "iae0to200": 3.773057689616264,
+          "iae200to1000": 0.42383242312907493,
+          "undershoot": 1.4289933494838536,
+          "t90Ms": 174.97899999999998,
+          "peakPBiasPermille": 16.817268308003744,
+          "extraIAt200ms": -5.773079668027724,
+          "minimumITo700ms": -9.65763922397221,
+          "extraIAt1s": -16.376528320145134,
+          "leaveOneRunOutRange": {
+            "undershoot": [
+              1.392999255919925,
+              1.4299306110868457
+            ],
+            "t90Ms": [
+              174.97899999999998,
+              174.97899999999998
+            ],
+            "iae": [
+              4.1861800907078655,
+              4.1984685176999745
+            ]
+          }
+        },
+        "beta=0.75;tauMs=80": {
+          "iae": 4.577567365232609,
+          "iae0to200": 3.458560509143058,
+          "iae200to1000": 1.1190068560895507,
+          "undershoot": 3.8543375843239147,
+          "t90Ms": 134.911,
+          "peakPBiasPermille": 7.056809114947605,
+          "extraIAt200ms": -1.4044867632936866,
+          "minimumITo700ms": -5.05204991404119,
+          "extraIAt1s": -0.11405317246634979,
+          "leaveOneRunOutRange": {
+            "undershoot": [
+              3.8325228696839204,
+              3.8556001156962196
+            ],
+            "t90Ms": [
+              134.911,
+              134.911
+            ],
+            "iae": [
+              4.5723735376487875,
+              4.578259261137704
+            ]
+          }
+        },
+        "beta=0.75;tauMs=160": {
+          "iae": 4.600061513704741,
+          "iae0to200": 3.4798492966379797,
+          "iae200to1000": 1.1202122170667612,
+          "undershoot": 3.5578754146382536,
+          "t90Ms": 134.911,
+          "peakPBiasPermille": 7.685036880103181,
+          "extraIAt200ms": -1.9382986704412144,
+          "minimumITo700ms": -5.45526974968612,
+          "extraIAt1s": -0.3657402101144729,
+          "leaveOneRunOutRange": {
+            "undershoot": [
+              3.531715500010165,
+              3.5588432830666434
+            ],
+            "t90Ms": [
+              134.911,
+              144.97899999999998
+            ],
+            "iae": [
+              4.593589471544746,
+              4.6009722911110655
+            ]
+          }
+        },
+        "beta=0.75;tauMs=300": {
+          "iae": 4.562941674842636,
+          "iae0to200": 3.49445379903462,
+          "iae200to1000": 1.0684878758080154,
+          "undershoot": 3.279767543797135,
+          "t90Ms": 144.97899999999998,
+          "peakPBiasPermille": 8.009780592846306,
+          "extraIAt200ms": -2.310076435722415,
+          "minimumITo700ms": -5.746386338417313,
+          "extraIAt1s": -1.1438568611071342,
+          "leaveOneRunOutRange": {
+            "undershoot": [
+              3.2657414166272076,
+              3.2814468429634616
+            ],
+            "t90Ms": [
+              144.97899999999998,
+              144.97899999999998
+            ],
+            "iae": [
+              4.555367760897142,
+              4.563966479793893
+            ]
+          }
+        },
+        "beta=0.75;tauMs=hold": {
+          "iae": 4.11549890764917,
+          "iae0to200": 3.5224555450405695,
+          "iae200to1000": 0.5930433626085997,
+          "undershoot": 2.266496674741923,
+          "t90Ms": 144.97899999999998,
+          "peakPBiasPermille": 8.408634154001872,
+          "extraIAt200ms": -2.886539834013862,
+          "minimumITo700ms": -6.238474617137671,
+          "extraIAt1s": -8.188264160072567,
+          "leaveOneRunOutRange": {
+            "undershoot": [
+              2.2484996279599656,
+              2.2669653055434225
+            ],
+            "t90Ms": [
+              144.97899999999998,
+              144.97899999999998
+            ],
+            "iae": [
+              4.106463307316038,
+              4.115919506507938
+            ]
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "trial": "decel-002",
+  "attempt": "decel-002",
+  "pair": 1,
+  "arm": "N1-400",
+  "direction": -1,
+  "initialRpm": 60,
+  "highRpm": 100,
+  "wheelSamples": 3941,
+  "stopToZeroPwmWriteMs": 0.034,
+  "motorGmrPeakMagnitudeRpm": 2883.028,
+  "platformTimesMs": [
+    12074.321,
+    13030.993,
+    13018.282
+  ],
+  "startup": {
+    "firstTargetFromStagedAcceptMs": 632.981,
+    "first90PctFromStagedAcceptMs": 212.983,
+    "peakMagnitude2sFromStagedAcceptRpm": 61.454,
+    "settleWithin1RpmFor500MsFromStagedAccept": 4227.914,
+    "firstAppliedUs": 1236984716,
+    "firstAppliedPermille": -159,
+    "stagedAcceptToFirstPwmMs": 63.598,
+    "firstTargetFromPwmMs": 569.383,
+    "first90PctFromPwmMs": 149.385,
+    "sustainedFromPwmMs": 19.384,
+    "peakMagnitude2sFromPwmRpm": 61.454
+  },
+  "up": {
+    "platformSeconds": 13.030993,
+    "targetMagnitudeRpm": 100,
+    "extremeMagnitudeRpm": 102.86,
+    "extremeSignedRpm": -102.86,
+    "overshootRpm": 2.8599999999999994,
+    "deviationPctOfTargetRpm": 2.8599999999999994,
+    "deviationPctOfStepRpm": 7.149999999999999,
+    "t90Ms": 130.66,
+    "firstSettleWithin1RpmFor500Ms": null,
+    "iaeFirst1sRpmSeconds": 3.836000784566322
+  },
+  "down": {
+    "platformSeconds": 13.018282,
+    "targetMagnitudeRpm": 60,
+    "extremeMagnitudeRpm": 57.465,
+    "extremeSignedRpm": -57.465,
+    "undershootRpm": 2.5349999999999966,
+    "deviationPctOfTargetRpm": 4.224999999999994,
+    "deviationPctOfStepRpm": 6.3374999999999915,
+    "t90Ms": 209.668,
+    "firstSettleWithin1RpmFor500Ms": 10609.668,
+    "iaeFirst1sRpmSeconds": 5.865015507929327
+  },
+  "steady": {
+    "initial": {
+      "targetSignedRpm": -60,
+      "durationMs": 10000.0,
+      "meanSignedRpm": -59.998902927817866,
+      "meanErrorSignedRpm": 0.0010970721821337293,
+      "meanMagnitudeRpm": 59.998902927817866,
+      "stdRpm": 0.6062829989680614,
+      "outside1RpmSeconds": 1.0525289127013053,
+      "outside1RpmPercent": 10.525289127013053,
+      "checks": {
+        "mean": true,
+        "std": false,
+        "outsideBand": false
+      }
+    },
+    "upper": {
+      "targetSignedRpm": -100,
+      "durationMs": 10000.0,
+      "meanSignedRpm": -99.99921261320578,
+      "meanErrorSignedRpm": 0.0007873867942151946,
+      "meanMagnitudeRpm": 99.99921261320578,
+      "stdRpm": 0.6601247907417904,
+      "outside1RpmSeconds": 1.3438554340586126,
+      "outside1RpmPercent": 13.438554340586126,
+      "checks": {
+        "mean": true,
+        "std": false,
+        "outsideBand": false
+      }
+    },
+    "return": {
+      "targetSignedRpm": -60,
+      "durationMs": 10000.0,
+      "meanSignedRpm": -60.006885268831525,
+      "meanErrorSignedRpm": -0.006885268831524627,
+      "meanMagnitudeRpm": 60.006885268831525,
+      "stdRpm": 0.6027638362197922,
+      "outside1RpmSeconds": 0.896187418990941,
+      "outside1RpmPercent": 8.96187418990941,
+      "checks": {
+        "mean": true,
+        "std": false,
+        "outsideBand": false
+      }
+    }
+  },
+  "returnGuardAfterDownStepMs": 179.6,
+  "profileAck": {
+    "token": 64824,
+    "word": 26214400,
+    "sequence": [
+      "arm",
+      "profile",
+      "target",
+      "start",
+      "target",
+      "target",
+      "stop"
+    ]
+  },
+  "deceleration": {
+    "externalTargetRpm": -60,
+    "requestedDecelRpmPerSecond": 400,
+    "observedInteriorDecelRpmPerSecond": 399.9997569305524,
+    "referenceAtFirstUpdateRpm": 97.98277877938447,
+    "referenceReachedTargetMs": 99.984,
+    "samples": 142,
+    "saturatedSamples": 0,
+    "pwmSlewLimitedSamples": 0,
+    "piIntegrationReasonSamples": {
+      "4": 21,
+      "1": 121
+    },
+    "appliedPwmRangePermille": [
+      -287,
+      -171
+    ],
+    "peakRequestMinusAppliedPermille": 0
+  },
+  "busVoltageV": null,
+  "absoluteChecks": {
+    "downUndershoot": true,
+    "upT90": true,
+    "upSettle": false,
+    "downT90": true,
+    "downSettle": false,
+    "initialSteady": false,
+    "upperSteady": false,
+    "returnSteady": false
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "source": "Product ELF replay with prescribed encoder inputs",
+  "candidateAcceptance": false,
+  "candidateElfSha256": "064fc92333facfc7cadf59db7ff0bb03bee0ff6d27f686efa8545bf996559b26",
+  "matched": 6,
+  "matchedUpdates": 852,
+  "cases": [
+    {
+      "source": "decel-001",
+      "mirroredDirection": false,
+      "matchedBiasSamples": 142,
+      "updates": 142,
+      "differentFromUnweighted": 142,
+      "matchedPredictedQ16": 142,
+      "maximumAbsMismatchQ16": 0,
+      "finalBiasMilliCps": 244810,
+      "peakAbsWeightEffectPermille": 8.40863037109375,
+      "actualProportionalRangePermille": [
+        -23.512908935546875,
+        11.454345703125
+      ],
+      "initialWeightEffectPermille": 1.586578369140625,
+      "finalWeightEffectPermille": 8.408615112304688
+    },
+    {
+      "source": "decel-001",
+      "mirroredDirection": true,
+      "matchedBiasSamples": 142,
+      "updates": 142,
+      "differentFromUnweighted": 142,
+      "matchedPredictedQ16": 142,
+      "maximumAbsMismatchQ16": 0,
+      "finalBiasMilliCps": 244810,
+      "peakAbsWeightEffectPermille": 8.40863037109375,
+      "actualProportionalRangePermille": [
+        -23.512908935546875,
+        11.454345703125
+      ],
+      "initialWeightEffectPermille": 1.586578369140625,
+      "finalWeightEffectPermille": 8.408615112304688
+    },
+    {
+      "source": "decel-004",
+      "mirroredDirection": false,
+      "matchedBiasSamples": 142,
+      "updates": 142,
+      "differentFromUnweighted": 142,
+      "matchedPredictedQ16": 142,
+      "maximumAbsMismatchQ16": 0,
+      "finalBiasMilliCps": 244810,
+      "peakAbsWeightEffectPermille": 8.40863037109375,
+      "actualProportionalRangePermille": [
+        -23.243072509765625,
+        10.983139038085938
+      ],
+      "initialWeightEffectPermille": 1.572845458984375,
+      "finalWeightEffectPermille": 8.408615112304688
+    },
+    {
+      "source": "decel-004",
+      "mirroredDirection": true,
+      "matchedBiasSamples": 142,
+      "updates": 142,
+      "differentFromUnweighted": 142,
+      "matchedPredictedQ16": 142,
+      "maximumAbsMismatchQ16": 0,
+      "finalBiasMilliCps": 244810,
+      "peakAbsWeightEffectPermille": 8.40863037109375,
+      "actualProportionalRangePermille": [
+        -23.243072509765625,
+        10.983139038085938
+      ],
+      "initialWeightEffectPermille": 1.572845458984375,
+      "finalWeightEffectPermille": 8.408615112304688
+    },
+    {
+      "source": "trim-c-004",
+      "mirroredDirection": false,
+      "matchedBiasSamples": 142,
+      "updates": 142,
+      "differentFromUnweighted": 142,
+      "matchedPredictedQ16": 142,
+      "maximumAbsMismatchQ16": 0,
+      "finalBiasMilliCps": 61202,
+      "peakAbsWeightEffectPermille": 2.102142333984375,
+      "actualProportionalRangePermille": [
+        -6.485321044921875,
+        3.8430023193359375
+      ],
+      "initialWeightEffectPermille": 0.7908172607421875,
+      "finalWeightEffectPermille": 2.1021270751953125
+    },
+    {
+      "source": "trim-c-004",
+      "mirroredDirection": true,
+      "matchedBiasSamples": 142,
+      "updates": 142,
+      "differentFromUnweighted": 142,
+      "matchedPredictedQ16": 142,
+      "maximumAbsMismatchQ16": 0,
+      "finalBiasMilliCps": 61202,
+      "peakAbsWeightEffectPermille": 2.102142333984375,
+      "actualProportionalRangePermille": [
+        -6.485321044921875,
+        3.8430023193359375
+      ],
+      "initialWeightEffectPermille": 0.7908172607421875,
+      "finalWeightEffectPermille": 2.1021270751953125
+    }
+  ]
+}

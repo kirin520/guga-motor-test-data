@@ -1,0 +1,2189 @@
+{
+  "schema": "guga.motor_node.encoder_windows.v1",
+  "history": [
+    {
+      "trial": "trim-c-001",
+      "arm": "OFF",
+      "firmware": "2.0.12-dev-pcb1.4",
+      "finalTargetRpm": 10,
+      "upperTargetRpm": 20,
+      "traceEvent": "up",
+      "profileEnabled": true,
+      "profileMilliDeg": [
+        163,
+        20,
+        17,
+        -177
+      ],
+      "tail10s": {
+        "gmrCanRpm": {
+          "mean": 10.007559740365014,
+          "sd": 0.34304047067001114,
+          "rms": 10.013437407878085,
+          "outside1RpmPercent": 0.016749992704074994
+        },
+        "mtCanRpm": {
+          "mean": 10.003583092116385,
+          "sd": 0.3682518685994485,
+          "rms": 10.010358840701157,
+          "outside1RpmPercent": 0.3750175867635653
+        },
+        "mtRaw50Rpm": {
+          "mean": 10.00666209352001,
+          "sd": 0.39460867781249154,
+          "rms": 10.014439687895434,
+          "outside1RpmPercent": 0.5027684181649364
+        },
+        "mtProfile50Rpm": {
+          "mean": 10.004854364881416,
+          "sd": 0.3954016559348167,
+          "rms": 10.012664646936035,
+          "outside1RpmPercent": 0.8156271668209473
+        },
+        "mtPositionVsUniformTime": {
+          "turns": 1
+        },
+        "eighthOrderAmplitudeRpm": {
+          "gmrCanRpm": null,
+          "mtCanRpm": null,
+          "mtRaw50Rpm": null,
+          "mtProfile50Rpm": null
+        },
+        "profileEndpointCheck": {
+          "confirmed": 5,
+          "tested": 1000,
+          "meanWindowUs": 56015.2,
+          "rawSampleSdRpm": 0.26137054156886136,
+          "canSampleSdRpm": 0.2693129035155942
+        }
+      },
+      "upperLast3s": {
+        "gmrCanRpm": {
+          "mean": 20.004615340559695,
+          "sd": 0.1837460320168764,
+          "rms": 20.005459193131216,
+          "outside1RpmPercent": 0.0
+        },
+        "mtCanRpm": {
+          "mean": 20.004529653583678,
+          "sd": 0.31365985123450196,
+          "rms": 20.00698850810349,
+          "outside1RpmPercent": 0.0
+        },
+        "mtRaw50Rpm": {
+          "mean": 20.006214096646296,
+          "sd": 0.33140274997065183,
+          "rms": 20.00895875010834,
+          "outside1RpmPercent": 0.0
+        },
+        "mtProfile50Rpm": {
+          "mean": 20.006265047749896,
+          "sd": 0.3270609058369636,
+          "rms": 20.008938252614655,
+          "outside1RpmPercent": 0.0
+        },
+        "mtPositionVsUniformTime": {
+          "turns": 1
+        },
+        "eighthOrderAmplitudeRpm": {
+          "gmrCanRpm": null,
+          "mtCanRpm": null,
+          "mtRaw50Rpm": null,
+          "mtProfile50Rpm": null
+        },
+        "profileEndpointCheck": {
+          "confirmed": 106,
+          "tested": 299,
+          "meanWindowUs": 55216.74528301887,
+          "rawSampleSdRpm": 0.31447561272753105,
+          "canSampleSdRpm": 0.3129497467099539
+        }
+      },
+      "edgePairedCounts": {
+        "gmrOriginalRpm": {
+          "mean": 20.372430191550777,
+          "sd": 0.7943217350019267,
+          "rms": 20.38790962625414,
+          "outside1RpmPercent": 19.528590646318616
+        },
+        "mtOriginalRawRpm": {
+          "mean": 20.30734136846154,
+          "sd": 1.0584139524190268,
+          "rms": 20.334904807987293,
+          "outside1RpmPercent": 25.408595652012064
+        },
+        "gmr50Rpm": {
+          "mean": 20.304483137535218,
+          "sd": 0.9716582062053151,
+          "rms": 20.327718887079733,
+          "outside1RpmPercent": 15.507204968025624
+        },
+        "mtRaw50Rpm": {
+          "mean": 20.337644176170446,
+          "sd": 0.9758264573240529,
+          "rms": 20.36104142501884,
+          "outside1RpmPercent": 26.303633809480782
+        },
+        "mtProfile50Rpm": {
+          "mean": 20.363862809797936,
+          "sd": 0.9956321874875823,
+          "rms": 20.38818756017888,
+          "outside1RpmPercent": 26.66600947180741
+        },
+        "originalDifferenceRpm": {
+          "mean": -0.06508882308923664,
+          "sd": 0.47286882542995706,
+          "rms": 0.4773274357866402
+        },
+        "matchedDifferenceRpm": {
+          "mean": 0.033161038635231156,
+          "sd": 0.36782858976902155,
+          "rms": 0.3693203567836932
+        },
+        "profileDifferenceRpm": {
+          "mean": 0.059379672262720604,
+          "sd": 0.3666849373369893,
+          "rms": 0.3714616921673887
+        },
+        "eighthOrderAmplitudeRpm": {
+          "gmrOriginalRpm": null,
+          "mtOriginalRawRpm": null,
+          "gmr50Rpm": null,
+          "mtRaw50Rpm": null,
+          "mtProfile50Rpm": null,
+          "originalDifferenceRpm": null,
+          "matchedDifferenceRpm": null,
+          "profileDifferenceRpm": null
+        },
+        "eighthOrderPositionDifferenceDeg": null,
+        "samples": 142,
+        "spanUs": 704832,
+        "matchedWindows": 131,
+        "signedOutputTurns": 0.235076904296875,
+        "maximumGapUs": 5197,
+        "firstSampleUs": 43129272,
+        "windowUs": 50000,
+        "meanGmrOriginalWindowUs": 34428.17605633803,
+        "mtMinusGmrDisplacementDeg": {
+          "mean": 0.1755309889723442,
+          "sd": 0.07431040464736334,
+          "rms": 0.19061260275350134
+        },
+        "positionEndDifferenceDeg": 0.2841984587056712,
+        "mtPositionVsGmr": {
+          "turns": 0
+        }
+      }
+    },
+    {
+      "trial": "trim-c-002",
+      "arm": "C",
+      "firmware": "2.0.12-dev-pcb1.4",
+      "finalTargetRpm": 10,
+      "upperTargetRpm": 20,
+      "traceEvent": "up",
+      "profileEnabled": true,
+      "profileMilliDeg": [
+        163,
+        20,
+        17,
+        -177
+      ],
+      "tail10s": {
+        "gmrCanRpm": {
+          "mean": 10.004339095462834,
+          "sd": 0.351679635882026,
+          "rms": 10.010518433293065,
+          "outside1RpmPercent": 0.0
+        },
+        "mtCanRpm": {
+          "mean": 10.00955692681226,
+          "sd": 0.3691863518575943,
+          "rms": 10.016363034230201,
+          "outside1RpmPercent": 0.6288226016762665
+        },
+        "mtRaw50Rpm": {
+          "mean": 10.002505952047336,
+          "sd": 0.396879269143556,
+          "rms": 10.01037654012167,
+          "outside1RpmPercent": 0.8450023125570624
+        },
+        "mtProfile50Rpm": {
+          "mean": 10.009908195390986,
+          "sd": 0.39623632763937006,
+          "rms": 10.017747516657463,
+          "outside1RpmPercent": 1.0044817819479401
+        },
+        "mtPositionVsUniformTime": {
+          "turns": 1
+        },
+        "eighthOrderAmplitudeRpm": {
+          "gmrCanRpm": null,
+          "mtCanRpm": null,
+          "mtRaw50Rpm": null,
+          "mtProfile50Rpm": null
+        },
+        "profileEndpointCheck": {
+          "confirmed": 8,
+          "tested": 1000,
+          "meanWindowUs": 54999.875,
+          "rawSampleSdRpm": 0.3416324550961161,
+          "canSampleSdRpm": 0.35023019215938545
+        }
+      },
+      "upperLast3s": {
+        "gmrCanRpm": {
+          "mean": 19.852998615926843,
+          "sd": 0.21987315552836392,
+          "rms": 19.85421613281459,
+          "outside1RpmPercent": 0.0
+        },
+        "mtCanRpm": {
+          "mean": 19.84691531243624,
+          "sd": 0.3359284327774968,
+          "rms": 19.849758067315694,
+          "outside1RpmPercent": 0.6726846739809635
+        },
+        "mtRaw50Rpm": {
+          "mean": 19.848031160782096,
+          "sd": 0.3680561568989962,
+          "rms": 19.851443430995346,
+          "outside1RpmPercent": 1.5969210566929442
+        },
+        "mtProfile50Rpm": {
+          "mean": 19.848309782306682,
+          "sd": 0.36048514508121726,
+          "rms": 19.85158307929711,
+          "outside1RpmPercent": 0.8071316003364685
+        },
+        "mtPositionVsUniformTime": {
+          "turns": 0
+        },
+        "eighthOrderAmplitudeRpm": {
+          "gmrCanRpm": null,
+          "mtCanRpm": null,
+          "mtRaw50Rpm": null,
+          "mtProfile50Rpm": null
+        },
+        "profileEndpointCheck": {
+          "confirmed": 1,
+          "tested": 300
+        }
+      },
+      "edgePairedCounts": {
+        "gmrOriginalRpm": {
+          "mean": 20.28611022414804,
+          "sd": 0.767325309641442,
+          "rms": 20.30061713734585,
+          "outside1RpmPercent": 15.822366803063554
+        },
+        "mtOriginalRawRpm": {
+          "mean": 20.250131249509668,
+          "sd": 1.0826817260344557,
+          "rms": 20.279053610616472,
+          "outside1RpmPercent": 19.146267771676158
+        },
+        "gmr50Rpm": {
+          "mean": 20.21126711247574,
+          "sd": 0.9389422409259108,
+          "rms": 20.233065284915146,
+          "outside1RpmPercent": 10.659477973774617
+        },
+        "mtRaw50Rpm": {
+          "mean": 20.288210909307985,
+          "sd": 1.0172186157154213,
+          "rms": 20.313695764501386,
+          "outside1RpmPercent": 21.015909339134442
+        },
+        "mtProfile50Rpm": {
+          "mean": 20.162266264494196,
+          "sd": 0.9937820840091682,
+          "rms": 20.186742772197263,
+          "outside1RpmPercent": 15.653261808970674
+        },
+        "originalDifferenceRpm": {
+          "mean": -0.035978974638369667,
+          "sd": 0.5085926838966541,
+          "rms": 0.5098637119164595
+        },
+        "matchedDifferenceRpm": {
+          "mean": 0.0769437968322447,
+          "sd": 0.3461571990048826,
+          "rms": 0.3546056320673258
+        },
+        "profileDifferenceRpm": {
+          "mean": -0.04900084798154316,
+          "sd": 0.34687191400171086,
+          "rms": 0.3503158686473118
+        },
+        "eighthOrderAmplitudeRpm": {
+          "gmrOriginalRpm": null,
+          "mtOriginalRawRpm": null,
+          "gmr50Rpm": null,
+          "mtRaw50Rpm": null,
+          "mtProfile50Rpm": null,
+          "originalDifferenceRpm": null,
+          "matchedDifferenceRpm": null,
+          "profileDifferenceRpm": null
+        },
+        "eighthOrderPositionDifferenceDeg": null,
+        "samples": 142,
+        "spanUs": 704138,
+        "matchedWindows": 131,
+        "signedOutputTurns": 0.2335205078125,
+        "maximumGapUs": 5072,
+        "firstSampleUs": 157613964,
+        "windowUs": 50000,
+        "meanGmrOriginalWindowUs": 33439.30985915493,
+        "mtMinusGmrDisplacementDeg": {
+          "mean": -0.08404174732827377,
+          "sd": 0.1104512256289206,
+          "rms": 0.13878936752114746
+        },
+        "positionEndDifferenceDeg": 0.10623247450370243,
+        "mtPositionVsGmr": {
+          "turns": 0
+        }
+      }
+    },
+    {
+      "trial": "trim-c-003",
+      "arm": "C",
+      "firmware": "2.0.12-dev-pcb1.4",
+      "finalTargetRpm": -10,
+      "upperTargetRpm": -20,
+      "traceEvent": "down",
+      "profileEnabled": true,
+      "profileMilliDeg": [
+        163,
+        20,
+        17,
+        -177
+      ],
+      "tail10s": {
+        "gmrCanRpm": {
+          "mean": -10.00664327458855,
+          "sd": 0.42582508059084373,
+          "rms": 10.015699507479667,
+          "outside1RpmPercent": 0.39504301585154117
+        },
+        "mtCanRpm": {
+          "mean": -10.002721039546337,
+          "sd": 0.42772052085195006,
+          "rms": 10.01186161704909,
+          "outside1RpmPercent": 2.0477012038218936
+        },
+        "mtRaw50Rpm": {
+          "mean": -10.009016519232107,
+          "sd": 0.4397623990893953,
+          "rms": 10.018672699011285,
+          "outside1RpmPercent": 2.3167159453135984
+        },
+        "mtProfile50Rpm": {
+          "mean": -10.01097895938021,
+          "sd": 0.4407895202454303,
+          "rms": 10.02067837655273,
+          "outside1RpmPercent": 2.4538346462621337
+        },
+        "mtPositionVsUniformTime": {
+          "turns": 1
+        },
+        "eighthOrderAmplitudeRpm": {
+          "gmrCanRpm": null,
+          "mtCanRpm": null,
+          "mtRaw50Rpm": null,
+          "mtProfile50Rpm": null
+        },
+        "profileEndpointCheck": {
+          "confirmed": 768,
+          "tested": 1000,
+          "meanWindowUs": 54334.481770833336,
+          "rawSampleSdRpm": 0.4701590300900707,
+          "canSampleSdRpm": 0.4718792166544377
+        }
+      },
+      "upperLast3s": {
+        "gmrCanRpm": {
+          "mean": -19.844299529907705,
+          "sd": 0.2435619486172236,
+          "rms": 19.845794170440985,
+          "outside1RpmPercent": 0.0
+        },
+        "mtCanRpm": {
+          "mean": -19.83725894954911,
+          "sd": 0.3858475791904564,
+          "rms": 19.841011087790697,
+          "outside1RpmPercent": 1.630653436428331
+        },
+        "mtRaw50Rpm": {
+          "mean": -19.839306209101593,
+          "sd": 0.41195157251836584,
+          "rms": 19.843582714736705,
+          "outside1RpmPercent": 2.228799393767058
+        },
+        "mtProfile50Rpm": {
+          "mean": -19.83822601678507,
+          "sd": 0.4079923420471192,
+          "rms": 19.842420952197774,
+          "outside1RpmPercent": 1.7244728964585636
+        },
+        "mtPositionVsUniformTime": {
+          "turns": 0
+        },
+        "eighthOrderAmplitudeRpm": {
+          "gmrCanRpm": null,
+          "mtCanRpm": null,
+          "mtRaw50Rpm": null,
+          "mtProfile50Rpm": null
+        },
+        "profileEndpointCheck": {
+          "confirmed": 0,
+          "tested": 300
+        }
+      },
+      "edgePairedCounts": {
+        "gmrOriginalRpm": {
+          "mean": -9.639550030670268,
+          "sd": 1.3226870035719762,
+          "rms": 9.729872851338468,
+          "outside1RpmPercent": 39.81167876066752
+        },
+        "mtOriginalRawRpm": {
+          "mean": -9.77124449371157,
+          "sd": 1.4453826309038216,
+          "rms": 9.877568015741888,
+          "outside1RpmPercent": 42.76181160084899
+        },
+        "gmr50Rpm": {
+          "mean": -9.740021871915399,
+          "sd": 1.481306949405017,
+          "rms": 9.852019911863048,
+          "outside1RpmPercent": 44.99542818939202
+        },
+        "mtRaw50Rpm": {
+          "mean": -9.752399459459921,
+          "sd": 1.371259015064548,
+          "rms": 9.848332168609563,
+          "outside1RpmPercent": 42.68824195012623
+        },
+        "mtProfile50Rpm": {
+          "mean": -9.773454198083241,
+          "sd": 1.3862013019182255,
+          "rms": 9.871269473146334,
+          "outside1RpmPercent": 41.75021865655762
+        },
+        "originalDifferenceRpm": {
+          "mean": -0.13169446304130342,
+          "sd": 0.48086743903661505,
+          "rms": 0.4985748945959573
+        },
+        "matchedDifferenceRpm": {
+          "mean": -0.012377587544522346,
+          "sd": 0.294849781210496,
+          "rms": 0.29510946808481026
+        },
+        "profileDifferenceRpm": {
+          "mean": -0.03343232616784243,
+          "sd": 0.2966592146711925,
+          "rms": 0.2985371167582378
+        },
+        "eighthOrderAmplitudeRpm": {
+          "gmrOriginalRpm": null,
+          "mtOriginalRawRpm": null,
+          "gmr50Rpm": null,
+          "mtRaw50Rpm": null,
+          "mtProfile50Rpm": null,
+          "originalDifferenceRpm": null,
+          "matchedDifferenceRpm": null,
+          "profileDifferenceRpm": null
+        },
+        "eighthOrderPositionDifferenceDeg": null,
+        "samples": 142,
+        "spanUs": 704997,
+        "matchedWindows": 132,
+        "signedOutputTurns": -0.1180419921875,
+        "maximumGapUs": 5198,
+        "firstSampleUs": 277364036,
+        "windowUs": 50000,
+        "meanGmrOriginalWindowUs": 34000.04929577465,
+        "mtMinusGmrDisplacementDeg": {
+          "mean": -0.0850960906184864,
+          "sd": 0.10277512161233893,
+          "rms": 0.1334318937172845
+        },
+        "positionEndDifferenceDeg": -0.07485475580287226,
+        "mtPositionVsGmr": {
+          "turns": 0
+        }
+      }
+    },
+    {
+      "trial": "trim-c-004",
+      "arm": "OFF",
+      "firmware": "2.0.12-dev-pcb1.4",
+      "finalTargetRpm": -10,
+      "upperTargetRpm": -20,
+      "traceEvent": "down",
+      "profileEnabled": true,
+      "profileMilliDeg": [
+        163,
+        20,
+        17,
+        -177
+      ],
+      "tail10s": {
+        "gmrCanRpm": {
+          "mean": -10.007605998923841,
+          "sd": 0.44565472145099744,
+          "rms": 10.01752394359245,
+          "outside1RpmPercent": 0.160617732314648
+        },
+        "mtCanRpm": {
+          "mean": -10.007091251311197,
+          "sd": 0.4499054841402798,
+          "rms": 10.017199721315762,
+          "outside1RpmPercent": 2.479479742344023
+        },
+        "mtRaw50Rpm": {
+          "mean": -10.009666413341979,
+          "sd": 0.4688756413194252,
+          "rms": 10.02064199906419,
+          "outside1RpmPercent": 3.2825418991717266
+        },
+        "mtProfile50Rpm": {
+          "mean": -10.009008454752088,
+          "sd": 0.4713532778129737,
+          "rms": 10.020101005469147,
+          "outside1RpmPercent": 3.5772402546120987
+        },
+        "mtPositionVsUniformTime": {
+          "turns": 1
+        },
+        "eighthOrderAmplitudeRpm": {
+          "gmrCanRpm": null,
+          "mtCanRpm": null,
+          "mtRaw50Rpm": null,
+          "mtProfile50Rpm": null
+        },
+        "profileEndpointCheck": {
+          "confirmed": 264,
+          "tested": 999,
+          "meanWindowUs": 55093.416666666664,
+          "rawSampleSdRpm": 0.5091793850674691,
+          "canSampleSdRpm": 0.5159342361240778
+        }
+      },
+      "upperLast3s": {
+        "gmrCanRpm": {
+          "mean": -20.01221076740453,
+          "sd": 0.2559487411159469,
+          "rms": 20.013847445134097,
+          "outside1RpmPercent": 0.0
+        },
+        "mtCanRpm": {
+          "mean": -20.001974725426347,
+          "sd": 0.41009484122772516,
+          "rms": 20.006178313096083,
+          "outside1RpmPercent": 0.35552444521202164
+        },
+        "mtRaw50Rpm": {
+          "mean": -20.007760732411132,
+          "sd": 0.42746287984232173,
+          "rms": 20.01232655237906,
+          "outside1RpmPercent": 0.4615206052483027
+        },
+        "mtProfile50Rpm": {
+          "mean": -20.007768954547196,
+          "sd": 0.4322071689304099,
+          "rms": 20.01243667261479,
+          "outside1RpmPercent": 0.6540605762493953
+        },
+        "mtPositionVsUniformTime": {
+          "turns": 1
+        },
+        "eighthOrderAmplitudeRpm": {
+          "gmrCanRpm": null,
+          "mtCanRpm": null,
+          "mtRaw50Rpm": null,
+          "mtProfile50Rpm": null
+        },
+        "profileEndpointCheck": {
+          "confirmed": 299,
+          "tested": 300,
+          "meanWindowUs": 54087.127090301,
+          "rawSampleSdRpm": 0.4300860330145941,
+          "canSampleSdRpm": 0.4335710626098003
+        }
+      },
+      "edgePairedCounts": {
+        "gmrOriginalRpm": {
+          "mean": -9.774550521221329,
+          "sd": 1.2298579665466165,
+          "rms": 9.851618573096825,
+          "outside1RpmPercent": 28.01353345771153
+        },
+        "mtOriginalRawRpm": {
+          "mean": -9.94173343776531,
+          "sd": 1.3623557546350462,
+          "rms": 10.034643837713826,
+          "outside1RpmPercent": 26.74032929824725
+        },
+        "gmr50Rpm": {
+          "mean": -9.887158999232556,
+          "sd": 1.3912018581902106,
+          "rms": 9.984555858241126,
+          "outside1RpmPercent": 31.03718590626676
+        },
+        "mtRaw50Rpm": {
+          "mean": -9.915316642624607,
+          "sd": 1.2827756660822816,
+          "rms": 9.99795066666171,
+          "outside1RpmPercent": 29.277211621063238
+        },
+        "mtProfile50Rpm": {
+          "mean": -9.983363006755559,
+          "sd": 1.2825443342286538,
+          "rms": 10.065408928300798,
+          "outside1RpmPercent": 27.762192203631162
+        },
+        "originalDifferenceRpm": {
+          "mean": -0.16718291654398124,
+          "sd": 0.4726957194095744,
+          "rms": 0.5013894401882502
+        },
+        "matchedDifferenceRpm": {
+          "mean": -0.028157643392050444,
+          "sd": 0.27236732684543136,
+          "rms": 0.2738189431254162
+        },
+        "profileDifferenceRpm": {
+          "mean": -0.09620400752300264,
+          "sd": 0.27784411553104144,
+          "rms": 0.2940281680361809
+        },
+        "eighthOrderAmplitudeRpm": {
+          "gmrOriginalRpm": null,
+          "mtOriginalRawRpm": null,
+          "gmr50Rpm": null,
+          "mtRaw50Rpm": null,
+          "mtProfile50Rpm": null,
+          "originalDifferenceRpm": null,
+          "matchedDifferenceRpm": null,
+          "profileDifferenceRpm": null
+        },
+        "eighthOrderPositionDifferenceDeg": null,
+        "samples": 142,
+        "spanUs": 704312,
+        "matchedWindows": 131,
+        "signedOutputTurns": -0.12005615234375,
+        "maximumGapUs": 5199,
+        "firstSampleUs": 393244905,
+        "windowUs": 50000,
+        "meanGmrOriginalWindowUs": 34198.90845070423,
+        "mtMinusGmrDisplacementDeg": {
+          "mean": 0.08687074235883199,
+          "sd": 0.10070476643084138,
+          "rms": 0.13299614979338642
+        },
+        "positionEndDifferenceDeg": -0.016162074198167176,
+        "mtPositionVsGmr": {
+          "turns": 0
+        }
+      }
+    },
+    {
+      "trial": "trim-high-001",
+      "arm": "OFF",
+      "firmware": "2.0.12-dev-pcb1.4",
+      "finalTargetRpm": 60,
+      "upperTargetRpm": 80,
+      "traceEvent": "start",
+      "profileEnabled": true,
+      "profileMilliDeg": [
+        163,
+        20,
+        17,
+        -177
+      ],
+      "tail10s": {
+        "gmrCanRpm": {
+          "mean": 60.00963509147424,
+          "sd": 0.07553212295520127,
+          "rms": 60.00968262633535,
+          "outside1RpmPercent": 0.0
+        },
+        "mtCanRpm": {
+          "mean": 60.00639027106854,
+          "sd": 0.39394750657338734,
+          "rms": 60.00768340805804,
+          "outside1RpmPercent": 1.3309002763645257
+        },
+        "mtRaw50Rpm": {
+          "mean": 60.011867622297466,
+          "sd": 0.3835082692060731,
+          "rms": 60.013093022345586,
+          "outside1RpmPercent": 1.0044594196142487
+        },
+        "mtProfile50Rpm": {
+          "mean": 60.01184826051569,
+          "sd": 0.3992053789634337,
+          "rms": 60.01317602475105,
+          "outside1RpmPercent": 1.3359654283616391
+        },
+        "mtPositionVsUniformTime": {
+          "turns": 10,
+          "meanProfileDeg": [
+            -0.02455532372743443,
+            0.025235347158974193,
+            0.013717926671478758,
+            0.06684178284159877,
+            0.05946907253965307,
+            0.09812147601357635,
+            0.14085618840495562,
+            0.187643006514838,
+            0.09636073109345822,
+            0.08448544643004553,
+            0.09811308764080896,
+            0.019944727751975318,
+            -0.021630451435785895,
+            -0.06957163553813837,
+            -0.03240296666091268,
+            -0.09776996177462549,
+            -0.12353941705150184,
+            -0.1292522638767768,
+            -0.14166662106629935,
+            -0.11238343306843368,
+            -0.22402985074485593,
+            -0.11945614618722167,
+            -0.014374778488070774,
+            0.043113890266831996,
+            -0.0033024317926602007,
+            0.004003241105742692,
+            0.02293715531085484,
+            0.04321837683672426,
+            0.10318657265966169,
+            0.03227137065836706,
+            0.10042145138865233,
+            0.02225699467136067,
+            -0.006324032430298434,
+            -0.05643554752390155,
+            -0.03204601857856092,
+            -0.0534569660140803
+          ],
+          "templateRmsDeg": 0.08810758603500937,
+          "meanHeldOutCorrelation": 0.5669127574522437
+        },
+        "eighthOrderAmplitudeRpm": {
+          "gmrCanRpm": 0.0032816584424154613,
+          "mtCanRpm": 0.04471450824450678,
+          "mtRaw50Rpm": 0.060341089826648,
+          "mtProfile50Rpm": 0.05737009780331114
+        },
+        "profileEndpointCheck": {
+          "confirmed": 673,
+          "tested": 1000,
+          "meanWindowUs": 54512.631500742944,
+          "rawSampleSdRpm": 0.4275458085075983,
+          "canSampleSdRpm": 0.4398329129929289
+        }
+      },
+      "upperLast3s": {
+        "gmrCanRpm": {
+          "mean": 80.0298441583753,
+          "sd": 0.13300293106683192,
+          "rms": 80.02995467819227,
+          "outside1RpmPercent": 0.0
+        },
+        "mtCanRpm": {
+          "mean": 80.02299733276354,
+          "sd": 0.4254607973761802,
+          "rms": 80.02412835520038,
+          "outside1RpmPercent": 1.1788137415875224
+        },
+        "mtRaw50Rpm": {
+          "mean": 80.03133231356746,
+          "sd": 0.3995531027414767,
+          "rms": 80.0323296834884,
+          "outside1RpmPercent": 0.6349420277945743
+        },
+        "mtProfile50Rpm": {
+          "mean": 80.03110546987979,
+          "sd": 0.46047693154077446,
+          "rms": 80.03243018761522,
+          "outside1RpmPercent": 2.216606348360479
+        },
+        "mtPositionVsUniformTime": {
+          "turns": 4,
+          "meanProfileDeg": [
+            0.009174049905147221,
+            0.07105422959565913,
+            0.07823393633954613,
+            0.1244297083674666,
+            0.11874469095105426,
+            0.1420378262213286,
+            0.16499669809856193,
+            0.18110931792121937,
+            0.10745611427577507,
+            0.04633862434207815,
+            0.07739441227060069,
+            -0.009932216235556776,
+            -0.06460881256865596,
+            -0.1443838247151628,
+            -0.09268820605989085,
+            -0.13145293568452493,
+            -0.13895109285711843,
+            -0.1281606958422497,
+            -0.16571454561676008,
+            -0.14149405354927352,
+            -0.2492686306230261,
+            -0.1249055281016929,
+            -0.06899819573554215,
+            -0.011819108478634363,
+            -0.07015284289485706,
+            -0.03752757754810858,
+            -0.02588612378494042,
+            0.0065312824508747085,
+            0.07760416005879862,
+            0.06778709178373106,
+            0.10571749468940257,
+            0.07956198460900916,
+            0.062276732290281925,
+            0.016307852858582675,
+            0.07044105739897462,
+            -0.0012528741320981147
+          ],
+          "templateRmsDeg": 0.10565083571502479,
+          "meanHeldOutCorrelation": 0.5438532984959887
+        },
+        "eighthOrderAmplitudeRpm": {
+          "gmrCanRpm": 0.01111919886387535,
+          "mtCanRpm": 0.03456252992259314,
+          "mtRaw50Rpm": 0.03228379970418371,
+          "mtProfile50Rpm": 0.036092838117865345
+        },
+        "profileEndpointCheck": {
+          "confirmed": 1,
+          "tested": 300
+        }
+      },
+      "edgePairedCounts": {
+        "gmrOriginalRpm": {
+          "mean": 50.44834323884,
+          "sd": 7.427986468378235,
+          "rms": 50.992257436970014,
+          "outside1RpmPercent": 100.0
+        },
+        "mtOriginalRawRpm": {
+          "mean": 49.36536527417198,
+          "sd": 9.163643561897386,
+          "rms": 50.20868104204619,
+          "outside1RpmPercent": 100.0
+        },
+        "gmr50Rpm": {
+          "mean": 49.53960850250107,
+          "sd": 9.178917308308982,
+          "rms": 50.38278806828628,
+          "outside1RpmPercent": 100.0
+        },
+        "mtRaw50Rpm": {
+          "mean": 49.56047582860678,
+          "sd": 8.927837935290418,
+          "rms": 50.358187562269634,
+          "outside1RpmPercent": 100.0
+        },
+        "mtProfile50Rpm": {
+          "mean": 49.73756449307829,
+          "sd": 9.06383177589072,
+          "rms": 50.55668470306146,
+          "outside1RpmPercent": 100.0
+        },
+        "originalDifferenceRpm": {
+          "mean": -1.0829779646680313,
+          "sd": 1.8317865050524293,
+          "rms": 2.127976285593593
+        },
+        "matchedDifferenceRpm": {
+          "mean": 0.02086732610570721,
+          "sd": 0.47099331058985183,
+          "rms": 0.47145534668639677
+        },
+        "profileDifferenceRpm": {
+          "mean": 0.19795599057721627,
+          "sd": 0.4732200083424816,
+          "rms": 0.5129558952785953
+        },
+        "eighthOrderAmplitudeRpm": {
+          "gmrOriginalRpm": null,
+          "mtOriginalRawRpm": null,
+          "gmr50Rpm": null,
+          "mtRaw50Rpm": null,
+          "mtProfile50Rpm": null,
+          "originalDifferenceRpm": null,
+          "matchedDifferenceRpm": null,
+          "profileDifferenceRpm": null
+        },
+        "eighthOrderPositionDifferenceDeg": null,
+        "samples": 100,
+        "spanUs": 495070,
+        "matchedWindows": 90,
+        "signedOutputTurns": 0.39263916015625,
+        "maximumGapUs": 5200,
+        "firstSampleUs": 525299033,
+        "windowUs": 50000,
+        "meanGmrOriginalWindowUs": 33717.57,
+        "mtMinusGmrDisplacementDeg": {
+          "mean": 0.31358238331431426,
+          "sd": 0.1412616625869333,
+          "rms": 0.34393134262801656
+        },
+        "positionEndDifferenceDeg": 0.03843479229993285,
+        "mtPositionVsGmr": {
+          "turns": 0,
+          "reason": "Non-monotonic output position"
+        }
+      }
+    },
+    {
+      "trial": "trim-high-002",
+      "arm": "OFF",
+      "firmware": "2.0.12-dev-pcb1.4",
+      "finalTargetRpm": 60,
+      "upperTargetRpm": 100,
+      "traceEvent": "up",
+      "profileEnabled": true,
+      "profileMilliDeg": [
+        163,
+        20,
+        17,
+        -177
+      ],
+      "tail10s": {
+        "gmrCanRpm": {
+          "mean": 60.004992446976,
+          "sd": 0.08064709775904097,
+          "rms": 60.00504664206189,
+          "outside1RpmPercent": 0.0
+        },
+        "mtCanRpm": {
+          "mean": 60.00121498666115,
+          "sd": 0.39540702106138215,
+          "rms": 60.00251783540283,
+          "outside1RpmPercent": 1.0897031668346606
+        },
+        "mtRaw50Rpm": {
+          "mean": 60.00507810686382,
+          "sd": 0.3802974051257286,
+          "rms": 60.006283210403666,
+          "outside1RpmPercent": 0.8245386334874385
+        },
+        "mtProfile50Rpm": {
+          "mean": 60.00506919934978,
+          "sd": 0.3991889420536632,
+          "rms": 60.00639700423792,
+          "outside1RpmPercent": 1.1209077472150966
+        },
+        "mtPositionVsUniformTime": {
+          "turns": 10,
+          "meanProfileDeg": [
+            -0.0077750588614154655,
+            0.037943935268037444,
+            0.037080091900055935,
+            0.07111500528526174,
+            0.07988788188008958,
+            0.09034777528068885,
+            0.13671003603505252,
+            0.1550540906845729,
+            0.10853486019182582,
+            0.09892181628144306,
+            0.07498019111048829,
+            -0.004546638627540203,
+            -0.022709387718082476,
+            -0.09289276947922573,
+            -0.07187063230923493,
+            -0.1263575352656706,
+            -0.1449020573031846,
+            -0.13209352946347028,
+            -0.16078163996306225,
+            -0.14035307299998542,
+            -0.22038357243924261,
+            -0.09252621017751034,
+            -0.02537377477783389,
+            0.017662252370420215,
+            0.015871985378711238,
+            0.008354886352081956,
+            0.007490967558054037,
+            0.060832450838594156,
+            0.10318724498336299,
+            0.047665340716874484,
+            0.10385279279378437,
+            0.03227496874254424,
+            0.027264845635986447,
+            -0.018092059196968293,
+            -0.00581253157057601,
+            -0.04856294913492739
+          ],
+          "templateRmsDeg": 0.09083897138244193,
+          "meanHeldOutCorrelation": 0.6084840102931488
+        },
+        "eighthOrderAmplitudeRpm": {
+          "gmrCanRpm": 0.0019150376840214858,
+          "mtCanRpm": 0.04088767580037775,
+          "mtRaw50Rpm": 0.05666894238305008,
+          "mtProfile50Rpm": 0.056507340129196455
+        },
+        "profileEndpointCheck": {
+          "confirmed": 348,
+          "tested": 1000,
+          "meanWindowUs": 55157.31896551724,
+          "rawSampleSdRpm": 0.44367870961344197,
+          "canSampleSdRpm": 0.43403521356241126
+        }
+      },
+      "upperLast3s": {
+        "gmrCanRpm": {
+          "mean": 99.99871327265754,
+          "sd": 0.11333159823211608,
+          "rms": 99.99877749371906,
+          "outside1RpmPercent": 0.0
+        },
+        "mtCanRpm": {
+          "mean": 100.00527903326686,
+          "sd": 0.4900586911608277,
+          "rms": 100.00647975027591,
+          "outside1RpmPercent": 3.6746506775263317
+        },
+        "mtRaw50Rpm": {
+          "mean": 100.00148923904244,
+          "sd": 0.41120908905310766,
+          "rms": 100.00233468745238,
+          "outside1RpmPercent": 0.8634978683373338
+        },
+        "mtProfile50Rpm": {
+          "mean": 100.00148366062041,
+          "sd": 0.5006158893688948,
+          "rms": 100.00273671552203,
+          "outside1RpmPercent": 3.467906944706095
+        },
+        "mtPositionVsUniformTime": {
+          "turns": 4,
+          "meanProfileDeg": [
+            -0.0312051919922039,
+            -0.0173268754957055,
+            -0.02997509301226259,
+            0.021976566895149537,
+            -0.02004867156093088,
+            0.0049482667504603915,
+            0.08423692833835111,
+            0.14087146225785624,
+            0.10084060382527477,
+            0.06470599188880116,
+            0.04004116762248505,
+            0.004861010411745966,
+            -0.01953557638130693,
+            -0.10646823917179898,
+            -0.08399134036962613,
+            -0.1290595034714041,
+            -0.13327686366809183,
+            -0.13825157359477908,
+            -0.12983554970748695,
+            -0.10565132496973478,
+            -0.1390512125780578,
+            -0.06153699984157197,
+            -0.014179108855534112,
+            0.03373929925026681,
+            0.0015080532920311541,
+            0.018577173214862932,
+            0.020729296324704962,
+            0.06923005510871232,
+            0.10444948654922975,
+            0.08950579778770107,
+            0.17678618567245413,
+            0.08380488551471904,
+            0.051266853466655105,
+            0.020116629162025997,
+            0.044944668622047435,
+            -0.0177472572850394
+          ],
+          "templateRmsDeg": 0.08146671663628659,
+          "meanHeldOutCorrelation": 0.45044599499824384
+        },
+        "eighthOrderAmplitudeRpm": {
+          "gmrCanRpm": 0.016782278843887066,
+          "mtCanRpm": 0.016610332513874587,
+          "mtRaw50Rpm": 0.010972240505563578,
+          "mtProfile50Rpm": 0.013885986641740782
+        },
+        "profileEndpointCheck": {
+          "confirmed": 300,
+          "tested": 300,
+          "meanWindowUs": 54374.37666666666,
+          "rawSampleSdRpm": 0.45941856248475205,
+          "canSampleSdRpm": 0.5286644612291116
+        }
+      },
+      "edgePairedCounts": {
+        "gmrOriginalRpm": {
+          "mean": 100.2857052436749,
+          "sd": 3.747926273889798,
+          "rms": 100.35571547039937,
+          "outside1RpmPercent": 77.88384967253273
+        },
+        "mtOriginalRawRpm": {
+          "mean": 99.84380773467912,
+          "sd": 5.098636664204648,
+          "rms": 99.97390678968759,
+          "outside1RpmPercent": 80.29026837560386
+        },
+        "gmr50Rpm": {
+          "mean": 99.96875822523731,
+          "sd": 4.589360885628266,
+          "rms": 100.0740468574869,
+          "outside1RpmPercent": 81.0125032743026
+        },
+        "mtRaw50Rpm": {
+          "mean": 99.98699294672988,
+          "sd": 4.648352050797726,
+          "rms": 100.09498456624871,
+          "outside1RpmPercent": 78.38100626758725
+        },
+        "mtProfile50Rpm": {
+          "mean": 100.01012382878419,
+          "sd": 4.600682121730008,
+          "rms": 100.11588857036605,
+          "outside1RpmPercent": 67.2525097257601
+        },
+        "originalDifferenceRpm": {
+          "mean": -0.4418975089957761,
+          "sd": 1.4165847286704214,
+          "rms": 1.4839089264368361
+        },
+        "matchedDifferenceRpm": {
+          "mean": 0.018234721492556758,
+          "sd": 0.44580304835944734,
+          "rms": 0.4461758207192394
+        },
+        "profileDifferenceRpm": {
+          "mean": 0.04136560354686766,
+          "sd": 0.5935891137677788,
+          "rms": 0.5950286960646635
+        },
+        "eighthOrderAmplitudeRpm": {
+          "gmrOriginalRpm": null,
+          "mtOriginalRawRpm": null,
+          "gmr50Rpm": null,
+          "mtRaw50Rpm": null,
+          "mtProfile50Rpm": null,
+          "originalDifferenceRpm": null,
+          "matchedDifferenceRpm": null,
+          "profileDifferenceRpm": null
+        },
+        "eighthOrderPositionDifferenceDeg": null,
+        "samples": 142,
+        "spanUs": 704510,
+        "matchedWindows": 131,
+        "signedOutputTurns": 1.1583251953125,
+        "maximumGapUs": 5073,
+        "firstSampleUs": 695537522,
+        "windowUs": 50000,
+        "meanGmrOriginalWindowUs": 33938.82394366197,
+        "mtMinusGmrDisplacementDeg": {
+          "mean": 0.05982130658666332,
+          "sd": 0.11428002011829407,
+          "rms": 0.12899035514321708
+        },
+        "positionEndDifferenceDeg": -0.08771817208349297,
+        "mtPositionVsGmr": {
+          "turns": 1
+        }
+      }
+    },
+    {
+      "trial": "trim-high-003",
+      "arm": "C",
+      "firmware": "2.0.12-dev-pcb1.4",
+      "finalTargetRpm": 60,
+      "upperTargetRpm": 100,
+      "traceEvent": "up",
+      "profileEnabled": true,
+      "profileMilliDeg": [
+        163,
+        20,
+        17,
+        -177
+      ],
+      "tail10s": {
+        "gmrCanRpm": {
+          "mean": 59.994881097376776,
+          "sd": 0.10063237390455387,
+          "rms": 59.99496549514013,
+          "outside1RpmPercent": 0.0
+        },
+        "mtCanRpm": {
+          "mean": 60.00045237425063,
+          "sd": 0.40010002054302585,
+          "rms": 60.001786349584265,
+          "outside1RpmPercent": 1.695161203771222
+        },
+        "mtRaw50Rpm": {
+          "mean": 59.99693229642789,
+          "sd": 0.39841965287468534,
+          "rms": 59.99825516797925,
+          "outside1RpmPercent": 0.9209462661270573
+        },
+        "mtProfile50Rpm": {
+          "mean": 59.99696271449596,
+          "sd": 0.42585879448062264,
+          "rms": 59.998474069574925,
+          "outside1RpmPercent": 2.057450841411714
+        },
+        "mtPositionVsUniformTime": {
+          "turns": 9,
+          "meanProfileDeg": [
+            -0.012430332716657359,
+            0.031024355968953952,
+            0.016551327738863062,
+            0.09119828151344282,
+            0.08251375444775513,
+            0.0982277545294054,
+            0.12273710493699201,
+            0.1957650917587933,
+            0.09548855264756975,
+            0.08031943812493796,
+            0.06695812428694008,
+            0.002779125435174031,
+            -0.037105575219155,
+            -0.09822868807184512,
+            -0.06475683358768898,
+            -0.1246184380153313,
+            -0.13998081197180476,
+            -0.14047894155513982,
+            -0.14876951501091792,
+            -0.12668462330013716,
+            -0.2242321036148541,
+            -0.10616057662712326,
+            -0.030465151286456073,
+            0.033110922578474394,
+            0.00045514429370299936,
+            0.004855839374513646,
+            0.026281427236500985,
+            0.0730758626477203,
+            0.10857852237315739,
+            0.06486368578535698,
+            0.10566200506658477,
+            0.03306417461510738,
+            0.016185565454300974,
+            -0.04452346461422993,
+            -0.013022727704361385,
+            -0.03823827751854511
+          ],
+          "templateRmsDeg": 0.09274109661654492,
+          "meanHeldOutCorrelation": 0.6161156614265432
+        },
+        "eighthOrderAmplitudeRpm": {
+          "gmrCanRpm": 0.00604612169060602,
+          "mtCanRpm": 0.03496560685978254,
+          "mtRaw50Rpm": 0.04259288118576009,
+          "mtProfile50Rpm": 0.04254077826645402
+        },
+        "profileEndpointCheck": {
+          "confirmed": 999,
+          "tested": 1000,
+          "meanWindowUs": 54132.352352352355,
+          "rawSampleSdRpm": 0.4176148150309479,
+          "canSampleSdRpm": 0.43925306478223497
+        }
+      },
+      "upperLast3s": {
+        "gmrCanRpm": {
+          "mean": 99.77239131792017,
+          "sd": 0.12680675536125852,
+          "rms": 99.77247190106797,
+          "outside1RpmPercent": 0.0
+        },
+        "mtCanRpm": {
+          "mean": 99.7769497061694,
+          "sd": 0.49954496452498054,
+          "rms": 99.77820021346868,
+          "outside1RpmPercent": 6.7979771128538005
+        },
+        "mtRaw50Rpm": {
+          "mean": 99.77548955645481,
+          "sd": 0.4158394795858425,
+          "rms": 99.77635611056864,
+          "outside1RpmPercent": 3.836353547676468
+        },
+        "mtProfile50Rpm": {
+          "mean": 99.77559330898082,
+          "sd": 0.4984702461849335,
+          "rms": 99.77683845835901,
+          "outside1RpmPercent": 6.79941410630696
+        },
+        "mtPositionVsUniformTime": {
+          "turns": 4,
+          "meanProfileDeg": [
+            0.03757004691739956,
+            0.07476349800656984,
+            0.07109466263827086,
+            0.06221579536271287,
+            0.06714010048467006,
+            0.06661266512244474,
+            0.08063673442953395,
+            0.1434869769999098,
+            0.060875415188689976,
+            0.022523200976058262,
+            0.04374743222979765,
+            -0.026750545274416233,
+            -0.07479280751405382,
+            -0.12480240764787454,
+            -0.11636260903837148,
+            -0.18536038878332406,
+            -0.17358268475102379,
+            -0.1870987236049398,
+            -0.1918859207520634,
+            -0.11635690556051898,
+            -0.18737859737975032,
+            -0.07254749529647381,
+            0.020221279555707232,
+            0.09301537131290954,
+            0.027606283381708167,
+            0.043200685198768234,
+            0.048955335595843356,
+            0.05411484396399995,
+            0.10095415720313089,
+            0.05215044304635879,
+            0.11300777608452445,
+            0.050475460989244984,
+            0.030904809650247937,
+            0.004520553085520289,
+            0.04786181472917599,
+            0.03926374344961297
+          ],
+          "templateRmsDeg": 0.09629166284448044,
+          "meanHeldOutCorrelation": 0.5844155525397975
+        },
+        "eighthOrderAmplitudeRpm": {
+          "gmrCanRpm": 0.014039195957536194,
+          "mtCanRpm": 0.031607098156189256,
+          "mtRaw50Rpm": 0.020163306133121617,
+          "mtProfile50Rpm": 0.0196450743186479
+        },
+        "profileEndpointCheck": {
+          "confirmed": 300,
+          "tested": 300,
+          "meanWindowUs": 53974.06333333333,
+          "rawSampleSdRpm": 0.46015376830890925,
+          "canSampleSdRpm": 0.5318005857984323
+        }
+      },
+      "edgePairedCounts": {
+        "gmrOriginalRpm": {
+          "mean": 100.33916110808977,
+          "sd": 3.6502513302851836,
+          "rms": 100.40553563748088,
+          "outside1RpmPercent": 76.21084589461736
+        },
+        "mtOriginalRawRpm": {
+          "mean": 99.88706679835877,
+          "sd": 4.879965782950023,
+          "rms": 100.00620070586899,
+          "outside1RpmPercent": 78.18277411438646
+        },
+        "gmr50Rpm": {
+          "mean": 100.00652581858999,
+          "sd": 4.624692874343597,
+          "rms": 100.11340065389004,
+          "outside1RpmPercent": 79.06172695300101
+        },
+        "mtRaw50Rpm": {
+          "mean": 99.98930767672692,
+          "sd": 4.633228549194246,
+          "rms": 100.0965956287237,
+          "outside1RpmPercent": 78.33068258569314
+        },
+        "mtProfile50Rpm": {
+          "mean": 100.01634510878883,
+          "sd": 4.518424879832721,
+          "rms": 100.11835721941824,
+          "outside1RpmPercent": 77.0716623992431
+        },
+        "originalDifferenceRpm": {
+          "mean": -0.4520943097310044,
+          "sd": 1.3419879210681898,
+          "rms": 1.4160935156916987
+        },
+        "matchedDifferenceRpm": {
+          "mean": -0.01721814186306009,
+          "sd": 0.43210465060328895,
+          "rms": 0.432447561540364
+        },
+        "profileDifferenceRpm": {
+          "mean": 0.009819290198835222,
+          "sd": 0.4952946427340913,
+          "rms": 0.4953919676186727
+        },
+        "eighthOrderAmplitudeRpm": {
+          "gmrOriginalRpm": null,
+          "mtOriginalRawRpm": null,
+          "gmr50Rpm": null,
+          "mtRaw50Rpm": null,
+          "mtProfile50Rpm": null,
+          "originalDifferenceRpm": null,
+          "matchedDifferenceRpm": null,
+          "profileDifferenceRpm": null
+        },
+        "eighthOrderPositionDifferenceDeg": null,
+        "samples": 142,
+        "spanUs": 704136,
+        "matchedWindows": 131,
+        "signedOutputTurns": 1.158294677734375,
+        "maximumGapUs": 5071,
+        "firstSampleUs": 808797967,
+        "windowUs": 50000,
+        "meanGmrOriginalWindowUs": 33587.72535211268,
+        "mtMinusGmrDisplacementDeg": {
+          "mean": -0.14342638828515647,
+          "sd": 0.11213004799976622,
+          "rms": 0.18205569620573356
+        },
+        "positionEndDifferenceDeg": -0.12419361688669639,
+        "mtPositionVsGmr": {
+          "turns": 1
+        }
+      }
+    },
+    {
+      "trial": "trim-high-004",
+      "arm": "C",
+      "firmware": "2.0.12-dev-pcb1.4",
+      "finalTargetRpm": -60,
+      "upperTargetRpm": -100,
+      "traceEvent": "down",
+      "profileEnabled": true,
+      "profileMilliDeg": [
+        163,
+        20,
+        17,
+        -177
+      ],
+      "tail10s": {
+        "gmrCanRpm": {
+          "mean": -60.00077548328594,
+          "sd": 0.09324958860711291,
+          "rms": 60.0008479446871,
+          "outside1RpmPercent": 0.0
+        },
+        "mtCanRpm": {
+          "mean": -60.00306781921828,
+          "sd": 0.6074800272126964,
+          "rms": 60.0061428497214,
+          "outside1RpmPercent": 9.942692741766118
+        },
+        "mtRaw50Rpm": {
+          "mean": -60.00065309737414,
+          "sd": 0.5844945254530309,
+          "rms": 60.00349994760071,
+          "outside1RpmPercent": 8.942593309087355
+        },
+        "mtProfile50Rpm": {
+          "mean": -60.00065916429498,
+          "sd": 0.6286532274918372,
+          "rms": 60.00395241173977,
+          "outside1RpmPercent": 10.876270548661756
+        },
+        "mtPositionVsUniformTime": {
+          "turns": 10,
+          "meanProfileDeg": [
+            -0.006225344360228846,
+            -0.057708873148459995,
+            -0.18869210343735512,
+            -0.1498376161416414,
+            0.002045051873974823,
+            0.00698928566518083,
+            -0.08332190475757165,
+            -0.025752175266489465,
+            0.00330078905908201,
+            0.061934085000386295,
+            -0.030574289017823032,
+            -0.15715377574331404,
+            -0.13930954083990912,
+            -0.04317367879145221,
+            0.029392221742017353,
+            -0.11033230669301142,
+            -0.07801859320135415,
+            0.08918995158185258,
+            0.14763550611374018,
+            0.07664774127432786,
+            -0.07549236221385516,
+            -0.012373291013510512,
+            0.14096952783873545,
+            0.2115092140764338,
+            0.027483056176624242,
+            0.022492925321890476,
+            0.10054871474903189,
+            0.18846414174315035,
+            0.137712787409976,
+            0.005454858548391639,
+            0.037984615806382425,
+            0.14280420296356774,
+            0.07639238388770639,
+            -0.1375267251762912,
+            -0.11489064075292969,
+            -0.09856784027725532
+          ],
+          "templateRmsDeg": 0.10279832639780928,
+          "meanHeldOutCorrelation": 0.626180220788463
+        },
+        "eighthOrderAmplitudeRpm": {
+          "gmrCanRpm": 0.0064023578922374385,
+          "mtCanRpm": 0.5866880573428976,
+          "mtRaw50Rpm": 0.6216956434972847,
+          "mtProfile50Rpm": 0.6212614304430161
+        },
+        "profileEndpointCheck": {
+          "confirmed": 0,
+          "tested": 1000
+        }
+      },
+      "upperLast3s": {
+        "gmrCanRpm": {
+          "mean": -99.7682265251899,
+          "sd": 0.14892213899026274,
+          "rms": 99.7683376717538,
+          "outside1RpmPercent": 0.0
+        },
+        "mtCanRpm": {
+          "mean": -99.77585863311538,
+          "sd": 0.6477653250515318,
+          "rms": 99.77796132358971,
+          "outside1RpmPercent": 14.599916199016128
+        },
+        "mtRaw50Rpm": {
+          "mean": -99.77722531741996,
+          "sd": 0.6121236227073106,
+          "rms": 99.7791029593505,
+          "outside1RpmPercent": 12.07411049693793
+        },
+        "mtProfile50Rpm": {
+          "mean": -99.77517519413375,
+          "sd": 0.7083794422445133,
+          "rms": 99.77768982319783,
+          "outside1RpmPercent": 19.55539360341917
+        },
+        "mtPositionVsUniformTime": {
+          "turns": 4,
+          "meanProfileDeg": [
+            0.007797066795591381,
+            -0.023948328122690828,
+            -0.13010730784070595,
+            -0.11074773563369206,
+            0.03897535665522049,
+            0.021437154588335883,
+            -0.047813215835659624,
+            -0.028878002692454392,
+            0.005270939506192998,
+            0.04425834795269883,
+            0.0021317837387542678,
+            -0.2024881927344428,
+            -0.1546049639528328,
+            -0.04929432830344122,
+            -0.012279282894660426,
+            -0.16992641983216009,
+            -0.13275808406345815,
+            -0.0011343801307973737,
+            0.10796712956862092,
+            -0.040149423946696086,
+            -0.19124418155331735,
+            -0.05113831492562017,
+            0.10749051002732922,
+            0.20154263087101904,
+            0.04941003838751472,
+            0.07134259923449197,
+            0.1456413499509875,
+            0.23854774767103532,
+            0.26496162664143136,
+            0.06348655367301907,
+            0.1236587346597508,
+            0.167302107915069,
+            0.07701713054041065,
+            -0.10847205841071945,
+            -0.16874146217879676,
+            -0.1145131253253277
+          ],
+          "templateRmsDeg": 0.11995183388911675,
+          "meanHeldOutCorrelation": 0.6270951741412761
+        },
+        "eighthOrderAmplitudeRpm": {
+          "gmrCanRpm": 0.004398463344611542,
+          "mtCanRpm": 0.5019861875944125,
+          "mtRaw50Rpm": 0.6140857945742314,
+          "mtProfile50Rpm": 0.6212598254358022
+        },
+        "profileEndpointCheck": {
+          "confirmed": 235,
+          "tested": 299,
+          "meanWindowUs": 54608.67234042553,
+          "rawSampleSdRpm": 0.6117775952558574,
+          "canSampleSdRpm": 0.6953816781436452
+        }
+      },
+      "edgePairedCounts": {
+        "gmrOriginalRpm": {
+          "mean": -59.55850845228447,
+          "sd": 5.566773456181883,
+          "rms": 59.818098396499465,
+          "outside1RpmPercent": 93.05662290853213
+        },
+        "mtOriginalRawRpm": {
+          "mean": -60.02961347478996,
+          "sd": 6.686952786179535,
+          "rms": 60.40090919429342,
+          "outside1RpmPercent": 85.09712804078991
+        },
+        "gmr50Rpm": {
+          "mean": -59.95109642425111,
+          "sd": 6.4250538761251725,
+          "rms": 60.294405045418316,
+          "outside1RpmPercent": 95.13449787885217
+        },
+        "mtRaw50Rpm": {
+          "mean": -59.88264290191953,
+          "sd": 6.4007006893288585,
+          "rms": 60.2237485568043,
+          "outside1RpmPercent": 86.06860887340876
+        },
+        "mtProfile50Rpm": {
+          "mean": -59.89606987904742,
+          "sd": 6.559598297399224,
+          "rms": 60.254190864859964,
+          "outside1RpmPercent": 89.07616728447225
+        },
+        "originalDifferenceRpm": {
+          "mean": -0.47110502250549047,
+          "sd": 1.3377429027601613,
+          "rms": 1.4182721939441247
+        },
+        "matchedDifferenceRpm": {
+          "mean": 0.06845352233157864,
+          "sd": 0.7197597190279015,
+          "rms": 0.723007564175316
+        },
+        "profileDifferenceRpm": {
+          "mean": 0.055026545203692566,
+          "sd": 0.7070072188286707,
+          "rms": 0.7091453505120836
+        },
+        "eighthOrderAmplitudeRpm": {
+          "gmrOriginalRpm": null,
+          "mtOriginalRawRpm": null,
+          "gmr50Rpm": null,
+          "mtRaw50Rpm": null,
+          "mtProfile50Rpm": null,
+          "originalDifferenceRpm": null,
+          "matchedDifferenceRpm": null,
+          "profileDifferenceRpm": null
+        },
+        "eighthOrderPositionDifferenceDeg": null,
+        "samples": 142,
+        "spanUs": 704489,
+        "matchedWindows": 131,
+        "signedOutputTurns": -0.72015380859375,
+        "maximumGapUs": 5071,
+        "firstSampleUs": 926478612,
+        "windowUs": 50000,
+        "meanGmrOriginalWindowUs": 34092.281690140844,
+        "mtMinusGmrDisplacementDeg": {
+          "mean": -0.0006562321410549977,
+          "sd": 0.16651863217552443,
+          "rms": 0.16651992524088688
+        },
+        "positionEndDifferenceDeg": 0.007179198578302071,
+        "mtPositionVsGmr": {
+          "turns": 0
+        }
+      }
+    },
+    {
+      "trial": "trim-high-005",
+      "arm": "OFF",
+      "firmware": "2.0.12-dev-pcb1.4",
+      "finalTargetRpm": -60,
+      "upperTargetRpm": -100,
+      "traceEvent": "down",
+      "profileEnabled": true,
+      "profileMilliDeg": [
+        163,
+        20,
+        17,
+        -177
+      ],
+      "tail10s": {
+        "gmrCanRpm": {
+          "mean": -60.008981629076075,
+          "sd": 0.09036270990857677,
+          "rms": 60.00904966401428,
+          "outside1RpmPercent": 0.0
+        },
+        "mtCanRpm": {
+          "mean": -60.00488142408398,
+          "sd": 0.5837300137811932,
+          "rms": 60.007720631993415,
+          "outside1RpmPercent": 8.217565821116931
+        },
+        "mtRaw50Rpm": {
+          "mean": -60.01349441883023,
+          "sd": 0.5766914958654866,
+          "rms": 60.016265174037365,
+          "outside1RpmPercent": 8.143823178835486
+        },
+        "mtProfile50Rpm": {
+          "mean": -60.01349721364034,
+          "sd": 0.6237812203378645,
+          "rms": 60.016738921924635,
+          "outside1RpmPercent": 10.614751431621478
+        },
+        "mtPositionVsUniformTime": {
+          "turns": 10,
+          "meanProfileDeg": [
+            0.04506061340841176,
+            -0.011064083335592898,
+            -0.15586286023060797,
+            -0.11737341503095529,
+            0.012279235394557822,
+            0.02614321208421826,
+            -0.08984448120498185,
+            -0.024910297943572864,
+            -0.02194682243889141,
+            0.06227597937473188,
+            -0.0400704798038551,
+            -0.18075423032001908,
+            -0.14264041091467322,
+            -0.051260540179492955,
+            -0.004501995690813842,
+            -0.173381709955102,
+            -0.12134026071018873,
+            0.02319483610745481,
+            0.09483036724736653,
+            0.009390319363573419,
+            -0.12705762545667482,
+            -0.017699167042392893,
+            0.13466840174851208,
+            0.19641046828129777,
+            0.020819234463878282,
+            0.008660227719164571,
+            0.11672858239727439,
+            0.20697981845793595,
+            0.1308586002035635,
+            0.025402041562998336,
+            0.0863381456437453,
+            0.1596084292899687,
+            0.12152877846358456,
+            -0.08792963906309038,
+            -0.0473368110005516,
+            -0.06620246089078093
+          ],
+          "templateRmsDeg": 0.10216434699930801,
+          "meanHeldOutCorrelation": 0.6262414161016797
+        },
+        "eighthOrderAmplitudeRpm": {
+          "gmrCanRpm": 0.011200876264953086,
+          "mtCanRpm": 0.5829329896591968,
+          "mtRaw50Rpm": 0.6192035075561015,
+          "mtProfile50Rpm": 0.6192484019952137
+        },
+        "profileEndpointCheck": {
+          "confirmed": 998,
+          "tested": 1000,
+          "meanWindowUs": 54173.91082164329,
+          "rawSampleSdRpm": 0.576367063475586,
+          "canSampleSdRpm": 0.6182207461744047
+        }
+      },
+      "upperLast3s": {
+        "gmrCanRpm": {
+          "mean": -100.02254302640362,
+          "sd": 0.12816451934971385,
+          "rms": 100.02262513857944,
+          "outside1RpmPercent": 0.0
+        },
+        "mtCanRpm": {
+          "mean": -100.02453948359499,
+          "sd": 0.6642066477582076,
+          "rms": 100.02674477046716,
+          "outside1RpmPercent": 13.829226567378237
+        },
+        "mtRaw50Rpm": {
+          "mean": -100.02842806939589,
+          "sd": 0.5623173457437806,
+          "rms": 100.03000861157432,
+          "outside1RpmPercent": 7.0963738077682645
+        },
+        "mtProfile50Rpm": {
+          "mean": -100.02816498407304,
+          "sd": 0.6825429456269542,
+          "rms": 100.03049362546184,
+          "outside1RpmPercent": 13.631860163021669
+        },
+        "mtPositionVsUniformTime": {
+          "turns": 5,
+          "meanProfileDeg": [
+            0.031357674256945786,
+            -0.0009639058268179513,
+            -0.10577281915844186,
+            -0.08450899758676336,
+            0.006897153743792833,
+            0.050576471142499725,
+            -0.04554315082264705,
+            -0.03983089169085598,
+            -0.01527467571042464,
+            0.044537000525501566,
+            0.003086821123156819,
+            -0.17665045769957013,
+            -0.14580589991369122,
+            -0.07723034291745448,
+            0.0005306539247281583,
+            -0.19343414928865058,
+            -0.140461769668942,
+            -0.01780759494551089,
+            0.08367101204805226,
+            -0.013223628952123163,
+            -0.15444938876588302,
+            -0.0069261746432277725,
+            0.12234543743707701,
+            0.18322357219107052,
+            0.025445138708783604,
+            0.043694794563219216,
+            0.11678177447071034,
+            0.20284076285858815,
+            0.1771149838763961,
+            0.026674746932147535,
+            0.09284948531353263,
+            0.14120562626423858,
+            0.11723027847806752,
+            -0.10370072784793352,
+            -0.08997731562266922,
+            -0.058501496796901656
+          ],
+          "templateRmsDeg": 0.10237628147151369,
+          "meanHeldOutCorrelation": 0.5670728243607034
+        },
+        "eighthOrderAmplitudeRpm": {
+          "gmrCanRpm": 0.012454681853376505,
+          "mtCanRpm": 0.4841279603806365,
+          "mtRaw50Rpm": 0.5586965153608319,
+          "mtProfile50Rpm": 0.5578450031633684
+        },
+        "profileEndpointCheck": {
+          "confirmed": 299,
+          "tested": 299,
+          "meanWindowUs": 54255.17391304348,
+          "rawSampleSdRpm": 0.5749889550121153,
+          "canSampleSdRpm": 0.7019176065887658
+        }
+      },
+      "edgePairedCounts": {
+        "gmrOriginalRpm": {
+          "mean": -59.64082379582673,
+          "sd": 5.328689283252584,
+          "rms": 59.87840004978676,
+          "outside1RpmPercent": 85.58669326898014
+        },
+        "mtOriginalRawRpm": {
+          "mean": -60.02367939430952,
+          "sd": 6.745132437652134,
+          "rms": 60.401480939065756,
+          "outside1RpmPercent": 91.32989168621846
+        },
+        "gmr50Rpm": {
+          "mean": -60.02961115011105,
+          "sd": 6.174147551094211,
+          "rms": 60.3462866530843,
+          "outside1RpmPercent": 87.54034949828878
+        },
+        "mtRaw50Rpm": {
+          "mean": -59.89474962834877,
+          "sd": 6.396765650889622,
+          "rms": 60.235368711704474,
+          "outside1RpmPercent": 89.98390607092882
+        },
+        "mtProfile50Rpm": {
+          "mean": -59.917742253117616,
+          "sd": 6.522360346599043,
+          "rms": 60.27169336597341,
+          "outside1RpmPercent": 83.96062619972304
+        },
+        "originalDifferenceRpm": {
+          "mean": -0.38285559848278505,
+          "sd": 1.6408891970770283,
+          "rms": 1.684961651306553
+        },
+        "matchedDifferenceRpm": {
+          "mean": 0.13486152176228816,
+          "sd": 0.9255598971847383,
+          "rms": 0.9353334984531793
+        },
+        "profileDifferenceRpm": {
+          "mean": 0.1118688969934319,
+          "sd": 0.920463211438432,
+          "rms": 0.9272363095382313
+        },
+        "eighthOrderAmplitudeRpm": {
+          "gmrOriginalRpm": null,
+          "mtOriginalRawRpm": null,
+          "gmr50Rpm": null,
+          "mtRaw50Rpm": null,
+          "mtProfile50Rpm": null,
+          "originalDifferenceRpm": null,
+          "matchedDifferenceRpm": null,
+          "profileDifferenceRpm": null
+        },
+        "eighthOrderPositionDifferenceDeg": null,
+        "samples": 142,
+        "spanUs": 704562,
+        "matchedWindows": 131,
+        "signedOutputTurns": -0.7208251953125,
+        "maximumGapUs": 5072,
+        "firstSampleUs": 1043458539,
+        "windowUs": 50000,
+        "meanGmrOriginalWindowUs": 34114.26056338028,
+        "mtMinusGmrDisplacementDeg": {
+          "mean": 0.026563579241886837,
+          "sd": 0.23855847674376135,
+          "rms": 0.24003285310232791
+        },
+        "positionEndDifferenceDeg": 0.15418900917084422,
+        "mtPositionVsGmr": {
+          "turns": 0
+        }
+      }
+    }
+  ],
+  "supplement": [],
+  "mtPositionVsUniformTimeCorrelations": [
+    {
+      "first": "trim-high-001/tail10s",
+      "second": "trim-high-001/upperLast3s",
+      "correlation": 0.8992466813314368
+    },
+    {
+      "first": "trim-high-001/tail10s",
+      "second": "trim-high-002/tail10s",
+      "correlation": 0.9749744032833356
+    },
+    {
+      "first": "trim-high-001/tail10s",
+      "second": "trim-high-002/upperLast3s",
+      "correlation": 0.8552181610258309
+    },
+    {
+      "first": "trim-high-001/tail10s",
+      "second": "trim-high-003/tail10s",
+      "correlation": 0.9836345328507671
+    },
+    {
+      "first": "trim-high-001/tail10s",
+      "second": "trim-high-003/upperLast3s",
+      "correlation": 0.8608158057850055
+    },
+    {
+      "first": "trim-high-001/tail10s",
+      "second": "trim-high-004/tail10s",
+      "correlation": 0.08502414022525842
+    },
+    {
+      "first": "trim-high-001/tail10s",
+      "second": "trim-high-004/upperLast3s",
+      "correlation": 0.3806227450371142
+    },
+    {
+      "first": "trim-high-001/tail10s",
+      "second": "trim-high-005/tail10s",
+      "correlation": 0.23438630069551486
+    },
+    {
+      "first": "trim-high-001/tail10s",
+      "second": "trim-high-005/upperLast3s",
+      "correlation": 0.3547613016365335
+    },
+    {
+      "first": "trim-high-001/upperLast3s",
+      "second": "trim-high-002/tail10s",
+      "correlation": 0.9371777855787929
+    },
+    {
+      "first": "trim-high-001/upperLast3s",
+      "second": "trim-high-002/upperLast3s",
+      "correlation": 0.8257356595090743
+    },
+    {
+      "first": "trim-high-001/upperLast3s",
+      "second": "trim-high-003/tail10s",
+      "correlation": 0.9321663759362878
+    },
+    {
+      "first": "trim-high-001/upperLast3s",
+      "second": "trim-high-003/upperLast3s",
+      "correlation": 0.8812350794996462
+    },
+    {
+      "first": "trim-high-001/upperLast3s",
+      "second": "trim-high-004/tail10s",
+      "correlation": -0.0926775521114286
+    },
+    {
+      "first": "trim-high-001/upperLast3s",
+      "second": "trim-high-004/upperLast3s",
+      "correlation": 0.21734617407253762
+    },
+    {
+      "first": "trim-high-001/upperLast3s",
+      "second": "trim-high-005/tail10s",
+      "correlation": 0.1285623468155731
+    },
+    {
+      "first": "trim-high-001/upperLast3s",
+      "second": "trim-high-005/upperLast3s",
+      "correlation": 0.23744429717219587
+    },
+    {
+      "first": "trim-high-002/tail10s",
+      "second": "trim-high-002/upperLast3s",
+      "correlation": 0.8937463381666589
+    },
+    {
+      "first": "trim-high-002/tail10s",
+      "second": "trim-high-003/tail10s",
+      "correlation": 0.9891819201588934
+    },
+    {
+      "first": "trim-high-002/tail10s",
+      "second": "trim-high-003/upperLast3s",
+      "correlation": 0.9116168724614008
+    },
+    {
+      "first": "trim-high-002/tail10s",
+      "second": "trim-high-004/tail10s",
+      "correlation": 0.05469988611825902
+    },
+    {
+      "first": "trim-high-002/tail10s",
+      "second": "trim-high-004/upperLast3s",
+      "correlation": 0.3783416973213924
+    },
+    {
+      "first": "trim-high-002/tail10s",
+      "second": "trim-high-005/tail10s",
+      "correlation": 0.24803690559596833
+    },
+    {
+      "first": "trim-high-002/tail10s",
+      "second": "trim-high-005/upperLast3s",
+      "correlation": 0.3681815286064834
+    },
+    {
+      "first": "trim-high-002/upperLast3s",
+      "second": "trim-high-003/tail10s",
+      "correlation": 0.8922776167958492
+    },
+    {
+      "first": "trim-high-002/upperLast3s",
+      "second": "trim-high-003/upperLast3s",
+      "correlation": 0.8787224935492093
+    },
+    {
+      "first": "trim-high-002/upperLast3s",
+      "second": "trim-high-004/tail10s",
+      "correlation": 0.1606177331361939
+    },
+    {
+      "first": "trim-high-002/upperLast3s",
+      "second": "trim-high-004/upperLast3s",
+      "correlation": 0.44364170125844493
+    },
+    {
+      "first": "trim-high-002/upperLast3s",
+      "second": "trim-high-005/tail10s",
+      "correlation": 0.3610547268791954
+    },
+    {
+      "first": "trim-high-002/upperLast3s",
+      "second": "trim-high-005/upperLast3s",
+      "correlation": 0.44311833101172465
+    },
+    {
+      "first": "trim-high-003/tail10s",
+      "second": "trim-high-003/upperLast3s",
+      "correlation": 0.9100253681608346
+    },
+    {
+      "first": "trim-high-003/tail10s",
+      "second": "trim-high-004/tail10s",
+      "correlation": 0.09329301057675299
+    },
+    {
+      "first": "trim-high-003/tail10s",
+      "second": "trim-high-004/upperLast3s",
+      "correlation": 0.404858736084988
+    },
+    {
+      "first": "trim-high-003/tail10s",
+      "second": "trim-high-005/tail10s",
+      "correlation": 0.2760733702351714
+    },
+    {
+      "first": "trim-high-003/tail10s",
+      "second": "trim-high-005/upperLast3s",
+      "correlation": 0.39131534645249794
+    },
+    {
+      "first": "trim-high-003/upperLast3s",
+      "second": "trim-high-004/tail10s",
+      "correlation": 0.09060997557678621
+    },
+    {
+      "first": "trim-high-003/upperLast3s",
+      "second": "trim-high-004/upperLast3s",
+      "correlation": 0.40844054209419856
+    },
+    {
+      "first": "trim-high-003/upperLast3s",
+      "second": "trim-high-005/tail10s",
+      "correlation": 0.33694442859579987
+    },
+    {
+      "first": "trim-high-003/upperLast3s",
+      "second": "trim-high-005/upperLast3s",
+      "correlation": 0.4478222212967313
+    },
+    {
+      "first": "trim-high-004/tail10s",
+      "second": "trim-high-004/upperLast3s",
+      "correlation": 0.899814503267199
+    },
+    {
+      "first": "trim-high-004/tail10s",
+      "second": "trim-high-005/tail10s",
+      "correlation": 0.9412348452055652
+    },
+    {
+      "first": "trim-high-004/tail10s",
+      "second": "trim-high-005/upperLast3s",
+      "correlation": 0.8992732639699152
+    },
+    {
+      "first": "trim-high-004/upperLast3s",
+      "second": "trim-high-005/tail10s",
+      "correlation": 0.939682873912124
+    },
+    {
+      "first": "trim-high-004/upperLast3s",
+      "second": "trim-high-005/upperLast3s",
+      "correlation": 0.9699613088684069
+    },
+    {
+      "first": "trim-high-005/tail10s",
+      "second": "trim-high-005/upperLast3s",
+      "correlation": 0.9736452634235729
+    }
+  ],
+  "mtPositionVsGmrCorrelations": []
+}

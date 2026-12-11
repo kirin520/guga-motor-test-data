@@ -1,0 +1,183 @@
+{
+  "schema": "guga.motor_node.no_load_startup_221.v1",
+  "node": 1,
+  "firmware": "2.0.21-dev-pcb1.4",
+  "sourceCommit": "fa4260b269807eb45dab3339ecb7b8643f705e01",
+  "binarySha256": "47e359ecdb5044d693d10ce26567853ac027529a1788763b6e7cc7d02dfa7376",
+  "flashSequence": 11,
+  "mt": "off",
+  "nominalAngleToleranceDeg": 2,
+  "controls": {
+    "2": 0,
+    "6": 75,
+    "7": 70,
+    "8": 0,
+    "9": 0
+  },
+  "restore": {
+    "2": 1,
+    "6": 0,
+    "7": 0,
+    "8": 0,
+    "9": 0
+  },
+  "limits": {
+    "maxMotionMs": 300,
+    "peakWindowMs": 2000,
+    "maxPeakAboveTargetRpm": 2,
+    "settleBandRpm": 1,
+    "settleHoldMs": 500,
+    "maxHandoffChangePermille": 1,
+    "requiredProgressAfterHandoffMs": 300,
+    "progressWindowMs": 90,
+    "minGmrCounts": 2,
+    "minMtCounts": 3,
+    "maxWheelGapUs": 35000
+  },
+  "startup": {
+    "forwardFloorPermille": 75,
+    "reverseFloorPermille": 70,
+    "boostStepPermille": 5,
+    "minBoostIntervalMs": 40,
+    "axisAssistanceLimitPermille": 90,
+    "totalLimitMs": 290,
+    "maxRecoveries": 1,
+    "supervisedTargetMagnitudeRpm": [
+      10,
+      100
+    ],
+    "boundedBoostTargetMagnitudeRpm": [
+      10,
+      15
+    ],
+    "maxPwmWaitMs": 30,
+    "weakProgressMs": 10,
+    "taperPermillePerMs": 1,
+    "progressWindowSamples": 5,
+    "maxSampleIntervalMs": 10,
+    "minBothAxesRpm": 1.2,
+    "forwardAdvanceMs": 40,
+    "reverseAdvanceMs": 100,
+    "minMtAdvanceCounts": 46,
+    "minGmrFractionOfTarget": 0.3,
+    "earlyReleaseMtFraction": 0.5,
+    "integralReleaseGmrFraction": 0.8,
+    "integralReleaseMtFraction": 0.7,
+    "integralReleaseNeedsUnconstrainedRampComplete": true,
+    "successPhase": 4,
+    "successReason": 1,
+    "forwardMaxBoostSteps": 3,
+    "reverseMaxBoostSteps": 4,
+    "forwardMaxFloorPermille": 90,
+    "reverseMaxFloorPermille": 90,
+    "anticipation": {
+      "windowSamples": 5,
+      "halfWindowIntervals": 2,
+      "minBoostIntervalMs": 10,
+      "stepPermille": 5,
+      "requiresBothAxesMoving": true,
+      "requiresUnconfirmedStartup": true,
+      "holdPhaseOnly": true,
+      "minimumAppliedMs": 30,
+      "durationSource": "sampleUs",
+      "minimumBothAxesRpm": 1.2,
+      "positiveGmrBothHalves": true,
+      "recentGmrMaxFractionOfTarget": 0.25,
+      "recentGmrMaxFractionOfFirstHalf": 1.05,
+      "sharesDirectionalBoostBudget": true
+    },
+    "bothAxesLostAfterProgress": {
+      "requiredPreviousDualWindows": 1,
+      "windowSamples": 5,
+      "minimumBothAxesRpm": 1.2,
+      "requiresBothAxesBelowThreshold": true,
+      "minSinceLastAdvanceMs": 10,
+      "minBoostIntervalMs": 10,
+      "noPriorDualProgressIntervalMs": 40,
+      "sharesDirectionalBoostBudget": true
+    },
+    "motionConfirmationDeadlineMs": 240,
+    "normalOutputEarlyReleaseGmrFraction": 0.6,
+    "windowRelease": {
+      "boundedAssistanceOnly": true,
+      "samples": 5,
+      "gmrFractionOfTarget": 0.5,
+      "mtFractionOfTarget": 0.5,
+      "minMtAdvanceCounts": 46
+    },
+    "taperExtension": {
+      "maximumMs": 50,
+      "requiresTaperBeforeDeadline": true,
+      "requiresContinuedDualProgress": true,
+      "allowRecovery": false,
+      "allowBoost": false
+    },
+    "fastTaper": {
+      "direction": 1,
+      "requiresFloor": true,
+      "requiresNoBoostOrRecovery": true,
+      "requiresQualifiedWindow": true,
+      "permillePerMs": 2
+    }
+  },
+  "trials": [
+    {
+      "id": "startup-001",
+      "stage": "known",
+      "referenceTrial": "2.0.20/decel-005",
+      "referenceMtRawCount": 30379,
+      "referenceAngleDeg": 333.753662109375,
+      "angleDeg": 333.753662109375,
+      "approachDirection": 1,
+      "precedingStopTrial": "decel-004",
+      "stopToStartDeltaCounts": 1,
+      "precedingTargetRpm": 60,
+      "targetRpm": 10,
+      "durationMs": 5000,
+      "signedStartupPwmPermille": 75
+    },
+    {
+      "id": "startup-002",
+      "stage": "known",
+      "referenceTrial": "2.0.20/decel-006",
+      "referenceMtRawCount": 13234,
+      "referenceAngleDeg": 145.39306640625,
+      "angleDeg": 145.39306640625,
+      "approachDirection": 1,
+      "precedingStopTrial": "decel-005",
+      "stopToStartDeltaCounts": 0,
+      "precedingTargetRpm": 10,
+      "targetRpm": 10,
+      "durationMs": 5000,
+      "signedStartupPwmPermille": 75
+    },
+    {
+      "id": "startup-003",
+      "stage": "regression",
+      "referenceTrial": "scope-003",
+      "angleDeg": 90.626220703125,
+      "approachDirection": 1,
+      "targetRpm": 15,
+      "durationMs": 5000,
+      "signedStartupPwmPermille": 75,
+      "referenceAngleDeg": 90.626220703125,
+      "priorFaultTrial": "2.0.14/startup-002",
+      "preferredAngleDeg": 91.12060546875,
+      "preferredSideCount": 9622
+    },
+    {
+      "id": "startup-004",
+      "stage": "regression",
+      "referenceTrial": "scope-002",
+      "angleDeg": 88.92333984375,
+      "approachDirection": -1,
+      "targetRpm": -10.5,
+      "durationMs": 5000,
+      "signedStartupPwmPermille": -70,
+      "referenceAngleDeg": 88.92333984375,
+      "priorFaultTrial": "2.0.18/startup-001",
+      "preferredAngleDeg": 89.49462890625,
+      "preferredSideCount": 7195
+    }
+  ]
+}

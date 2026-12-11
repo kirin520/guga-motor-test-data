@@ -1,0 +1,18 @@
+{
+  "error": "Wheels are not ready and fault-free: OK 61 STATE now_ms=2117244 motion_id=22 ready=0 running=0 stop_pending=0 trip=3 valid=3 speed_valid=3 left_count=9 right_count=60912 left_mrpm=0 right_mrpm=0 left_target_mrpm=0 right_target_mrpm=0 left_position_ms=2117235 right_position_ms=2117243 left_speed_ms=2117235 right_speed_ms=2117243 left_sample_us=2117284090 right_sample_us=134674092 left_fault=32770 right_fault=7",
+  "startupFailure": {
+    "controlUs": 129714676,
+    "signedStartupExitReason": 6,
+    "signedStartupProgressMs": 0,
+    "signedStartupReset": 5,
+    "signedStartupBoostSteps": 3,
+    "signedStartupRecovered": false,
+    "fault": 7,
+    "appliedPwmPermille": -85,
+    "signedStartupAnticipated": true,
+    "anticipatedAtSampleUs": [
+      129504099
+    ],
+    "initialAngleDeg": 89.27490234375
+  }
+}

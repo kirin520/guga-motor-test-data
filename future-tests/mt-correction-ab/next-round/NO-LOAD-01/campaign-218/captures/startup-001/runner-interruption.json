@@ -1,0 +1,62 @@
+{
+  "error": "Wheels are not ready and fault-free: OK 61 STATE now_ms=2463012 motion_id=24 ready=0 running=0 stop_pending=0 trip=3 valid=3 speed_valid=3 left_count=2 right_count=-188 left_mrpm=0 right_mrpm=0 left_target_mrpm=0 right_target_mrpm=0 left_position_ms=2463003 right_position_ms=2463005 left_speed_ms=2463003 right_speed_ms=2463005 left_sample_us=2463059032 right_sample_us=41099033 left_fault=32770 right_fault=7",
+  "startupFailure": {
+    "controlUs": 36144413,
+    "signedStartupExitReason": 6,
+    "signedStartupProgressMs": 39,
+    "signedStartupReset": 0,
+    "signedStartupBoostSteps": 4,
+    "signedStartupRecovered": false,
+    "fault": 7,
+    "appliedPwmPermille": -90,
+    "signedStartupAnticipated": false,
+    "anticipatedAtSampleUs": [],
+    "boostEvents": [
+      {
+        "step": 1,
+        "reason": "weakProgress",
+        "reset": 4,
+        "controlUs": 35944359,
+        "msFromApplied": 44.334,
+        "msSincePriorBoostOrPwm": 44.334,
+        "msSinceDualAdvance": null,
+        "requestedPwmPermille": -75,
+        "appliedPwmPermille": -75
+      },
+      {
+        "step": 2,
+        "reason": "weakProgress",
+        "reset": 5,
+        "controlUs": 35984592,
+        "msFromApplied": 84.567,
+        "msSincePriorBoostOrPwm": 40.233,
+        "msSinceDualAdvance": null,
+        "requestedPwmPermille": -80,
+        "appliedPwmPermille": -80
+      },
+      {
+        "step": 3,
+        "reason": "weakProgress",
+        "reset": 5,
+        "controlUs": 36029680,
+        "msFromApplied": 129.655,
+        "msSincePriorBoostOrPwm": 45.088,
+        "msSinceDualAdvance": null,
+        "requestedPwmPermille": -85,
+        "appliedPwmPermille": -85
+      },
+      {
+        "step": 4,
+        "reason": "weakProgress",
+        "reset": 5,
+        "controlUs": 36074534,
+        "msFromApplied": 174.509,
+        "msSincePriorBoostOrPwm": 44.854,
+        "msSinceDualAdvance": null,
+        "requestedPwmPermille": -90,
+        "appliedPwmPermille": -90
+      }
+    ],
+    "initialAngleDeg": 89.49462890625
+  }
+}

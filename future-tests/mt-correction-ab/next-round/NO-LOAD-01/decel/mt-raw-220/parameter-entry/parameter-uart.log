@@ -1,0 +1,22 @@
+> #CANFD 2 201 01 30 00 00 00 00 00 00
+CHARGER CAN2 WAIT id=0x620 frames=0 rejected=0
+CAN TX OK ch=2 id=0x201 dlc=8 status=0
+CAN RX ch=2 id=0x241 data=00 30 00 00 01 01 06 78
+> #CANFD 2 201 20 31 02 04 00 00 00 00
+CAN TX OK ch=2 id=0x201 dlc=8 status=0
+CAN RX ch=2 id=0x241 data=00 31 02 04 01 00 00 00
+> #CANFD 2 201 27 32 01 00 00 00 00 00
+CAN TX OK ch=2 id=0x201 dlc=8 status=0
+CAN RX ch=2 id=0x241 data=00 32 01 00 0B 00 00 00
+> #CANFD 2 201 01 33 00 00 00 00 00 00
+CAN TX OK ch=2 id=0x201 dlc=8 status=0
+CAN RX ch=2 id=0x241 data=00 33 00 00 01 01 06 78
+> #CANFD 2 201 21 78 02 04 00 00 00 00
+CAN TX OK ch=2 id=0x201 dlc=8 status=0
+CAN RX ch=2 id=0x241 data=00 78 02 04 00 00 00 00
+> #CANFD 2 201 20 34 02 04 00 00 00 00
+CAN TX OK ch=2 id=0x201 dlc=8 status=0
+CAN RX ch=2 id=0x241 data=00 34 02 04 00 00 00 00
+> #CANFD 2 201 27 35 01 00 00 00 00 00
+CAN TX OK ch=2 id=0x201 dlc=8 status=0
+CAN RX ch=2 id=0x241 data=00 35 01 00 0B 00 00 00

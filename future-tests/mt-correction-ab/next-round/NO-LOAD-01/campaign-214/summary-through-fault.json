@@ -1,0 +1,160 @@
+{
+  "validMeasurements": 1,
+  "performanceAnomalies": [],
+  "worst": {
+    "pwmToSustainedMs": {
+      "trial": "startup-001",
+      "value": 44.008
+    },
+    "minimumPeakMarginRpm": {
+      "trial": "startup-001",
+      "value": 0.41000000000000014
+    },
+    "settleWithin1RpmFor500Ms": null,
+    "settlingWindowMissing": [
+      "startup-001"
+    ]
+  },
+  "measurements": [
+    {
+      "trial": "startup-001",
+      "path": "startup-001",
+      "targetRpm": -10.5,
+      "nominalAngleDeg": 88.92333984375,
+      "initialAngleDeg": 87.4072265625,
+      "gmrPreDrivePhaseCount": 686,
+      "busVoltageV": null,
+      "armedSignedPwmPermille": -70,
+      "startupPathObserved": "signedStartupAssist",
+      "firstAppliedPwmPermille": -70,
+      "holdPwmPermille": [
+        -75,
+        -70
+      ],
+      "phaseStartsMs": {
+        "waitingForPwm": -5.838,
+        "holding": 4.126,
+        "withdrawing": 124.391,
+        "handoff": 149.322
+      },
+      "exitReasons": [
+        1
+      ],
+      "handoff": {
+        "msFromApplied": 149.322,
+        "previousPhase": 3,
+        "exitReason": 1,
+        "pwmBeforePermille": -53,
+        "pwmAfterPermille": -53,
+        "pwmDeltaPermille": 0,
+        "piIntegralBeforePermille": 0.0,
+        "piIntegralAfterPermille": 0.54736328125
+      },
+      "firstCorroboratedAdvanceMs": 39.008,
+      "firstBelowPointEightAfterMotionMs": null,
+      "firstStopAfterMovement": null,
+      "pwmToSustainedMs": 44.008,
+      "signedPeak2sRpm": -12.09,
+      "peakAbs2sRpm": 12.09,
+      "overshoot2sRpm": 1.5899999999999999,
+      "overshoot2sPct": 15.14285714285714,
+      "iae2sRpmSeconds": 2.6206796139089064,
+      "settleWithin1RpmFor500Ms": null,
+      "lateMeanRpm": -10.436665827446415,
+      "lateStdRpm": 0.7383773548874218,
+      "stopToZeroPwmMs": 0.036,
+      "screeningLimits": {
+        "sustainedBy300Ms": true,
+        "peakWithinTargetPlus2Rpm": true,
+        "noPauseAfterFirstMotion": true,
+        "noRestartAfterPause": true,
+        "initialPwmAtLeastFloor": true,
+        "confirmedSupervisedHandoff": true,
+        "continuousAppliedPwmAtHandoff": true,
+        "dualAxisMotionFor300MsAfterHandoff": true
+      },
+      "screenPassed": true,
+      "priorFaultTrial": "2.0.13/startup-005",
+      "priorFaultAngleDeg": 87.132568359375,
+      "distanceToPriorFaultDeg": 0.274658203125,
+      "signedSPhaseAvailable": true,
+      "observedSupervision": {
+        "failed": false,
+        "activeSamples": 31,
+        "maxBoostSteps": 1,
+        "recovered": false,
+        "maximumProgressMs": 69,
+        "resetReasonSamples": {
+          "1": 4,
+          "4": 2,
+          "3": 1,
+          "5": 4
+        },
+        "appliedPwmDuringManagementPermille": [
+          -75,
+          -71,
+          -70,
+          -66,
+          -62,
+          -57,
+          -53,
+          0
+        ],
+        "maxAbsIntegralDuringManagementPermille": 0.0
+      },
+      "postHandoff": {
+        "verified": true,
+        "observationMs": 305.069,
+        "rawSamples": 62,
+        "longestProgressWindowMs": 95.118,
+        "minGmrAdvanceCounts": 649,
+        "minMtAdvanceCounts": 366,
+        "gmrAdvanceCounts": 2679,
+        "mtAdvanceCounts": 1530
+      },
+      "peakMarginRpm": 0.41000000000000014
+    }
+  ],
+  "schema": "guga.motor_node.no_load_startup.v1",
+  "firmwareIdentity": {
+    "firmware": "2.0.14-dev-pcb1.4",
+    "sourceCommit": "749527a916423197dd9f33a0de5e132beb60e016",
+    "binarySha256": "79f3a25b0f8cc11405440e687f02919d49d069d24c15badd627397290595bb9c"
+  },
+  "pending": [
+    "startup-002",
+    "startup-003",
+    "startup-004",
+    "startup-005",
+    "startup-006",
+    "startup-007",
+    "startup-008",
+    "startup-009",
+    "startup-010",
+    "startup-011"
+  ],
+  "knownConditionsPassed": false,
+  "complete": false,
+  "startupFaults": [
+    "startup-002"
+  ],
+  "interrupted": [
+    {
+      "trial": "startup-002",
+      "path": "startup-002",
+      "error": "Wheels are not ready and fault-free: OK 61 STATE now_ms=1412983 motion_id=14 ready=0 running=0 stop_pending=0 trip=3 valid=3 speed_valid=3 left_count=11 right_count=-33404 left_mrpm=0 right_mrpm=0 left_target_mrpm=0 right_target_mrpm=0 left_position_ms=1412978 right_position_ms=1412979 left_speed_ms=1412978 right_speed_ms=1412979 left_sample_us=1413024090 right_sample_us=156494031 left_fault=32770 right_fault=7",
+      "startupFailure": {
+        "controlUs": 151544456,
+        "signedStartupExitReason": 6,
+        "signedStartupProgressMs": 0,
+        "signedStartupReset": 5,
+        "signedStartupBoostSteps": 2,
+        "signedStartupRecovered": false,
+        "fault": 7,
+        "appliedPwmPermille": 85,
+        "initialAngleDeg": 91.12060546875
+      }
+    }
+  ],
+  "investigations": []
+}

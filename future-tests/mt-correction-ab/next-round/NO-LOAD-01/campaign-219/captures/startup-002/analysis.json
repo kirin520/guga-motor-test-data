@@ -1,0 +1,146 @@
+{
+  "trial": "startup-002",
+  "path": "startup-002",
+  "targetRpm": 15,
+  "nominalAngleDeg": 90.626220703125,
+  "initialAngleDeg": 90.911865234375,
+  "gmrPreDrivePhaseCount": 344,
+  "busVoltageV": null,
+  "armedSignedPwmPermille": 75,
+  "startupPathObserved": "signedStartupAssist",
+  "firstAppliedPwmPermille": 75,
+  "holdPwmPermille": [
+    75,
+    80,
+    85
+  ],
+  "phaseStartsMs": {
+    "waitingForPwm": -5.836,
+    "holding": 4.191,
+    "withdrawing": 74.388,
+    "handoff": 94.387
+  },
+  "exitReasons": [
+    1
+  ],
+  "handoff": {
+    "msFromApplied": 94.387,
+    "previousPhase": 3,
+    "exitReason": 1,
+    "pwmBeforePermille": 68,
+    "pwmAfterPermille": 68,
+    "pwmDeltaPermille": 0,
+    "piIntegralBeforePermille": 0.0,
+    "piIntegralAfterPermille": 0.891693115234375
+  },
+  "firstCorroboratedAdvanceMs": 34.007,
+  "firstBelowPointEightAfterMotionMs": null,
+  "firstStopAfterMovement": null,
+  "pwmToSustainedMs": 39.183,
+  "signedPeak2sRpm": 15.819,
+  "peakAbs2sRpm": 15.819,
+  "overshoot2sRpm": 0.8190000000000008,
+  "overshoot2sPct": 5.460000000000006,
+  "iae2sRpmSeconds": 2.445501100036171,
+  "settleWithin1RpmFor500Ms": 464.075,
+  "lateMeanRpm": 14.89282410306248,
+  "lateStdRpm": 0.3196883699570005,
+  "stopToZeroPwmMs": 0.034,
+  "screeningLimits": {
+    "sustainedBy300Ms": true,
+    "peakWithinTargetPlus2Rpm": true,
+    "noPauseAfterFirstMotion": true,
+    "noRestartAfterPause": true,
+    "initialPwmAtLeastFloor": true,
+    "confirmedSupervisedHandoff": true,
+    "continuousAppliedPwmAtHandoff": true,
+    "dualAxisMotionFor300MsAfterHandoff": true,
+    "confirmationAndTaperTiming": true
+  },
+  "screenPassed": true,
+  "priorFaultTrial": "2.0.14/startup-002",
+  "priorFaultAngleDeg": 91.12060546875,
+  "distanceToPriorFaultDeg": 0.208740234375,
+  "signedSPhaseAvailable": true,
+  "observedSupervision": {
+    "failed": false,
+    "activeSamples": 20,
+    "maxBoostSteps": 2,
+    "recovered": false,
+    "maximumProgressMs": 79,
+    "resetReasonSamples": {
+      "1": 4,
+      "4": 1
+    },
+    "appliedPwmDuringManagementPermille": [
+      0,
+      68,
+      72,
+      75,
+      76,
+      80,
+      81,
+      85
+    ],
+    "maxAbsIntegralDuringManagementPermille": 0.0,
+    "signedStartupAnticipated": true,
+    "anticipatedBoosts": [
+      {
+        "msFromApplied": 39.183,
+        "sampleUs": 119989209,
+        "totalSteps": 1,
+        "appliedPwmPermille": 80,
+        "requestedPwmPermille": 80
+      },
+      {
+        "msFromApplied": 54.075,
+        "sampleUs": 120004101,
+        "totalSteps": 2,
+        "appliedPwmPermille": 85,
+        "requestedPwmPermille": 85
+      }
+    ],
+    "boostEvents": [
+      {
+        "step": 1,
+        "reason": "halfWindowSlowdown",
+        "reset": 0,
+        "controlUs": 119989523,
+        "msFromApplied": 39.497,
+        "msSincePriorBoostOrPwm": 39.497,
+        "msSinceDualAdvance": 0.314,
+        "requestedPwmPermille": 80,
+        "appliedPwmPermille": 80
+      },
+      {
+        "step": 2,
+        "reason": "halfWindowSlowdown",
+        "reset": 0,
+        "controlUs": 120004412,
+        "msFromApplied": 54.386,
+        "msSincePriorBoostOrPwm": 14.889,
+        "msSinceDualAdvance": 0.311,
+        "requestedPwmPermille": 85,
+        "appliedPwmPermille": 85
+      }
+    ],
+    "firstQualifiedWindow": null,
+    "taper": {
+      "firstConfirmationMs": 74.388,
+      "confirmedBefore240Ms": true,
+      "taperRowsAfter240Ms": 0,
+      "extensionOnlyWhileAdvancing": true
+    }
+  },
+  "postHandoff": {
+    "verified": true,
+    "observationMs": 300.003,
+    "rawSamples": 61,
+    "longestProgressWindowMs": 95.109,
+    "minGmrAdvanceCounts": 1012,
+    "minMtAdvanceCounts": 597,
+    "gmrAdvanceCounts": 3623,
+    "mtAdvanceCounts": 2119
+  },
+  "peakMarginRpm": 1.1809999999999992
+}

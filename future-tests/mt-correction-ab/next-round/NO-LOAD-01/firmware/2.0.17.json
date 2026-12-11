@@ -1,0 +1,31 @@
+{
+  "sourceCommit": "8e5580d25c4ba56dcac52d2f842fad8da910482e",
+  "sourceBase": "dac214ec695534d57706d5ed38ec9da21f959cf1",
+  "node": 1,
+  "status": "built_verified",
+  "nodeSettingsFlashBase": 129024,
+  "settingsSha256": "f5efa412b382c8b5e6ab35a7af8c3bb3905bf818d8986650f7bbdfce700cf7ae",
+  "flashSequence": 11,
+  "controlSelectors": {
+    "2": 0,
+    "6": 75,
+    "7": 70,
+    "8": 0
+  },
+  "product": {
+    "path": "product/guga_motor_node_v2_no_load_217_product.bin",
+    "sha256": "c6398b4f7473959ec85e280a443b29c666a1b39d263d3db91c8e209366dbdf6d",
+    "bytes": 113488,
+    "version": "2.0.17-dev-pcb1.4",
+    "sramFreeBytes": 1180,
+    "elfSha256": "e9bc22b02345dfd1d956ed7a66390d6f50554027970d2db070f0811da249e6f6"
+  },
+  "service": {
+    "path": "service/guga_motor_node_v2_no_load_217_service.bin",
+    "sha256": "2b48aa902104c254bfc29c1576ae7a8ccafd79d716c63ac8e714f679ea6b7d5b",
+    "bytes": 115392,
+    "version": "2.0.1-dev-pcb1.4",
+    "sramFreeBytes": 1552,
+    "elfSha256": "2fd547ac1fe4e5684f8870b606e029a2bf585c6c77148aaf1e1551cb2da2edfb"
+  }
+}

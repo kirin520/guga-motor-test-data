@@ -1,0 +1,10 @@
+{
+  "parameter": "0x0402",
+  "before": 1,
+  "requested": 0,
+  "flashSequenceBefore": 11,
+  "responseValue": 0,
+  "responseSequence": 120,
+  "after": 0,
+  "flashSequenceAfter": 11
+}

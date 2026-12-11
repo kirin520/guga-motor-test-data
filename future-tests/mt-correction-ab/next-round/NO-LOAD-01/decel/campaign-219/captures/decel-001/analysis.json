@@ -1,0 +1,145 @@
+{
+  "trial": "decel-001",
+  "attempt": "decel-001",
+  "pair": 1,
+  "arm": "N0",
+  "direction": -1,
+  "initialRpm": 60,
+  "highRpm": 100,
+  "wheelSamples": 3943,
+  "stopToZeroPwmWriteMs": 0.035,
+  "motorGmrPeakMagnitudeRpm": 2880.0,
+  "platformTimesMs": [
+    12074.435,
+    13024.404,
+    13018.45
+  ],
+  "startup": {
+    "firstTargetFromStagedAcceptMs": 648.022,
+    "first90PctFromStagedAcceptMs": 227.955,
+    "peakMagnitude2sFromStagedAcceptRpm": 61.781,
+    "settleWithin1RpmFor500MsFromStagedAccept": 3012.955,
+    "firstAppliedUs": 1082799575,
+    "firstAppliedPermille": -158,
+    "stagedAcceptToFirstPwmMs": 63.497,
+    "firstTargetFromPwmMs": 584.525,
+    "first90PctFromPwmMs": 164.458,
+    "sustainedFromPwmMs": 14.525999999999996,
+    "peakMagnitude2sFromPwmRpm": 61.781
+  },
+  "up": {
+    "platformSeconds": 13.024404,
+    "targetMagnitudeRpm": 100,
+    "extremeMagnitudeRpm": 103.857,
+    "extremeSignedRpm": -103.857,
+    "overshootRpm": 3.8569999999999993,
+    "deviationPctOfTargetRpm": 3.8569999999999993,
+    "deviationPctOfStepRpm": 9.642499999999998,
+    "t90Ms": 126.588,
+    "firstSettleWithin1RpmFor500Ms": null,
+    "iaeFirst1sRpmSeconds": 3.8925132640813267
+  },
+  "down": {
+    "platformSeconds": 13.01845,
+    "targetMagnitudeRpm": 60,
+    "extremeMagnitudeRpm": 55.8,
+    "extremeSignedRpm": -55.8,
+    "undershootRpm": 4.200000000000003,
+    "deviationPctOfTargetRpm": 7.000000000000004,
+    "deviationPctOfStepRpm": 10.500000000000007,
+    "t90Ms": 144.116,
+    "firstSettleWithin1RpmFor500Ms": null,
+    "iaeFirst1sRpmSeconds": 4.720904895526255
+  },
+  "steady": {
+    "initial": {
+      "targetSignedRpm": -60,
+      "durationMs": 10000.0,
+      "meanSignedRpm": -60.02858610146167,
+      "meanErrorSignedRpm": -0.028586101461669955,
+      "meanMagnitudeRpm": 60.02858610146167,
+      "stdRpm": 0.5927208505217813,
+      "outside1RpmSeconds": 0.9597140507054909,
+      "outside1RpmPercent": 9.59714050705491,
+      "checks": {
+        "mean": true,
+        "std": false,
+        "outsideBand": false
+      }
+    },
+    "upper": {
+      "targetSignedRpm": -100,
+      "durationMs": 10000.0,
+      "meanSignedRpm": -100.01556865452115,
+      "meanErrorSignedRpm": -0.015568654521146641,
+      "meanMagnitudeRpm": 100.01556865452115,
+      "stdRpm": 0.6663869362126739,
+      "outside1RpmSeconds": 1.2697918144662956,
+      "outside1RpmPercent": 12.697918144662957,
+      "checks": {
+        "mean": true,
+        "std": false,
+        "outsideBand": false
+      }
+    },
+    "return": {
+      "targetSignedRpm": -60,
+      "durationMs": 10000.0,
+      "meanSignedRpm": -60.014278443593106,
+      "meanErrorSignedRpm": -0.01427844359310626,
+      "meanMagnitudeRpm": 60.014278443593106,
+      "stdRpm": 0.6044883787323488,
+      "outside1RpmSeconds": 0.9718663844842647,
+      "outside1RpmPercent": 9.718663844842647,
+      "checks": {
+        "mean": true,
+        "std": false,
+        "outsideBand": false
+      }
+    }
+  },
+  "returnGuardAfterDownStepMs": 99.184,
+  "profileAck": {
+    "token": 64823,
+    "word": 0,
+    "sequence": [
+      "arm",
+      "profile",
+      "target",
+      "start",
+      "target",
+      "target",
+      "stop"
+    ]
+  },
+  "deceleration": {
+    "externalTargetRpm": -60,
+    "requestedDecelRpmPerSecond": 0,
+    "observedInteriorDecelRpmPerSecond": 1597.3339024206007,
+    "referenceAtFirstUpdateRpm": 92.4525799629128,
+    "referenceReachedTargetMs": 24.613,
+    "samples": 142,
+    "saturatedSamples": 0,
+    "pwmSlewLimitedSamples": 0,
+    "piIntegrationReasonSamples": {
+      "4": 6,
+      "1": 136
+    },
+    "appliedPwmRangePermille": [
+      -270,
+      -161
+    ],
+    "peakRequestMinusAppliedPermille": 0
+  },
+  "busVoltageV": null,
+  "absoluteChecks": {
+    "downUndershoot": false,
+    "upT90": true,
+    "upSettle": false,
+    "downT90": true,
+    "downSettle": false,
+    "initialSteady": false,
+    "upperSteady": false,
+    "returnSteady": false
+  }
+}

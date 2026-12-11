@@ -1,0 +1,304 @@
+{
+  "schema": "guga.motor_node.encoder_windows.v1",
+  "history": [],
+  "supplement": [
+    {
+      "trial": "paired-60-forward-20261211T054942-212854Z",
+      "firmware": "2.0.13-dev-pcb1.4",
+      "direction": 1,
+      "sourceCommit": "f012aefdc67adc8dbbdcc659cd0cd68a60c65033",
+      "binarySha256": "526b21b3d01b0142190a7b9df3b31a9648a6d6b0a610d13e35cf6c8e312064b9",
+      "profileEnabled": true,
+      "profileMilliDeg": [
+        163,
+        20,
+        17,
+        -177
+      ],
+      "wireAudit": {
+        "matchedRecorderWords": 3285,
+        "matchedFeedbackPackets": 821,
+        "saturatedRows": 0,
+        "appliedPwmPermilleRange": [
+          186,
+          188
+        ],
+        "interpolatedCanMtMaxErrorCounts": 11.961496353149414,
+        "interpolatedCanMtRmsErrorCounts": 4.946692149264475
+      },
+      "steadyPairedCounts": {
+        "gmrOriginalRpm": {
+          "mean": 60.02428088386395,
+          "sd": 0.2314582811543154,
+          "rms": 60.02472714274435,
+          "outside1RpmPercent": 0.0
+        },
+        "mtOriginalRawRpm": {
+          "mean": 60.03055889577715,
+          "sd": 0.45743508467136856,
+          "rms": 60.03230170663171,
+          "outside1RpmPercent": 3.59771521462419
+        },
+        "gmr50Rpm": {
+          "mean": 60.022366013792535,
+          "sd": 0.21881379070219972,
+          "rms": 60.02276485941545,
+          "outside1RpmPercent": 0.0
+        },
+        "mtRaw50Rpm": {
+          "mean": 60.021950990484186,
+          "sd": 0.47113363263803576,
+          "rms": 60.02380000969522,
+          "outside1RpmPercent": 3.657446583856132
+        },
+        "mtProfile50Rpm": {
+          "mean": 60.03662808674875,
+          "sd": 0.4831730033519464,
+          "rms": 60.038572336271926,
+          "outside1RpmPercent": 3.920033869525798
+        },
+        "originalDifferenceRpm": {
+          "mean": 0.006278011913198091,
+          "sd": 0.4179356788635668,
+          "rms": 0.41798282871516707
+        },
+        "matchedDifferenceRpm": {
+          "mean": -0.0004150233083416833,
+          "sd": 0.42421768851607455,
+          "rms": 0.42421789153012834
+        },
+        "profileDifferenceRpm": {
+          "mean": 0.014262072956219039,
+          "sd": 0.4531882517634005,
+          "rms": 0.4534126136990189
+        },
+        "eighthOrderAmplitudeRpm": {
+          "gmrOriginalRpm": 0.00882899816298453,
+          "mtOriginalRawRpm": 0.08022422049612937,
+          "gmr50Rpm": 0.0070738027604929305,
+          "mtRaw50Rpm": 0.07632024157229822,
+          "mtProfile50Rpm": 0.07343048045528916,
+          "originalDifferenceRpm": 0.07248927722976804,
+          "matchedDifferenceRpm": 0.0706021825984858,
+          "profileDifferenceRpm": 0.06791208117698119
+        },
+        "eighthOrderPositionDifferenceDeg": 0.009393141463203568,
+        "eighthOrderByTurnDeg": [
+          0.005615463142071699,
+          0.012841138804427336,
+          0.01034347607378416
+        ],
+        "samples": 365,
+        "spanUs": 3640002,
+        "matchedWindows": 359,
+        "signedOutputTurns": 3.6417236328125,
+        "maximumGapUs": 10006,
+        "firstSampleUs": 591129211,
+        "windowUs": 50000,
+        "meanGmrOriginalWindowUs": 33123.67123287671,
+        "mtMinusGmrDisplacementDeg": {
+          "mean": 0.16939174032563753,
+          "sd": 0.13823771280873656,
+          "rms": 0.21863949079052244
+        },
+        "positionEndDifferenceDeg": 0.14709844843588726,
+        "mtPositionVsGmr": {
+          "turns": 3,
+          "meanProfileDeg": [
+            -0.05207965008171866,
+            -0.00030376808943665307,
+            -0.01814543973612669,
+            0.029231909003689893,
+            0.05654661536688944,
+            0.039909355176047885,
+            0.09629481510556337,
+            0.17089549840699791,
+            0.12243601981019281,
+            0.09802674505677422,
+            0.09891348449868353,
+            0.05028131710427842,
+            -0.04822633405991627,
+            -0.05366263631295531,
+            -0.04131555861304292,
+            -0.0952726932217438,
+            -0.13279042533736884,
+            -0.10677670667591155,
+            -0.1527778427102997,
+            -0.06563922768583728,
+            -0.22323118629794836,
+            -0.1314920699227282,
+            -0.011778167551755639,
+            0.027449951825521356,
+            -0.012777042379426876,
+            -0.028566939944488546,
+            0.05743286534353543,
+            0.10446731563333111,
+            0.1345215184371198,
+            0.049603267441821426,
+            0.12174606135007117,
+            0.07124479948560715,
+            -0.028374804916440944,
+            -0.050706258154068255,
+            -0.012992202685218937,
+            -0.06209258466969158
+          ],
+          "templateRmsDeg": 0.08941329897741053,
+          "meanHeldOutCorrelation": -0.16479916060568303
+        }
+      }
+    },
+    {
+      "trial": "paired-60-reverse-20261211T055125-708675Z",
+      "firmware": "2.0.13-dev-pcb1.4",
+      "direction": -1,
+      "sourceCommit": "f012aefdc67adc8dbbdcc659cd0cd68a60c65033",
+      "binarySha256": "526b21b3d01b0142190a7b9df3b31a9648a6d6b0a610d13e35cf6c8e312064b9",
+      "profileEnabled": true,
+      "profileMilliDeg": [
+        163,
+        20,
+        17,
+        -177
+      ],
+      "wireAudit": {
+        "matchedRecorderWords": 3285,
+        "matchedFeedbackPackets": 823,
+        "saturatedRows": 0,
+        "appliedPwmPermilleRange": [
+          -192,
+          -188
+        ],
+        "interpolatedCanMtMaxErrorCounts": 12.376850128173828,
+        "interpolatedCanMtRmsErrorCounts": 4.492097522291984
+      },
+      "steadyPairedCounts": {
+        "gmrOriginalRpm": {
+          "mean": -60.075909419937496,
+          "sd": 0.1343601135414313,
+          "rms": 60.07605966832916,
+          "outside1RpmPercent": 0.0
+        },
+        "mtOriginalRawRpm": {
+          "mean": -60.08428039983552,
+          "sd": 0.5523520400086914,
+          "rms": 60.086819219710414,
+          "outside1RpmPercent": 6.406295174226884
+        },
+        "gmr50Rpm": {
+          "mean": -60.07545192889405,
+          "sd": 0.11285504479269612,
+          "rms": 60.0755579310088,
+          "outside1RpmPercent": 0.0
+        },
+        "mtRaw50Rpm": {
+          "mean": -60.07950607353549,
+          "sd": 0.5886635080846887,
+          "rms": 60.08238988893283,
+          "outside1RpmPercent": 7.798976316778448
+        },
+        "mtProfile50Rpm": {
+          "mean": -60.063991238970665,
+          "sd": 0.621597161293865,
+          "rms": 60.06720758105935,
+          "outside1RpmPercent": 11.312823464801546
+        },
+        "originalDifferenceRpm": {
+          "mean": -0.008370979898024803,
+          "sd": 0.5584268901993056,
+          "rms": 0.558489628374709
+        },
+        "matchedDifferenceRpm": {
+          "mean": -0.00405414464144306,
+          "sd": 0.5882245006231298,
+          "rms": 0.5882384713890313
+        },
+        "profileDifferenceRpm": {
+          "mean": 0.011460689923380637,
+          "sd": 0.6249575871270612,
+          "rms": 0.6250626633556017
+        },
+        "eighthOrderAmplitudeRpm": {
+          "gmrOriginalRpm": 0.010652735474628626,
+          "mtOriginalRawRpm": 0.568140872292382,
+          "gmr50Rpm": 0.002545699700406016,
+          "mtRaw50Rpm": 0.6212849663859535,
+          "mtProfile50Rpm": 0.6185163001370373,
+          "originalDifferenceRpm": 0.5718930751362522,
+          "matchedDifferenceRpm": 0.619915032422197,
+          "profileDifferenceRpm": 0.6171587089247769
+        },
+        "eighthOrderPositionDifferenceDeg": 0.09848406004877851,
+        "eighthOrderByTurnDeg": [
+          0.10547355593985491,
+          0.08874791775934933,
+          0.1093485925529728
+        ],
+        "samples": 365,
+        "spanUs": 3639820,
+        "matchedWindows": 359,
+        "signedOutputTurns": -3.64404296875,
+        "maximumGapUs": 10182,
+        "firstSampleUs": 696319212,
+        "windowUs": 50000,
+        "meanGmrOriginalWindowUs": 34689.975342465754,
+        "mtMinusGmrDisplacementDeg": {
+          "mean": -0.11480257631464623,
+          "sd": 0.14327656356435906,
+          "rms": 0.18359685508006937
+        },
+        "positionEndDifferenceDeg": 0.06299439787037286,
+        "mtPositionVsGmr": {
+          "turns": 3,
+          "meanProfileDeg": [
+            0.01356060251076436,
+            -0.005733751668298085,
+            -0.1386885635453066,
+            -0.15394910904979625,
+            0.1051843224375743,
+            0.06643210829711595,
+            -0.0015528109846823443,
+            0.007403899259623213,
+            0.03484581544215443,
+            0.13400997318037963,
+            -0.0010951479661196958,
+            -0.1029506586151046,
+            -0.13672730852022857,
+            -0.005586756096176918,
+            -0.02912142784834697,
+            -0.21477177771252184,
+            -0.1714208339828698,
+            0.03280567331479917,
+            0.03353424126238464,
+            -0.051707877223806036,
+            -0.15439075309670974,
+            -0.08941297068527913,
+            0.07477309200646327,
+            0.07207606291520459,
+            0.05160641600114673,
+            -0.018651950810571683,
+            0.07977118245353194,
+            0.21311544768338417,
+            0.1017771120202538,
+            0.08315382054840899,
+            0.05454091967722347,
+            0.20454839109975423,
+            0.15032375976652917,
+            -0.0833219923825617,
+            -0.09747192017324928,
+            -0.05690722951506682
+          ],
+          "templateRmsDeg": 0.1041094051547544,
+          "meanHeldOutCorrelation": 0.22230979852157462
+        }
+      }
+    }
+  ],
+  "mtPositionVsUniformTimeCorrelations": [],
+  "mtPositionVsGmrCorrelations": [
+    {
+      "first": "paired-60-forward-20261211T054942-212854Z/steadyPairedCounts",
+      "second": "paired-60-reverse-20261211T055125-708675Z/steadyPairedCounts",
+      "correlation": 0.5462629921726048
+    }
+  ]
+}

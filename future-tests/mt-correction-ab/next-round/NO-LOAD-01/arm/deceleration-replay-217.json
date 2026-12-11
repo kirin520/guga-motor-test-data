@@ -1,0 +1,3716 @@
+{
+  "elfSha256": "e9bc22b02345dfd1d956ed7a66390d6f50554027970d2db070f0811da249e6f6",
+  "boardSha256": "3a81877c786a619347bbf1dd7d6f3391297c1ca04c44e5ccbdaa69646725a8ad",
+  "method": "Prescribed sensor inputs, not mechanical response. Each session starts with a synthetic steady speed, replays two measured edge windows, then verifies STOP and a new session. OFF records only have full control traces at one edge per direction. For the other edge, the run's CAN wheel and motor speeds are interpolated at the paired direction's observed control cadence, shifted by the observed PWM response offset. An extra forward replay mirrors the full reverse deceleration recording. An observable first control interval is inferred from the N0 ramp, otherwise the nominal 5 ms interval is used.",
+  "profileColumns": [
+    "fromAcceptUs",
+    "rampedReferenceMilliCps",
+    "slewMilliCpsPerSecond",
+    "integralDecision",
+    "integralQ16"
+  ],
+  "sources": {
+    "trim-c-001": {
+      "trial.json": "57bef346f8825bea516bd50df57aec8f093d56e040c95edc00759d098bade755",
+      "startup-diagnostics.json": "c1f7bbbb7734377fc22e8779e1b7836532dd6b759abe38c5239828aab7a96e04",
+      "feedback.jsonl": "cda6670b85eb09592d807c86c53a11eccf0159d10f519124d53ee32180714829"
+    },
+    "trim-c-004": {
+      "trial.json": "faf40dc0582626d762a02b94643bef66fe6d77c2054e801fcbda7c76b80b0ce0",
+      "startup-diagnostics.json": "1669b4a22471b16e2a5e129315963ff196f5d507596f3e24e3f2b8c1f40fab94",
+      "feedback.jsonl": "ee5fd240e235a2abf3c2798abe84f2a6d52296eeef00df867dbecafcd471bbb0"
+    },
+    "trim-high-002": {
+      "trial.json": "d0f97b4a40057482687521998decc27256feb42e4ff99d803656bbb6956835c9",
+      "startup-diagnostics.json": "4ecd233cacbee9d590c37d008c8f7346df930433e496418a6533fd3ae4948da9",
+      "feedback.jsonl": "e99b1f5f9bc65582f3aa47b0149411f48d2f12eae5424340efce5e215979fbd1"
+    },
+    "trim-high-005": {
+      "trial.json": "d372f57981689a2d4d24d8b71aeaec2c4277e0e3d8ac7f424f36903faffb99e6",
+      "startup-diagnostics.json": "3e394a16983bb27873abce0c437d57d9df75b2dac1a7de04fea48efda2e87c11",
+      "feedback.jsonl": "c9dab5ecb1b96419303df65fd66e70d08e5954e4e5d68558675a15712428150a"
+    }
+  },
+  "cases": {
+    "trim-c-001": {
+      "0": {
+        "decelerationRpmPerSecond": 0,
+        "profileAck": 0,
+        "appliedSlewMilliCpsPerSecond": 0,
+        "runningProfileRejected": true,
+        "stopRestoredZero": true,
+        "newArmWithoutProfileCleared": true,
+        "timingRingMatchesExternalAccept": true,
+        "up": {
+          "target": 20000,
+          "edge": "up",
+          "initialDt": 5000,
+          "timingSource": "trim-c-001",
+          "sourceAcceptUs": 43129205,
+          "source": "control diagnostics",
+          "emulatedAcceptUs": 969654,
+          "referenceReachedUs": 396,
+          "firstIntegralAcceptedUs": 5149,
+          "heldSamplesIncludingFinal": 1,
+          "integralQ16ThroughRamp": 0,
+          "rateSamples": [
+            {
+              "milliCpsPerSecond": 64000000,
+              "wheelRpmPerSecond": 2614.2683772514533,
+              "ticks": 1
+            }
+          ],
+          "referenceChange": [
+            244810,
+            489620
+          ],
+          "commandedWheelRpm": 20.0,
+          "piReferenceEqualsRamp": true,
+          "faults": 0,
+          "retriggeredStartup": false,
+          "profile": [
+            [
+              396,
+              489620,
+              64000000,
+              4,
+              0
+            ],
+            [
+              5149,
+              489620,
+              64000000,
+              1,
+              33440
+            ]
+          ],
+          "recordedRampMatchesThroughFirstIntegral": true
+        },
+        "down": {
+          "target": 10000,
+          "edge": "down",
+          "initialDt": 5000,
+          "timingSource": "trim-c-004",
+          "sourceAcceptUs": 48155553,
+          "source": "CAN interpolation on companion cadence, phased by PWM time",
+          "emulatedAcceptUs": 1678107,
+          "referenceReachedUs": 6086,
+          "firstIntegralAcceptedUs": 10971,
+          "heldSamplesIncludingFinal": 2,
+          "integralQ16ThroughRamp": 121799,
+          "rateSamples": [
+            {
+              "milliCpsPerSecond": 32000000,
+              "wheelRpmPerSecond": 1307.1341886257267,
+              "ticks": 2
+            }
+          ],
+          "referenceChange": [
+            489620,
+            244810
+          ],
+          "commandedWheelRpm": 10.0,
+          "piReferenceEqualsRamp": true,
+          "faults": 0,
+          "retriggeredStartup": false,
+          "profile": [
+            [
+              1775,
+              329620,
+              32000000,
+              4,
+              121799
+            ],
+            [
+              6086,
+              244810,
+              32000000,
+              4,
+              121799
+            ],
+            [
+              10971,
+              244810,
+              64000000,
+              1,
+              87218
+            ]
+          ]
+        },
+        "startupAndRiseIdenticalToN0": true
+      },
+      "200": {
+        "decelerationRpmPerSecond": 200,
+        "profileAck": 13107200,
+        "appliedSlewMilliCpsPerSecond": 4896207,
+        "runningProfileRejected": true,
+        "stopRestoredZero": true,
+        "newArmWithoutProfileCleared": true,
+        "timingRingMatchesExternalAccept": true,
+        "up": {
+          "target": 20000,
+          "edge": "up",
+          "initialDt": 5000,
+          "timingSource": "trim-c-001",
+          "sourceAcceptUs": 43129205,
+          "source": "control diagnostics",
+          "emulatedAcceptUs": 969654,
+          "referenceReachedUs": 396,
+          "firstIntegralAcceptedUs": 5149,
+          "heldSamplesIncludingFinal": 1,
+          "integralQ16ThroughRamp": 0,
+          "rateSamples": [
+            {
+              "milliCpsPerSecond": 64000000,
+              "wheelRpmPerSecond": 2614.2683772514533,
+              "ticks": 1
+            }
+          ],
+          "referenceChange": [
+            244810,
+            489620
+          ],
+          "commandedWheelRpm": 20.0,
+          "piReferenceEqualsRamp": true,
+          "faults": 0,
+          "retriggeredStartup": false,
+          "profile": [
+            [
+              396,
+              489620,
+              64000000,
+              4,
+              0
+            ],
+            [
+              5149,
+              489620,
+              64000000,
+              1,
+              33440
+            ]
+          ]
+        },
+        "down": {
+          "target": 10000,
+          "edge": "down",
+          "initialDt": 5000,
+          "timingSource": "trim-c-004",
+          "sourceAcceptUs": 48155553,
+          "source": "CAN interpolation on companion cadence, phased by PWM time",
+          "emulatedAcceptUs": 1678107,
+          "referenceReachedUs": 50900,
+          "firstIntegralAcceptedUs": 55892,
+          "heldSamplesIncludingFinal": 11,
+          "integralQ16ThroughRamp": 121799,
+          "rateSamples": [
+            {
+              "milliCpsPerSecond": 4896207,
+              "wheelRpmPerSecond": 199.99998638401885,
+              "ticks": 11
+            }
+          ],
+          "referenceChange": [
+            489620,
+            244810
+          ],
+          "commandedWheelRpm": 10.0,
+          "piReferenceEqualsRamp": true,
+          "faults": 0,
+          "retriggeredStartup": false,
+          "profile": [
+            [
+              1775,
+              465139,
+              4896207,
+              4,
+              121799
+            ],
+            [
+              6086,
+              444032,
+              4896207,
+              4,
+              121799
+            ],
+            [
+              10971,
+              420114,
+              4896207,
+              4,
+              121799
+            ],
+            [
+              16080,
+              395099,
+              4896207,
+              4,
+              121799
+            ],
+            [
+              20966,
+              371176,
+              4896207,
+              4,
+              121799
+            ],
+            [
+              26083,
+              346122,
+              4896207,
+              4,
+              121799
+            ],
+            [
+              30968,
+              322204,
+              4896207,
+              4,
+              121799
+            ],
+            [
+              36081,
+              297170,
+              4896207,
+              4,
+              121799
+            ],
+            [
+              40896,
+              273595,
+              4896207,
+              4,
+              121799
+            ],
+            [
+              45897,
+              249109,
+              4896207,
+              4,
+              121799
+            ],
+            [
+              50900,
+              244810,
+              4896207,
+              4,
+              121799
+            ],
+            [
+              55892,
+              244810,
+              64000000,
+              1,
+              100781
+            ]
+          ]
+        },
+        "startupAndRiseIdenticalToN0": true
+      },
+      "400": {
+        "decelerationRpmPerSecond": 400,
+        "profileAck": 26214400,
+        "appliedSlewMilliCpsPerSecond": 9792414,
+        "runningProfileRejected": true,
+        "stopRestoredZero": true,
+        "newArmWithoutProfileCleared": true,
+        "timingRingMatchesExternalAccept": true,
+        "up": {
+          "target": 20000,
+          "edge": "up",
+          "initialDt": 5000,
+          "timingSource": "trim-c-001",
+          "sourceAcceptUs": 43129205,
+          "source": "control diagnostics",
+          "emulatedAcceptUs": 969654,
+          "referenceReachedUs": 396,
+          "firstIntegralAcceptedUs": 5149,
+          "heldSamplesIncludingFinal": 1,
+          "integralQ16ThroughRamp": 0,
+          "rateSamples": [
+            {
+              "milliCpsPerSecond": 64000000,
+              "wheelRpmPerSecond": 2614.2683772514533,
+              "ticks": 1
+            }
+          ],
+          "referenceChange": [
+            244810,
+            489620
+          ],
+          "commandedWheelRpm": 20.0,
+          "piReferenceEqualsRamp": true,
+          "faults": 0,
+          "retriggeredStartup": false,
+          "profile": [
+            [
+              396,
+              489620,
+              64000000,
+              4,
+              0
+            ],
+            [
+              5149,
+              489620,
+              64000000,
+              1,
+              33440
+            ]
+          ]
+        },
+        "down": {
+          "target": 10000,
+          "edge": "down",
+          "initialDt": 5000,
+          "timingSource": "trim-c-004",
+          "sourceAcceptUs": 48155553,
+          "source": "CAN interpolation on companion cadence, phased by PWM time",
+          "emulatedAcceptUs": 1678107,
+          "referenceReachedUs": 26083,
+          "firstIntegralAcceptedUs": 30968,
+          "heldSamplesIncludingFinal": 6,
+          "integralQ16ThroughRamp": 121799,
+          "rateSamples": [
+            {
+              "milliCpsPerSecond": 9792414,
+              "wheelRpmPerSecond": 399.9999727680377,
+              "ticks": 6
+            }
+          ],
+          "referenceChange": [
+            489620,
+            244810
+          ],
+          "commandedWheelRpm": 10.0,
+          "piReferenceEqualsRamp": true,
+          "faults": 0,
+          "retriggeredStartup": false,
+          "profile": [
+            [
+              1775,
+              440658,
+              9792414,
+              4,
+              121799
+            ],
+            [
+              6086,
+              398443,
+              9792414,
+              4,
+              121799
+            ],
+            [
+              10971,
+              350607,
+              9792414,
+              4,
+              121799
+            ],
+            [
+              16080,
+              300578,
+              9792414,
+              4,
+              121799
+            ],
+            [
+              20966,
+              252732,
+              9792414,
+              4,
+              121799
+            ],
+            [
+              26083,
+              244810,
+              9792414,
+              4,
+              121799
+            ],
+            [
+              30968,
+              244810,
+              64000000,
+              1,
+              92606
+            ]
+          ]
+        },
+        "startupAndRiseIdenticalToN0": true
+      }
+    },
+    "trim-c-001-mirrored-down": {
+      "0": {
+        "decelerationRpmPerSecond": 0,
+        "profileAck": 0,
+        "appliedSlewMilliCpsPerSecond": 0,
+        "runningProfileRejected": true,
+        "stopRestoredZero": true,
+        "newArmWithoutProfileCleared": true,
+        "timingRingMatchesExternalAccept": true,
+        "up": {
+          "target": 20000,
+          "edge": "up",
+          "initialDt": 5000,
+          "timingSource": "trim-c-001",
+          "sourceAcceptUs": 43129205,
+          "source": "control diagnostics",
+          "emulatedAcceptUs": 969654,
+          "referenceReachedUs": 396,
+          "firstIntegralAcceptedUs": 5149,
+          "heldSamplesIncludingFinal": 1,
+          "integralQ16ThroughRamp": 0,
+          "rateSamples": [
+            {
+              "milliCpsPerSecond": 64000000,
+              "wheelRpmPerSecond": 2614.2683772514533,
+              "ticks": 1
+            }
+          ],
+          "referenceChange": [
+            244810,
+            489620
+          ],
+          "commandedWheelRpm": 20.0,
+          "piReferenceEqualsRamp": true,
+          "faults": 0,
+          "retriggeredStartup": false,
+          "profile": [
+            [
+              396,
+              489620,
+              64000000,
+              4,
+              0
+            ],
+            [
+              5149,
+              489620,
+              64000000,
+              1,
+              33440
+            ]
+          ],
+          "recordedRampMatchesThroughFirstIntegral": true
+        },
+        "down": {
+          "target": 10000,
+          "edge": "down",
+          "initialDt": 2878,
+          "timingSource": "trim-c-004",
+          "sourceAcceptUs": 48155553,
+          "source": "mirrored control diagnostics",
+          "emulatedAcceptUs": 1676768,
+          "referenceReachedUs": 10188,
+          "firstIntegralAcceptedUs": 15297,
+          "heldSamplesIncludingFinal": 3,
+          "integralQ16ThroughRamp": 121799,
+          "rateSamples": [
+            {
+              "milliCpsPerSecond": 32000000,
+              "wheelRpmPerSecond": 1307.1341886257267,
+              "ticks": 3
+            }
+          ],
+          "referenceChange": [
+            489620,
+            244810
+          ],
+          "commandedWheelRpm": 10.0,
+          "piReferenceEqualsRamp": true,
+          "faults": 0,
+          "retriggeredStartup": false,
+          "profile": [
+            [
+              992,
+              397524,
+              32000000,
+              4,
+              121799
+            ],
+            [
+              5303,
+              259572,
+              32000000,
+              4,
+              121799
+            ],
+            [
+              10188,
+              244810,
+              32000000,
+              4,
+              121799
+            ],
+            [
+              15297,
+              244810,
+              64000000,
+              1,
+              86573
+            ]
+          ]
+        },
+        "startupAndRiseIdenticalToN0": true
+      },
+      "200": {
+        "decelerationRpmPerSecond": 200,
+        "profileAck": 13107200,
+        "appliedSlewMilliCpsPerSecond": 4896207,
+        "runningProfileRejected": true,
+        "stopRestoredZero": true,
+        "newArmWithoutProfileCleared": true,
+        "timingRingMatchesExternalAccept": true,
+        "up": {
+          "target": 20000,
+          "edge": "up",
+          "initialDt": 5000,
+          "timingSource": "trim-c-001",
+          "sourceAcceptUs": 43129205,
+          "source": "control diagnostics",
+          "emulatedAcceptUs": 969654,
+          "referenceReachedUs": 396,
+          "firstIntegralAcceptedUs": 5149,
+          "heldSamplesIncludingFinal": 1,
+          "integralQ16ThroughRamp": 0,
+          "rateSamples": [
+            {
+              "milliCpsPerSecond": 64000000,
+              "wheelRpmPerSecond": 2614.2683772514533,
+              "ticks": 1
+            }
+          ],
+          "referenceChange": [
+            244810,
+            489620
+          ],
+          "commandedWheelRpm": 20.0,
+          "piReferenceEqualsRamp": true,
+          "faults": 0,
+          "retriggeredStartup": false,
+          "profile": [
+            [
+              396,
+              489620,
+              64000000,
+              4,
+              0
+            ],
+            [
+              5149,
+              489620,
+              64000000,
+              1,
+              33440
+            ]
+          ]
+        },
+        "down": {
+          "target": 10000,
+          "edge": "down",
+          "initialDt": 2878,
+          "timingSource": "trim-c-004",
+          "sourceAcceptUs": 48155553,
+          "source": "mirrored control diagnostics",
+          "emulatedAcceptUs": 1676768,
+          "referenceReachedUs": 50117,
+          "firstIntegralAcceptedUs": 55109,
+          "heldSamplesIncludingFinal": 11,
+          "integralQ16ThroughRamp": 121799,
+          "rateSamples": [
+            {
+              "milliCpsPerSecond": 4896207,
+              "wheelRpmPerSecond": 199.99998638401885,
+              "ticks": 11
+            }
+          ],
+          "referenceChange": [
+            489620,
+            244810
+          ],
+          "commandedWheelRpm": 10.0,
+          "piReferenceEqualsRamp": true,
+          "faults": 0,
+          "retriggeredStartup": false,
+          "profile": [
+            [
+              992,
+              475529,
+              4896207,
+              4,
+              121799
+            ],
+            [
+              5303,
+              454422,
+              4896207,
+              4,
+              121799
+            ],
+            [
+              10188,
+              430504,
+              4896207,
+              4,
+              121799
+            ],
+            [
+              15297,
+              405489,
+              4896207,
+              4,
+              121799
+            ],
+            [
+              20183,
+              381566,
+              4896207,
+              4,
+              121799
+            ],
+            [
+              25300,
+              356512,
+              4896207,
+              4,
+              121799
+            ],
+            [
+              30185,
+              332594,
+              4896207,
+              4,
+              121799
+            ],
+            [
+              35298,
+              307560,
+              4896207,
+              4,
+              121799
+            ],
+            [
+              40113,
+              283985,
+              4896207,
+              4,
+              121799
+            ],
+            [
+              45114,
+              259499,
+              4896207,
+              4,
+              121799
+            ],
+            [
+              50117,
+              244810,
+              4896207,
+              4,
+              121799
+            ],
+            [
+              55109,
+              244810,
+              64000000,
+              1,
+              101231
+            ]
+          ]
+        },
+        "startupAndRiseIdenticalToN0": true
+      },
+      "400": {
+        "decelerationRpmPerSecond": 400,
+        "profileAck": 26214400,
+        "appliedSlewMilliCpsPerSecond": 9792414,
+        "runningProfileRejected": true,
+        "stopRestoredZero": true,
+        "newArmWithoutProfileCleared": true,
+        "timingRingMatchesExternalAccept": true,
+        "up": {
+          "target": 20000,
+          "edge": "up",
+          "initialDt": 5000,
+          "timingSource": "trim-c-001",
+          "sourceAcceptUs": 43129205,
+          "source": "control diagnostics",
+          "emulatedAcceptUs": 969654,
+          "referenceReachedUs": 396,
+          "firstIntegralAcceptedUs": 5149,
+          "heldSamplesIncludingFinal": 1,
+          "integralQ16ThroughRamp": 0,
+          "rateSamples": [
+            {
+              "milliCpsPerSecond": 64000000,
+              "wheelRpmPerSecond": 2614.2683772514533,
+              "ticks": 1
+            }
+          ],
+          "referenceChange": [
+            244810,
+            489620
+          ],
+          "commandedWheelRpm": 20.0,
+          "piReferenceEqualsRamp": true,
+          "faults": 0,
+          "retriggeredStartup": false,
+          "profile": [
+            [
+              396,
+              489620,
+              64000000,
+              4,
+              0
+            ],
+            [
+              5149,
+              489620,
+              64000000,
+              1,
+              33440
+            ]
+          ]
+        },
+        "down": {
+          "target": 10000,
+          "edge": "down",
+          "initialDt": 2878,
+          "timingSource": "trim-c-004",
+          "sourceAcceptUs": 48155553,
+          "source": "mirrored control diagnostics",
+          "emulatedAcceptUs": 1676768,
+          "referenceReachedUs": 25300,
+          "firstIntegralAcceptedUs": 30185,
+          "heldSamplesIncludingFinal": 6,
+          "integralQ16ThroughRamp": 121799,
+          "rateSamples": [
+            {
+              "milliCpsPerSecond": 9792414,
+              "wheelRpmPerSecond": 399.9999727680377,
+              "ticks": 6
+            }
+          ],
+          "referenceChange": [
+            489620,
+            244810
+          ],
+          "commandedWheelRpm": 10.0,
+          "piReferenceEqualsRamp": true,
+          "faults": 0,
+          "retriggeredStartup": false,
+          "profile": [
+            [
+              992,
+              461438,
+              9792414,
+              4,
+              121799
+            ],
+            [
+              5303,
+              419223,
+              9792414,
+              4,
+              121799
+            ],
+            [
+              10188,
+              371387,
+              9792414,
+              4,
+              121799
+            ],
+            [
+              15297,
+              321357,
+              9792414,
+              4,
+              121799
+            ],
+            [
+              20183,
+              273512,
+              9792414,
+              4,
+              121799
+            ],
+            [
+              25300,
+              244810,
+              9792414,
+              4,
+              121799
+            ],
+            [
+              30185,
+              244810,
+              64000000,
+              1,
+              93890
+            ]
+          ]
+        },
+        "startupAndRiseIdenticalToN0": true
+      }
+    },
+    "trim-c-004": {
+      "0": {
+        "decelerationRpmPerSecond": 0,
+        "profileAck": 0,
+        "appliedSlewMilliCpsPerSecond": 0,
+        "runningProfileRejected": true,
+        "stopRestoredZero": true,
+        "newArmWithoutProfileCleared": true,
+        "timingRingMatchesExternalAccept": true,
+        "up": {
+          "target": -20000,
+          "edge": "up",
+          "initialDt": 5000,
+          "timingSource": "trim-c-001",
+          "sourceAcceptUs": 388220903,
+          "source": "CAN interpolation on companion cadence, phased by PWM time",
+          "emulatedAcceptUs": 968528,
+          "referenceReachedUs": 1522,
+          "firstIntegralAcceptedUs": 6275,
+          "heldSamplesIncludingFinal": 1,
+          "integralQ16ThroughRamp": 0,
+          "rateSamples": [
+            {
+              "milliCpsPerSecond": 64000000,
+              "wheelRpmPerSecond": 2614.2683772514533,
+              "ticks": 1
+            }
+          ],
+          "referenceChange": [
+            244810,
+            489620
+          ],
+          "commandedWheelRpm": -20.0,
+          "piReferenceEqualsRamp": true,
+          "faults": 0,
+          "retriggeredStartup": false,
+          "profile": [
+            [
+              1522,
+              489620,
+              64000000,
+              4,
+              0
+            ],
+            [
+              6275,
+              489620,
+              64000000,
+              1,
+              32948
+            ]
+          ]
+        },
+        "down": {
+          "target": -10000,
+          "edge": "down",
+          "initialDt": 2878,
+          "timingSource": "trim-c-004",
+          "sourceAcceptUs": 393244247,
+          "source": "control diagnostics",
+          "emulatedAcceptUs": 1676768,
+          "referenceReachedUs": 10188,
+          "firstIntegralAcceptedUs": 15297,
+          "heldSamplesIncludingFinal": 3,
+          "integralQ16ThroughRamp": 172359,
+          "rateSamples": [
+            {
+              "milliCpsPerSecond": 32000000,
+              "wheelRpmPerSecond": 1307.1341886257267,
+              "ticks": 3
+            }
+          ],
+          "referenceChange": [
+            489620,
+            244810
+          ],
+          "commandedWheelRpm": -10.0,
+          "piReferenceEqualsRamp": true,
+          "faults": 0,
+          "retriggeredStartup": false,
+          "profile": [
+            [
+              992,
+              397524,
+              32000000,
+              4,
+              172359
+            ],
+            [
+              5303,
+              259572,
+              32000000,
+              4,
+              172359
+            ],
+            [
+              10188,
+              244810,
+              32000000,
+              4,
+              172359
+            ],
+            [
+              15297,
+              244810,
+              64000000,
+              1,
+              137133
+            ]
+          ],
+          "recordedRampMatchesThroughFirstIntegral": true
+        },
+        "startupAndRiseIdenticalToN0": true
+      },
+      "200": {
+        "decelerationRpmPerSecond": 200,
+        "profileAck": 13107200,
+        "appliedSlewMilliCpsPerSecond": 4896207,
+        "runningProfileRejected": true,
+        "stopRestoredZero": true,
+        "newArmWithoutProfileCleared": true,
+        "timingRingMatchesExternalAccept": true,
+        "up": {
+          "target": -20000,
+          "edge": "up",
+          "initialDt": 5000,
+          "timingSource": "trim-c-001",
+          "sourceAcceptUs": 388220903,
+          "source": "CAN interpolation on companion cadence, phased by PWM time",
+          "emulatedAcceptUs": 968528,
+          "referenceReachedUs": 1522,
+          "firstIntegralAcceptedUs": 6275,
+          "heldSamplesIncludingFinal": 1,
+          "integralQ16ThroughRamp": 0,
+          "rateSamples": [
+            {
+              "milliCpsPerSecond": 64000000,
+              "wheelRpmPerSecond": 2614.2683772514533,
+              "ticks": 1
+            }
+          ],
+          "referenceChange": [
+            244810,
+            489620
+          ],
+          "commandedWheelRpm": -20.0,
+          "piReferenceEqualsRamp": true,
+          "faults": 0,
+          "retriggeredStartup": false,
+          "profile": [
+            [
+              1522,
+              489620,
+              64000000,
+              4,
+              0
+            ],
+            [
+              6275,
+              489620,
+              64000000,
+              1,
+              32948
+            ]
+          ]
+        },
+        "down": {
+          "target": -10000,
+          "edge": "down",
+          "initialDt": 2878,
+          "timingSource": "trim-c-004",
+          "sourceAcceptUs": 393244247,
+          "source": "control diagnostics",
+          "emulatedAcceptUs": 1676768,
+          "referenceReachedUs": 50117,
+          "firstIntegralAcceptedUs": 55109,
+          "heldSamplesIncludingFinal": 11,
+          "integralQ16ThroughRamp": 172359,
+          "rateSamples": [
+            {
+              "milliCpsPerSecond": 4896207,
+              "wheelRpmPerSecond": 199.99998638401885,
+              "ticks": 11
+            }
+          ],
+          "referenceChange": [
+            489620,
+            244810
+          ],
+          "commandedWheelRpm": -10.0,
+          "piReferenceEqualsRamp": true,
+          "faults": 0,
+          "retriggeredStartup": false,
+          "profile": [
+            [
+              992,
+              475529,
+              4896207,
+              4,
+              172359
+            ],
+            [
+              5303,
+              454422,
+              4896207,
+              4,
+              172359
+            ],
+            [
+              10188,
+              430504,
+              4896207,
+              4,
+              172359
+            ],
+            [
+              15297,
+              405489,
+              4896207,
+              4,
+              172359
+            ],
+            [
+              20183,
+              381566,
+              4896207,
+              4,
+              172359
+            ],
+            [
+              25300,
+              356512,
+              4896207,
+              4,
+              172359
+            ],
+            [
+              30185,
+              332594,
+              4896207,
+              4,
+              172359
+            ],
+            [
+              35298,
+              307560,
+              4896207,
+              4,
+              172359
+            ],
+            [
+              40113,
+              283985,
+              4896207,
+              4,
+              172359
+            ],
+            [
+              45114,
+              259499,
+              4896207,
+              4,
+              172359
+            ],
+            [
+              50117,
+              244810,
+              4896207,
+              4,
+              172359
+            ],
+            [
+              55109,
+              244810,
+              64000000,
+              1,
+              151791
+            ]
+          ]
+        },
+        "startupAndRiseIdenticalToN0": true
+      },
+      "400": {
+        "decelerationRpmPerSecond": 400,
+        "profileAck": 26214400,
+        "appliedSlewMilliCpsPerSecond": 9792414,
+        "runningProfileRejected": true,
+        "stopRestoredZero": true,
+        "newArmWithoutProfileCleared": true,
+        "timingRingMatchesExternalAccept": true,
+        "up": {
+          "target": -20000,
+          "edge": "up",
+          "initialDt": 5000,
+          "timingSource": "trim-c-001",
+          "sourceAcceptUs": 388220903,
+          "source": "CAN interpolation on companion cadence, phased by PWM time",
+          "emulatedAcceptUs": 968528,
+          "referenceReachedUs": 1522,
+          "firstIntegralAcceptedUs": 6275,
+          "heldSamplesIncludingFinal": 1,
+          "integralQ16ThroughRamp": 0,
+          "rateSamples": [
+            {
+              "milliCpsPerSecond": 64000000,
+              "wheelRpmPerSecond": 2614.2683772514533,
+              "ticks": 1
+            }
+          ],
+          "referenceChange": [
+            244810,
+            489620
+          ],
+          "commandedWheelRpm": -20.0,
+          "piReferenceEqualsRamp": true,
+          "faults": 0,
+          "retriggeredStartup": false,
+          "profile": [
+            [
+              1522,
+              489620,
+              64000000,
+              4,
+              0
+            ],
+            [
+              6275,
+              489620,
+              64000000,
+              1,
+              32948
+            ]
+          ]
+        },
+        "down": {
+          "target": -10000,
+          "edge": "down",
+          "initialDt": 2878,
+          "timingSource": "trim-c-004",
+          "sourceAcceptUs": 393244247,
+          "source": "control diagnostics",
+          "emulatedAcceptUs": 1676768,
+          "referenceReachedUs": 25300,
+          "firstIntegralAcceptedUs": 30185,
+          "heldSamplesIncludingFinal": 6,
+          "integralQ16ThroughRamp": 172359,
+          "rateSamples": [
+            {
+              "milliCpsPerSecond": 9792414,
+              "wheelRpmPerSecond": 399.9999727680377,
+              "ticks": 6
+            }
+          ],
+          "referenceChange": [
+            489620,
+            244810
+          ],
+          "commandedWheelRpm": -10.0,
+          "piReferenceEqualsRamp": true,
+          "faults": 0,
+          "retriggeredStartup": false,
+          "profile": [
+            [
+              992,
+              461438,
+              9792414,
+              4,
+              172359
+            ],
+            [
+              5303,
+              419223,
+              9792414,
+              4,
+              172359
+            ],
+            [
+              10188,
+              371387,
+              9792414,
+              4,
+              172359
+            ],
+            [
+              15297,
+              321357,
+              9792414,
+              4,
+              172359
+            ],
+            [
+              20183,
+              273512,
+              9792414,
+              4,
+              172359
+            ],
+            [
+              25300,
+              244810,
+              9792414,
+              4,
+              172359
+            ],
+            [
+              30185,
+              244810,
+              64000000,
+              1,
+              144450
+            ]
+          ]
+        },
+        "startupAndRiseIdenticalToN0": true
+      }
+    },
+    "trim-high-002": {
+      "0": {
+        "decelerationRpmPerSecond": 0,
+        "profileAck": 0,
+        "appliedSlewMilliCpsPerSecond": 0,
+        "runningProfileRejected": true,
+        "stopRestoredZero": true,
+        "newArmWithoutProfileCleared": true,
+        "timingRingMatchesExternalAccept": true,
+        "up": {
+          "target": 100000,
+          "edge": "up",
+          "initialDt": 3424,
+          "timingSource": "trim-high-002",
+          "sourceAcceptUs": 695537449,
+          "source": "control diagnostics",
+          "emulatedAcceptUs": 968066,
+          "referenceReachedUs": 14988,
+          "firstIntegralAcceptedUs": 19915,
+          "heldSamplesIncludingFinal": 4,
+          "integralQ16ThroughRamp": 0,
+          "rateSamples": [
+            {
+              "milliCpsPerSecond": 64000000,
+              "wheelRpmPerSecond": 2614.2683772514533,
+              "ticks": 4
+            }
+          ],
+          "referenceChange": [
+            1468862,
+            2448103
+          ],
+          "commandedWheelRpm": 100.0,
+          "piReferenceEqualsRamp": true,
+          "faults": 0,
+          "retriggeredStartup": false,
+          "profile": [
+            [
+              408,
+              1687998,
+              64000000,
+              4,
+              0
+            ],
+            [
+              4989,
+              1981182,
+              64000000,
+              4,
+              0
+            ],
+            [
+              9984,
+              2300862,
+              64000000,
+              4,
+              0
+            ],
+            [
+              14988,
+              2448103,
+              64000000,
+              4,
+              0
+            ],
+            [
+              19915,
+              2448103,
+              64000000,
+              1,
+              130908
+            ]
+          ],
+          "recordedRampMatchesThroughFirstIntegral": true
+        },
+        "down": {
+          "target": 60000,
+          "edge": "down",
+          "initialDt": 5000,
+          "timingSource": "trim-high-005",
+          "sourceAcceptUs": 700567951,
+          "source": "CAN interpolation on companion cadence, phased by PWM time",
+          "emulatedAcceptUs": 1675600,
+          "referenceReachedUs": 21937,
+          "firstIntegralAcceptedUs": 26934,
+          "heldSamplesIncludingFinal": 5,
+          "integralQ16ThroughRamp": 668334,
+          "rateSamples": [
+            {
+              "milliCpsPerSecond": 64000000,
+              "wheelRpmPerSecond": 2614.2683772514533,
+              "ticks": 2
+            },
+            {
+              "milliCpsPerSecond": 32000000,
+              "wheelRpmPerSecond": 1307.1341886257267,
+              "ticks": 3
+            }
+          ],
+          "referenceChange": [
+            2448103,
+            1468862
+          ],
+          "commandedWheelRpm": 60.0,
+          "piReferenceEqualsRamp": true,
+          "faults": 0,
+          "retriggeredStartup": false,
+          "profile": [
+            [
+              2379,
+              2128103,
+              64000000,
+              4,
+              668334
+            ],
+            [
+              6865,
+              1840999,
+              64000000,
+              4,
+              668334
+            ],
+            [
+              11939,
+              1678631,
+              32000000,
+              4,
+              668334
+            ],
+            [
+              16862,
+              1521095,
+              32000000,
+              4,
+              668334
+            ],
+            [
+              21937,
+              1468862,
+              32000000,
+              4,
+              668334
+            ],
+            [
+              26934,
+              1468862,
+              64000000,
+              1,
+              536812
+            ]
+          ]
+        },
+        "startupAndRiseIdenticalToN0": true
+      },
+      "200": {
+        "decelerationRpmPerSecond": 200,
+        "profileAck": 13107200,
+        "appliedSlewMilliCpsPerSecond": 4896207,
+        "runningProfileRejected": true,
+        "stopRestoredZero": true,
+        "newArmWithoutProfileCleared": true,
+        "timingRingMatchesExternalAccept": true,
+        "up": {
+          "target": 100000,
+          "edge": "up",
+          "initialDt": 3424,
+          "timingSource": "trim-high-002",
+          "sourceAcceptUs": 695537449,
+          "source": "control diagnostics",
+          "emulatedAcceptUs": 968066,
+          "referenceReachedUs": 14988,
+          "firstIntegralAcceptedUs": 19915,
+          "heldSamplesIncludingFinal": 4,
+          "integralQ16ThroughRamp": 0,
+          "rateSamples": [
+            {
+              "milliCpsPerSecond": 64000000,
+              "wheelRpmPerSecond": 2614.2683772514533,
+              "ticks": 4
+            }
+          ],
+          "referenceChange": [
+            1468862,
+            2448103
+          ],
+          "commandedWheelRpm": 100.0,
+          "piReferenceEqualsRamp": true,
+          "faults": 0,
+          "retriggeredStartup": false,
+          "profile": [
+            [
+              408,
+              1687998,
+              64000000,
+              4,
+              0
+            ],
+            [
+              4989,
+              1981182,
+              64000000,
+              4,
+              0
+            ],
+            [
+              9984,
+              2300862,
+              64000000,
+              4,
+              0
+            ],
+            [
+              14988,
+              2448103,
+              64000000,
+              4,
+              0
+            ],
+            [
+              19915,
+              2448103,
+              64000000,
+              1,
+              130908
+            ]
+          ]
+        },
+        "down": {
+          "target": 60000,
+          "edge": "down",
+          "initialDt": 5000,
+          "timingSource": "trim-high-005",
+          "sourceAcceptUs": 700567951,
+          "source": "CAN interpolation on companion cadence, phased by PWM time",
+          "emulatedAcceptUs": 1675600,
+          "referenceReachedUs": 201937,
+          "firstIntegralAcceptedUs": 206932,
+          "heldSamplesIncludingFinal": 41,
+          "integralQ16ThroughRamp": 668334,
+          "rateSamples": [
+            {
+              "milliCpsPerSecond": 4896207,
+              "wheelRpmPerSecond": 199.99998638401885,
+              "ticks": 41
+            }
+          ],
+          "referenceChange": [
+            2448103,
+            1468862
+          ],
+          "commandedWheelRpm": 60.0,
+          "piReferenceEqualsRamp": true,
+          "faults": 0,
+          "retriggeredStartup": false,
+          "profile": [
+            [
+              2379,
+              2423622,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              6865,
+              2401658,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              11939,
+              2376815,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              16862,
+              2352711,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              21937,
+              2327862,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              26934,
+              2303396,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              31932,
+              2278925,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              36935,
+              2254429,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              41867,
+              2230281,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              46938,
+              2205452,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              51936,
+              2180981,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              56866,
+              2156843,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              61866,
+              2132362,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              66937,
+              2107533,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              71861,
+              2083424,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              76867,
+              2058914,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              81935,
+              2034100,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              86929,
+              2009648,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              91931,
+              1985157,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              96863,
+              1961009,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              101937,
+              1936166,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              106860,
+              1912062,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              111867,
+              1887547,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              116936,
+              1862728,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              121932,
+              1838266,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              126930,
+              1813795,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              131933,
+              1789299,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              136933,
+              1764818,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              141931,
+              1740347,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              146931,
+              1715866,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              151932,
+              1691380,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              156932,
+              1666899,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              161923,
+              1642462,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              166938,
+              1617908,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              171936,
+              1593436,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              176936,
+              1568955,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              181932,
+              1544494,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              186931,
+              1520018,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              191939,
+              1495497,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              196866,
+              1471374,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              201937,
+              1468862,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              206932,
+              1468862,
+              64000000,
+              1,
+              678903
+            ]
+          ]
+        },
+        "startupAndRiseIdenticalToN0": true
+      },
+      "400": {
+        "decelerationRpmPerSecond": 400,
+        "profileAck": 26214400,
+        "appliedSlewMilliCpsPerSecond": 9792414,
+        "runningProfileRejected": true,
+        "stopRestoredZero": true,
+        "newArmWithoutProfileCleared": true,
+        "timingRingMatchesExternalAccept": true,
+        "up": {
+          "target": 100000,
+          "edge": "up",
+          "initialDt": 3424,
+          "timingSource": "trim-high-002",
+          "sourceAcceptUs": 695537449,
+          "source": "control diagnostics",
+          "emulatedAcceptUs": 968066,
+          "referenceReachedUs": 14988,
+          "firstIntegralAcceptedUs": 19915,
+          "heldSamplesIncludingFinal": 4,
+          "integralQ16ThroughRamp": 0,
+          "rateSamples": [
+            {
+              "milliCpsPerSecond": 64000000,
+              "wheelRpmPerSecond": 2614.2683772514533,
+              "ticks": 4
+            }
+          ],
+          "referenceChange": [
+            1468862,
+            2448103
+          ],
+          "commandedWheelRpm": 100.0,
+          "piReferenceEqualsRamp": true,
+          "faults": 0,
+          "retriggeredStartup": false,
+          "profile": [
+            [
+              408,
+              1687998,
+              64000000,
+              4,
+              0
+            ],
+            [
+              4989,
+              1981182,
+              64000000,
+              4,
+              0
+            ],
+            [
+              9984,
+              2300862,
+              64000000,
+              4,
+              0
+            ],
+            [
+              14988,
+              2448103,
+              64000000,
+              4,
+              0
+            ],
+            [
+              19915,
+              2448103,
+              64000000,
+              1,
+              130908
+            ]
+          ]
+        },
+        "down": {
+          "target": 60000,
+          "edge": "down",
+          "initialDt": 5000,
+          "timingSource": "trim-high-005",
+          "sourceAcceptUs": 700567951,
+          "source": "CAN interpolation on companion cadence, phased by PWM time",
+          "emulatedAcceptUs": 1675600,
+          "referenceReachedUs": 101937,
+          "firstIntegralAcceptedUs": 106860,
+          "heldSamplesIncludingFinal": 21,
+          "integralQ16ThroughRamp": 668334,
+          "rateSamples": [
+            {
+              "milliCpsPerSecond": 9792414,
+              "wheelRpmPerSecond": 399.9999727680377,
+              "ticks": 21
+            }
+          ],
+          "referenceChange": [
+            2448103,
+            1468862
+          ],
+          "commandedWheelRpm": 60.0,
+          "piReferenceEqualsRamp": true,
+          "faults": 0,
+          "retriggeredStartup": false,
+          "profile": [
+            [
+              2379,
+              2399141,
+              9792414,
+              4,
+              668334
+            ],
+            [
+              6865,
+              2355213,
+              9792414,
+              4,
+              668334
+            ],
+            [
+              11939,
+              2305526,
+              9792414,
+              4,
+              668334
+            ],
+            [
+              16862,
+              2257318,
+              9792414,
+              4,
+              668334
+            ],
+            [
+              21937,
+              2207621,
+              9792414,
+              4,
+              668334
+            ],
+            [
+              26934,
+              2158689,
+              9792414,
+              4,
+              668334
+            ],
+            [
+              31932,
+              2109746,
+              9792414,
+              4,
+              668334
+            ],
+            [
+              36935,
+              2060755,
+              9792414,
+              4,
+              668334
+            ],
+            [
+              41867,
+              2012459,
+              9792414,
+              4,
+              668334
+            ],
+            [
+              46938,
+              1962801,
+              9792414,
+              4,
+              668334
+            ],
+            [
+              51936,
+              1913859,
+              9792414,
+              4,
+              668334
+            ],
+            [
+              56866,
+              1865582,
+              9792414,
+              4,
+              668334
+            ],
+            [
+              61866,
+              1816620,
+              9792414,
+              4,
+              668334
+            ],
+            [
+              66937,
+              1766963,
+              9792414,
+              4,
+              668334
+            ],
+            [
+              71861,
+              1718745,
+              9792414,
+              4,
+              668334
+            ],
+            [
+              76867,
+              1669724,
+              9792414,
+              4,
+              668334
+            ],
+            [
+              81935,
+              1620096,
+              9792414,
+              4,
+              668334
+            ],
+            [
+              86929,
+              1571193,
+              9792414,
+              4,
+              668334
+            ],
+            [
+              91931,
+              1522211,
+              9792414,
+              4,
+              668334
+            ],
+            [
+              96863,
+              1473915,
+              9792414,
+              4,
+              668334
+            ],
+            [
+              101937,
+              1468862,
+              9792414,
+              4,
+              668334
+            ],
+            [
+              106860,
+              1468862,
+              64000000,
+              1,
+              636186
+            ]
+          ]
+        },
+        "startupAndRiseIdenticalToN0": true
+      }
+    },
+    "trim-high-002-mirrored-down": {
+      "0": {
+        "decelerationRpmPerSecond": 0,
+        "profileAck": 0,
+        "appliedSlewMilliCpsPerSecond": 0,
+        "runningProfileRejected": true,
+        "stopRestoredZero": true,
+        "newArmWithoutProfileCleared": true,
+        "timingRingMatchesExternalAccept": true,
+        "up": {
+          "target": 100000,
+          "edge": "up",
+          "initialDt": 3424,
+          "timingSource": "trim-high-002",
+          "sourceAcceptUs": 695537449,
+          "source": "control diagnostics",
+          "emulatedAcceptUs": 968066,
+          "referenceReachedUs": 14988,
+          "firstIntegralAcceptedUs": 19915,
+          "heldSamplesIncludingFinal": 4,
+          "integralQ16ThroughRamp": 0,
+          "rateSamples": [
+            {
+              "milliCpsPerSecond": 64000000,
+              "wheelRpmPerSecond": 2614.2683772514533,
+              "ticks": 4
+            }
+          ],
+          "referenceChange": [
+            1468862,
+            2448103
+          ],
+          "commandedWheelRpm": 100.0,
+          "piReferenceEqualsRamp": true,
+          "faults": 0,
+          "retriggeredStartup": false,
+          "profile": [
+            [
+              408,
+              1687998,
+              64000000,
+              4,
+              0
+            ],
+            [
+              4989,
+              1981182,
+              64000000,
+              4,
+              0
+            ],
+            [
+              9984,
+              2300862,
+              64000000,
+              4,
+              0
+            ],
+            [
+              14988,
+              2448103,
+              64000000,
+              4,
+              0
+            ],
+            [
+              19915,
+              2448103,
+              64000000,
+              1,
+              130908
+            ]
+          ],
+          "recordedRampMatchesThroughFirstIntegral": true
+        },
+        "down": {
+          "target": 60000,
+          "edge": "down",
+          "initialDt": 3513,
+          "timingSource": "trim-high-005",
+          "sourceAcceptUs": 700567951,
+          "source": "mirrored control diagnostics",
+          "emulatedAcceptUs": 1676082,
+          "referenceReachedUs": 19968,
+          "firstIntegralAcceptedUs": 24965,
+          "heldSamplesIncludingFinal": 5,
+          "integralQ16ThroughRamp": 668334,
+          "rateSamples": [
+            {
+              "milliCpsPerSecond": 64000000,
+              "wheelRpmPerSecond": 2614.2683772514533,
+              "ticks": 2
+            },
+            {
+              "milliCpsPerSecond": 32000000,
+              "wheelRpmPerSecond": 1307.1341886257267,
+              "ticks": 3
+            }
+          ],
+          "referenceChange": [
+            2448103,
+            1468862
+          ],
+          "commandedWheelRpm": 60.0,
+          "piReferenceEqualsRamp": true,
+          "faults": 0,
+          "retriggeredStartup": false,
+          "profile": [
+            [
+              410,
+              2223271,
+              64000000,
+              4,
+              668334
+            ],
+            [
+              4896,
+              1936167,
+              64000000,
+              4,
+              668334
+            ],
+            [
+              9970,
+              1773799,
+              32000000,
+              4,
+              668334
+            ],
+            [
+              14893,
+              1616263,
+              32000000,
+              4,
+              668334
+            ],
+            [
+              19968,
+              1468862,
+              32000000,
+              4,
+              668334
+            ],
+            [
+              24965,
+              1468862,
+              64000000,
+              1,
+              537966
+            ]
+          ]
+        },
+        "startupAndRiseIdenticalToN0": true
+      },
+      "200": {
+        "decelerationRpmPerSecond": 200,
+        "profileAck": 13107200,
+        "appliedSlewMilliCpsPerSecond": 4896207,
+        "runningProfileRejected": true,
+        "stopRestoredZero": true,
+        "newArmWithoutProfileCleared": true,
+        "timingRingMatchesExternalAccept": true,
+        "up": {
+          "target": 100000,
+          "edge": "up",
+          "initialDt": 3424,
+          "timingSource": "trim-high-002",
+          "sourceAcceptUs": 695537449,
+          "source": "control diagnostics",
+          "emulatedAcceptUs": 968066,
+          "referenceReachedUs": 14988,
+          "firstIntegralAcceptedUs": 19915,
+          "heldSamplesIncludingFinal": 4,
+          "integralQ16ThroughRamp": 0,
+          "rateSamples": [
+            {
+              "milliCpsPerSecond": 64000000,
+              "wheelRpmPerSecond": 2614.2683772514533,
+              "ticks": 4
+            }
+          ],
+          "referenceChange": [
+            1468862,
+            2448103
+          ],
+          "commandedWheelRpm": 100.0,
+          "piReferenceEqualsRamp": true,
+          "faults": 0,
+          "retriggeredStartup": false,
+          "profile": [
+            [
+              408,
+              1687998,
+              64000000,
+              4,
+              0
+            ],
+            [
+              4989,
+              1981182,
+              64000000,
+              4,
+              0
+            ],
+            [
+              9984,
+              2300862,
+              64000000,
+              4,
+              0
+            ],
+            [
+              14988,
+              2448103,
+              64000000,
+              4,
+              0
+            ],
+            [
+              19915,
+              2448103,
+              64000000,
+              1,
+              130908
+            ]
+          ]
+        },
+        "down": {
+          "target": 60000,
+          "edge": "down",
+          "initialDt": 3513,
+          "timingSource": "trim-high-005",
+          "sourceAcceptUs": 700567951,
+          "source": "mirrored control diagnostics",
+          "emulatedAcceptUs": 1676082,
+          "referenceReachedUs": 199968,
+          "firstIntegralAcceptedUs": 204963,
+          "heldSamplesIncludingFinal": 41,
+          "integralQ16ThroughRamp": 668334,
+          "rateSamples": [
+            {
+              "milliCpsPerSecond": 4896207,
+              "wheelRpmPerSecond": 199.99998638401885,
+              "ticks": 41
+            }
+          ],
+          "referenceChange": [
+            2448103,
+            1468862
+          ],
+          "commandedWheelRpm": 60.0,
+          "piReferenceEqualsRamp": true,
+          "faults": 0,
+          "retriggeredStartup": false,
+          "profile": [
+            [
+              410,
+              2430903,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              4896,
+              2408939,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              9970,
+              2384095,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              14893,
+              2359991,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              19968,
+              2335143,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              24965,
+              2310677,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              29963,
+              2286206,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              34966,
+              2261710,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              39898,
+              2237562,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              44969,
+              2212733,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              49967,
+              2188262,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              54897,
+              2164123,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              59897,
+              2139642,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              64968,
+              2114814,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              69892,
+              2090705,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              74898,
+              2066194,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              79966,
+              2041380,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              84960,
+              2016929,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              89962,
+              1992438,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              94894,
+              1968290,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              99968,
+              1943447,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              104891,
+              1919343,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              109898,
+              1894827,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              114967,
+              1870008,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              119963,
+              1845547,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              124961,
+              1821076,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              129964,
+              1796580,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              134964,
+              1772099,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              139962,
+              1747628,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              144962,
+              1723147,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              149963,
+              1698661,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              154963,
+              1674180,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              159954,
+              1649743,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              164969,
+              1625188,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              169967,
+              1600717,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              174967,
+              1576236,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              179963,
+              1551774,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              184962,
+              1527298,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              189970,
+              1502778,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              194897,
+              1478655,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              199968,
+              1468862,
+              4896207,
+              4,
+              668334
+            ],
+            [
+              204963,
+              1468862,
+              64000000,
+              1,
+              678069
+            ]
+          ]
+        },
+        "startupAndRiseIdenticalToN0": true
+      },
+      "400": {
+        "decelerationRpmPerSecond": 400,
+        "profileAck": 26214400,
+        "appliedSlewMilliCpsPerSecond": 9792414,
+        "runningProfileRejected": true,
+        "stopRestoredZero": true,
+        "newArmWithoutProfileCleared": true,
+        "timingRingMatchesExternalAccept": true,
+        "up": {
+          "target": 100000,
+          "edge": "up",
+          "initialDt": 3424,
+          "timingSource": "trim-high-002",
+          "sourceAcceptUs": 695537449,
+          "source": "control diagnostics",
+          "emulatedAcceptUs": 968066,
+          "referenceReachedUs": 14988,
+          "firstIntegralAcceptedUs": 19915,
+          "heldSamplesIncludingFinal": 4,
+          "integralQ16ThroughRamp": 0,
+          "rateSamples": [
+            {
+              "milliCpsPerSecond": 64000000,
+              "wheelRpmPerSecond": 2614.2683772514533,
+              "ticks": 4
+            }
+          ],
+          "referenceChange": [
+            1468862,
+            2448103
+          ],
+          "commandedWheelRpm": 100.0,
+          "piReferenceEqualsRamp": true,
+          "faults": 0,
+          "retriggeredStartup": false,
+          "profile": [
+            [
+              408,
+              1687998,
+              64000000,
+              4,
+              0
+            ],
+            [
+              4989,
+              1981182,
+              64000000,
+              4,
+              0
+            ],
+            [
+              9984,
+              2300862,
+              64000000,
+              4,
+              0
+            ],
+            [
+              14988,
+              2448103,
+              64000000,
+              4,
+              0
+            ],
+            [
+              19915,
+              2448103,
+              64000000,
+              1,
+              130908
+            ]
+          ]
+        },
+        "down": {
+          "target": 60000,
+          "edge": "down",
+          "initialDt": 3513,
+          "timingSource": "trim-high-005",
+          "sourceAcceptUs": 700567951,
+          "source": "mirrored control diagnostics",
+          "emulatedAcceptUs": 1676082,
+          "referenceReachedUs": 99968,
+          "firstIntegralAcceptedUs": 104891,
+          "heldSamplesIncludingFinal": 21,
+          "integralQ16ThroughRamp": 668334,
+          "rateSamples": [
+            {
+              "milliCpsPerSecond": 9792414,
+              "wheelRpmPerSecond": 399.9999727680377,
+              "ticks": 21
+            }
+          ],
+          "referenceChange": [
+            2448103,
+            1468862
+          ],
+          "commandedWheelRpm": 60.0,
+          "piReferenceEqualsRamp": true,
+          "faults": 0,
+          "retriggeredStartup": false,
+          "profile": [
+            [
+              410,
+              2413703,
+              9792414,
+              4,
+              668334
+            ],
+            [
+              4896,
+              2369774,
+              9792414,
+              4,
+              668334
+            ],
+            [
+              9970,
+              2320087,
+              9792414,
+              4,
+              668334
+            ],
+            [
+              14893,
+              2271879,
+              9792414,
+              4,
+              668334
+            ],
+            [
+              19968,
+              2222183,
+              9792414,
+              4,
+              668334
+            ],
+            [
+              24965,
+              2173250,
+              9792414,
+              4,
+              668334
+            ],
+            [
+              29963,
+              2124308,
+              9792414,
+              4,
+              668334
+            ],
+            [
+              34966,
+              2075316,
+              9792414,
+              4,
+              668334
+            ],
+            [
+              39898,
+              2027020,
+              9792414,
+              4,
+              668334
+            ],
+            [
+              44969,
+              1977363,
+              9792414,
+              4,
+              668334
+            ],
+            [
+              49967,
+              1928420,
+              9792414,
+              4,
+              668334
+            ],
+            [
+              54897,
+              1880143,
+              9792414,
+              4,
+              668334
+            ],
+            [
+              59897,
+              1831181,
+              9792414,
+              4,
+              668334
+            ],
+            [
+              64968,
+              1781524,
+              9792414,
+              4,
+              668334
+            ],
+            [
+              69892,
+              1733306,
+              9792414,
+              4,
+              668334
+            ],
+            [
+              74898,
+              1684285,
+              9792414,
+              4,
+              668334
+            ],
+            [
+              79966,
+              1634657,
+              9792414,
+              4,
+              668334
+            ],
+            [
+              84960,
+              1585754,
+              9792414,
+              4,
+              668334
+            ],
+            [
+              89962,
+              1536772,
+              9792414,
+              4,
+              668334
+            ],
+            [
+              94894,
+              1488476,
+              9792414,
+              4,
+              668334
+            ],
+            [
+              99968,
+              1468862,
+              9792414,
+              4,
+              668334
+            ],
+            [
+              104891,
+              1468862,
+              64000000,
+              1,
+              639711
+            ]
+          ]
+        },
+        "startupAndRiseIdenticalToN0": true
+      }
+    },
+    "trim-high-005": {
+      "0": {
+        "decelerationRpmPerSecond": 0,
+        "profileAck": 0,
+        "appliedSlewMilliCpsPerSecond": 0,
+        "runningProfileRejected": true,
+        "stopRestoredZero": true,
+        "newArmWithoutProfileCleared": true,
+        "timingRingMatchesExternalAccept": true,
+        "up": {
+          "target": -100000,
+          "edge": "up",
+          "initialDt": 5000,
+          "timingSource": "trim-high-002",
+          "sourceAcceptUs": 1038438640,
+          "source": "CAN interpolation on companion cadence, phased by PWM time",
+          "emulatedAcceptUs": 967471,
+          "referenceReachedUs": 17159,
+          "firstIntegralAcceptedUs": 22086,
+          "heldSamplesIncludingFinal": 4,
+          "integralQ16ThroughRamp": 0,
+          "rateSamples": [
+            {
+              "milliCpsPerSecond": 64000000,
+              "wheelRpmPerSecond": 2614.2683772514533,
+              "ticks": 4
+            }
+          ],
+          "referenceChange": [
+            1468862,
+            2448103
+          ],
+          "commandedWheelRpm": -100.0,
+          "piReferenceEqualsRamp": true,
+          "faults": 0,
+          "retriggeredStartup": false,
+          "profile": [
+            [
+              2579,
+              1788862,
+              64000000,
+              4,
+              0
+            ],
+            [
+              7160,
+              2082046,
+              64000000,
+              4,
+              0
+            ],
+            [
+              12155,
+              2401726,
+              64000000,
+              4,
+              0
+            ],
+            [
+              17159,
+              2448103,
+              64000000,
+              4,
+              0
+            ],
+            [
+              22086,
+              2448103,
+              64000000,
+              1,
+              130061
+            ]
+          ]
+        },
+        "down": {
+          "target": -60000,
+          "edge": "down",
+          "initialDt": 3513,
+          "timingSource": "trim-high-005",
+          "sourceAcceptUs": 1043458466,
+          "source": "control diagnostics",
+          "emulatedAcceptUs": 1677658,
+          "referenceReachedUs": 19968,
+          "firstIntegralAcceptedUs": 24965,
+          "heldSamplesIncludingFinal": 5,
+          "integralQ16ThroughRamp": 680169,
+          "rateSamples": [
+            {
+              "milliCpsPerSecond": 64000000,
+              "wheelRpmPerSecond": 2614.2683772514533,
+              "ticks": 2
+            },
+            {
+              "milliCpsPerSecond": 32000000,
+              "wheelRpmPerSecond": 1307.1341886257267,
+              "ticks": 3
+            }
+          ],
+          "referenceChange": [
+            2448103,
+            1468862
+          ],
+          "commandedWheelRpm": -60.0,
+          "piReferenceEqualsRamp": true,
+          "faults": 0,
+          "retriggeredStartup": false,
+          "profile": [
+            [
+              410,
+              2223271,
+              64000000,
+              4,
+              680169
+            ],
+            [
+              4896,
+              1936167,
+              64000000,
+              4,
+              680169
+            ],
+            [
+              9970,
+              1773799,
+              32000000,
+              4,
+              680169
+            ],
+            [
+              14893,
+              1616263,
+              32000000,
+              4,
+              680169
+            ],
+            [
+              19968,
+              1468862,
+              32000000,
+              4,
+              680169
+            ],
+            [
+              24965,
+              1468862,
+              64000000,
+              1,
+              549800
+            ]
+          ],
+          "recordedRampMatchesThroughFirstIntegral": true
+        },
+        "startupAndRiseIdenticalToN0": true
+      },
+      "200": {
+        "decelerationRpmPerSecond": 200,
+        "profileAck": 13107200,
+        "appliedSlewMilliCpsPerSecond": 4896207,
+        "runningProfileRejected": true,
+        "stopRestoredZero": true,
+        "newArmWithoutProfileCleared": true,
+        "timingRingMatchesExternalAccept": true,
+        "up": {
+          "target": -100000,
+          "edge": "up",
+          "initialDt": 5000,
+          "timingSource": "trim-high-002",
+          "sourceAcceptUs": 1038438640,
+          "source": "CAN interpolation on companion cadence, phased by PWM time",
+          "emulatedAcceptUs": 967471,
+          "referenceReachedUs": 17159,
+          "firstIntegralAcceptedUs": 22086,
+          "heldSamplesIncludingFinal": 4,
+          "integralQ16ThroughRamp": 0,
+          "rateSamples": [
+            {
+              "milliCpsPerSecond": 64000000,
+              "wheelRpmPerSecond": 2614.2683772514533,
+              "ticks": 4
+            }
+          ],
+          "referenceChange": [
+            1468862,
+            2448103
+          ],
+          "commandedWheelRpm": -100.0,
+          "piReferenceEqualsRamp": true,
+          "faults": 0,
+          "retriggeredStartup": false,
+          "profile": [
+            [
+              2579,
+              1788862,
+              64000000,
+              4,
+              0
+            ],
+            [
+              7160,
+              2082046,
+              64000000,
+              4,
+              0
+            ],
+            [
+              12155,
+              2401726,
+              64000000,
+              4,
+              0
+            ],
+            [
+              17159,
+              2448103,
+              64000000,
+              4,
+              0
+            ],
+            [
+              22086,
+              2448103,
+              64000000,
+              1,
+              130061
+            ]
+          ]
+        },
+        "down": {
+          "target": -60000,
+          "edge": "down",
+          "initialDt": 3513,
+          "timingSource": "trim-high-005",
+          "sourceAcceptUs": 1043458466,
+          "source": "control diagnostics",
+          "emulatedAcceptUs": 1677658,
+          "referenceReachedUs": 199968,
+          "firstIntegralAcceptedUs": 204963,
+          "heldSamplesIncludingFinal": 41,
+          "integralQ16ThroughRamp": 680169,
+          "rateSamples": [
+            {
+              "milliCpsPerSecond": 4896207,
+              "wheelRpmPerSecond": 199.99998638401885,
+              "ticks": 41
+            }
+          ],
+          "referenceChange": [
+            2448103,
+            1468862
+          ],
+          "commandedWheelRpm": -60.0,
+          "piReferenceEqualsRamp": true,
+          "faults": 0,
+          "retriggeredStartup": false,
+          "profile": [
+            [
+              410,
+              2430903,
+              4896207,
+              4,
+              680169
+            ],
+            [
+              4896,
+              2408939,
+              4896207,
+              4,
+              680169
+            ],
+            [
+              9970,
+              2384095,
+              4896207,
+              4,
+              680169
+            ],
+            [
+              14893,
+              2359991,
+              4896207,
+              4,
+              680169
+            ],
+            [
+              19968,
+              2335143,
+              4896207,
+              4,
+              680169
+            ],
+            [
+              24965,
+              2310677,
+              4896207,
+              4,
+              680169
+            ],
+            [
+              29963,
+              2286206,
+              4896207,
+              4,
+              680169
+            ],
+            [
+              34966,
+              2261710,
+              4896207,
+              4,
+              680169
+            ],
+            [
+              39898,
+              2237562,
+              4896207,
+              4,
+              680169
+            ],
+            [
+              44969,
+              2212733,
+              4896207,
+              4,
+              680169
+            ],
+            [
+              49967,
+              2188262,
+              4896207,
+              4,
+              680169
+            ],
+            [
+              54897,
+              2164123,
+              4896207,
+              4,
+              680169
+            ],
+            [
+              59897,
+              2139642,
+              4896207,
+              4,
+              680169
+            ],
+            [
+              64968,
+              2114814,
+              4896207,
+              4,
+              680169
+            ],
+            [
+              69892,
+              2090705,
+              4896207,
+              4,
+              680169
+            ],
+            [
+              74898,
+              2066194,
+              4896207,
+              4,
+              680169
+            ],
+            [
+              79966,
+              2041380,
+              4896207,
+              4,
+              680169
+            ],
+            [
+              84960,
+              2016929,
+              4896207,
+              4,
+              680169
+            ],
+            [
+              89962,
+              1992438,
+              4896207,
+              4,
+              680169
+            ],
+            [
+              94894,
+              1968290,
+              4896207,
+              4,
+              680169
+            ],
+            [
+              99968,
+              1943447,
+              4896207,
+              4,
+              680169
+            ],
+            [
+              104891,
+              1919343,
+              4896207,
+              4,
+              680169
+            ],
+            [
+              109898,
+              1894827,
+              4896207,
+              4,
+              680169
+            ],
+            [
+              114967,
+              1870008,
+              4896207,
+              4,
+              680169
+            ],
+            [
+              119963,
+              1845547,
+              4896207,
+              4,
+              680169
+            ],
+            [
+              124961,
+              1821076,
+              4896207,
+              4,
+              680169
+            ],
+            [
+              129964,
+              1796580,
+              4896207,
+              4,
+              680169
+            ],
+            [
+              134964,
+              1772099,
+              4896207,
+              4,
+              680169
+            ],
+            [
+              139962,
+              1747628,
+              4896207,
+              4,
+              680169
+            ],
+            [
+              144962,
+              1723147,
+              4896207,
+              4,
+              680169
+            ],
+            [
+              149963,
+              1698661,
+              4896207,
+              4,
+              680169
+            ],
+            [
+              154963,
+              1674180,
+              4896207,
+              4,
+              680169
+            ],
+            [
+              159954,
+              1649743,
+              4896207,
+              4,
+              680169
+            ],
+            [
+              164969,
+              1625188,
+              4896207,
+              4,
+              680169
+            ],
+            [
+              169967,
+              1600717,
+              4896207,
+              4,
+              680169
+            ],
+            [
+              174967,
+              1576236,
+              4896207,
+              4,
+              680169
+            ],
+            [
+              179963,
+              1551774,
+              4896207,
+              4,
+              680169
+            ],
+            [
+              184962,
+              1527298,
+              4896207,
+              4,
+              680169
+            ],
+            [
+              189970,
+              1502778,
+              4896207,
+              4,
+              680169
+            ],
+            [
+              194897,
+              1478655,
+              4896207,
+              4,
+              680169
+            ],
+            [
+              199968,
+              1468862,
+              4896207,
+              4,
+              680169
+            ],
+            [
+              204963,
+              1468862,
+              64000000,
+              1,
+              689904
+            ]
+          ]
+        },
+        "startupAndRiseIdenticalToN0": true
+      },
+      "400": {
+        "decelerationRpmPerSecond": 400,
+        "profileAck": 26214400,
+        "appliedSlewMilliCpsPerSecond": 9792414,
+        "runningProfileRejected": true,
+        "stopRestoredZero": true,
+        "newArmWithoutProfileCleared": true,
+        "timingRingMatchesExternalAccept": true,
+        "up": {
+          "target": -100000,
+          "edge": "up",
+          "initialDt": 5000,
+          "timingSource": "trim-high-002",
+          "sourceAcceptUs": 1038438640,
+          "source": "CAN interpolation on companion cadence, phased by PWM time",
+          "emulatedAcceptUs": 967471,
+          "referenceReachedUs": 17159,
+          "firstIntegralAcceptedUs": 22086,
+          "heldSamplesIncludingFinal": 4,
+          "integralQ16ThroughRamp": 0,
+          "rateSamples": [
+            {
+              "milliCpsPerSecond": 64000000,
+              "wheelRpmPerSecond": 2614.2683772514533,
+              "ticks": 4
+            }
+          ],
+          "referenceChange": [
+            1468862,
+            2448103
+          ],
+          "commandedWheelRpm": -100.0,
+          "piReferenceEqualsRamp": true,
+          "faults": 0,
+          "retriggeredStartup": false,
+          "profile": [
+            [
+              2579,
+              1788862,
+              64000000,
+              4,
+              0
+            ],
+            [
+              7160,
+              2082046,
+              64000000,
+              4,
+              0
+            ],
+            [
+              12155,
+              2401726,
+              64000000,
+              4,
+              0
+            ],
+            [
+              17159,
+              2448103,
+              64000000,
+              4,
+              0
+            ],
+            [
+              22086,
+              2448103,
+              64000000,
+              1,
+              130061
+            ]
+          ]
+        },
+        "down": {
+          "target": -60000,
+          "edge": "down",
+          "initialDt": 3513,
+          "timingSource": "trim-high-005",
+          "sourceAcceptUs": 1043458466,
+          "source": "control diagnostics",
+          "emulatedAcceptUs": 1677658,
+          "referenceReachedUs": 99968,
+          "firstIntegralAcceptedUs": 104891,
+          "heldSamplesIncludingFinal": 21,
+          "integralQ16ThroughRamp": 680169,
+          "rateSamples": [
+            {
+              "milliCpsPerSecond": 9792414,
+              "wheelRpmPerSecond": 399.9999727680377,
+              "ticks": 21
+            }
+          ],
+          "referenceChange": [
+            2448103,
+            1468862
+          ],
+          "commandedWheelRpm": -60.0,
+          "piReferenceEqualsRamp": true,
+          "faults": 0,
+          "retriggeredStartup": false,
+          "profile": [
+            [
+              410,
+              2413703,
+              9792414,
+              4,
+              680169
+            ],
+            [
+              4896,
+              2369774,
+              9792414,
+              4,
+              680169
+            ],
+            [
+              9970,
+              2320087,
+              9792414,
+              4,
+              680169
+            ],
+            [
+              14893,
+              2271879,
+              9792414,
+              4,
+              680169
+            ],
+            [
+              19968,
+              2222183,
+              9792414,
+              4,
+              680169
+            ],
+            [
+              24965,
+              2173250,
+              9792414,
+              4,
+              680169
+            ],
+            [
+              29963,
+              2124308,
+              9792414,
+              4,
+              680169
+            ],
+            [
+              34966,
+              2075316,
+              9792414,
+              4,
+              680169
+            ],
+            [
+              39898,
+              2027020,
+              9792414,
+              4,
+              680169
+            ],
+            [
+              44969,
+              1977363,
+              9792414,
+              4,
+              680169
+            ],
+            [
+              49967,
+              1928420,
+              9792414,
+              4,
+              680169
+            ],
+            [
+              54897,
+              1880143,
+              9792414,
+              4,
+              680169
+            ],
+            [
+              59897,
+              1831181,
+              9792414,
+              4,
+              680169
+            ],
+            [
+              64968,
+              1781524,
+              9792414,
+              4,
+              680169
+            ],
+            [
+              69892,
+              1733306,
+              9792414,
+              4,
+              680169
+            ],
+            [
+              74898,
+              1684285,
+              9792414,
+              4,
+              680169
+            ],
+            [
+              79966,
+              1634657,
+              9792414,
+              4,
+              680169
+            ],
+            [
+              84960,
+              1585754,
+              9792414,
+              4,
+              680169
+            ],
+            [
+              89962,
+              1536772,
+              9792414,
+              4,
+              680169
+            ],
+            [
+              94894,
+              1488476,
+              9792414,
+              4,
+              680169
+            ],
+            [
+              99968,
+              1468862,
+              9792414,
+              4,
+              680169
+            ],
+            [
+              104891,
+              1468862,
+              64000000,
+              1,
+              651546
+            ]
+          ]
+        },
+        "startupAndRiseIdenticalToN0": true
+      }
+    }
+  }
+}

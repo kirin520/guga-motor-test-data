@@ -1,0 +1,2953 @@
+{
+  "candidateElfSha256": "e9bc22b02345dfd1d956ed7a66390d6f50554027970d2db070f0811da249e6f6",
+  "baselineElfSha256": "3f870110124bfebde037301fb550a517a1fe6220479618fa2aa8ab942d7c75c1",
+  "priorElfSha256": "d4b3c6dab8e84b2c8a894bae5970ced1e7b3339e380d239449cf3345e401032e",
+  "description": "ARM replay of the first 330 ms from applied PWM. Encoder motion follows the preceding ramp sample. Nonzero acceleration uses 2.0.12 ordinary FF+PI as the reference. Zero acceleration is compared with 2.0.16 S enabled, an omitted PROFILE command, and separately with 2.0.12 ordinary mode when S is switched off.",
+  "cases": {
+    "-10:0": {
+      "reference": "2.0.16, S enabled",
+      "referenceObservation": {
+        "targetMilliRpm": -10000,
+        "profileAccelerationRpmPerSecond": 0,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": -9.999985022420756,
+        "lastGoodMeasuredGmrWheelRpm": -9.999985022420756,
+        "lastGoodOutputCount": 42569,
+        "lastGoodGmrCount": 17121,
+        "lastGoodAppliedPermille": -50,
+        "appliedAt330ms": -50,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ],
+          [
+            310,
+            1,
+            0,
+            0
+          ],
+          [
+            320,
+            2,
+            0,
+            -70
+          ],
+          [
+            340,
+            3,
+            1,
+            -65
+          ],
+          [
+            360,
+            4,
+            1,
+            -50
+          ]
+        ]
+      },
+      "candidateObservation": {
+        "targetMilliRpm": -10000,
+        "profileAccelerationRpmPerSecond": 0,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": -9.999985022420756,
+        "lastGoodMeasuredGmrWheelRpm": -9.999985022420756,
+        "lastGoodOutputCount": 42569,
+        "lastGoodGmrCount": 17121,
+        "lastGoodAppliedPermille": -50,
+        "appliedAt330ms": -50,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ],
+          [
+            310,
+            1,
+            0,
+            0
+          ],
+          [
+            320,
+            2,
+            0,
+            -70
+          ],
+          [
+            340,
+            3,
+            1,
+            -65
+          ],
+          [
+            360,
+            4,
+            1,
+            -50
+          ]
+        ]
+      },
+      "samplesCompared": 330,
+      "fieldsPerSample": 35,
+      "differentSamples": 0,
+      "checks": {
+        "identicalReferenceTrace": true,
+        "faultFree": true,
+        "rightDirection": true,
+        "motionConfirmed": true,
+        "profileZeroMatchesOmitted": true,
+        "sOffMatchesOrdinary212": true
+      }
+    },
+    "-10:1": {
+      "reference": "2.0.12 FF+PI, S off",
+      "referenceObservation": {
+        "targetMilliRpm": -10000,
+        "profileAccelerationRpmPerSecond": 1,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": -0.33997743287287263,
+        "lastGoodMeasuredGmrWheelRpm": -0.334993983778737,
+        "lastGoodOutputCount": 40798,
+        "lastGoodGmrCount": 14068,
+        "lastGoodAppliedPermille": -26,
+        "appliedAt330ms": -26,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "candidateObservation": {
+        "targetMilliRpm": -10000,
+        "profileAccelerationRpmPerSecond": 1,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": -0.33997743287287263,
+        "lastGoodMeasuredGmrWheelRpm": -0.334993983778737,
+        "lastGoodOutputCount": 40798,
+        "lastGoodGmrCount": 14068,
+        "lastGoodAppliedPermille": -26,
+        "appliedAt330ms": -26,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "samplesCompared": 330,
+      "fieldsPerSample": 35,
+      "differentSamples": 0,
+      "checks": {
+        "identicalReferenceTrace": true,
+        "faultFree": true,
+        "rightDirection": true,
+        "ordinaryPathFromFirstPwm": true
+      }
+    },
+    "-10:10": {
+      "reference": "2.0.12 FF+PI, S off",
+      "referenceObservation": {
+        "targetMilliRpm": -10000,
+        "profileAccelerationRpmPerSecond": 10,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": -3.399978568445699,
+        "lastGoodMeasuredGmrWheelRpm": -3.349980685730765,
+        "lastGoodOutputCount": 41078,
+        "lastGoodGmrCount": 14550,
+        "lastGoodAppliedPermille": -34,
+        "appliedAt330ms": -34,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "candidateObservation": {
+        "targetMilliRpm": -10000,
+        "profileAccelerationRpmPerSecond": 10,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": -3.399978568445699,
+        "lastGoodMeasuredGmrWheelRpm": -3.349980685730765,
+        "lastGoodOutputCount": 41078,
+        "lastGoodGmrCount": 14550,
+        "lastGoodAppliedPermille": -34,
+        "appliedAt330ms": -34,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "samplesCompared": 330,
+      "fieldsPerSample": 35,
+      "differentSamples": 0,
+      "checks": {
+        "identicalReferenceTrace": true,
+        "faultFree": true,
+        "rightDirection": true,
+        "ordinaryPathFromFirstPwm": true
+      }
+    },
+    "-10:20": {
+      "reference": "2.0.12 FF+PI, S off",
+      "referenceObservation": {
+        "targetMilliRpm": -10000,
+        "profileAccelerationRpmPerSecond": 20,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": -6.799957136891398,
+        "lastGoodMeasuredGmrWheelRpm": -6.69996137146153,
+        "lastGoodOutputCount": 41389,
+        "lastGoodGmrCount": 15086,
+        "lastGoodAppliedPermille": -42,
+        "appliedAt330ms": -42,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "candidateObservation": {
+        "targetMilliRpm": -10000,
+        "profileAccelerationRpmPerSecond": 20,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": -6.799957136891398,
+        "lastGoodMeasuredGmrWheelRpm": -6.69996137146153,
+        "lastGoodOutputCount": 41389,
+        "lastGoodGmrCount": 15086,
+        "lastGoodAppliedPermille": -42,
+        "appliedAt330ms": -42,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "samplesCompared": 330,
+      "fieldsPerSample": 35,
+      "differentSamples": 0,
+      "checks": {
+        "identicalReferenceTrace": true,
+        "faultFree": true,
+        "rightDirection": true,
+        "ordinaryPathFromFirstPwm": true
+      }
+    },
+    "-10:50": {
+      "reference": "2.0.12 FF+PI, S off",
+      "referenceObservation": {
+        "targetMilliRpm": -10000,
+        "profileAccelerationRpmPerSecond": 50,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": -9.999985022420756,
+        "lastGoodMeasuredGmrWheelRpm": -9.999985022420756,
+        "lastGoodOutputCount": 42063,
+        "lastGoodGmrCount": 16249,
+        "lastGoodAppliedPermille": -50,
+        "appliedAt330ms": -50,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "candidateObservation": {
+        "targetMilliRpm": -10000,
+        "profileAccelerationRpmPerSecond": 50,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": -9.999985022420756,
+        "lastGoodMeasuredGmrWheelRpm": -9.999985022420756,
+        "lastGoodOutputCount": 42063,
+        "lastGoodGmrCount": 16249,
+        "lastGoodAppliedPermille": -50,
+        "appliedAt330ms": -50,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "samplesCompared": 330,
+      "fieldsPerSample": 35,
+      "differentSamples": 0,
+      "checks": {
+        "identicalReferenceTrace": true,
+        "faultFree": true,
+        "rightDirection": true,
+        "ordinaryPathFromFirstPwm": true
+      }
+    },
+    "-10:100": {
+      "reference": "2.0.12 FF+PI, S off",
+      "referenceObservation": {
+        "targetMilliRpm": -10000,
+        "profileAccelerationRpmPerSecond": 100,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": -9.999985022420756,
+        "lastGoodMeasuredGmrWheelRpm": -9.999985022420756,
+        "lastGoodOutputCount": 42336,
+        "lastGoodGmrCount": 16719,
+        "lastGoodAppliedPermille": -50,
+        "appliedAt330ms": -50,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "candidateObservation": {
+        "targetMilliRpm": -10000,
+        "profileAccelerationRpmPerSecond": 100,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": -9.999985022420756,
+        "lastGoodMeasuredGmrWheelRpm": -9.999985022420756,
+        "lastGoodOutputCount": 42336,
+        "lastGoodGmrCount": 16719,
+        "lastGoodAppliedPermille": -50,
+        "appliedAt330ms": -50,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "samplesCompared": 330,
+      "fieldsPerSample": 35,
+      "differentSamples": 0,
+      "checks": {
+        "identicalReferenceTrace": true,
+        "faultFree": true,
+        "rightDirection": true,
+        "ordinaryPathFromFirstPwm": true
+      }
+    },
+    "-15:0": {
+      "reference": "2.0.16, S enabled",
+      "referenceObservation": {
+        "targetMilliRpm": -15000,
+        "profileAccelerationRpmPerSecond": 0,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": -14.999977533631133,
+        "lastGoodMeasuredGmrWheelRpm": -14.999977533631133,
+        "lastGoodOutputCount": 43470,
+        "lastGoodGmrCount": 18675,
+        "lastGoodAppliedPermille": -65,
+        "appliedAt330ms": -65,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ],
+          [
+            310,
+            1,
+            0,
+            0
+          ],
+          [
+            320,
+            2,
+            0,
+            -70
+          ],
+          [
+            340,
+            3,
+            1,
+            -65
+          ],
+          [
+            345,
+            4,
+            1,
+            -65
+          ]
+        ]
+      },
+      "candidateObservation": {
+        "targetMilliRpm": -15000,
+        "profileAccelerationRpmPerSecond": 0,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": -14.999977533631133,
+        "lastGoodMeasuredGmrWheelRpm": -14.999977533631133,
+        "lastGoodOutputCount": 43470,
+        "lastGoodGmrCount": 18675,
+        "lastGoodAppliedPermille": -65,
+        "appliedAt330ms": -65,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ],
+          [
+            310,
+            1,
+            0,
+            0
+          ],
+          [
+            320,
+            2,
+            0,
+            -70
+          ],
+          [
+            340,
+            3,
+            1,
+            -65
+          ],
+          [
+            345,
+            4,
+            1,
+            -65
+          ]
+        ]
+      },
+      "samplesCompared": 330,
+      "fieldsPerSample": 35,
+      "differentSamples": 0,
+      "checks": {
+        "identicalReferenceTrace": true,
+        "faultFree": true,
+        "rightDirection": true,
+        "motionConfirmed": true,
+        "profileZeroMatchesOmitted": true,
+        "sOffMatchesOrdinary212": true
+      }
+    },
+    "-15:1": {
+      "reference": "2.0.12 FF+PI, S off",
+      "referenceObservation": {
+        "targetMilliRpm": -15000,
+        "profileAccelerationRpmPerSecond": 1,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": -0.33997743287287263,
+        "lastGoodMeasuredGmrWheelRpm": -0.334993983778737,
+        "lastGoodOutputCount": 40798,
+        "lastGoodGmrCount": 14068,
+        "lastGoodAppliedPermille": -26,
+        "appliedAt330ms": -26,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "candidateObservation": {
+        "targetMilliRpm": -15000,
+        "profileAccelerationRpmPerSecond": 1,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": -0.33997743287287263,
+        "lastGoodMeasuredGmrWheelRpm": -0.334993983778737,
+        "lastGoodOutputCount": 40798,
+        "lastGoodGmrCount": 14068,
+        "lastGoodAppliedPermille": -26,
+        "appliedAt330ms": -26,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "samplesCompared": 330,
+      "fieldsPerSample": 35,
+      "differentSamples": 0,
+      "checks": {
+        "identicalReferenceTrace": true,
+        "faultFree": true,
+        "rightDirection": true,
+        "ordinaryPathFromFirstPwm": true
+      }
+    },
+    "-15:10": {
+      "reference": "2.0.12 FF+PI, S off",
+      "referenceObservation": {
+        "targetMilliRpm": -15000,
+        "profileAccelerationRpmPerSecond": 10,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": -3.399978568445699,
+        "lastGoodMeasuredGmrWheelRpm": -3.349980685730765,
+        "lastGoodOutputCount": 41078,
+        "lastGoodGmrCount": 14550,
+        "lastGoodAppliedPermille": -34,
+        "appliedAt330ms": -34,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "candidateObservation": {
+        "targetMilliRpm": -15000,
+        "profileAccelerationRpmPerSecond": 10,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": -3.399978568445699,
+        "lastGoodMeasuredGmrWheelRpm": -3.349980685730765,
+        "lastGoodOutputCount": 41078,
+        "lastGoodGmrCount": 14550,
+        "lastGoodAppliedPermille": -34,
+        "appliedAt330ms": -34,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "samplesCompared": 330,
+      "fieldsPerSample": 35,
+      "differentSamples": 0,
+      "checks": {
+        "identicalReferenceTrace": true,
+        "faultFree": true,
+        "rightDirection": true,
+        "ordinaryPathFromFirstPwm": true
+      }
+    },
+    "-15:20": {
+      "reference": "2.0.12 FF+PI, S off",
+      "referenceObservation": {
+        "targetMilliRpm": -15000,
+        "profileAccelerationRpmPerSecond": 20,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": -6.799957136891398,
+        "lastGoodMeasuredGmrWheelRpm": -6.69996137146153,
+        "lastGoodOutputCount": 41389,
+        "lastGoodGmrCount": 15086,
+        "lastGoodAppliedPermille": -42,
+        "appliedAt330ms": -42,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "candidateObservation": {
+        "targetMilliRpm": -15000,
+        "profileAccelerationRpmPerSecond": 20,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": -6.799957136891398,
+        "lastGoodMeasuredGmrWheelRpm": -6.69996137146153,
+        "lastGoodOutputCount": 41389,
+        "lastGoodGmrCount": 15086,
+        "lastGoodAppliedPermille": -42,
+        "appliedAt330ms": -42,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "samplesCompared": 330,
+      "fieldsPerSample": 35,
+      "differentSamples": 0,
+      "checks": {
+        "identicalReferenceTrace": true,
+        "faultFree": true,
+        "rightDirection": true,
+        "ordinaryPathFromFirstPwm": true
+      }
+    },
+    "-15:50": {
+      "reference": "2.0.12 FF+PI, S off",
+      "referenceObservation": {
+        "targetMilliRpm": -15000,
+        "profileAccelerationRpmPerSecond": 50,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": -14.999977533631133,
+        "lastGoodMeasuredGmrWheelRpm": -14.999977533631133,
+        "lastGoodOutputCount": 42302,
+        "lastGoodGmrCount": 16661,
+        "lastGoodAppliedPermille": -63,
+        "appliedAt330ms": -63,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "candidateObservation": {
+        "targetMilliRpm": -15000,
+        "profileAccelerationRpmPerSecond": 50,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": -14.999977533631133,
+        "lastGoodMeasuredGmrWheelRpm": -14.999977533631133,
+        "lastGoodOutputCount": 42302,
+        "lastGoodGmrCount": 16661,
+        "lastGoodAppliedPermille": -63,
+        "appliedAt330ms": -63,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "samplesCompared": 330,
+      "fieldsPerSample": 35,
+      "differentSamples": 0,
+      "checks": {
+        "identicalReferenceTrace": true,
+        "faultFree": true,
+        "rightDirection": true,
+        "ordinaryPathFromFirstPwm": true
+      }
+    },
+    "-15:100": {
+      "reference": "2.0.12 FF+PI, S off",
+      "referenceObservation": {
+        "targetMilliRpm": -15000,
+        "profileAccelerationRpmPerSecond": 100,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": -14.999977533631133,
+        "lastGoodMeasuredGmrWheelRpm": -14.999977533631133,
+        "lastGoodOutputCount": 42916,
+        "lastGoodGmrCount": 17719,
+        "lastGoodAppliedPermille": -63,
+        "appliedAt330ms": -63,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "candidateObservation": {
+        "targetMilliRpm": -15000,
+        "profileAccelerationRpmPerSecond": 100,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": -14.999977533631133,
+        "lastGoodMeasuredGmrWheelRpm": -14.999977533631133,
+        "lastGoodOutputCount": 42916,
+        "lastGoodGmrCount": 17719,
+        "lastGoodAppliedPermille": -63,
+        "appliedAt330ms": -63,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "samplesCompared": 330,
+      "fieldsPerSample": 35,
+      "differentSamples": 0,
+      "checks": {
+        "identicalReferenceTrace": true,
+        "faultFree": true,
+        "rightDirection": true,
+        "ordinaryPathFromFirstPwm": true
+      }
+    },
+    "-60:0": {
+      "reference": "2.0.16, S enabled",
+      "referenceObservation": {
+        "targetMilliRpm": -60000,
+        "profileAccelerationRpmPerSecond": 0,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": -59.99999183041132,
+        "lastGoodMeasuredGmrWheelRpm": -59.99999183041132,
+        "lastGoodOutputCount": 51410,
+        "lastGoodGmrCount": 32363,
+        "lastGoodAppliedPermille": -174,
+        "appliedAt330ms": -174,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ],
+          [
+            310,
+            1,
+            0,
+            0
+          ],
+          [
+            320,
+            2,
+            0,
+            -134
+          ],
+          [
+            340,
+            4,
+            1,
+            -174
+          ]
+        ]
+      },
+      "candidateObservation": {
+        "targetMilliRpm": -60000,
+        "profileAccelerationRpmPerSecond": 0,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": -59.99999183041132,
+        "lastGoodMeasuredGmrWheelRpm": -59.99999183041132,
+        "lastGoodOutputCount": 51410,
+        "lastGoodGmrCount": 32363,
+        "lastGoodAppliedPermille": -174,
+        "appliedAt330ms": -174,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ],
+          [
+            310,
+            1,
+            0,
+            0
+          ],
+          [
+            320,
+            2,
+            0,
+            -134
+          ],
+          [
+            340,
+            4,
+            1,
+            -174
+          ]
+        ]
+      },
+      "samplesCompared": 330,
+      "fieldsPerSample": 35,
+      "differentSamples": 0,
+      "checks": {
+        "identicalReferenceTrace": true,
+        "faultFree": true,
+        "rightDirection": true,
+        "motionConfirmed": true,
+        "profileZeroMatchesOmitted": true,
+        "sOffMatchesOrdinary212": true
+      }
+    },
+    "-60:1": {
+      "reference": "2.0.12 FF+PI, S off",
+      "referenceObservation": {
+        "targetMilliRpm": -60000,
+        "profileAccelerationRpmPerSecond": 1,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": -0.33997743287287263,
+        "lastGoodMeasuredGmrWheelRpm": -0.334993983778737,
+        "lastGoodOutputCount": 40798,
+        "lastGoodGmrCount": 14068,
+        "lastGoodAppliedPermille": -26,
+        "appliedAt330ms": -26,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "candidateObservation": {
+        "targetMilliRpm": -60000,
+        "profileAccelerationRpmPerSecond": 1,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": -0.33997743287287263,
+        "lastGoodMeasuredGmrWheelRpm": -0.334993983778737,
+        "lastGoodOutputCount": 40798,
+        "lastGoodGmrCount": 14068,
+        "lastGoodAppliedPermille": -26,
+        "appliedAt330ms": -26,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "samplesCompared": 330,
+      "fieldsPerSample": 35,
+      "differentSamples": 0,
+      "checks": {
+        "identicalReferenceTrace": true,
+        "faultFree": true,
+        "rightDirection": true,
+        "ordinaryPathFromFirstPwm": true
+      }
+    },
+    "-60:10": {
+      "reference": "2.0.12 FF+PI, S off",
+      "referenceObservation": {
+        "targetMilliRpm": -60000,
+        "profileAccelerationRpmPerSecond": 10,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": -3.399978568445699,
+        "lastGoodMeasuredGmrWheelRpm": -3.349980685730765,
+        "lastGoodOutputCount": 41078,
+        "lastGoodGmrCount": 14550,
+        "lastGoodAppliedPermille": -34,
+        "appliedAt330ms": -34,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "candidateObservation": {
+        "targetMilliRpm": -60000,
+        "profileAccelerationRpmPerSecond": 10,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": -3.399978568445699,
+        "lastGoodMeasuredGmrWheelRpm": -3.349980685730765,
+        "lastGoodOutputCount": 41078,
+        "lastGoodGmrCount": 14550,
+        "lastGoodAppliedPermille": -34,
+        "appliedAt330ms": -34,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "samplesCompared": 330,
+      "fieldsPerSample": 35,
+      "differentSamples": 0,
+      "checks": {
+        "identicalReferenceTrace": true,
+        "faultFree": true,
+        "rightDirection": true,
+        "ordinaryPathFromFirstPwm": true
+      }
+    },
+    "-60:20": {
+      "reference": "2.0.12 FF+PI, S off",
+      "referenceObservation": {
+        "targetMilliRpm": -60000,
+        "profileAccelerationRpmPerSecond": 20,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": -6.799957136891398,
+        "lastGoodMeasuredGmrWheelRpm": -6.69996137146153,
+        "lastGoodOutputCount": 41389,
+        "lastGoodGmrCount": 15086,
+        "lastGoodAppliedPermille": -42,
+        "appliedAt330ms": -42,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "candidateObservation": {
+        "targetMilliRpm": -60000,
+        "profileAccelerationRpmPerSecond": 20,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": -6.799957136891398,
+        "lastGoodMeasuredGmrWheelRpm": -6.69996137146153,
+        "lastGoodOutputCount": 41389,
+        "lastGoodGmrCount": 15086,
+        "lastGoodAppliedPermille": -42,
+        "appliedAt330ms": -42,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "samplesCompared": 330,
+      "fieldsPerSample": 35,
+      "differentSamples": 0,
+      "checks": {
+        "identicalReferenceTrace": true,
+        "faultFree": true,
+        "rightDirection": true,
+        "ordinaryPathFromFirstPwm": true
+      }
+    },
+    "-60:50": {
+      "reference": "2.0.12 FF+PI, S off",
+      "referenceObservation": {
+        "targetMilliRpm": -60000,
+        "profileAccelerationRpmPerSecond": 50,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": -16.999974538115286,
+        "lastGoodMeasuredGmrWheelRpm": -16.749985124540615,
+        "lastGoodOutputCount": 42321,
+        "lastGoodGmrCount": 16694,
+        "lastGoodAppliedPermille": -68,
+        "appliedAt330ms": -68,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "candidateObservation": {
+        "targetMilliRpm": -60000,
+        "profileAccelerationRpmPerSecond": 50,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": -16.999974538115286,
+        "lastGoodMeasuredGmrWheelRpm": -16.749985124540615,
+        "lastGoodOutputCount": 42321,
+        "lastGoodGmrCount": 16694,
+        "lastGoodAppliedPermille": -68,
+        "appliedAt330ms": -68,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "samplesCompared": 330,
+      "fieldsPerSample": 35,
+      "differentSamples": 0,
+      "checks": {
+        "identicalReferenceTrace": true,
+        "faultFree": true,
+        "rightDirection": true,
+        "ordinaryPathFromFirstPwm": true
+      }
+    },
+    "-60:100": {
+      "reference": "2.0.12 FF+PI, S off",
+      "referenceObservation": {
+        "targetMilliRpm": -60000,
+        "profileAccelerationRpmPerSecond": 100,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": -33.99998992417396,
+        "lastGoodMeasuredGmrWheelRpm": -33.49997024908123,
+        "lastGoodOutputCount": 43876,
+        "lastGoodGmrCount": 19374,
+        "lastGoodAppliedPermille": -110,
+        "appliedAt330ms": -110,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "candidateObservation": {
+        "targetMilliRpm": -60000,
+        "profileAccelerationRpmPerSecond": 100,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": -33.99998992417396,
+        "lastGoodMeasuredGmrWheelRpm": -33.49997024908123,
+        "lastGoodOutputCount": 43876,
+        "lastGoodGmrCount": 19374,
+        "lastGoodAppliedPermille": -110,
+        "appliedAt330ms": -110,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "samplesCompared": 330,
+      "fieldsPerSample": 35,
+      "differentSamples": 0,
+      "checks": {
+        "identicalReferenceTrace": true,
+        "faultFree": true,
+        "rightDirection": true,
+        "ordinaryPathFromFirstPwm": true
+      }
+    },
+    "-100:0": {
+      "reference": "2.0.16, S enabled",
+      "referenceObservation": {
+        "targetMilliRpm": -100000,
+        "profileAccelerationRpmPerSecond": 0,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": -99.99997276803774,
+        "lastGoodMeasuredGmrWheelRpm": -99.99997276803774,
+        "lastGoodOutputCount": 58115,
+        "lastGoodGmrCount": 43921,
+        "lastGoodAppliedPermille": -274,
+        "appliedAt330ms": -274,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ],
+          [
+            310,
+            1,
+            0,
+            0
+          ],
+          [
+            320,
+            2,
+            0,
+            -134
+          ],
+          [
+            340,
+            4,
+            1,
+            -264
+          ]
+        ]
+      },
+      "candidateObservation": {
+        "targetMilliRpm": -100000,
+        "profileAccelerationRpmPerSecond": 0,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": -99.99997276803774,
+        "lastGoodMeasuredGmrWheelRpm": -99.99997276803774,
+        "lastGoodOutputCount": 58115,
+        "lastGoodGmrCount": 43921,
+        "lastGoodAppliedPermille": -274,
+        "appliedAt330ms": -274,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ],
+          [
+            310,
+            1,
+            0,
+            0
+          ],
+          [
+            320,
+            2,
+            0,
+            -134
+          ],
+          [
+            340,
+            4,
+            1,
+            -264
+          ]
+        ]
+      },
+      "samplesCompared": 330,
+      "fieldsPerSample": 35,
+      "differentSamples": 0,
+      "checks": {
+        "identicalReferenceTrace": true,
+        "faultFree": true,
+        "rightDirection": true,
+        "motionConfirmed": true,
+        "profileZeroMatchesOmitted": true,
+        "sOffMatchesOrdinary212": true
+      }
+    },
+    "-100:1": {
+      "reference": "2.0.12 FF+PI, S off",
+      "referenceObservation": {
+        "targetMilliRpm": -100000,
+        "profileAccelerationRpmPerSecond": 1,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": -0.33997743287287263,
+        "lastGoodMeasuredGmrWheelRpm": -0.334993983778737,
+        "lastGoodOutputCount": 40798,
+        "lastGoodGmrCount": 14068,
+        "lastGoodAppliedPermille": -26,
+        "appliedAt330ms": -26,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "candidateObservation": {
+        "targetMilliRpm": -100000,
+        "profileAccelerationRpmPerSecond": 1,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": -0.33997743287287263,
+        "lastGoodMeasuredGmrWheelRpm": -0.334993983778737,
+        "lastGoodOutputCount": 40798,
+        "lastGoodGmrCount": 14068,
+        "lastGoodAppliedPermille": -26,
+        "appliedAt330ms": -26,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "samplesCompared": 330,
+      "fieldsPerSample": 35,
+      "differentSamples": 0,
+      "checks": {
+        "identicalReferenceTrace": true,
+        "faultFree": true,
+        "rightDirection": true,
+        "ordinaryPathFromFirstPwm": true
+      }
+    },
+    "-100:10": {
+      "reference": "2.0.12 FF+PI, S off",
+      "referenceObservation": {
+        "targetMilliRpm": -100000,
+        "profileAccelerationRpmPerSecond": 10,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": -3.399978568445699,
+        "lastGoodMeasuredGmrWheelRpm": -3.349980685730765,
+        "lastGoodOutputCount": 41078,
+        "lastGoodGmrCount": 14550,
+        "lastGoodAppliedPermille": -34,
+        "appliedAt330ms": -34,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "candidateObservation": {
+        "targetMilliRpm": -100000,
+        "profileAccelerationRpmPerSecond": 10,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": -3.399978568445699,
+        "lastGoodMeasuredGmrWheelRpm": -3.349980685730765,
+        "lastGoodOutputCount": 41078,
+        "lastGoodGmrCount": 14550,
+        "lastGoodAppliedPermille": -34,
+        "appliedAt330ms": -34,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "samplesCompared": 330,
+      "fieldsPerSample": 35,
+      "differentSamples": 0,
+      "checks": {
+        "identicalReferenceTrace": true,
+        "faultFree": true,
+        "rightDirection": true,
+        "ordinaryPathFromFirstPwm": true
+      }
+    },
+    "-100:20": {
+      "reference": "2.0.12 FF+PI, S off",
+      "referenceObservation": {
+        "targetMilliRpm": -100000,
+        "profileAccelerationRpmPerSecond": 20,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": -6.799957136891398,
+        "lastGoodMeasuredGmrWheelRpm": -6.69996137146153,
+        "lastGoodOutputCount": 41389,
+        "lastGoodGmrCount": 15086,
+        "lastGoodAppliedPermille": -42,
+        "appliedAt330ms": -42,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "candidateObservation": {
+        "targetMilliRpm": -100000,
+        "profileAccelerationRpmPerSecond": 20,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": -6.799957136891398,
+        "lastGoodMeasuredGmrWheelRpm": -6.69996137146153,
+        "lastGoodOutputCount": 41389,
+        "lastGoodGmrCount": 15086,
+        "lastGoodAppliedPermille": -42,
+        "appliedAt330ms": -42,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "samplesCompared": 330,
+      "fieldsPerSample": 35,
+      "differentSamples": 0,
+      "checks": {
+        "identicalReferenceTrace": true,
+        "faultFree": true,
+        "rightDirection": true,
+        "ordinaryPathFromFirstPwm": true
+      }
+    },
+    "-100:50": {
+      "reference": "2.0.12 FF+PI, S off",
+      "referenceObservation": {
+        "targetMilliRpm": -100000,
+        "profileAccelerationRpmPerSecond": 50,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": -16.999974538115286,
+        "lastGoodMeasuredGmrWheelRpm": -16.749985124540615,
+        "lastGoodOutputCount": 42321,
+        "lastGoodGmrCount": 16694,
+        "lastGoodAppliedPermille": -68,
+        "appliedAt330ms": -68,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "candidateObservation": {
+        "targetMilliRpm": -100000,
+        "profileAccelerationRpmPerSecond": 50,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": -16.999974538115286,
+        "lastGoodMeasuredGmrWheelRpm": -16.749985124540615,
+        "lastGoodOutputCount": 42321,
+        "lastGoodGmrCount": 16694,
+        "lastGoodAppliedPermille": -68,
+        "appliedAt330ms": -68,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "samplesCompared": 330,
+      "fieldsPerSample": 35,
+      "differentSamples": 0,
+      "checks": {
+        "identicalReferenceTrace": true,
+        "faultFree": true,
+        "rightDirection": true,
+        "ordinaryPathFromFirstPwm": true
+      }
+    },
+    "-100:100": {
+      "reference": "2.0.12 FF+PI, S off",
+      "referenceObservation": {
+        "targetMilliRpm": -100000,
+        "profileAccelerationRpmPerSecond": 100,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": -33.99998992417396,
+        "lastGoodMeasuredGmrWheelRpm": -33.49997024908123,
+        "lastGoodOutputCount": 43876,
+        "lastGoodGmrCount": 19374,
+        "lastGoodAppliedPermille": -110,
+        "appliedAt330ms": -110,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "candidateObservation": {
+        "targetMilliRpm": -100000,
+        "profileAccelerationRpmPerSecond": 100,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": -33.99998992417396,
+        "lastGoodMeasuredGmrWheelRpm": -33.49997024908123,
+        "lastGoodOutputCount": 43876,
+        "lastGoodGmrCount": 19374,
+        "lastGoodAppliedPermille": -110,
+        "appliedAt330ms": -110,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "samplesCompared": 330,
+      "fieldsPerSample": 35,
+      "differentSamples": 0,
+      "checks": {
+        "identicalReferenceTrace": true,
+        "faultFree": true,
+        "rightDirection": true,
+        "ordinaryPathFromFirstPwm": true
+      }
+    },
+    "10:0": {
+      "reference": "2.0.16, S enabled",
+      "referenceObservation": {
+        "targetMilliRpm": 10000,
+        "profileAccelerationRpmPerSecond": 0,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": 9.999985022420756,
+        "lastGoodMeasuredGmrWheelRpm": 9.999985022420756,
+        "lastGoodOutputCount": 38965,
+        "lastGoodGmrCount": 10907,
+        "lastGoodAppliedPermille": 50,
+        "appliedAt330ms": 50,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ],
+          [
+            310,
+            1,
+            0,
+            0
+          ],
+          [
+            320,
+            2,
+            0,
+            75
+          ],
+          [
+            340,
+            3,
+            1,
+            70
+          ],
+          [
+            365,
+            4,
+            1,
+            50
+          ]
+        ]
+      },
+      "candidateObservation": {
+        "targetMilliRpm": 10000,
+        "profileAccelerationRpmPerSecond": 0,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": 9.999985022420756,
+        "lastGoodMeasuredGmrWheelRpm": 9.999985022420756,
+        "lastGoodOutputCount": 38965,
+        "lastGoodGmrCount": 10907,
+        "lastGoodAppliedPermille": 50,
+        "appliedAt330ms": 50,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ],
+          [
+            310,
+            1,
+            0,
+            0
+          ],
+          [
+            320,
+            2,
+            0,
+            75
+          ],
+          [
+            340,
+            3,
+            1,
+            70
+          ],
+          [
+            365,
+            4,
+            1,
+            50
+          ]
+        ]
+      },
+      "samplesCompared": 330,
+      "fieldsPerSample": 35,
+      "differentSamples": 0,
+      "checks": {
+        "identicalReferenceTrace": true,
+        "faultFree": true,
+        "rightDirection": true,
+        "motionConfirmed": true,
+        "profileZeroMatchesOmitted": true,
+        "sOffMatchesOrdinary212": true
+      }
+    },
+    "10:1": {
+      "reference": "2.0.12 FF+PI, S off",
+      "referenceObservation": {
+        "targetMilliRpm": 10000,
+        "profileAccelerationRpmPerSecond": 1,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": 0.33997743287287263,
+        "lastGoodMeasuredGmrWheelRpm": 0.334993983778737,
+        "lastGoodOutputCount": 40736,
+        "lastGoodGmrCount": 13960,
+        "lastGoodAppliedPermille": 25,
+        "appliedAt330ms": 25,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "candidateObservation": {
+        "targetMilliRpm": 10000,
+        "profileAccelerationRpmPerSecond": 1,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": 0.33997743287287263,
+        "lastGoodMeasuredGmrWheelRpm": 0.334993983778737,
+        "lastGoodOutputCount": 40736,
+        "lastGoodGmrCount": 13960,
+        "lastGoodAppliedPermille": 25,
+        "appliedAt330ms": 25,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "samplesCompared": 330,
+      "fieldsPerSample": 35,
+      "differentSamples": 0,
+      "checks": {
+        "identicalReferenceTrace": true,
+        "faultFree": true,
+        "rightDirection": true,
+        "ordinaryPathFromFirstPwm": true
+      }
+    },
+    "10:10": {
+      "reference": "2.0.12 FF+PI, S off",
+      "referenceObservation": {
+        "targetMilliRpm": 10000,
+        "profileAccelerationRpmPerSecond": 10,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": 3.399978568445699,
+        "lastGoodMeasuredGmrWheelRpm": 3.349980685730765,
+        "lastGoodOutputCount": 40456,
+        "lastGoodGmrCount": 13478,
+        "lastGoodAppliedPermille": 33,
+        "appliedAt330ms": 33,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "candidateObservation": {
+        "targetMilliRpm": 10000,
+        "profileAccelerationRpmPerSecond": 10,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": 3.399978568445699,
+        "lastGoodMeasuredGmrWheelRpm": 3.349980685730765,
+        "lastGoodOutputCount": 40456,
+        "lastGoodGmrCount": 13478,
+        "lastGoodAppliedPermille": 33,
+        "appliedAt330ms": 33,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "samplesCompared": 330,
+      "fieldsPerSample": 35,
+      "differentSamples": 0,
+      "checks": {
+        "identicalReferenceTrace": true,
+        "faultFree": true,
+        "rightDirection": true,
+        "ordinaryPathFromFirstPwm": true
+      }
+    },
+    "10:20": {
+      "reference": "2.0.12 FF+PI, S off",
+      "referenceObservation": {
+        "targetMilliRpm": 10000,
+        "profileAccelerationRpmPerSecond": 20,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": 6.799957136891398,
+        "lastGoodMeasuredGmrWheelRpm": 6.69996137146153,
+        "lastGoodOutputCount": 40145,
+        "lastGoodGmrCount": 12942,
+        "lastGoodAppliedPermille": 42,
+        "appliedAt330ms": 42,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "candidateObservation": {
+        "targetMilliRpm": 10000,
+        "profileAccelerationRpmPerSecond": 20,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": 6.799957136891398,
+        "lastGoodMeasuredGmrWheelRpm": 6.69996137146153,
+        "lastGoodOutputCount": 40145,
+        "lastGoodGmrCount": 12942,
+        "lastGoodAppliedPermille": 42,
+        "appliedAt330ms": 42,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "samplesCompared": 330,
+      "fieldsPerSample": 35,
+      "differentSamples": 0,
+      "checks": {
+        "identicalReferenceTrace": true,
+        "faultFree": true,
+        "rightDirection": true,
+        "ordinaryPathFromFirstPwm": true
+      }
+    },
+    "10:50": {
+      "reference": "2.0.12 FF+PI, S off",
+      "referenceObservation": {
+        "targetMilliRpm": 10000,
+        "profileAccelerationRpmPerSecond": 50,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": 9.999985022420756,
+        "lastGoodMeasuredGmrWheelRpm": 9.999985022420756,
+        "lastGoodOutputCount": 39471,
+        "lastGoodGmrCount": 11779,
+        "lastGoodAppliedPermille": 50,
+        "appliedAt330ms": 50,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "candidateObservation": {
+        "targetMilliRpm": 10000,
+        "profileAccelerationRpmPerSecond": 50,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": 9.999985022420756,
+        "lastGoodMeasuredGmrWheelRpm": 9.999985022420756,
+        "lastGoodOutputCount": 39471,
+        "lastGoodGmrCount": 11779,
+        "lastGoodAppliedPermille": 50,
+        "appliedAt330ms": 50,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "samplesCompared": 330,
+      "fieldsPerSample": 35,
+      "differentSamples": 0,
+      "checks": {
+        "identicalReferenceTrace": true,
+        "faultFree": true,
+        "rightDirection": true,
+        "ordinaryPathFromFirstPwm": true
+      }
+    },
+    "10:100": {
+      "reference": "2.0.12 FF+PI, S off",
+      "referenceObservation": {
+        "targetMilliRpm": 10000,
+        "profileAccelerationRpmPerSecond": 100,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": 9.999985022420756,
+        "lastGoodMeasuredGmrWheelRpm": 9.999985022420756,
+        "lastGoodOutputCount": 39198,
+        "lastGoodGmrCount": 11309,
+        "lastGoodAppliedPermille": 50,
+        "appliedAt330ms": 50,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "candidateObservation": {
+        "targetMilliRpm": 10000,
+        "profileAccelerationRpmPerSecond": 100,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": 9.999985022420756,
+        "lastGoodMeasuredGmrWheelRpm": 9.999985022420756,
+        "lastGoodOutputCount": 39198,
+        "lastGoodGmrCount": 11309,
+        "lastGoodAppliedPermille": 50,
+        "appliedAt330ms": 50,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "samplesCompared": 330,
+      "fieldsPerSample": 35,
+      "differentSamples": 0,
+      "checks": {
+        "identicalReferenceTrace": true,
+        "faultFree": true,
+        "rightDirection": true,
+        "ordinaryPathFromFirstPwm": true
+      }
+    },
+    "15:0": {
+      "reference": "2.0.16, S enabled",
+      "referenceObservation": {
+        "targetMilliRpm": 15000,
+        "profileAccelerationRpmPerSecond": 0,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": 14.999977533631133,
+        "lastGoodMeasuredGmrWheelRpm": 14.999977533631133,
+        "lastGoodOutputCount": 38064,
+        "lastGoodGmrCount": 9353,
+        "lastGoodAppliedPermille": 62,
+        "appliedAt330ms": 62,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ],
+          [
+            310,
+            1,
+            0,
+            0
+          ],
+          [
+            320,
+            2,
+            0,
+            75
+          ],
+          [
+            340,
+            3,
+            1,
+            70
+          ],
+          [
+            355,
+            4,
+            1,
+            62
+          ]
+        ]
+      },
+      "candidateObservation": {
+        "targetMilliRpm": 15000,
+        "profileAccelerationRpmPerSecond": 0,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": 14.999977533631133,
+        "lastGoodMeasuredGmrWheelRpm": 14.999977533631133,
+        "lastGoodOutputCount": 38064,
+        "lastGoodGmrCount": 9353,
+        "lastGoodAppliedPermille": 62,
+        "appliedAt330ms": 62,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ],
+          [
+            310,
+            1,
+            0,
+            0
+          ],
+          [
+            320,
+            2,
+            0,
+            75
+          ],
+          [
+            340,
+            3,
+            1,
+            70
+          ],
+          [
+            355,
+            4,
+            1,
+            62
+          ]
+        ]
+      },
+      "samplesCompared": 330,
+      "fieldsPerSample": 35,
+      "differentSamples": 0,
+      "checks": {
+        "identicalReferenceTrace": true,
+        "faultFree": true,
+        "rightDirection": true,
+        "motionConfirmed": true,
+        "profileZeroMatchesOmitted": true,
+        "sOffMatchesOrdinary212": true
+      }
+    },
+    "15:1": {
+      "reference": "2.0.12 FF+PI, S off",
+      "referenceObservation": {
+        "targetMilliRpm": 15000,
+        "profileAccelerationRpmPerSecond": 1,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": 0.33997743287287263,
+        "lastGoodMeasuredGmrWheelRpm": 0.334993983778737,
+        "lastGoodOutputCount": 40736,
+        "lastGoodGmrCount": 13960,
+        "lastGoodAppliedPermille": 25,
+        "appliedAt330ms": 25,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "candidateObservation": {
+        "targetMilliRpm": 15000,
+        "profileAccelerationRpmPerSecond": 1,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": 0.33997743287287263,
+        "lastGoodMeasuredGmrWheelRpm": 0.334993983778737,
+        "lastGoodOutputCount": 40736,
+        "lastGoodGmrCount": 13960,
+        "lastGoodAppliedPermille": 25,
+        "appliedAt330ms": 25,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "samplesCompared": 330,
+      "fieldsPerSample": 35,
+      "differentSamples": 0,
+      "checks": {
+        "identicalReferenceTrace": true,
+        "faultFree": true,
+        "rightDirection": true,
+        "ordinaryPathFromFirstPwm": true
+      }
+    },
+    "15:10": {
+      "reference": "2.0.12 FF+PI, S off",
+      "referenceObservation": {
+        "targetMilliRpm": 15000,
+        "profileAccelerationRpmPerSecond": 10,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": 3.399978568445699,
+        "lastGoodMeasuredGmrWheelRpm": 3.349980685730765,
+        "lastGoodOutputCount": 40456,
+        "lastGoodGmrCount": 13478,
+        "lastGoodAppliedPermille": 33,
+        "appliedAt330ms": 33,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "candidateObservation": {
+        "targetMilliRpm": 15000,
+        "profileAccelerationRpmPerSecond": 10,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": 3.399978568445699,
+        "lastGoodMeasuredGmrWheelRpm": 3.349980685730765,
+        "lastGoodOutputCount": 40456,
+        "lastGoodGmrCount": 13478,
+        "lastGoodAppliedPermille": 33,
+        "appliedAt330ms": 33,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "samplesCompared": 330,
+      "fieldsPerSample": 35,
+      "differentSamples": 0,
+      "checks": {
+        "identicalReferenceTrace": true,
+        "faultFree": true,
+        "rightDirection": true,
+        "ordinaryPathFromFirstPwm": true
+      }
+    },
+    "15:20": {
+      "reference": "2.0.12 FF+PI, S off",
+      "referenceObservation": {
+        "targetMilliRpm": 15000,
+        "profileAccelerationRpmPerSecond": 20,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": 6.799957136891398,
+        "lastGoodMeasuredGmrWheelRpm": 6.69996137146153,
+        "lastGoodOutputCount": 40145,
+        "lastGoodGmrCount": 12942,
+        "lastGoodAppliedPermille": 42,
+        "appliedAt330ms": 42,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "candidateObservation": {
+        "targetMilliRpm": 15000,
+        "profileAccelerationRpmPerSecond": 20,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": 6.799957136891398,
+        "lastGoodMeasuredGmrWheelRpm": 6.69996137146153,
+        "lastGoodOutputCount": 40145,
+        "lastGoodGmrCount": 12942,
+        "lastGoodAppliedPermille": 42,
+        "appliedAt330ms": 42,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "samplesCompared": 330,
+      "fieldsPerSample": 35,
+      "differentSamples": 0,
+      "checks": {
+        "identicalReferenceTrace": true,
+        "faultFree": true,
+        "rightDirection": true,
+        "ordinaryPathFromFirstPwm": true
+      }
+    },
+    "15:50": {
+      "reference": "2.0.12 FF+PI, S off",
+      "referenceObservation": {
+        "targetMilliRpm": 15000,
+        "profileAccelerationRpmPerSecond": 50,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": 14.999977533631133,
+        "lastGoodMeasuredGmrWheelRpm": 14.999977533631133,
+        "lastGoodOutputCount": 39232,
+        "lastGoodGmrCount": 11367,
+        "lastGoodAppliedPermille": 62,
+        "appliedAt330ms": 62,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "candidateObservation": {
+        "targetMilliRpm": 15000,
+        "profileAccelerationRpmPerSecond": 50,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": 14.999977533631133,
+        "lastGoodMeasuredGmrWheelRpm": 14.999977533631133,
+        "lastGoodOutputCount": 39232,
+        "lastGoodGmrCount": 11367,
+        "lastGoodAppliedPermille": 62,
+        "appliedAt330ms": 62,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "samplesCompared": 330,
+      "fieldsPerSample": 35,
+      "differentSamples": 0,
+      "checks": {
+        "identicalReferenceTrace": true,
+        "faultFree": true,
+        "rightDirection": true,
+        "ordinaryPathFromFirstPwm": true
+      }
+    },
+    "15:100": {
+      "reference": "2.0.12 FF+PI, S off",
+      "referenceObservation": {
+        "targetMilliRpm": 15000,
+        "profileAccelerationRpmPerSecond": 100,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": 14.999977533631133,
+        "lastGoodMeasuredGmrWheelRpm": 14.999977533631133,
+        "lastGoodOutputCount": 38618,
+        "lastGoodGmrCount": 10309,
+        "lastGoodAppliedPermille": 62,
+        "appliedAt330ms": 62,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "candidateObservation": {
+        "targetMilliRpm": 15000,
+        "profileAccelerationRpmPerSecond": 100,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": 14.999977533631133,
+        "lastGoodMeasuredGmrWheelRpm": 14.999977533631133,
+        "lastGoodOutputCount": 38618,
+        "lastGoodGmrCount": 10309,
+        "lastGoodAppliedPermille": 62,
+        "appliedAt330ms": 62,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "samplesCompared": 330,
+      "fieldsPerSample": 35,
+      "differentSamples": 0,
+      "checks": {
+        "identicalReferenceTrace": true,
+        "faultFree": true,
+        "rightDirection": true,
+        "ordinaryPathFromFirstPwm": true
+      }
+    },
+    "60:0": {
+      "reference": "2.0.16, S enabled",
+      "referenceObservation": {
+        "targetMilliRpm": 60000,
+        "profileAccelerationRpmPerSecond": 0,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": 59.99999183041132,
+        "lastGoodMeasuredGmrWheelRpm": 59.99999183041132,
+        "lastGoodOutputCount": 30124,
+        "lastGoodGmrCount": -4335,
+        "lastGoodAppliedPermille": 175,
+        "appliedAt330ms": 175,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ],
+          [
+            310,
+            1,
+            0,
+            0
+          ],
+          [
+            320,
+            2,
+            0,
+            134
+          ],
+          [
+            340,
+            4,
+            1,
+            175
+          ]
+        ]
+      },
+      "candidateObservation": {
+        "targetMilliRpm": 60000,
+        "profileAccelerationRpmPerSecond": 0,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": 59.99999183041132,
+        "lastGoodMeasuredGmrWheelRpm": 59.99999183041132,
+        "lastGoodOutputCount": 30124,
+        "lastGoodGmrCount": -4335,
+        "lastGoodAppliedPermille": 175,
+        "appliedAt330ms": 175,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ],
+          [
+            310,
+            1,
+            0,
+            0
+          ],
+          [
+            320,
+            2,
+            0,
+            134
+          ],
+          [
+            340,
+            4,
+            1,
+            175
+          ]
+        ]
+      },
+      "samplesCompared": 330,
+      "fieldsPerSample": 35,
+      "differentSamples": 0,
+      "checks": {
+        "identicalReferenceTrace": true,
+        "faultFree": true,
+        "rightDirection": true,
+        "motionConfirmed": true,
+        "profileZeroMatchesOmitted": true,
+        "sOffMatchesOrdinary212": true
+      }
+    },
+    "60:1": {
+      "reference": "2.0.12 FF+PI, S off",
+      "referenceObservation": {
+        "targetMilliRpm": 60000,
+        "profileAccelerationRpmPerSecond": 1,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": 0.33997743287287263,
+        "lastGoodMeasuredGmrWheelRpm": 0.334993983778737,
+        "lastGoodOutputCount": 40736,
+        "lastGoodGmrCount": 13960,
+        "lastGoodAppliedPermille": 25,
+        "appliedAt330ms": 25,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "candidateObservation": {
+        "targetMilliRpm": 60000,
+        "profileAccelerationRpmPerSecond": 1,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": 0.33997743287287263,
+        "lastGoodMeasuredGmrWheelRpm": 0.334993983778737,
+        "lastGoodOutputCount": 40736,
+        "lastGoodGmrCount": 13960,
+        "lastGoodAppliedPermille": 25,
+        "appliedAt330ms": 25,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "samplesCompared": 330,
+      "fieldsPerSample": 35,
+      "differentSamples": 0,
+      "checks": {
+        "identicalReferenceTrace": true,
+        "faultFree": true,
+        "rightDirection": true,
+        "ordinaryPathFromFirstPwm": true
+      }
+    },
+    "60:10": {
+      "reference": "2.0.12 FF+PI, S off",
+      "referenceObservation": {
+        "targetMilliRpm": 60000,
+        "profileAccelerationRpmPerSecond": 10,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": 3.399978568445699,
+        "lastGoodMeasuredGmrWheelRpm": 3.349980685730765,
+        "lastGoodOutputCount": 40456,
+        "lastGoodGmrCount": 13478,
+        "lastGoodAppliedPermille": 33,
+        "appliedAt330ms": 33,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "candidateObservation": {
+        "targetMilliRpm": 60000,
+        "profileAccelerationRpmPerSecond": 10,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": 3.399978568445699,
+        "lastGoodMeasuredGmrWheelRpm": 3.349980685730765,
+        "lastGoodOutputCount": 40456,
+        "lastGoodGmrCount": 13478,
+        "lastGoodAppliedPermille": 33,
+        "appliedAt330ms": 33,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "samplesCompared": 330,
+      "fieldsPerSample": 35,
+      "differentSamples": 0,
+      "checks": {
+        "identicalReferenceTrace": true,
+        "faultFree": true,
+        "rightDirection": true,
+        "ordinaryPathFromFirstPwm": true
+      }
+    },
+    "60:20": {
+      "reference": "2.0.12 FF+PI, S off",
+      "referenceObservation": {
+        "targetMilliRpm": 60000,
+        "profileAccelerationRpmPerSecond": 20,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": 6.799957136891398,
+        "lastGoodMeasuredGmrWheelRpm": 6.69996137146153,
+        "lastGoodOutputCount": 40145,
+        "lastGoodGmrCount": 12942,
+        "lastGoodAppliedPermille": 42,
+        "appliedAt330ms": 42,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "candidateObservation": {
+        "targetMilliRpm": 60000,
+        "profileAccelerationRpmPerSecond": 20,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": 6.799957136891398,
+        "lastGoodMeasuredGmrWheelRpm": 6.69996137146153,
+        "lastGoodOutputCount": 40145,
+        "lastGoodGmrCount": 12942,
+        "lastGoodAppliedPermille": 42,
+        "appliedAt330ms": 42,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "samplesCompared": 330,
+      "fieldsPerSample": 35,
+      "differentSamples": 0,
+      "checks": {
+        "identicalReferenceTrace": true,
+        "faultFree": true,
+        "rightDirection": true,
+        "ordinaryPathFromFirstPwm": true
+      }
+    },
+    "60:50": {
+      "reference": "2.0.12 FF+PI, S off",
+      "referenceObservation": {
+        "targetMilliRpm": 60000,
+        "profileAccelerationRpmPerSecond": 50,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": 16.999974538115286,
+        "lastGoodMeasuredGmrWheelRpm": 16.749985124540615,
+        "lastGoodOutputCount": 39213,
+        "lastGoodGmrCount": 11334,
+        "lastGoodAppliedPermille": 67,
+        "appliedAt330ms": 67,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "candidateObservation": {
+        "targetMilliRpm": 60000,
+        "profileAccelerationRpmPerSecond": 50,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": 16.999974538115286,
+        "lastGoodMeasuredGmrWheelRpm": 16.749985124540615,
+        "lastGoodOutputCount": 39213,
+        "lastGoodGmrCount": 11334,
+        "lastGoodAppliedPermille": 67,
+        "appliedAt330ms": 67,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "samplesCompared": 330,
+      "fieldsPerSample": 35,
+      "differentSamples": 0,
+      "checks": {
+        "identicalReferenceTrace": true,
+        "faultFree": true,
+        "rightDirection": true,
+        "ordinaryPathFromFirstPwm": true
+      }
+    },
+    "60:100": {
+      "reference": "2.0.12 FF+PI, S off",
+      "referenceObservation": {
+        "targetMilliRpm": 60000,
+        "profileAccelerationRpmPerSecond": 100,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": 33.99998992417396,
+        "lastGoodMeasuredGmrWheelRpm": 33.49997024908123,
+        "lastGoodOutputCount": 37658,
+        "lastGoodGmrCount": 8654,
+        "lastGoodAppliedPermille": 110,
+        "appliedAt330ms": 110,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "candidateObservation": {
+        "targetMilliRpm": 60000,
+        "profileAccelerationRpmPerSecond": 100,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": 33.99998992417396,
+        "lastGoodMeasuredGmrWheelRpm": 33.49997024908123,
+        "lastGoodOutputCount": 37658,
+        "lastGoodGmrCount": 8654,
+        "lastGoodAppliedPermille": 110,
+        "appliedAt330ms": 110,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "samplesCompared": 330,
+      "fieldsPerSample": 35,
+      "differentSamples": 0,
+      "checks": {
+        "identicalReferenceTrace": true,
+        "faultFree": true,
+        "rightDirection": true,
+        "ordinaryPathFromFirstPwm": true
+      }
+    },
+    "100:0": {
+      "reference": "2.0.16, S enabled",
+      "referenceObservation": {
+        "targetMilliRpm": 100000,
+        "profileAccelerationRpmPerSecond": 0,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": 99.99997276803774,
+        "lastGoodMeasuredGmrWheelRpm": 99.99997276803774,
+        "lastGoodOutputCount": 23419,
+        "lastGoodGmrCount": -15893,
+        "lastGoodAppliedPermille": 276,
+        "appliedAt330ms": 276,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ],
+          [
+            310,
+            1,
+            0,
+            0
+          ],
+          [
+            320,
+            2,
+            0,
+            134
+          ],
+          [
+            340,
+            4,
+            1,
+            265
+          ]
+        ]
+      },
+      "candidateObservation": {
+        "targetMilliRpm": 100000,
+        "profileAccelerationRpmPerSecond": 0,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": 99.99997276803774,
+        "lastGoodMeasuredGmrWheelRpm": 99.99997276803774,
+        "lastGoodOutputCount": 23419,
+        "lastGoodGmrCount": -15893,
+        "lastGoodAppliedPermille": 276,
+        "appliedAt330ms": 276,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ],
+          [
+            310,
+            1,
+            0,
+            0
+          ],
+          [
+            320,
+            2,
+            0,
+            134
+          ],
+          [
+            340,
+            4,
+            1,
+            265
+          ]
+        ]
+      },
+      "samplesCompared": 330,
+      "fieldsPerSample": 35,
+      "differentSamples": 0,
+      "checks": {
+        "identicalReferenceTrace": true,
+        "faultFree": true,
+        "rightDirection": true,
+        "motionConfirmed": true,
+        "profileZeroMatchesOmitted": true,
+        "sOffMatchesOrdinary212": true
+      }
+    },
+    "100:1": {
+      "reference": "2.0.12 FF+PI, S off",
+      "referenceObservation": {
+        "targetMilliRpm": 100000,
+        "profileAccelerationRpmPerSecond": 1,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": 0.33997743287287263,
+        "lastGoodMeasuredGmrWheelRpm": 0.334993983778737,
+        "lastGoodOutputCount": 40736,
+        "lastGoodGmrCount": 13960,
+        "lastGoodAppliedPermille": 25,
+        "appliedAt330ms": 25,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "candidateObservation": {
+        "targetMilliRpm": 100000,
+        "profileAccelerationRpmPerSecond": 1,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": 0.33997743287287263,
+        "lastGoodMeasuredGmrWheelRpm": 0.334993983778737,
+        "lastGoodOutputCount": 40736,
+        "lastGoodGmrCount": 13960,
+        "lastGoodAppliedPermille": 25,
+        "appliedAt330ms": 25,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "samplesCompared": 330,
+      "fieldsPerSample": 35,
+      "differentSamples": 0,
+      "checks": {
+        "identicalReferenceTrace": true,
+        "faultFree": true,
+        "rightDirection": true,
+        "ordinaryPathFromFirstPwm": true
+      }
+    },
+    "100:10": {
+      "reference": "2.0.12 FF+PI, S off",
+      "referenceObservation": {
+        "targetMilliRpm": 100000,
+        "profileAccelerationRpmPerSecond": 10,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": 3.399978568445699,
+        "lastGoodMeasuredGmrWheelRpm": 3.349980685730765,
+        "lastGoodOutputCount": 40456,
+        "lastGoodGmrCount": 13478,
+        "lastGoodAppliedPermille": 33,
+        "appliedAt330ms": 33,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "candidateObservation": {
+        "targetMilliRpm": 100000,
+        "profileAccelerationRpmPerSecond": 10,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": 3.399978568445699,
+        "lastGoodMeasuredGmrWheelRpm": 3.349980685730765,
+        "lastGoodOutputCount": 40456,
+        "lastGoodGmrCount": 13478,
+        "lastGoodAppliedPermille": 33,
+        "appliedAt330ms": 33,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "samplesCompared": 330,
+      "fieldsPerSample": 35,
+      "differentSamples": 0,
+      "checks": {
+        "identicalReferenceTrace": true,
+        "faultFree": true,
+        "rightDirection": true,
+        "ordinaryPathFromFirstPwm": true
+      }
+    },
+    "100:20": {
+      "reference": "2.0.12 FF+PI, S off",
+      "referenceObservation": {
+        "targetMilliRpm": 100000,
+        "profileAccelerationRpmPerSecond": 20,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": 6.799957136891398,
+        "lastGoodMeasuredGmrWheelRpm": 6.69996137146153,
+        "lastGoodOutputCount": 40145,
+        "lastGoodGmrCount": 12942,
+        "lastGoodAppliedPermille": 42,
+        "appliedAt330ms": 42,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "candidateObservation": {
+        "targetMilliRpm": 100000,
+        "profileAccelerationRpmPerSecond": 20,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": 6.799957136891398,
+        "lastGoodMeasuredGmrWheelRpm": 6.69996137146153,
+        "lastGoodOutputCount": 40145,
+        "lastGoodGmrCount": 12942,
+        "lastGoodAppliedPermille": 42,
+        "appliedAt330ms": 42,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "samplesCompared": 330,
+      "fieldsPerSample": 35,
+      "differentSamples": 0,
+      "checks": {
+        "identicalReferenceTrace": true,
+        "faultFree": true,
+        "rightDirection": true,
+        "ordinaryPathFromFirstPwm": true
+      }
+    },
+    "100:50": {
+      "reference": "2.0.12 FF+PI, S off",
+      "referenceObservation": {
+        "targetMilliRpm": 100000,
+        "profileAccelerationRpmPerSecond": 50,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": 16.999974538115286,
+        "lastGoodMeasuredGmrWheelRpm": 16.749985124540615,
+        "lastGoodOutputCount": 39213,
+        "lastGoodGmrCount": 11334,
+        "lastGoodAppliedPermille": 67,
+        "appliedAt330ms": 67,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "candidateObservation": {
+        "targetMilliRpm": 100000,
+        "profileAccelerationRpmPerSecond": 50,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": 16.999974538115286,
+        "lastGoodMeasuredGmrWheelRpm": 16.749985124540615,
+        "lastGoodOutputCount": 39213,
+        "lastGoodGmrCount": 11334,
+        "lastGoodAppliedPermille": 67,
+        "appliedAt330ms": 67,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "samplesCompared": 330,
+      "fieldsPerSample": 35,
+      "differentSamples": 0,
+      "checks": {
+        "identicalReferenceTrace": true,
+        "faultFree": true,
+        "rightDirection": true,
+        "ordinaryPathFromFirstPwm": true
+      }
+    },
+    "100:100": {
+      "reference": "2.0.12 FF+PI, S off",
+      "referenceObservation": {
+        "targetMilliRpm": 100000,
+        "profileAccelerationRpmPerSecond": 100,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": 33.99998992417396,
+        "lastGoodMeasuredGmrWheelRpm": 33.49997024908123,
+        "lastGoodOutputCount": 37658,
+        "lastGoodGmrCount": 8654,
+        "lastGoodAppliedPermille": 110,
+        "appliedAt330ms": 110,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "candidateObservation": {
+        "targetMilliRpm": 100000,
+        "profileAccelerationRpmPerSecond": 100,
+        "fault": 0,
+        "firstFaultFromAppliedMs": null,
+        "lastGoodFromAppliedMs": 330,
+        "lastGoodReferenceWheelRpm": 33.99998992417396,
+        "lastGoodMeasuredGmrWheelRpm": 33.49997024908123,
+        "lastGoodOutputCount": 37658,
+        "lastGoodGmrCount": 8654,
+        "lastGoodAppliedPermille": 110,
+        "appliedAt330ms": 110,
+        "phases": [
+          [
+            302,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "samplesCompared": 330,
+      "fieldsPerSample": 35,
+      "differentSamples": 0,
+      "checks": {
+        "identicalReferenceTrace": true,
+        "faultFree": true,
+        "rightDirection": true,
+        "ordinaryPathFromFirstPwm": true
+      }
+    }
+  },
+  "failedChecks": []
+}

@@ -1,0 +1,104 @@
+{
+  "id": "paired-60-forward",
+  "node": 1,
+  "direction": 1,
+  "condition": "B",
+  "platforms": [
+    {
+      "targetRpm": 60,
+      "durationMs": 7000
+    }
+  ],
+  "highSpeedGuard": {
+    "limits": {
+      "60": {
+        "wheelMilliRpm": 72000,
+        "motorMilliRpm": 2033810
+      }
+    }
+  },
+  "runControls": {
+    "2": 0,
+    "6": 75,
+    "7": 70,
+    "8": 0
+  },
+  "restoreControls": {
+    "2": 1,
+    "6": 0,
+    "7": 0,
+    "8": 0
+  },
+  "flashSequence": 11,
+  "pairedCounts": true,
+  "firmware": "2.0.13-dev-pcb1.4",
+  "sourceCommit": "f012aefdc67adc8dbbdcc659cd0cd68a60c65033",
+  "binarySha256": "526b21b3d01b0142190a7b9df3b31a9648a6d6b0a610d13e35cf6c8e312064b9",
+  "targets": [
+    {
+      "sequence": 1,
+      "revPerMin": 60,
+      "sendHostMs": 1796968203027.8564,
+      "txAckHostMs": 1796968203048.8687
+    }
+  ],
+  "status": "complete",
+  "busVoltageV": null,
+  "startedAt": "2026-12-11T05:49:52.465175+00:00",
+  "verifiedStateProtocol": true,
+  "configurationAtEntry": {
+    "2": 1,
+    "6": 0,
+    "7": 0,
+    "8": 0
+  },
+  "configurationBeforeDrive": {
+    "2": 0,
+    "6": 75,
+    "7": 70,
+    "8": 0
+  },
+  "initialMtCount": 84921,
+  "startAckHostMs": 1796968203086.8938,
+  "pingCount": 80,
+  "highSpeedGuardTrip": null,
+  "returnGuardAppliedUs": null,
+  "wheelSamples": 821,
+  "wheelCaptureDropped": 0,
+  "configurationAfterDrive": {
+    "2": 0,
+    "6": 75,
+    "7": 70,
+    "8": 0
+  },
+  "timing": [
+    {
+      "index": 24,
+      "sequence": 1,
+      "kind": 1,
+      "result": 0,
+      "sofUs": 588586888,
+      "acceptUs": 588587014
+    },
+    {
+      "index": 25,
+      "sequence": 0,
+      "kind": 2,
+      "result": 2,
+      "sofUs": 595649411,
+      "acceptUs": 595649544,
+      "pwmUs": 595649579
+    }
+  ],
+  "stateSamples": 365,
+  "stateLost": 0,
+  "stateUnmatchedWheel": 0,
+  "configurationRestored": {
+    "2": 1,
+    "6": 0,
+    "7": 0,
+    "8": 0
+  },
+  "restoredMtTrim": 1,
+  "endedAt": "2026-12-11T05:51:25.599546+00:00"
+}

@@ -1,0 +1,521 @@
+{
+  "productElfSha256": "f275c5fb21a68ace2b397b8d336c8349b986964221fabc64817b39e51120744d",
+  "referenceElfSha256": "064fc92333facfc7cadf59db7ff0bb03bee0ff6d27f686efa8545bf996559b26",
+  "method": "Prescribed measured encoder inputs, timing and speeds. Differences compare PWM decisions, without predicting the alternate mechanical response.",
+  "cases": {
+    "startup-001": {
+      "sourceSha256": "76b39ab8aee197b40825e71f56c923e28c684f26ca98b1c0c6d108bc318fc55c",
+      "verifiedRows": 100,
+      "different": [],
+      "taper": [
+        {
+          "ms": 64.502,
+          "gmrRpm": 7.008806205884873,
+          "mtRpm": 7.0488556613088695,
+          "fastEligible": false,
+          "pwmDropPermille": 5,
+          "limitPermille": 5,
+          "applied": 75,
+          "ordinaryPiMagnitude": 53
+        },
+        {
+          "ms": 69.319,
+          "gmrRpm": 8.738492405898961,
+          "mtRpm": 8.267856806893437,
+          "fastEligible": false,
+          "pwmDropPermille": 4,
+          "limitPermille": 4,
+          "applied": 71,
+          "ordinaryPiMagnitude": 52
+        },
+        {
+          "ms": 74.32,
+          "gmrRpm": 10.355989249444374,
+          "mtRpm": 9.980246071482147,
+          "fastEligible": false,
+          "pwmDropPermille": 5,
+          "limitPermille": 5,
+          "applied": 66,
+          "ordinaryPiMagnitude": 51
+        },
+        {
+          "ms": 79.388,
+          "gmrRpm": 11.432945432535014,
+          "mtRpm": 11.315762833291801,
+          "fastEligible": false,
+          "pwmDropPermille": 5,
+          "limitPermille": 5,
+          "applied": 61,
+          "ordinaryPiMagnitude": 50
+        },
+        {
+          "ms": 84.495,
+          "gmrRpm": 11.578043864596284,
+          "mtRpm": 12.086773953593038,
+          "fastEligible": false,
+          "pwmDropPermille": 5,
+          "limitPermille": 5,
+          "applied": 56,
+          "ordinaryPiMagnitude": 49
+        },
+        {
+          "ms": 89.32,
+          "gmrRpm": 11.31023001445127,
+          "mtRpm": 11.992808562696865,
+          "fastEligible": false,
+          "pwmDropPermille": 4,
+          "limitPermille": 4,
+          "applied": 52,
+          "ordinaryPiMagnitude": 49
+        },
+        {
+          "ms": 94.321,
+          "gmrRpm": 11.203470526073545,
+          "mtRpm": 11.626034662158784,
+          "fastEligible": false,
+          "pwmDropPermille": 3,
+          "limitPermille": 5,
+          "applied": 49,
+          "ordinaryPiMagnitude": 49
+        }
+      ]
+    },
+    "startup-002": {
+      "sourceSha256": "c7363c7d953d137277fca0d665f006b9956da7bb993984f4acfd39b546d489b4",
+      "verifiedRows": 100,
+      "different": [],
+      "taper": [
+        {
+          "ms": 49.32,
+          "gmrRpm": 3.4098012345007422,
+          "mtRpm": 3.214955054805859,
+          "fastEligible": false,
+          "pwmDropPermille": 5,
+          "limitPermille": 5,
+          "applied": 70,
+          "ordinaryPiMagnitude": 55
+        },
+        {
+          "ms": 54.5,
+          "gmrRpm": 3.558033771354218,
+          "mtRpm": 3.296063240662033,
+          "fastEligible": false,
+          "pwmDropPermille": 5,
+          "limitPermille": 5,
+          "applied": 65,
+          "ordinaryPiMagnitude": 55
+        },
+        {
+          "ms": 59.387,
+          "gmrRpm": 4.035575028630499,
+          "mtRpm": 3.7534744356532173,
+          "fastEligible": false,
+          "pwmDropPermille": 4,
+          "limitPermille": 4,
+          "applied": 61,
+          "ordinaryPiMagnitude": 55
+        },
+        {
+          "ms": 64.493,
+          "gmrRpm": 4.78992090357906,
+          "mtRpm": 4.809728821802052,
+          "fastEligible": false,
+          "pwmDropPermille": 5,
+          "limitPermille": 5,
+          "applied": 56,
+          "ordinaryPiMagnitude": 55
+        }
+      ]
+    },
+    "startup-003": {
+      "sourceSha256": "b10b902396a63007c3b763af15eca4ddffcf8ce0acebeccfb7ac8db21535b0d0",
+      "verifiedRows": 100,
+      "different": [
+        {
+          "timeMs": 64.386,
+          "oldApplied": 71,
+          "actualApplied": 68
+        },
+        {
+          "timeMs": 74.39,
+          "oldApplied": 68,
+          "actualApplied": 67
+        },
+        {
+          "timeMs": 89.495,
+          "oldApplied": 66,
+          "actualApplied": 65
+        },
+        {
+          "timeMs": 94.389,
+          "oldApplied": 66,
+          "actualApplied": 65
+        },
+        {
+          "timeMs": 99.499,
+          "oldApplied": 66,
+          "actualApplied": 65
+        },
+        {
+          "timeMs": 104.318,
+          "oldApplied": 66,
+          "actualApplied": 65
+        },
+        {
+          "timeMs": 109.503,
+          "oldApplied": 66,
+          "actualApplied": 65
+        },
+        {
+          "timeMs": 114.388,
+          "oldApplied": 66,
+          "actualApplied": 65
+        },
+        {
+          "timeMs": 119.497,
+          "oldApplied": 66,
+          "actualApplied": 65
+        },
+        {
+          "timeMs": 129.5,
+          "oldApplied": 66,
+          "actualApplied": 65
+        },
+        {
+          "timeMs": 134.39,
+          "oldApplied": 66,
+          "actualApplied": 65
+        },
+        {
+          "timeMs": 144.393,
+          "oldApplied": 66,
+          "actualApplied": 65
+        },
+        {
+          "timeMs": 154.391,
+          "oldApplied": 65,
+          "actualApplied": 64
+        },
+        {
+          "timeMs": 159.496,
+          "oldApplied": 65,
+          "actualApplied": 64
+        },
+        {
+          "timeMs": 169.498,
+          "oldApplied": 65,
+          "actualApplied": 64
+        },
+        {
+          "timeMs": 174.393,
+          "oldApplied": 65,
+          "actualApplied": 64
+        },
+        {
+          "timeMs": 179.499,
+          "oldApplied": 65,
+          "actualApplied": 64
+        },
+        {
+          "timeMs": 194.39,
+          "oldApplied": 66,
+          "actualApplied": 65
+        },
+        {
+          "timeMs": 199.495,
+          "oldApplied": 66,
+          "actualApplied": 65
+        },
+        {
+          "timeMs": 204.39,
+          "oldApplied": 66,
+          "actualApplied": 65
+        },
+        {
+          "timeMs": 209.496,
+          "oldApplied": 66,
+          "actualApplied": 65
+        },
+        {
+          "timeMs": 219.498,
+          "oldApplied": 66,
+          "actualApplied": 65
+        },
+        {
+          "timeMs": 224.392,
+          "oldApplied": 66,
+          "actualApplied": 65
+        },
+        {
+          "timeMs": 229.497,
+          "oldApplied": 66,
+          "actualApplied": 65
+        },
+        {
+          "timeMs": 234.388,
+          "oldApplied": 66,
+          "actualApplied": 65
+        },
+        {
+          "timeMs": 239.498,
+          "oldApplied": 66,
+          "actualApplied": 65
+        },
+        {
+          "timeMs": 244.388,
+          "oldApplied": 66,
+          "actualApplied": 65
+        },
+        {
+          "timeMs": 249.497,
+          "oldApplied": 66,
+          "actualApplied": 65
+        },
+        {
+          "timeMs": 254.389,
+          "oldApplied": 66,
+          "actualApplied": 65
+        },
+        {
+          "timeMs": 259.5,
+          "oldApplied": 66,
+          "actualApplied": 65
+        },
+        {
+          "timeMs": 269.498,
+          "oldApplied": 67,
+          "actualApplied": 66
+        },
+        {
+          "timeMs": 274.388,
+          "oldApplied": 67,
+          "actualApplied": 66
+        },
+        {
+          "timeMs": 279.503,
+          "oldApplied": 67,
+          "actualApplied": 66
+        },
+        {
+          "timeMs": 284.388,
+          "oldApplied": 67,
+          "actualApplied": 66
+        },
+        {
+          "timeMs": 289.498,
+          "oldApplied": 67,
+          "actualApplied": 66
+        },
+        {
+          "timeMs": 294.391,
+          "oldApplied": 67,
+          "actualApplied": 66
+        },
+        {
+          "timeMs": 299.489,
+          "oldApplied": 67,
+          "actualApplied": 66
+        },
+        {
+          "timeMs": 309.498,
+          "oldApplied": 66,
+          "actualApplied": 65
+        },
+        {
+          "timeMs": 314.393,
+          "oldApplied": 66,
+          "actualApplied": 65
+        },
+        {
+          "timeMs": 319.501,
+          "oldApplied": 66,
+          "actualApplied": 65
+        },
+        {
+          "timeMs": 329.499,
+          "oldApplied": 66,
+          "actualApplied": 65
+        },
+        {
+          "timeMs": 334.39,
+          "oldApplied": 66,
+          "actualApplied": 65
+        },
+        {
+          "timeMs": 339.495,
+          "oldApplied": 66,
+          "actualApplied": 65
+        },
+        {
+          "timeMs": 349.499,
+          "oldApplied": 67,
+          "actualApplied": 66
+        },
+        {
+          "timeMs": 354.389,
+          "oldApplied": 67,
+          "actualApplied": 66
+        },
+        {
+          "timeMs": 359.499,
+          "oldApplied": 67,
+          "actualApplied": 66
+        },
+        {
+          "timeMs": 364.38,
+          "oldApplied": 67,
+          "actualApplied": 66
+        },
+        {
+          "timeMs": 369.503,
+          "oldApplied": 67,
+          "actualApplied": 66
+        },
+        {
+          "timeMs": 374.392,
+          "oldApplied": 67,
+          "actualApplied": 66
+        },
+        {
+          "timeMs": 379.499,
+          "oldApplied": 66,
+          "actualApplied": 65
+        },
+        {
+          "timeMs": 384.389,
+          "oldApplied": 66,
+          "actualApplied": 65
+        },
+        {
+          "timeMs": 389.501,
+          "oldApplied": 66,
+          "actualApplied": 65
+        },
+        {
+          "timeMs": 404.391,
+          "oldApplied": 66,
+          "actualApplied": 65
+        },
+        {
+          "timeMs": 414.394,
+          "oldApplied": 67,
+          "actualApplied": 66
+        },
+        {
+          "timeMs": 419.499,
+          "oldApplied": 67,
+          "actualApplied": 66
+        },
+        {
+          "timeMs": 424.389,
+          "oldApplied": 67,
+          "actualApplied": 66
+        },
+        {
+          "timeMs": 429.503,
+          "oldApplied": 67,
+          "actualApplied": 66
+        },
+        {
+          "timeMs": 434.388,
+          "oldApplied": 67,
+          "actualApplied": 66
+        },
+        {
+          "timeMs": 439.502,
+          "oldApplied": 67,
+          "actualApplied": 66
+        },
+        {
+          "timeMs": 444.39,
+          "oldApplied": 67,
+          "actualApplied": 66
+        },
+        {
+          "timeMs": 454.389,
+          "oldApplied": 66,
+          "actualApplied": 65
+        },
+        {
+          "timeMs": 459.501,
+          "oldApplied": 66,
+          "actualApplied": 65
+        },
+        {
+          "timeMs": 464.394,
+          "oldApplied": 66,
+          "actualApplied": 65
+        },
+        {
+          "timeMs": 469.5,
+          "oldApplied": 66,
+          "actualApplied": 65
+        },
+        {
+          "timeMs": 474.391,
+          "oldApplied": 66,
+          "actualApplied": 65
+        },
+        {
+          "timeMs": 479.5,
+          "oldApplied": 66,
+          "actualApplied": 65
+        },
+        {
+          "timeMs": 484.393,
+          "oldApplied": 66,
+          "actualApplied": 65
+        }
+      ],
+      "taper": [
+        {
+          "ms": 64.386,
+          "gmrRpm": 9.314804852418346,
+          "mtRpm": 8.668470389819106,
+          "fastEligible": true,
+          "pwmDropPermille": 7,
+          "limitPermille": 9,
+          "applied": 68,
+          "ordinaryPiMagnitude": 68
+        }
+      ]
+    },
+    "startup-004": {
+      "sourceSha256": "f6696a3e643d2c39c8431631dff6d09e62aeecc609e74bd93e7bb6ab2ac8e436",
+      "verifiedRows": 100,
+      "different": [],
+      "taper": [
+        {
+          "ms": 54.316,
+          "gmrRpm": 5.363066814364217,
+          "mtRpm": 5.58443757499625,
+          "fastEligible": false,
+          "pwmDropPermille": 4,
+          "limitPermille": 4,
+          "applied": -66,
+          "ordinaryPiMagnitude": 56
+        },
+        {
+          "ms": 59.321,
+          "gmrRpm": 6.697059780673984,
+          "mtRpm": 7.112506226983807,
+          "fastEligible": false,
+          "pwmDropPermille": 5,
+          "limitPermille": 5,
+          "applied": -61,
+          "ordinaryPiMagnitude": 56
+        },
+        {
+          "ms": 64.388,
+          "gmrRpm": 8.283962920415544,
+          "mtRpm": 9.33837890625,
+          "fastEligible": false,
+          "pwmDropPermille": 5,
+          "limitPermille": 5,
+          "applied": -56,
+          "ordinaryPiMagnitude": 55
+        }
+      ]
+    }
+  }
+}

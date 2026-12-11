@@ -1,0 +1,158 @@
+{
+  "trial": "startup-006",
+  "path": "startup-006",
+  "targetRpm": 15,
+  "nominalAngleDeg": 90.626220703125,
+  "initialAngleDeg": 90.76904296875,
+  "gmrPreDrivePhaseCount": 1333,
+  "busVoltageV": null,
+  "armedSignedPwmPermille": 75,
+  "startupPathObserved": "signedStartupAssist",
+  "firstAppliedPwmPermille": 75,
+  "holdPwmPermille": [
+    75,
+    80,
+    85,
+    90
+  ],
+  "phaseStartsMs": {
+    "waitingForPwm": -5.838,
+    "holding": 4.191,
+    "withdrawing": 104.386,
+    "handoff": 134.314
+  },
+  "exitReasons": [
+    1
+  ],
+  "handoff": {
+    "msFromApplied": 134.314,
+    "previousPhase": 3,
+    "exitReason": 1,
+    "pwmBeforePermille": 65,
+    "pwmAfterPermille": 65,
+    "pwmDeltaPermille": 0,
+    "piIntegralBeforePermille": 0.0,
+    "piIntegralAfterPermille": 0.0
+  },
+  "firstCorroboratedAdvanceMs": 24.006,
+  "firstBelowPointEightAfterMotionMs": null,
+  "firstStopAfterMovement": null,
+  "pwmToSustainedMs": 29.18,
+  "signedPeak2sRpm": 15.86,
+  "peakAbs2sRpm": 15.86,
+  "overshoot2sRpm": 0.8599999999999994,
+  "overshoot2sPct": 5.73333333333333,
+  "iae2sRpmSeconds": 2.6674553461514936,
+  "settleWithin1RpmFor500Ms": 454.073,
+  "lateMeanRpm": 14.897732336592552,
+  "lateStdRpm": 0.4138089995922684,
+  "stopToZeroPwmMs": 0.034,
+  "screeningLimits": {
+    "sustainedBy300Ms": true,
+    "peakWithinTargetPlus2Rpm": true,
+    "noPauseAfterFirstMotion": true,
+    "noRestartAfterPause": true,
+    "initialPwmAtLeastFloor": true,
+    "confirmedSupervisedHandoff": true,
+    "continuousAppliedPwmAtHandoff": true,
+    "dualAxisMotionFor300MsAfterHandoff": true,
+    "confirmationAndTaperTiming": true
+  },
+  "screenPassed": true,
+  "signedSPhaseAvailable": true,
+  "observedSupervision": {
+    "failed": false,
+    "activeSamples": 28,
+    "maxBoostSteps": 3,
+    "recovered": false,
+    "maximumProgressMs": 65,
+    "resetReasonSamples": {
+      "1": 4,
+      "5": 4
+    },
+    "appliedPwmDuringManagementPermille": [
+      0,
+      65,
+      68,
+      72,
+      75,
+      77,
+      80,
+      81,
+      85,
+      86,
+      90
+    ],
+    "maxAbsIntegralDuringManagementPermille": 0.0,
+    "signedStartupAnticipated": true,
+    "anticipatedBoosts": [
+      {
+        "msFromApplied": 39.18,
+        "sampleUs": 471049207,
+        "totalSteps": 1,
+        "appliedPwmPermille": 80,
+        "requestedPwmPermille": 80
+      },
+      {
+        "msFromApplied": 54.072,
+        "sampleUs": 471064099,
+        "totalSteps": 2,
+        "appliedPwmPermille": 85,
+        "requestedPwmPermille": 85
+      }
+    ],
+    "boostEvents": [
+      {
+        "step": 1,
+        "reason": "halfWindowSlowdown",
+        "reset": 0,
+        "controlUs": 471049521,
+        "msFromApplied": 39.494,
+        "msSincePriorBoostOrPwm": 39.494,
+        "msSinceDualAdvance": 0.314,
+        "requestedPwmPermille": 80,
+        "appliedPwmPermille": 80
+      },
+      {
+        "step": 2,
+        "reason": "halfWindowSlowdown",
+        "reset": 0,
+        "controlUs": 471064439,
+        "msFromApplied": 54.412,
+        "msSincePriorBoostOrPwm": 14.918,
+        "msSinceDualAdvance": 0.34,
+        "requestedPwmPermille": 85,
+        "appliedPwmPermille": 85
+      },
+      {
+        "step": 3,
+        "reason": "bothAxesLostAfterProgress",
+        "reset": 5,
+        "controlUs": 471079543,
+        "msFromApplied": 69.516,
+        "msSincePriorBoostOrPwm": 15.104,
+        "msSinceDualAdvance": 10.511,
+        "requestedPwmPermille": 90,
+        "appliedPwmPermille": 90
+      }
+    ],
+    "firstQualifiedWindow": null,
+    "taper": {
+      "firstConfirmationMs": 104.386,
+      "confirmedBefore240Ms": true,
+      "taperRowsAfter240Ms": 0,
+      "extensionOnlyWhileAdvancing": true
+    }
+  },
+  "postHandoff": {
+    "verified": true,
+    "observationMs": 300.075,
+    "rawSamples": 61,
+    "longestProgressWindowMs": 95.11,
+    "minGmrAdvanceCounts": 1077,
+    "minMtAdvanceCounts": 617,
+    "gmrAdvanceCounts": 3804,
+    "mtAdvanceCounts": 2197
+  },
+  "peakMarginRpm": 1.1400000000000006
+}

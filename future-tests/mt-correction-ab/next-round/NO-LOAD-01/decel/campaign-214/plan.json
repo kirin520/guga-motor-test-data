@@ -1,0 +1,212 @@
+{
+  "schema": "guga.motor_node.no_load_decel.v1",
+  "node": 1,
+  "firmware": "2.0.14-dev-pcb1.4",
+  "sourceCommit": "749527a916423197dd9f33a0de5e132beb60e016",
+  "binarySha256": "79f3a25b0f8cc11405440e687f02919d49d069d24c15badd627397290595bb9c",
+  "flashSequence": 11,
+  "controls": {
+    "2": 0,
+    "6": 75,
+    "7": 70,
+    "8": 0
+  },
+  "restore": {
+    "2": 1,
+    "6": 0,
+    "7": 0,
+    "8": 0
+  },
+  "startup": {
+    "forwardFloorPermille": 75,
+    "reverseFloorPermille": 70,
+    "boostStepPermille": 5,
+    "minBoostIntervalMs": 40,
+    "axisAssistanceLimitPermille": 90,
+    "totalLimitMs": 240,
+    "maxRecoveries": 1,
+    "supervisedTargetMagnitudeRpm": [
+      10,
+      100
+    ],
+    "boundedBoostTargetMagnitudeRpm": [
+      10,
+      15
+    ],
+    "maxPwmWaitMs": 30,
+    "weakProgressMs": 10,
+    "taperPermillePerMs": 1,
+    "progressWindowSamples": 5,
+    "maxSampleIntervalMs": 10,
+    "minBothAxesRpm": 1.2,
+    "forwardAdvanceMs": 40,
+    "reverseAdvanceMs": 100,
+    "minMtAdvanceCounts": 46,
+    "minGmrFractionOfTarget": 0.3,
+    "earlyReleaseGmrFraction": 0.6,
+    "earlyReleaseMtFraction": 0.5,
+    "integralReleaseGmrFraction": 0.8,
+    "integralReleaseMtFraction": 0.7,
+    "integralReleaseNeedsUnconstrainedRampComplete": true,
+    "successPhase": 4,
+    "successReason": 1,
+    "forwardMaxBoostSteps": 2,
+    "reverseMaxBoostSteps": 3,
+    "forwardMaxFloorPermille": 85,
+    "reverseMaxFloorPermille": 85
+  },
+  "gates": {
+    "steadyWindowUs": 10000000,
+    "stableBandRpm": 1,
+    "maxOutsidePercent": 5,
+    "maxMeanAbsErrorRpm": {
+      "10": 0.1,
+      "60": 0.1,
+      "100": 0.2
+    },
+    "maxStdRpm": {
+      "10": 0.45,
+      "60": 0.5,
+      "100": 0.6
+    },
+    "maxDownUndershootRpm": {
+      "10": 1.5,
+      "60": 4.0
+    },
+    "maxT90Ms": {
+      "10": 200,
+      "60": 250
+    },
+    "maxSettleWindowStartMs": 2000,
+    "settleWindowMs": 500,
+    "maxRelativeDeterioration": 0.1
+  },
+  "trials": [
+    {
+      "id": "decel-001",
+      "pair": 1,
+      "profile": "high",
+      "arm": "N0",
+      "decelRpmPerSecond": 0,
+      "condition": "B",
+      "trace_event": "down",
+      "direction": -1,
+      "platforms": [
+        {
+          "targetRpm": -60,
+          "durationMs": 12000
+        },
+        {
+          "targetRpm": -100,
+          "durationMs": 13000
+        },
+        {
+          "targetRpm": -60,
+          "durationMs": 13000
+        }
+      ]
+    },
+    {
+      "id": "decel-002",
+      "pair": 1,
+      "profile": "high",
+      "arm": "N1-400",
+      "decelRpmPerSecond": 400,
+      "condition": "B",
+      "trace_event": "down",
+      "direction": -1,
+      "platforms": [
+        {
+          "targetRpm": -60,
+          "durationMs": 12000
+        },
+        {
+          "targetRpm": -100,
+          "durationMs": 13000
+        },
+        {
+          "targetRpm": -60,
+          "durationMs": 13000
+        }
+      ]
+    },
+    {
+      "id": "decel-003",
+      "pair": 2,
+      "profile": "high",
+      "arm": "N1-200",
+      "decelRpmPerSecond": 200,
+      "condition": "B",
+      "trace_event": "down",
+      "direction": -1,
+      "platforms": [
+        {
+          "targetRpm": -60,
+          "durationMs": 12000
+        },
+        {
+          "targetRpm": -100,
+          "durationMs": 13000
+        },
+        {
+          "targetRpm": -60,
+          "durationMs": 13000
+        }
+      ]
+    },
+    {
+      "id": "decel-004",
+      "pair": 2,
+      "profile": "high",
+      "arm": "N0",
+      "decelRpmPerSecond": 0,
+      "condition": "B",
+      "trace_event": "down",
+      "direction": -1,
+      "platforms": [
+        {
+          "targetRpm": -60,
+          "durationMs": 12000
+        },
+        {
+          "targetRpm": -100,
+          "durationMs": 13000
+        },
+        {
+          "targetRpm": -60,
+          "durationMs": 13000
+        }
+      ]
+    }
+  ],
+  "method": {
+    "timing": "Node target acceptance to response, independent of ramp completion.",
+    "platform": "Final 10 seconds per platform. Hold the last driven sample to the next event boundary.",
+    "profile": "ARM, echoed OP_PROFILE, signed target, START. Acceleration word is zero.",
+    "diagnostics": "Independent 36-row startup trace and full-rate 142-row deceleration capture."
+  },
+  "highSpeedGuard": {
+    "gearRatio": 28.24735,
+    "nodeOutputTargetCapMilliRpm": 100000,
+    "installedAxisCapMilliRpm": 100000,
+    "effectiveAxisCapMilliRpm": 100000,
+    "nodeMotorTargetCapAsWheelMilliRpm": 113284.94939824851,
+    "nodeMotorProtectionMilliRpm": 3600000,
+    "initialStableBandMilliRpm": 2000,
+    "limits": {
+      "60": {
+        "wheelMilliRpm": 72000,
+        "motorMilliRpm": 2033810
+      },
+      "80": {
+        "wheelMilliRpm": 90000,
+        "motorMilliRpm": 2600000
+      },
+      "100": {
+        "wheelMilliRpm": 110000,
+        "motorMilliRpm": 3200000
+      }
+    }
+  },
+  "highSpeedGuardSha256": "3e0b1595167eae8331eee6176feadf138fbf14ce63759e5327b51bd847efc422"
+}

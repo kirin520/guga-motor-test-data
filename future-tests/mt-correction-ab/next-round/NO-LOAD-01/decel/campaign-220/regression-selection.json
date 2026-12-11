@@ -1,0 +1,176 @@
+{
+  "weight": 750,
+  "trials": [
+    {
+      "id": "decel-003",
+      "pair": 2,
+      "profile": "high",
+      "arm": "N0",
+      "decelRpmPerSecond": 0,
+      "condition": "B",
+      "trace_event": "down",
+      "direction": 1,
+      "platforms": [
+        {
+          "targetRpm": 60,
+          "durationMs": 12000
+        },
+        {
+          "targetRpm": 100,
+          "durationMs": 13000
+        },
+        {
+          "targetRpm": 60,
+          "durationMs": 13000
+        }
+      ],
+      "decelWeightPermille": 0
+    },
+    {
+      "id": "decel-004",
+      "pair": 2,
+      "profile": "high",
+      "arm": "N2-750",
+      "decelRpmPerSecond": 0,
+      "condition": "B",
+      "trace_event": "down",
+      "direction": 1,
+      "platforms": [
+        {
+          "targetRpm": 60,
+          "durationMs": 12000
+        },
+        {
+          "targetRpm": 100,
+          "durationMs": 13000
+        },
+        {
+          "targetRpm": 60,
+          "durationMs": 13000
+        }
+      ],
+      "decelWeightPermille": 750
+    },
+    {
+      "id": "decel-005",
+      "pair": 3,
+      "profile": "low",
+      "arm": "N2-750",
+      "decelRpmPerSecond": 0,
+      "condition": "B",
+      "trace_event": "down",
+      "direction": 1,
+      "platforms": [
+        {
+          "targetRpm": 10,
+          "durationMs": 12000
+        },
+        {
+          "targetRpm": 20,
+          "durationMs": 13000
+        },
+        {
+          "targetRpm": 10,
+          "durationMs": 13000
+        }
+      ],
+      "decelWeightPermille": 750
+    },
+    {
+      "id": "decel-006",
+      "pair": 3,
+      "profile": "low",
+      "arm": "N0",
+      "decelRpmPerSecond": 0,
+      "condition": "B",
+      "trace_event": "down",
+      "direction": 1,
+      "platforms": [
+        {
+          "targetRpm": 10,
+          "durationMs": 12000
+        },
+        {
+          "targetRpm": 20,
+          "durationMs": 13000
+        },
+        {
+          "targetRpm": 10,
+          "durationMs": 13000
+        }
+      ],
+      "decelWeightPermille": 0
+    },
+    {
+      "id": "decel-007",
+      "pair": 4,
+      "profile": "low",
+      "arm": "N0",
+      "decelRpmPerSecond": 0,
+      "condition": "B",
+      "trace_event": "down",
+      "direction": -1,
+      "platforms": [
+        {
+          "targetRpm": -10,
+          "durationMs": 12000
+        },
+        {
+          "targetRpm": -20,
+          "durationMs": 13000
+        },
+        {
+          "targetRpm": -10,
+          "durationMs": 13000
+        }
+      ],
+      "decelWeightPermille": 0
+    },
+    {
+      "id": "decel-008",
+      "pair": 4,
+      "profile": "low",
+      "arm": "N2-750",
+      "decelRpmPerSecond": 0,
+      "condition": "B",
+      "trace_event": "down",
+      "direction": -1,
+      "platforms": [
+        {
+          "targetRpm": -10,
+          "durationMs": 12000
+        },
+        {
+          "targetRpm": -20,
+          "durationMs": 13000
+        },
+        {
+          "targetRpm": -10,
+          "durationMs": 13000
+        }
+      ],
+      "decelWeightPermille": 750
+    }
+  ],
+  "eligiblePairs": [
+    {
+      "pair": 1,
+      "direction": -1,
+      "initialRpm": 60,
+      "baseTrial": "decel-001",
+      "candidateTrial": "decel-002",
+      "arm": "N2-750",
+      "decelRpmPerSecond": 0,
+      "downUndershootReductionRpm": 0.8999999999999986,
+      "relativeChecks": {
+        "up.overshootRpm": true,
+        "up.iaeFirst1sRpmSeconds": true,
+        "down.iaeFirst1sRpmSeconds": true
+      },
+      "eligibleForRegression": true,
+      "allStepAndSteadyChecksPass": false,
+      "decelWeightPermille": 750,
+      "weightVerified": true
+    }
+  ]
+}

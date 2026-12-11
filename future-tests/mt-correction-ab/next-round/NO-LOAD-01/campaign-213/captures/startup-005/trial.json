@@ -1,0 +1,37 @@
+{
+  "id": "startup-005",
+  "phase": "measurement",
+  "condition": "B",
+  "direction": -1,
+  "trace_event": "start",
+  "platforms": [
+    {
+      "targetRpm": -10.5,
+      "durationMs": 5000
+    }
+  ],
+  "startedAt": "2026-12-11T05:46:55.376526+00:00",
+  "node": 1,
+  "status": "interrupted",
+  "firmware": "2.0.13-dev-pcb1.4",
+  "commit": "f012aefdc67adc8dbbdcc659cd0cd68a60c65033",
+  "targets": [
+    {
+      "sequence": 1,
+      "revPerMin": -10.5,
+      "sendHostMs": 1796968025612.5322,
+      "txAckHostMs": 1796968025633.4412
+    }
+  ],
+  "busVoltageV": null,
+  "motorTemperatureC": null,
+  "verifiedStateProtocol": true,
+  "initialMtCount": 84971,
+  "startAckHostMs": 1796968025682.4563,
+  "pingCount": 56,
+  "wheelSamples": 559,
+  "wheelCaptureDropped": 0,
+  "readoutError": "Wheels are not ready and fault-free: OK 61 STATE now_ms=856166 motion_id=10 ready=0 running=0 stop_pending=0 trip=3 valid=3 speed_valid=3 left_count=-1 right_count=84921 left_mrpm=0 right_mrpm=0 left_target_mrpm=0 right_target_mrpm=0 left_position_ms=856160 right_position_ms=856157 left_speed_ms=856160 right_speed_ms=856157 left_sample_us=856204032 right_sample_us=418339032 left_fault=32770 right_fault=7",
+  "restoreError": "Wheels are not ready and fault-free: OK 61 STATE now_ms=858276 motion_id=10 ready=0 running=0 stop_pending=0 trip=3 valid=3 speed_valid=3 left_count=-1 right_count=84921 left_mrpm=0 right_mrpm=0 left_target_mrpm=0 right_target_mrpm=0 left_position_ms=858270 right_position_ms=858267 left_speed_ms=858270 right_speed_ms=858267 left_sample_us=858314031 right_sample_us=420449033 left_fault=32770 right_fault=7",
+  "endedAt": "2026-12-11T05:47:14.937947+00:00"
+}

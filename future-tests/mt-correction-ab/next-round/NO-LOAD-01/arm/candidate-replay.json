@@ -1,0 +1,2968 @@
+{
+  "description": "Fixed real sensor inputs from the full-rate startup interval. The node executes its compiled CAN, service, control and actuator paths. Recorded sample and control timestamps are shifted by a constant to align the first applied PWM. GMR/MT counts and recorded speed feedback are prescribed, not the subsequent drive output. This replay evaluates control decisions without predicting new mechanical response. Session and single-axis cases use prescribed motions, not hardware recordings.",
+  "baselineElfSha256": "3f870110124bfebde037301fb550a517a1fe6220479618fa2aa8ab942d7c75c1",
+  "parameterSnapshotSha256": "3a81877c786a619347bbf1dd7d6f3391297c1ca04c44e5ccbdaa69646725a8ad",
+  "baseline": {
+    "scope-002": {
+      "diagnosticsSha256": "ab87e5be12e6021d10637544ac72b73f20a885025c0e499cc454b3822f39a01a",
+      "targetMilliRpm": -10500,
+      "controlSamples": 100,
+      "lastControlFromAppliedUs": 485198,
+      "recordedPwmMatches": 100,
+      "recordedPhaseMatches": 100,
+      "recordedRequestMatches": 100,
+      "recordedIntegralMatches": 100,
+      "recordedGmrFeedbackMatches": 100,
+      "wireSamples": 100,
+      "boostEvents": [],
+      "integralDecisions": {
+        "0": 1,
+        "2": 72,
+        "6": 27
+      },
+      "firstAcceptedIntegralUs": null,
+      "maxAppliedMagnitudePermille": 70,
+      "stateChanges": [
+        {
+          "fromAppliedUs": -9903,
+          "phase": 0,
+          "reason": 0,
+          "fault": 0,
+          "appliedPermille": 0,
+          "requestedPermille": 0,
+          "piPermille": 0,
+          "piIntegralQ16": 0,
+          "piDecision": 0,
+          "feedbackMilliCps": 0,
+          "wirePhase": 0,
+          "wireReason": 0,
+          "wireFault": 0
+        },
+        {
+          "fromAppliedUs": -4902,
+          "phase": 1,
+          "reason": 0,
+          "fault": 0,
+          "appliedPermille": 0,
+          "requestedPermille": -70,
+          "piPermille": 60,
+          "piIntegralQ16": 0,
+          "piDecision": 2,
+          "feedbackMilliCps": 0,
+          "wirePhase": 1,
+          "wireReason": 0,
+          "wireFault": 0
+        },
+        {
+          "fromAppliedUs": 171,
+          "phase": 2,
+          "reason": 0,
+          "fault": 0,
+          "appliedPermille": -70,
+          "requestedPermille": -70,
+          "piPermille": 60,
+          "piIntegralQ16": 0,
+          "piDecision": 6,
+          "feedbackMilliCps": 0,
+          "wirePhase": 2,
+          "wireReason": 0,
+          "wireFault": 0
+        },
+        {
+          "fromAppliedUs": 120606,
+          "phase": 3,
+          "reason": 2,
+          "fault": 0,
+          "appliedPermille": -66,
+          "requestedPermille": -66,
+          "piPermille": 60,
+          "piIntegralQ16": 0,
+          "piDecision": 6,
+          "feedbackMilliCps": 3726,
+          "wirePhase": 3,
+          "wireReason": 2,
+          "wireFault": 0
+        },
+        {
+          "fromAppliedUs": 130590,
+          "phase": 4,
+          "reason": 2,
+          "fault": 0,
+          "appliedPermille": -61,
+          "requestedPermille": -61,
+          "piPermille": 61,
+          "piIntegralQ16": 7558,
+          "piDecision": 6,
+          "feedbackMilliCps": 0,
+          "wirePhase": 4,
+          "wireReason": 2,
+          "wireFault": 0
+        }
+      ],
+      "pwmChanges": [
+        [
+          -9903,
+          0
+        ],
+        [
+          171,
+          -70
+        ],
+        [
+          120606,
+          -66
+        ],
+        [
+          125728,
+          -61
+        ]
+      ]
+    },
+    "scope-003": {
+      "diagnosticsSha256": "5c01bf67fb2ab802286ccb16d11acfd91504137339ed7c6cf9f9b649e44e0f3d",
+      "targetMilliRpm": 15000,
+      "controlSamples": 100,
+      "lastControlFromAppliedUs": 484197,
+      "recordedPwmMatches": 100,
+      "recordedPhaseMatches": 100,
+      "recordedRequestMatches": 100,
+      "recordedIntegralMatches": 100,
+      "recordedGmrFeedbackMatches": 100,
+      "wireSamples": 100,
+      "boostEvents": [],
+      "integralDecisions": {
+        "0": 1,
+        "2": 98,
+        "6": 1
+      },
+      "firstAcceptedIntegralUs": null,
+      "maxAppliedMagnitudePermille": 75,
+      "stateChanges": [
+        {
+          "fromAppliedUs": -10840,
+          "phase": 0,
+          "reason": 0,
+          "fault": 0,
+          "appliedPermille": 0,
+          "requestedPermille": 0,
+          "piPermille": 0,
+          "piIntegralQ16": 0,
+          "piDecision": 0,
+          "feedbackMilliCps": 0,
+          "wirePhase": 0,
+          "wireReason": 0,
+          "wireFault": 0
+        },
+        {
+          "fromAppliedUs": -5803,
+          "phase": 1,
+          "reason": 0,
+          "fault": 0,
+          "appliedPermille": 0,
+          "requestedPermille": 75,
+          "piPermille": 69,
+          "piIntegralQ16": 0,
+          "piDecision": 2,
+          "feedbackMilliCps": 0,
+          "wirePhase": 1,
+          "wireReason": 0,
+          "wireFault": 0
+        },
+        {
+          "fromAppliedUs": -905,
+          "phase": 4,
+          "reason": 7,
+          "fault": 0,
+          "appliedPermille": 0,
+          "requestedPermille": 75,
+          "piPermille": 75,
+          "piIntegralQ16": 0,
+          "piDecision": 6,
+          "feedbackMilliCps": 0,
+          "wirePhase": 4,
+          "wireReason": 7,
+          "wireFault": 0
+        }
+      ],
+      "pwmChanges": [
+        [
+          -10840,
+          0
+        ],
+        [
+          4230,
+          75
+        ],
+        [
+          14455,
+          74
+        ],
+        [
+          29267,
+          73
+        ],
+        [
+          59481,
+          74
+        ],
+        [
+          79364,
+          75
+        ]
+      ]
+    },
+    "scope-001": {
+      "diagnosticsSha256": "e3089e27b1d4d7d8067d5bef07ddf386a8eb2259c614cd40fbf10ea869838402",
+      "targetMilliRpm": 10500,
+      "controlSamples": 100,
+      "lastControlFromAppliedUs": 485236,
+      "recordedPwmMatches": 100,
+      "recordedPhaseMatches": 100,
+      "recordedRequestMatches": 100,
+      "recordedIntegralMatches": 100,
+      "recordedGmrFeedbackMatches": 100,
+      "wireSamples": 100,
+      "boostEvents": [],
+      "integralDecisions": {
+        "0": 1,
+        "2": 87,
+        "6": 12
+      },
+      "firstAcceptedIntegralUs": null,
+      "maxAppliedMagnitudePermille": 75,
+      "stateChanges": [
+        {
+          "fromAppliedUs": -10123,
+          "phase": 0,
+          "reason": 0,
+          "fault": 0,
+          "appliedPermille": 0,
+          "requestedPermille": 0,
+          "piPermille": 0,
+          "piIntegralQ16": 0,
+          "piDecision": 0,
+          "feedbackMilliCps": 0,
+          "wirePhase": 0,
+          "wireReason": 0,
+          "wireFault": 0
+        },
+        {
+          "fromAppliedUs": -5187,
+          "phase": 1,
+          "reason": 0,
+          "fault": 0,
+          "appliedPermille": 0,
+          "requestedPermille": 75,
+          "piPermille": 60,
+          "piIntegralQ16": 0,
+          "piDecision": 2,
+          "feedbackMilliCps": 0,
+          "wirePhase": 1,
+          "wireReason": 0,
+          "wireFault": 0
+        },
+        {
+          "fromAppliedUs": 4944,
+          "phase": 2,
+          "reason": 0,
+          "fault": 0,
+          "appliedPermille": 75,
+          "requestedPermille": 75,
+          "piPermille": 60,
+          "piIntegralQ16": 0,
+          "piDecision": 6,
+          "feedbackMilliCps": 0,
+          "wirePhase": 2,
+          "wireReason": 0,
+          "wireFault": 0
+        },
+        {
+          "fromAppliedUs": 40044,
+          "phase": 3,
+          "reason": 1,
+          "fault": 0,
+          "appliedPermille": 71,
+          "requestedPermille": 71,
+          "piPermille": 57,
+          "piIntegralQ16": 0,
+          "piDecision": 6,
+          "feedbackMilliCps": 72257,
+          "wirePhase": 3,
+          "wireReason": 1,
+          "wireFault": 0
+        },
+        {
+          "fromAppliedUs": 55229,
+          "phase": 4,
+          "reason": 1,
+          "fault": 0,
+          "appliedPermille": 61,
+          "requestedPermille": 61,
+          "piPermille": 61,
+          "piIntegralQ16": 248041,
+          "piDecision": 6,
+          "feedbackMilliCps": 86627,
+          "wirePhase": 4,
+          "wireReason": 1,
+          "wireFault": 0
+        }
+      ],
+      "pwmChanges": [
+        [
+          -10123,
+          0
+        ],
+        [
+          4944,
+          75
+        ],
+        [
+          40044,
+          71
+        ],
+        [
+          45054,
+          66
+        ],
+        [
+          50120,
+          61
+        ],
+        [
+          60049,
+          60
+        ],
+        [
+          80120,
+          59
+        ],
+        [
+          85045,
+          58
+        ],
+        [
+          90122,
+          57
+        ],
+        [
+          95233,
+          56
+        ],
+        [
+          105049,
+          57
+        ],
+        [
+          110075,
+          56
+        ],
+        [
+          125238,
+          57
+        ],
+        [
+          130118,
+          56
+        ],
+        [
+          180121,
+          55
+        ],
+        [
+          190050,
+          56
+        ],
+        [
+          200122,
+          55
+        ],
+        [
+          205233,
+          56
+        ],
+        [
+          210116,
+          55
+        ],
+        [
+          235233,
+          56
+        ],
+        [
+          255233,
+          55
+        ],
+        [
+          260050,
+          56
+        ],
+        [
+          300123,
+          55
+        ],
+        [
+          375234,
+          56
+        ],
+        [
+          380049,
+          55
+        ],
+        [
+          485236,
+          56
+        ]
+      ]
+    },
+    "scope-004": {
+      "diagnosticsSha256": "dc184487cc0540d9982a1ddbe1b93feb5fbb19d05a15e4f31c6f98937dd4a820",
+      "targetMilliRpm": -15000,
+      "controlSamples": 100,
+      "lastControlFromAppliedUs": 485406,
+      "recordedPwmMatches": 100,
+      "recordedPhaseMatches": 100,
+      "recordedRequestMatches": 100,
+      "recordedIntegralMatches": 100,
+      "recordedGmrFeedbackMatches": 100,
+      "wireSamples": 100,
+      "boostEvents": [],
+      "integralDecisions": {
+        "0": 1,
+        "2": 98,
+        "6": 1
+      },
+      "firstAcceptedIntegralUs": null,
+      "maxAppliedMagnitudePermille": 75,
+      "stateChanges": [
+        {
+          "fromAppliedUs": -9901,
+          "phase": 0,
+          "reason": 0,
+          "fault": 0,
+          "appliedPermille": 0,
+          "requestedPermille": 0,
+          "piPermille": 0,
+          "piIntegralQ16": 0,
+          "piDecision": 0,
+          "feedbackMilliCps": 0,
+          "wirePhase": 0,
+          "wireReason": 0,
+          "wireFault": 0
+        },
+        {
+          "fromAppliedUs": -4901,
+          "phase": 1,
+          "reason": 0,
+          "fault": 0,
+          "appliedPermille": 0,
+          "requestedPermille": -70,
+          "piPermille": 69,
+          "piIntegralQ16": 0,
+          "piDecision": 2,
+          "feedbackMilliCps": 0,
+          "wirePhase": 1,
+          "wireReason": 0,
+          "wireFault": 0
+        },
+        {
+          "fromAppliedUs": 201,
+          "phase": 4,
+          "reason": 7,
+          "fault": 0,
+          "appliedPermille": -75,
+          "requestedPermille": -75,
+          "piPermille": 75,
+          "piIntegralQ16": 0,
+          "piDecision": 6,
+          "feedbackMilliCps": 0,
+          "wirePhase": 4,
+          "wireReason": 7,
+          "wireFault": 0
+        }
+      ],
+      "pwmChanges": [
+        [
+          -9901,
+          0
+        ],
+        [
+          201,
+          -75
+        ],
+        [
+          20531,
+          -74
+        ],
+        [
+          30454,
+          -73
+        ],
+        [
+          40465,
+          -72
+        ],
+        [
+          65404,
+          -71
+        ],
+        [
+          75406,
+          -70
+        ],
+        [
+          80338,
+          -69
+        ],
+        [
+          85410,
+          -68
+        ],
+        [
+          95405,
+          -67
+        ],
+        [
+          100520,
+          -66
+        ],
+        [
+          145405,
+          -67
+        ],
+        [
+          195407,
+          -66
+        ],
+        [
+          210336,
+          -65
+        ],
+        [
+          290523,
+          -64
+        ],
+        [
+          305410,
+          -65
+        ],
+        [
+          335406,
+          -66
+        ],
+        [
+          380522,
+          -65
+        ],
+        [
+          405408,
+          -64
+        ],
+        [
+          425404,
+          -65
+        ],
+        [
+          440529,
+          -64
+        ],
+        [
+          445405,
+          -65
+        ],
+        [
+          450523,
+          -64
+        ]
+      ]
+    },
+    "scope180-001": {
+      "diagnosticsSha256": "b01b3cea9466ff47f3bed7158ee5c0797ce60f765e7a3286bbbc3cc888264684",
+      "targetMilliRpm": -10500,
+      "controlSamples": 100,
+      "lastControlFromAppliedUs": 484329,
+      "recordedPwmMatches": 100,
+      "recordedPhaseMatches": 100,
+      "recordedRequestMatches": 100,
+      "recordedIntegralMatches": 100,
+      "recordedGmrFeedbackMatches": 100,
+      "wireSamples": 100,
+      "boostEvents": [],
+      "integralDecisions": {
+        "0": 1,
+        "2": 73,
+        "6": 26
+      },
+      "firstAcceptedIntegralUs": null,
+      "maxAppliedMagnitudePermille": 70,
+      "stateChanges": [
+        {
+          "fromAppliedUs": -10841,
+          "phase": 0,
+          "reason": 0,
+          "fault": 0,
+          "appliedPermille": 0,
+          "requestedPermille": 0,
+          "piPermille": 0,
+          "piIntegralQ16": 0,
+          "piDecision": 0,
+          "feedbackMilliCps": 0,
+          "wirePhase": 0,
+          "wireReason": 0,
+          "wireFault": 0
+        },
+        {
+          "fromAppliedUs": -5809,
+          "phase": 1,
+          "reason": 0,
+          "fault": 0,
+          "appliedPermille": 0,
+          "requestedPermille": -70,
+          "piPermille": 60,
+          "piIntegralQ16": 0,
+          "piDecision": 2,
+          "feedbackMilliCps": 0,
+          "wirePhase": 1,
+          "wireReason": 0,
+          "wireFault": 0
+        },
+        {
+          "fromAppliedUs": 4192,
+          "phase": 2,
+          "reason": 0,
+          "fault": 0,
+          "appliedPermille": -70,
+          "requestedPermille": -70,
+          "piPermille": 60,
+          "piIntegralQ16": 0,
+          "piDecision": 6,
+          "feedbackMilliCps": 0,
+          "wirePhase": 2,
+          "wireReason": 0,
+          "wireFault": 0
+        },
+        {
+          "fromAppliedUs": 109401,
+          "phase": 3,
+          "reason": 1,
+          "fault": 0,
+          "appliedPermille": -65,
+          "requestedPermille": -65,
+          "piPermille": 51,
+          "piIntegralQ16": 0,
+          "piDecision": 6,
+          "feedbackMilliCps": 274288,
+          "wirePhase": 3,
+          "wireReason": 1,
+          "wireFault": 0
+        },
+        {
+          "fromAppliedUs": 124521,
+          "phase": 4,
+          "reason": 1,
+          "fault": 0,
+          "appliedPermille": -56,
+          "requestedPermille": -56,
+          "piPermille": 56,
+          "piIntegralQ16": 321675,
+          "piDecision": 6,
+          "feedbackMilliCps": 285117,
+          "wirePhase": 4,
+          "wireReason": 1,
+          "wireFault": 0
+        }
+      ],
+      "pwmChanges": [
+        [
+          -10841,
+          0
+        ],
+        [
+          4192,
+          -70
+        ],
+        [
+          109401,
+          -65
+        ],
+        [
+          114540,
+          -60
+        ],
+        [
+          119332,
+          -56
+        ],
+        [
+          129402,
+          -55
+        ],
+        [
+          154517,
+          -56
+        ],
+        [
+          164518,
+          -55
+        ],
+        [
+          184521,
+          -56
+        ],
+        [
+          214328,
+          -57
+        ],
+        [
+          234525,
+          -58
+        ],
+        [
+          249401,
+          -57
+        ],
+        [
+          284515,
+          -56
+        ],
+        [
+          334514,
+          -57
+        ],
+        [
+          349334,
+          -56
+        ],
+        [
+          414516,
+          -57
+        ],
+        [
+          479340,
+          -56
+        ]
+      ]
+    },
+    "trim-high-001": {
+      "diagnosticsSha256": "290d43153c593564d4a64dad7ef9b161c0404b3f3e610b74a0af6887da4ac39d",
+      "targetMilliRpm": 60000,
+      "controlSamples": 100,
+      "lastControlFromAppliedUs": 485130,
+      "recordedPwmMatches": 100,
+      "recordedPhaseMatches": 100,
+      "recordedRequestMatches": 100,
+      "recordedIntegralMatches": 100,
+      "recordedGmrFeedbackMatches": 100,
+      "wireSamples": 100,
+      "boostEvents": [],
+      "integralDecisions": {
+        "0": 1,
+        "2": 99
+      },
+      "firstAcceptedIntegralUs": null,
+      "maxAppliedMagnitudePermille": 224,
+      "stateChanges": [
+        {
+          "fromAppliedUs": -10209,
+          "phase": 0,
+          "reason": 0,
+          "fault": 0,
+          "appliedPermille": 0,
+          "requestedPermille": 0,
+          "piPermille": 0,
+          "piIntegralQ16": 0,
+          "piDecision": 0,
+          "feedbackMilliCps": 0,
+          "wirePhase": 0,
+          "wireReason": 0,
+          "wireFault": 0
+        }
+      ],
+      "pwmChanges": [
+        [
+          -10209,
+          0
+        ],
+        [
+          4933,
+          157
+        ],
+        [
+          10020,
+          201
+        ],
+        [
+          15096,
+          224
+        ],
+        [
+          20022,
+          223
+        ],
+        [
+          25032,
+          221
+        ],
+        [
+          30215,
+          218
+        ],
+        [
+          35027,
+          216
+        ],
+        [
+          40220,
+          211
+        ],
+        [
+          45101,
+          208
+        ],
+        [
+          50029,
+          206
+        ],
+        [
+          55105,
+          201
+        ],
+        [
+          60208,
+          200
+        ],
+        [
+          65029,
+          198
+        ],
+        [
+          70219,
+          195
+        ],
+        [
+          75102,
+          194
+        ],
+        [
+          80218,
+          192
+        ],
+        [
+          85102,
+          190
+        ],
+        [
+          95103,
+          189
+        ],
+        [
+          100225,
+          188
+        ],
+        [
+          105102,
+          187
+        ],
+        [
+          110220,
+          186
+        ],
+        [
+          125101,
+          185
+        ],
+        [
+          135103,
+          184
+        ],
+        [
+          150219,
+          183
+        ],
+        [
+          175030,
+          182
+        ],
+        [
+          195029,
+          181
+        ],
+        [
+          200232,
+          182
+        ],
+        [
+          205101,
+          181
+        ],
+        [
+          250222,
+          180
+        ],
+        [
+          260216,
+          181
+        ],
+        [
+          270031,
+          180
+        ],
+        [
+          390220,
+          179
+        ],
+        [
+          395100,
+          180
+        ],
+        [
+          405103,
+          179
+        ],
+        [
+          435103,
+          180
+        ],
+        [
+          440219,
+          179
+        ]
+      ]
+    }
+  },
+  "candidateElfSha256": "1d747220929d74b1a5f81c13375f5775ac2ad25a82485acfdee7e01c3474920e",
+  "candidate": {
+    "recordedInputs": {
+      "scope-002": {
+        "diagnosticsSha256": "ab87e5be12e6021d10637544ac72b73f20a885025c0e499cc454b3822f39a01a",
+        "targetMilliRpm": -10500,
+        "controlSamples": 100,
+        "lastControlFromAppliedUs": 485198,
+        "recordedPwmMatches": 15,
+        "recordedPhaseMatches": 26,
+        "recordedRequestMatches": 15,
+        "recordedIntegralMatches": 28,
+        "recordedGmrFeedbackMatches": 100,
+        "wireSamples": 51,
+        "boostEvents": [
+          {
+            "fromAppliedUs": 65600,
+            "phase": 2,
+            "reason": 0,
+            "fault": 0,
+            "appliedPermille": -75,
+            "requestedPermille": -75,
+            "piPermille": 59,
+            "piIntegralQ16": 0,
+            "piDecision": 6,
+            "feedbackMilliCps": 32930,
+            "wirePhase": 2,
+            "wireReason": 0,
+            "wireFault": 0,
+            "confirmedProgressMs": 0,
+            "resetReason": 5,
+            "boostSteps": 1,
+            "recovered": false
+          },
+          {
+            "fromAppliedUs": 105741,
+            "phase": 2,
+            "reason": 0,
+            "fault": 0,
+            "appliedPermille": -80,
+            "requestedPermille": -80,
+            "piPermille": 60,
+            "piIntegralQ16": 0,
+            "piDecision": 6,
+            "feedbackMilliCps": 7800,
+            "wirePhase": 2,
+            "wireReason": 0,
+            "wireFault": 0,
+            "confirmedProgressMs": 0,
+            "resetReason": 5,
+            "boostSteps": 2,
+            "recovered": false
+          }
+        ],
+        "integralDecisions": {
+          "0": 51,
+          "2": 1,
+          "6": 48
+        },
+        "firstAcceptedIntegralUs": null,
+        "maxAppliedMagnitudePermille": 80,
+        "stateChanges": [
+          {
+            "fromAppliedUs": -9903,
+            "phase": 0,
+            "reason": 0,
+            "fault": 0,
+            "appliedPermille": 0,
+            "requestedPermille": 0,
+            "piPermille": 0,
+            "piIntegralQ16": 0,
+            "piDecision": 0,
+            "feedbackMilliCps": 0,
+            "wirePhase": 0,
+            "wireReason": 0,
+            "wireFault": 0
+          },
+          {
+            "fromAppliedUs": -4902,
+            "phase": 1,
+            "reason": 0,
+            "fault": 0,
+            "appliedPermille": 0,
+            "requestedPermille": -70,
+            "piPermille": 60,
+            "piIntegralQ16": 0,
+            "piDecision": 2,
+            "feedbackMilliCps": 0,
+            "wirePhase": 1,
+            "wireReason": 0,
+            "wireFault": 0,
+            "confirmedProgressMs": 0,
+            "resetReason": 0,
+            "boostSteps": 0,
+            "recovered": false
+          },
+          {
+            "fromAppliedUs": 171,
+            "phase": 2,
+            "reason": 0,
+            "fault": 0,
+            "appliedPermille": -70,
+            "requestedPermille": -70,
+            "piPermille": 60,
+            "piIntegralQ16": 0,
+            "piDecision": 6,
+            "feedbackMilliCps": 0,
+            "wirePhase": 2,
+            "wireReason": 0,
+            "wireFault": 0,
+            "confirmedProgressMs": 0,
+            "resetReason": 1,
+            "boostSteps": 0,
+            "recovered": false
+          },
+          {
+            "fromAppliedUs": 240528,
+            "phase": 0,
+            "reason": 0,
+            "fault": 7,
+            "appliedPermille": 0,
+            "requestedPermille": 0,
+            "piPermille": 0,
+            "piIntegralQ16": 0,
+            "piDecision": 0,
+            "feedbackMilliCps": 0,
+            "wirePhase": 5,
+            "wireReason": 6,
+            "wireFault": 7,
+            "confirmedProgressMs": 0,
+            "resetReason": 5,
+            "boostSteps": 2,
+            "recovered": false
+          }
+        ],
+        "pwmChanges": [
+          [
+            -9903,
+            0
+          ],
+          [
+            171,
+            -70
+          ],
+          [
+            65600,
+            -75
+          ],
+          [
+            105741,
+            -80
+          ],
+          [
+            240528,
+            0
+          ]
+        ],
+        "checks": {
+          "managedAfterApplied": true,
+          "noOrdinaryDutyExit": true,
+          "noSupplementInIntegral": true,
+          "boundedBoost": true,
+          "neverDeclaredSuccess": true,
+          "failedStateRecorded": true,
+          "timedBoosts": true,
+          "noMotionByDeadline": true,
+          "faultRemovedOutput": true
+        }
+      },
+      "scope-003": {
+        "diagnosticsSha256": "5c01bf67fb2ab802286ccb16d11acfd91504137339ed7c6cf9f9b649e44e0f3d",
+        "targetMilliRpm": 15000,
+        "controlSamples": 100,
+        "lastControlFromAppliedUs": 484197,
+        "recordedPwmMatches": 5,
+        "recordedPhaseMatches": 2,
+        "recordedRequestMatches": 5,
+        "recordedIntegralMatches": 3,
+        "recordedGmrFeedbackMatches": 100,
+        "wireSamples": 52,
+        "boostEvents": [
+          {
+            "fromAppliedUs": 59481,
+            "phase": 2,
+            "reason": 0,
+            "fault": 0,
+            "appliedPermille": 80,
+            "requestedPermille": 80,
+            "piPermille": 74,
+            "piIntegralQ16": 0,
+            "piDecision": 6,
+            "feedbackMilliCps": 34847,
+            "wirePhase": 2,
+            "wireReason": 0,
+            "wireFault": 0,
+            "confirmedProgressMs": 0,
+            "resetReason": 5,
+            "boostSteps": 1,
+            "recovered": false
+          },
+          {
+            "fromAppliedUs": 104402,
+            "phase": 2,
+            "reason": 0,
+            "fault": 0,
+            "appliedPermille": 85,
+            "requestedPermille": 85,
+            "piPermille": 75,
+            "piIntegralQ16": 0,
+            "piDecision": 6,
+            "feedbackMilliCps": -744,
+            "wirePhase": 2,
+            "wireReason": 0,
+            "wireFault": 0,
+            "confirmedProgressMs": 0,
+            "resetReason": 5,
+            "boostSteps": 2,
+            "recovered": false
+          }
+        ],
+        "integralDecisions": {
+          "0": 50,
+          "2": 1,
+          "6": 49
+        },
+        "firstAcceptedIntegralUs": null,
+        "maxAppliedMagnitudePermille": 85,
+        "stateChanges": [
+          {
+            "fromAppliedUs": -10840,
+            "phase": 0,
+            "reason": 0,
+            "fault": 0,
+            "appliedPermille": 0,
+            "requestedPermille": 0,
+            "piPermille": 0,
+            "piIntegralQ16": 0,
+            "piDecision": 0,
+            "feedbackMilliCps": 0,
+            "wirePhase": 0,
+            "wireReason": 0,
+            "wireFault": 0
+          },
+          {
+            "fromAppliedUs": -5803,
+            "phase": 1,
+            "reason": 0,
+            "fault": 0,
+            "appliedPermille": 0,
+            "requestedPermille": 75,
+            "piPermille": 69,
+            "piIntegralQ16": 0,
+            "piDecision": 2,
+            "feedbackMilliCps": 0,
+            "wirePhase": 1,
+            "wireReason": 0,
+            "wireFault": 0,
+            "confirmedProgressMs": 0,
+            "resetReason": 0,
+            "boostSteps": 0,
+            "recovered": false
+          },
+          {
+            "fromAppliedUs": 4230,
+            "phase": 2,
+            "reason": 0,
+            "fault": 0,
+            "appliedPermille": 75,
+            "requestedPermille": 75,
+            "piPermille": 75,
+            "piIntegralQ16": 0,
+            "piDecision": 6,
+            "feedbackMilliCps": 0,
+            "wirePhase": 2,
+            "wireReason": 0,
+            "wireFault": 0,
+            "confirmedProgressMs": 0,
+            "resetReason": 1,
+            "boostSteps": 0,
+            "recovered": false
+          },
+          {
+            "fromAppliedUs": 244621,
+            "phase": 0,
+            "reason": 0,
+            "fault": 7,
+            "appliedPermille": 0,
+            "requestedPermille": 0,
+            "piPermille": 0,
+            "piIntegralQ16": 0,
+            "piDecision": 0,
+            "feedbackMilliCps": 0,
+            "wirePhase": 5,
+            "wireReason": 6,
+            "wireFault": 7,
+            "confirmedProgressMs": 0,
+            "resetReason": 5,
+            "boostSteps": 2,
+            "recovered": false
+          }
+        ],
+        "pwmChanges": [
+          [
+            -10840,
+            0
+          ],
+          [
+            4230,
+            75
+          ],
+          [
+            59481,
+            80
+          ],
+          [
+            104402,
+            85
+          ],
+          [
+            244621,
+            0
+          ]
+        ],
+        "checks": {
+          "managedAfterApplied": true,
+          "noOrdinaryDutyExit": true,
+          "noSupplementInIntegral": true,
+          "boundedBoost": true,
+          "neverDeclaredSuccess": true,
+          "failedStateRecorded": true,
+          "timedBoosts": true,
+          "noMotionByDeadline": true,
+          "faultRemovedOutput": true
+        }
+      },
+      "scope-001": {
+        "diagnosticsSha256": "e3089e27b1d4d7d8067d5bef07ddf386a8eb2259c614cd40fbf10ea869838402",
+        "targetMilliRpm": 10500,
+        "controlSamples": 100,
+        "lastControlFromAppliedUs": 485236,
+        "recordedPwmMatches": 28,
+        "recordedPhaseMatches": 95,
+        "recordedRequestMatches": 28,
+        "recordedIntegralMatches": 13,
+        "recordedGmrFeedbackMatches": 100,
+        "wireSamples": 100,
+        "boostEvents": [],
+        "integralDecisions": {
+          "0": 1,
+          "2": 9,
+          "6": 15,
+          "1": 75
+        },
+        "firstAcceptedIntegralUs": 115237,
+        "maxAppliedMagnitudePermille": 75,
+        "stateChanges": [
+          {
+            "fromAppliedUs": -10123,
+            "phase": 0,
+            "reason": 0,
+            "fault": 0,
+            "appliedPermille": 0,
+            "requestedPermille": 0,
+            "piPermille": 0,
+            "piIntegralQ16": 0,
+            "piDecision": 0,
+            "feedbackMilliCps": 0,
+            "wirePhase": 0,
+            "wireReason": 0,
+            "wireFault": 0
+          },
+          {
+            "fromAppliedUs": -5187,
+            "phase": 1,
+            "reason": 0,
+            "fault": 0,
+            "appliedPermille": 0,
+            "requestedPermille": 75,
+            "piPermille": 60,
+            "piIntegralQ16": 0,
+            "piDecision": 2,
+            "feedbackMilliCps": 0,
+            "wirePhase": 1,
+            "wireReason": 0,
+            "wireFault": 0,
+            "confirmedProgressMs": 0,
+            "resetReason": 0,
+            "boostSteps": 0,
+            "recovered": false
+          },
+          {
+            "fromAppliedUs": 4944,
+            "phase": 2,
+            "reason": 0,
+            "fault": 0,
+            "appliedPermille": 75,
+            "requestedPermille": 75,
+            "piPermille": 60,
+            "piIntegralQ16": 0,
+            "piDecision": 6,
+            "feedbackMilliCps": 0,
+            "wirePhase": 2,
+            "wireReason": 0,
+            "wireFault": 0,
+            "confirmedProgressMs": 0,
+            "resetReason": 1,
+            "boostSteps": 0,
+            "recovered": false
+          },
+          {
+            "fromAppliedUs": 50120,
+            "phase": 3,
+            "reason": 1,
+            "fault": 0,
+            "appliedPermille": 70,
+            "requestedPermille": 70,
+            "piPermille": 57,
+            "piIntegralQ16": 0,
+            "piDecision": 6,
+            "feedbackMilliCps": 87530,
+            "wirePhase": 3,
+            "wireReason": 1,
+            "wireFault": 0,
+            "confirmedProgressMs": 44,
+            "resetReason": 0,
+            "boostSteps": 0,
+            "recovered": false
+          },
+          {
+            "fromAppliedUs": 70048,
+            "phase": 4,
+            "reason": 1,
+            "fault": 0,
+            "appliedPermille": 57,
+            "requestedPermille": 57,
+            "piPermille": 57,
+            "piIntegralQ16": 9443,
+            "piDecision": 6,
+            "feedbackMilliCps": 97087,
+            "wirePhase": 4,
+            "wireReason": 1,
+            "wireFault": 0,
+            "confirmedProgressMs": 64,
+            "resetReason": 0,
+            "boostSteps": 0,
+            "recovered": false
+          }
+        ],
+        "pwmChanges": [
+          [
+            -10123,
+            0
+          ],
+          [
+            4944,
+            75
+          ],
+          [
+            50120,
+            70
+          ],
+          [
+            55229,
+            65
+          ],
+          [
+            60049,
+            61
+          ],
+          [
+            65236,
+            57
+          ],
+          [
+            75048,
+            56
+          ],
+          [
+            80120,
+            55
+          ],
+          [
+            90122,
+            54
+          ],
+          [
+            95233,
+            53
+          ],
+          [
+            160050,
+            54
+          ],
+          [
+            180121,
+            53
+          ],
+          [
+            230118,
+            54
+          ],
+          [
+            265238,
+            55
+          ],
+          [
+            285233,
+            54
+          ],
+          [
+            295051,
+            55
+          ],
+          [
+            300123,
+            54
+          ],
+          [
+            370122,
+            55
+          ],
+          [
+            420119,
+            54
+          ],
+          [
+            445235,
+            55
+          ],
+          [
+            485236,
+            56
+          ]
+        ],
+        "checks": {
+          "managedAfterApplied": true,
+          "noOrdinaryDutyExit": true,
+          "noSupplementInIntegral": true,
+          "normalHandoff": true,
+          "bumplessPwm": true,
+          "piTracksApplied": true,
+          "integralReleasedAfterHandoff": true
+        }
+      },
+      "scope-004": {
+        "diagnosticsSha256": "dc184487cc0540d9982a1ddbe1b93feb5fbb19d05a15e4f31c6f98937dd4a820",
+        "targetMilliRpm": -15000,
+        "controlSamples": 100,
+        "lastControlFromAppliedUs": 485406,
+        "recordedPwmMatches": 29,
+        "recordedPhaseMatches": 81,
+        "recordedRequestMatches": 29,
+        "recordedIntegralMatches": 3,
+        "recordedGmrFeedbackMatches": 100,
+        "wireSamples": 100,
+        "boostEvents": [
+          {
+            "fromAppliedUs": 40465,
+            "phase": 2,
+            "reason": 0,
+            "fault": 0,
+            "appliedPermille": -77,
+            "requestedPermille": -77,
+            "piPermille": 72,
+            "piIntegralQ16": 0,
+            "piDecision": 6,
+            "feedbackMilliCps": 98191,
+            "wirePhase": 2,
+            "wireReason": 0,
+            "wireFault": 0,
+            "confirmedProgressMs": 0,
+            "resetReason": 4,
+            "boostSteps": 1,
+            "recovered": false
+          }
+        ],
+        "integralDecisions": {
+          "0": 1,
+          "2": 26,
+          "6": 20,
+          "1": 53
+        },
+        "firstAcceptedIntegralUs": 225337,
+        "maxAppliedMagnitudePermille": 77,
+        "stateChanges": [
+          {
+            "fromAppliedUs": -9901,
+            "phase": 0,
+            "reason": 0,
+            "fault": 0,
+            "appliedPermille": 0,
+            "requestedPermille": 0,
+            "piPermille": 0,
+            "piIntegralQ16": 0,
+            "piDecision": 0,
+            "feedbackMilliCps": 0,
+            "wirePhase": 0,
+            "wireReason": 0,
+            "wireFault": 0
+          },
+          {
+            "fromAppliedUs": -4901,
+            "phase": 1,
+            "reason": 0,
+            "fault": 0,
+            "appliedPermille": 0,
+            "requestedPermille": -70,
+            "piPermille": 69,
+            "piIntegralQ16": 0,
+            "piDecision": 2,
+            "feedbackMilliCps": 0,
+            "wirePhase": 1,
+            "wireReason": 0,
+            "wireFault": 0,
+            "confirmedProgressMs": 0,
+            "resetReason": 0,
+            "boostSteps": 0,
+            "recovered": false
+          },
+          {
+            "fromAppliedUs": 201,
+            "phase": 2,
+            "reason": 0,
+            "fault": 0,
+            "appliedPermille": -75,
+            "requestedPermille": -75,
+            "piPermille": 75,
+            "piIntegralQ16": 0,
+            "piDecision": 6,
+            "feedbackMilliCps": 0,
+            "wirePhase": 2,
+            "wireReason": 0,
+            "wireFault": 0,
+            "confirmedProgressMs": 0,
+            "resetReason": 1,
+            "boostSteps": 0,
+            "recovered": false
+          },
+          {
+            "fromAppliedUs": 85410,
+            "phase": 3,
+            "reason": 1,
+            "fault": 0,
+            "appliedPermille": -72,
+            "requestedPermille": -72,
+            "piPermille": 68,
+            "piIntegralQ16": 0,
+            "piDecision": 6,
+            "feedbackMilliCps": 223600,
+            "wirePhase": 3,
+            "wireReason": 1,
+            "wireFault": 0,
+            "confirmedProgressMs": 54,
+            "resetReason": 0,
+            "boostSteps": 1,
+            "recovered": false
+          },
+          {
+            "fromAppliedUs": 95405,
+            "phase": 4,
+            "reason": 1,
+            "fault": 0,
+            "appliedPermille": -68,
+            "requestedPermille": -68,
+            "piPermille": 68,
+            "piIntegralQ16": 28408,
+            "piDecision": 6,
+            "feedbackMilliCps": 240740,
+            "wirePhase": 4,
+            "wireReason": 1,
+            "wireFault": 0,
+            "confirmedProgressMs": 64,
+            "resetReason": 0,
+            "boostSteps": 1,
+            "recovered": false
+          }
+        ],
+        "pwmChanges": [
+          [
+            -9901,
+            0
+          ],
+          [
+            201,
+            -75
+          ],
+          [
+            20531,
+            -74
+          ],
+          [
+            30454,
+            -73
+          ],
+          [
+            40465,
+            -77
+          ],
+          [
+            85410,
+            -72
+          ],
+          [
+            90516,
+            -68
+          ],
+          [
+            100520,
+            -67
+          ],
+          [
+            110336,
+            -66
+          ],
+          [
+            130527,
+            -67
+          ],
+          [
+            135405,
+            -66
+          ],
+          [
+            140521,
+            -67
+          ],
+          [
+            200520,
+            -66
+          ],
+          [
+            220521,
+            -65
+          ],
+          [
+            225337,
+            -66
+          ],
+          [
+            255335,
+            -67
+          ],
+          [
+            320518,
+            -68
+          ],
+          [
+            335406,
+            -69
+          ],
+          [
+            340335,
+            -70
+          ],
+          [
+            360522,
+            -71
+          ],
+          [
+            400525,
+            -70
+          ],
+          [
+            420338,
+            -71
+          ],
+          [
+            480342,
+            -72
+          ]
+        ],
+        "checks": {
+          "managedAfterApplied": true,
+          "noOrdinaryDutyExit": true,
+          "noSupplementInIntegral": true,
+          "normalHandoff": true,
+          "bumplessPwm": true,
+          "piTracksApplied": true,
+          "integralReleasedAfterHandoff": true
+        }
+      },
+      "scope180-001": {
+        "diagnosticsSha256": "b01b3cea9466ff47f3bed7158ee5c0797ce60f765e7a3286bbbc3cc888264684",
+        "targetMilliRpm": -10500,
+        "controlSamples": 100,
+        "lastControlFromAppliedUs": 484329,
+        "recordedPwmMatches": 18,
+        "recordedPhaseMatches": 91,
+        "recordedRequestMatches": 18,
+        "recordedIntegralMatches": 22,
+        "recordedGmrFeedbackMatches": 100,
+        "wireSamples": 100,
+        "boostEvents": [],
+        "integralDecisions": {
+          "0": 1,
+          "2": 1,
+          "6": 21,
+          "1": 77
+        },
+        "firstAcceptedIntegralUs": 104312,
+        "maxAppliedMagnitudePermille": 70,
+        "stateChanges": [
+          {
+            "fromAppliedUs": -10841,
+            "phase": 0,
+            "reason": 0,
+            "fault": 0,
+            "appliedPermille": 0,
+            "requestedPermille": 0,
+            "piPermille": 0,
+            "piIntegralQ16": 0,
+            "piDecision": 0,
+            "feedbackMilliCps": 0,
+            "wirePhase": 0,
+            "wireReason": 0,
+            "wireFault": 0
+          },
+          {
+            "fromAppliedUs": -5809,
+            "phase": 1,
+            "reason": 0,
+            "fault": 0,
+            "appliedPermille": 0,
+            "requestedPermille": -70,
+            "piPermille": 60,
+            "piIntegralQ16": 0,
+            "piDecision": 2,
+            "feedbackMilliCps": 0,
+            "wirePhase": 1,
+            "wireReason": 0,
+            "wireFault": 0,
+            "confirmedProgressMs": 0,
+            "resetReason": 0,
+            "boostSteps": 0,
+            "recovered": false
+          },
+          {
+            "fromAppliedUs": 4192,
+            "phase": 2,
+            "reason": 0,
+            "fault": 0,
+            "appliedPermille": -70,
+            "requestedPermille": -70,
+            "piPermille": 60,
+            "piIntegralQ16": 0,
+            "piDecision": 6,
+            "feedbackMilliCps": 0,
+            "wirePhase": 2,
+            "wireReason": 0,
+            "wireFault": 0,
+            "confirmedProgressMs": 0,
+            "resetReason": 1,
+            "boostSteps": 0,
+            "recovered": false
+          },
+          {
+            "fromAppliedUs": 79401,
+            "phase": 3,
+            "reason": 1,
+            "fault": 0,
+            "appliedPermille": -66,
+            "requestedPermille": -66,
+            "piPermille": 54,
+            "piIntegralQ16": 0,
+            "piDecision": 6,
+            "feedbackMilliCps": 175547,
+            "wirePhase": 3,
+            "wireReason": 1,
+            "wireFault": 0,
+            "confirmedProgressMs": 74,
+            "resetReason": 0,
+            "boostSteps": 0,
+            "recovered": false
+          },
+          {
+            "fromAppliedUs": 99334,
+            "phase": 4,
+            "reason": 1,
+            "fault": 0,
+            "appliedPermille": -53,
+            "requestedPermille": -53,
+            "piPermille": 53,
+            "piIntegralQ16": 74382,
+            "piDecision": 6,
+            "feedbackMilliCps": 262600,
+            "wirePhase": 4,
+            "wireReason": 1,
+            "wireFault": 0,
+            "confirmedProgressMs": 94,
+            "resetReason": 0,
+            "boostSteps": 0,
+            "recovered": false
+          }
+        ],
+        "pwmChanges": [
+          [
+            -10841,
+            0
+          ],
+          [
+            4192,
+            -70
+          ],
+          [
+            79401,
+            -66
+          ],
+          [
+            84513,
+            -61
+          ],
+          [
+            89402,
+            -57
+          ],
+          [
+            94335,
+            -53
+          ],
+          [
+            104312,
+            -52
+          ],
+          [
+            129402,
+            -51
+          ],
+          [
+            209432,
+            -52
+          ],
+          [
+            234525,
+            -53
+          ],
+          [
+            279394,
+            -52
+          ],
+          [
+            374523,
+            -51
+          ],
+          [
+            394516,
+            -52
+          ],
+          [
+            399406,
+            -51
+          ],
+          [
+            409404,
+            -52
+          ],
+          [
+            444518,
+            -53
+          ],
+          [
+            469402,
+            -52
+          ]
+        ],
+        "checks": {
+          "managedAfterApplied": true,
+          "noOrdinaryDutyExit": true,
+          "noSupplementInIntegral": true,
+          "normalHandoff": true,
+          "bumplessPwm": true,
+          "piTracksApplied": true,
+          "integralReleasedAfterHandoff": true
+        }
+      },
+      "trim-high-001": {
+        "diagnosticsSha256": "290d43153c593564d4a64dad7ef9b161c0404b3f3e610b74a0af6887da4ac39d",
+        "targetMilliRpm": 60000,
+        "controlSamples": 100,
+        "lastControlFromAppliedUs": 485130,
+        "recordedPwmMatches": 29,
+        "recordedPhaseMatches": 1,
+        "recordedRequestMatches": 29,
+        "recordedIntegralMatches": 19,
+        "recordedGmrFeedbackMatches": 100,
+        "wireSamples": 100,
+        "boostEvents": [],
+        "integralDecisions": {
+          "0": 1,
+          "2": 18,
+          "6": 10,
+          "1": 71
+        },
+        "firstAcceptedIntegralUs": 135103,
+        "maxAppliedMagnitudePermille": 224,
+        "stateChanges": [
+          {
+            "fromAppliedUs": -10209,
+            "phase": 0,
+            "reason": 0,
+            "fault": 0,
+            "appliedPermille": 0,
+            "requestedPermille": 0,
+            "piPermille": 0,
+            "piIntegralQ16": 0,
+            "piDecision": 0,
+            "feedbackMilliCps": 0,
+            "wirePhase": 0,
+            "wireReason": 0,
+            "wireFault": 0
+          },
+          {
+            "fromAppliedUs": -5210,
+            "phase": 1,
+            "reason": 0,
+            "fault": 0,
+            "appliedPermille": 0,
+            "requestedPermille": 68,
+            "piPermille": 68,
+            "piIntegralQ16": 0,
+            "piDecision": 2,
+            "feedbackMilliCps": 0,
+            "wirePhase": 1,
+            "wireReason": 0,
+            "wireFault": 0,
+            "confirmedProgressMs": 0,
+            "resetReason": 0,
+            "boostSteps": 0,
+            "recovered": false
+          },
+          {
+            "fromAppliedUs": 4933,
+            "phase": 2,
+            "reason": 0,
+            "fault": 0,
+            "appliedPermille": 157,
+            "requestedPermille": 157,
+            "piPermille": 157,
+            "piIntegralQ16": 0,
+            "piDecision": 6,
+            "feedbackMilliCps": 1489,
+            "wirePhase": 2,
+            "wireReason": 0,
+            "wireFault": 0,
+            "confirmedProgressMs": 0,
+            "resetReason": 1,
+            "boostSteps": 0,
+            "recovered": false
+          },
+          {
+            "fromAppliedUs": 45101,
+            "phase": 4,
+            "reason": 1,
+            "fault": 0,
+            "appliedPermille": 208,
+            "requestedPermille": 208,
+            "piPermille": 208,
+            "piIntegralQ16": 0,
+            "piDecision": 6,
+            "feedbackMilliCps": 519948,
+            "wirePhase": 4,
+            "wireReason": 1,
+            "wireFault": 0,
+            "confirmedProgressMs": 40,
+            "resetReason": 0,
+            "boostSteps": 0,
+            "recovered": false
+          }
+        ],
+        "pwmChanges": [
+          [
+            -10209,
+            0
+          ],
+          [
+            4933,
+            157
+          ],
+          [
+            10020,
+            201
+          ],
+          [
+            15096,
+            224
+          ],
+          [
+            20022,
+            223
+          ],
+          [
+            25032,
+            221
+          ],
+          [
+            30215,
+            218
+          ],
+          [
+            35027,
+            216
+          ],
+          [
+            40220,
+            211
+          ],
+          [
+            45101,
+            208
+          ],
+          [
+            50029,
+            206
+          ],
+          [
+            55105,
+            201
+          ],
+          [
+            60208,
+            200
+          ],
+          [
+            65029,
+            198
+          ],
+          [
+            70219,
+            195
+          ],
+          [
+            75102,
+            194
+          ],
+          [
+            80218,
+            192
+          ],
+          [
+            85102,
+            190
+          ],
+          [
+            95103,
+            189
+          ],
+          [
+            100225,
+            188
+          ],
+          [
+            105102,
+            187
+          ],
+          [
+            110220,
+            186
+          ],
+          [
+            125101,
+            185
+          ],
+          [
+            145101,
+            186
+          ],
+          [
+            150219,
+            185
+          ],
+          [
+            155029,
+            186
+          ],
+          [
+            165102,
+            187
+          ],
+          [
+            185102,
+            188
+          ],
+          [
+            190215,
+            187
+          ],
+          [
+            195029,
+            188
+          ],
+          [
+            205101,
+            189
+          ],
+          [
+            220216,
+            190
+          ],
+          [
+            240030,
+            191
+          ],
+          [
+            260216,
+            192
+          ],
+          [
+            280214,
+            193
+          ],
+          [
+            300026,
+            194
+          ],
+          [
+            315017,
+            195
+          ],
+          [
+            330030,
+            196
+          ],
+          [
+            345101,
+            197
+          ],
+          [
+            365024,
+            198
+          ],
+          [
+            380216,
+            199
+          ],
+          [
+            410218,
+            200
+          ],
+          [
+            425101,
+            201
+          ],
+          [
+            450215,
+            202
+          ],
+          [
+            470224,
+            203
+          ]
+        ],
+        "checks": {
+          "handoffConfirmed": true,
+          "noExtraBoost": true,
+          "earlyIntegral": true,
+          "noFault": true
+        }
+      }
+    },
+    "sOffCompatibility": {
+      "-1": {
+        "samples": 525,
+        "fieldsPerSample": 35,
+        "differentSamples": 0,
+        "firstMismatch": null,
+        "checks": {
+          "sameTrace": true
+        }
+      },
+      "1": {
+        "samples": 525,
+        "fieldsPerSample": 35,
+        "differentSamples": 0,
+        "firstMismatch": null,
+        "checks": {
+          "sameTrace": true
+        }
+      }
+    },
+    "sameSession": {
+      "-1": {
+        "firstPwmMs": 316,
+        "restartPwmMs": 1291,
+        "handoffs": [
+          {
+            "timeMs": 395,
+            "previousApplied": -52,
+            "applied": -52,
+            "piPermille": 52
+          },
+          {
+            "timeMs": 1360,
+            "previousApplied": 51,
+            "applied": 51,
+            "piPermille": 51
+          }
+        ],
+        "initial": [
+          [
+            302,
+            0,
+            0,
+            0
+          ],
+          [
+            310,
+            1,
+            0,
+            0
+          ],
+          [
+            320,
+            2,
+            0,
+            -70
+          ],
+          [
+            375,
+            3,
+            1,
+            -65
+          ],
+          [
+            395,
+            4,
+            1,
+            -52
+          ]
+        ],
+        "restart": [
+          [
+            1277,
+            0,
+            0,
+            0
+          ],
+          [
+            1285,
+            1,
+            0,
+            0
+          ],
+          [
+            1295,
+            2,
+            0,
+            75
+          ],
+          [
+            1335,
+            3,
+            1,
+            70
+          ],
+          [
+            1360,
+            4,
+            1,
+            51
+          ]
+        ],
+        "checks": {
+          "sameToken": true,
+          "noFault": true,
+          "runningRetargetDidNotStartAssist": true,
+          "coastThroughoutZero": true,
+          "correctRestartDuty": true,
+          "bothHandedOff": true,
+          "continuousAtBothHandoffs": true,
+          "stopped": true
+        }
+      },
+      "1": {
+        "firstPwmMs": 316,
+        "restartPwmMs": 1291,
+        "handoffs": [
+          {
+            "timeMs": 385,
+            "previousApplied": 51,
+            "applied": 51,
+            "piPermille": 51
+          },
+          {
+            "timeMs": 1375,
+            "previousApplied": -52,
+            "applied": -52,
+            "piPermille": 52
+          }
+        ],
+        "initial": [
+          [
+            302,
+            0,
+            0,
+            0
+          ],
+          [
+            310,
+            1,
+            0,
+            0
+          ],
+          [
+            320,
+            2,
+            0,
+            75
+          ],
+          [
+            360,
+            3,
+            1,
+            70
+          ],
+          [
+            385,
+            4,
+            1,
+            51
+          ]
+        ],
+        "restart": [
+          [
+            1277,
+            0,
+            0,
+            0
+          ],
+          [
+            1285,
+            1,
+            0,
+            0
+          ],
+          [
+            1295,
+            2,
+            0,
+            -70
+          ],
+          [
+            1355,
+            3,
+            1,
+            -65
+          ],
+          [
+            1375,
+            4,
+            1,
+            -52
+          ]
+        ],
+        "checks": {
+          "sameToken": true,
+          "noFault": true,
+          "runningRetargetDidNotStartAssist": true,
+          "coastThroughoutZero": true,
+          "correctRestartDuty": true,
+          "bothHandedOff": true,
+          "continuousAtBothHandoffs": true,
+          "stopped": true
+        }
+      }
+    },
+    "zeroRestartDiagnostic": {
+      "-1": {
+        "mode": 2,
+        "expectedAcceptUs": 1116110,
+        "recordedAcceptUs": 1116110,
+        "wirePhaseReasonCounts": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            2,
+            0,
+            4
+          ],
+          [
+            3,
+            1,
+            5
+          ],
+          [
+            4,
+            1,
+            130
+          ]
+        ],
+        "checks": {
+          "recordedThirdCommand": true,
+          "completeCapture": true,
+          "phaseCaptured": true,
+          "stopped": true
+        }
+      },
+      "1": {
+        "mode": 2,
+        "expectedAcceptUs": 1116110,
+        "recordedAcceptUs": 1116110,
+        "wirePhaseReasonCounts": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            2,
+            0,
+            4
+          ],
+          [
+            3,
+            1,
+            4
+          ],
+          [
+            4,
+            1,
+            131
+          ]
+        ],
+        "checks": {
+          "recordedThirdCommand": true,
+          "completeCapture": true,
+          "phaseCaptured": true,
+          "stopped": true
+        }
+      }
+    },
+    "taperRecovery": {
+      "-1": {
+        "description": "Synthetic encoder stop during withdrawal with an intentionally lagged GMR speed.",
+        "states": [
+          [
+            302,
+            0,
+            0,
+            0
+          ],
+          [
+            310,
+            1,
+            0,
+            0
+          ],
+          [
+            320,
+            2,
+            0,
+            -70
+          ],
+          [
+            420,
+            3,
+            1,
+            -65
+          ],
+          [
+            440,
+            2,
+            3,
+            -70
+          ],
+          [
+            470,
+            3,
+            1,
+            -65
+          ],
+          [
+            490,
+            4,
+            1,
+            -52
+          ]
+        ],
+        "recovery": [
+          {
+            "fromAppliedMs": 124,
+            "previousApplied": -55,
+            "applied": -70
+          }
+        ],
+        "handoff": {
+          "timeMs": 490,
+          "previousApplied": -52,
+          "applied": -52,
+          "piPermille": 52
+        },
+        "checks": {
+          "oneRecovery": true,
+          "noFault": true,
+          "handoffAfterRecovery": true,
+          "continuousHandoff": true,
+          "stopped": true
+        }
+      },
+      "1": {
+        "description": "Synthetic encoder stop during withdrawal with an intentionally lagged GMR speed.",
+        "states": [
+          [
+            302,
+            0,
+            0,
+            0
+          ],
+          [
+            310,
+            1,
+            0,
+            0
+          ],
+          [
+            320,
+            2,
+            0,
+            75
+          ],
+          [
+            360,
+            3,
+            1,
+            70
+          ],
+          [
+            380,
+            2,
+            3,
+            75
+          ],
+          [
+            410,
+            3,
+            1,
+            70
+          ],
+          [
+            435,
+            4,
+            1,
+            51
+          ]
+        ],
+        "recovery": [
+          {
+            "fromAppliedMs": 64,
+            "previousApplied": 60,
+            "applied": 75
+          }
+        ],
+        "handoff": {
+          "timeMs": 435,
+          "previousApplied": 51,
+          "applied": 51,
+          "piPermille": 51
+        },
+        "checks": {
+          "oneRecovery": true,
+          "noFault": true,
+          "handoffAfterRecovery": true,
+          "continuousHandoff": true,
+          "stopped": true
+        }
+      }
+    },
+    "missingProgress": {
+      "-1:bothStill": {
+        "startMs": 316,
+        "faultMs": 244,
+        "lastNodeFault": 7,
+        "states": [
+          [
+            302,
+            0,
+            0,
+            0
+          ],
+          [
+            310,
+            1,
+            0,
+            0
+          ],
+          [
+            320,
+            2,
+            0,
+            -70
+          ],
+          [
+            560,
+            0,
+            0,
+            0
+          ]
+        ],
+        "applied": [
+          [
+            302,
+            0
+          ],
+          [
+            316,
+            -70
+          ],
+          [
+            360,
+            -75
+          ],
+          [
+            400,
+            -80
+          ],
+          [
+            560,
+            0
+          ]
+        ],
+        "checks": {
+          "noSuccess": true,
+          "noMotionFault": true,
+          "timelyAbort": true,
+          "zeroOutputAfterFault": true
+        }
+      },
+      "-1:gmrOnly": {
+        "startMs": 316,
+        "faultMs": 244,
+        "lastNodeFault": 7,
+        "states": [
+          [
+            302,
+            0,
+            0,
+            0
+          ],
+          [
+            310,
+            1,
+            0,
+            0
+          ],
+          [
+            320,
+            2,
+            0,
+            -70
+          ],
+          [
+            560,
+            0,
+            0,
+            0
+          ]
+        ],
+        "applied": [
+          [
+            302,
+            0
+          ],
+          [
+            316,
+            -70
+          ],
+          [
+            360,
+            -75
+          ],
+          [
+            400,
+            -80
+          ],
+          [
+            560,
+            0
+          ]
+        ],
+        "checks": {
+          "noSuccess": true,
+          "noMotionFault": true,
+          "timelyAbort": true,
+          "zeroOutputAfterFault": true
+        }
+      },
+      "-1:mtOnly": {
+        "startMs": 316,
+        "faultMs": 244,
+        "lastNodeFault": 7,
+        "states": [
+          [
+            302,
+            0,
+            0,
+            0
+          ],
+          [
+            310,
+            1,
+            0,
+            0
+          ],
+          [
+            320,
+            2,
+            0,
+            -70
+          ],
+          [
+            560,
+            0,
+            0,
+            0
+          ]
+        ],
+        "applied": [
+          [
+            302,
+            0
+          ],
+          [
+            316,
+            -70
+          ],
+          [
+            360,
+            -75
+          ],
+          [
+            400,
+            -80
+          ],
+          [
+            560,
+            0
+          ]
+        ],
+        "checks": {
+          "noSuccess": true,
+          "noMotionFault": true,
+          "timelyAbort": true,
+          "zeroOutputAfterFault": true
+        }
+      },
+      "1:bothStill": {
+        "startMs": 316,
+        "faultMs": 244,
+        "lastNodeFault": 7,
+        "states": [
+          [
+            302,
+            0,
+            0,
+            0
+          ],
+          [
+            310,
+            1,
+            0,
+            0
+          ],
+          [
+            320,
+            2,
+            0,
+            75
+          ],
+          [
+            560,
+            0,
+            0,
+            0
+          ]
+        ],
+        "applied": [
+          [
+            302,
+            0
+          ],
+          [
+            316,
+            75
+          ],
+          [
+            360,
+            80
+          ],
+          [
+            400,
+            85
+          ],
+          [
+            560,
+            0
+          ]
+        ],
+        "checks": {
+          "noSuccess": true,
+          "noMotionFault": true,
+          "timelyAbort": true,
+          "zeroOutputAfterFault": true
+        }
+      },
+      "1:gmrOnly": {
+        "startMs": 316,
+        "faultMs": 244,
+        "lastNodeFault": 7,
+        "states": [
+          [
+            302,
+            0,
+            0,
+            0
+          ],
+          [
+            310,
+            1,
+            0,
+            0
+          ],
+          [
+            320,
+            2,
+            0,
+            75
+          ],
+          [
+            560,
+            0,
+            0,
+            0
+          ]
+        ],
+        "applied": [
+          [
+            302,
+            0
+          ],
+          [
+            316,
+            75
+          ],
+          [
+            360,
+            80
+          ],
+          [
+            400,
+            85
+          ],
+          [
+            560,
+            0
+          ]
+        ],
+        "checks": {
+          "noSuccess": true,
+          "noMotionFault": true,
+          "timelyAbort": true,
+          "zeroOutputAfterFault": true
+        }
+      },
+      "1:mtOnly": {
+        "startMs": 316,
+        "faultMs": 244,
+        "lastNodeFault": 7,
+        "states": [
+          [
+            302,
+            0,
+            0,
+            0
+          ],
+          [
+            310,
+            1,
+            0,
+            0
+          ],
+          [
+            320,
+            2,
+            0,
+            75
+          ],
+          [
+            560,
+            0,
+            0,
+            0
+          ]
+        ],
+        "applied": [
+          [
+            302,
+            0
+          ],
+          [
+            316,
+            75
+          ],
+          [
+            360,
+            80
+          ],
+          [
+            400,
+            85
+          ],
+          [
+            560,
+            0
+          ]
+        ],
+        "checks": {
+          "noSuccess": true,
+          "noMotionFault": true,
+          "timelyAbort": true,
+          "zeroOutputAfterFault": true
+        }
+      }
+    }
+  },
+  "failedChecks": []
+}

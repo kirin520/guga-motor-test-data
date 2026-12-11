@@ -1,0 +1,7 @@
+{"type":"tx","hostUtcMs":1796969678701.087,"line":"#GUGA 106 STATE GET"}
+{"type":"rx","hostUtcMs":1796969678746.0894,"line":"OK 106 STATE now_ms=2502043 motion_id=24 ready=0 running=0 stop_pending=0 trip=3 valid=3 speed_valid=3 left_count=2 right_count=-188 left_mrpm=0 right_mrpm=0 left_target_mrpm=0 right_target_mrpm=0 left_position_ms=2502033 right_position_ms=2502035 left_speed_ms=2502033 right_speed_ms=2502035 left_sample_us=2502084032 right_sample_us=80124092 left_fault=32770 right_fault=7"}
+{"type":"tx","hostUtcMs":1796969678946.5532,"line":"#GUGA 107 STATE GET"}
+{"type":"rx","hostUtcMs":1796969678989.097,"line":"OK 107 STATE now_ms=2502285 motion_id=24 ready=0 running=0 stop_pending=0 trip=3 valid=3 speed_valid=3 left_count=2 right_count=-188 left_mrpm=0 right_mrpm=0 left_target_mrpm=0 right_target_mrpm=0 left_position_ms=2502283 right_position_ms=2502275 left_speed_ms=2502283 right_speed_ms=2502275 left_sample_us=2502334090 right_sample_us=80364092 left_fault=32770 right_fault=7"}
+{"type":"tx","hostUtcMs":1796969679189.5366,"line":"@"}
+{"type":"rx","hostUtcMs":1796969679197.266,"line":"MOTOR CLEAR QUEUED"}
+{"type":"rx","hostUtcMs":1796969679316.9778,"line":"MOTOR CLEAR OK"}

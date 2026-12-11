@@ -1,0 +1,205 @@
+{
+  "trial": "decel-001",
+  "attempt": "decel-001",
+  "pair": 1,
+  "arm": "N0",
+  "direction": -1,
+  "initialRpm": 60,
+  "highRpm": 100,
+  "wheelSamples": 3947,
+  "stopToZeroPwmWriteMs": 0.034,
+  "motorGmrPeakMagnitudeRpm": 2886.163,
+  "platformTimesMs": [
+    12078.222,
+    13027.046,
+    13019.715
+  ],
+  "startup": {
+    "firstTargetFromStagedAcceptMs": 549.584,
+    "first90PctFromStagedAcceptMs": 199.586,
+    "peakMagnitude2sFromStagedAcceptRpm": 61.328,
+    "settleWithin1RpmFor500MsFromStagedAccept": null,
+    "firstAppliedUs": 33354792,
+    "firstAppliedPermille": -158,
+    "stagedAcceptToFirstPwmMs": 65.345,
+    "firstTargetFromPwmMs": 484.239,
+    "first90PctFromPwmMs": 134.241,
+    "sustainedFromPwmMs": 29.305999999999997,
+    "peakMagnitude2sFromPwmRpm": 61.328
+  },
+  "up": {
+    "platformSeconds": 13.027046,
+    "targetMagnitudeRpm": 100,
+    "extremeMagnitudeRpm": 103.912,
+    "extremeSignedRpm": -103.912,
+    "overshootRpm": 3.912000000000006,
+    "deviationPctOfTargetRpm": 3.912000000000006,
+    "deviationPctOfStepRpm": 9.780000000000015,
+    "t90Ms": 119.363,
+    "firstSettleWithin1RpmFor500Ms": null,
+    "iaeFirst1sRpmSeconds": 3.8606023085516874
+  },
+  "down": {
+    "platformSeconds": 13.019715,
+    "targetMagnitudeRpm": 60,
+    "extremeMagnitudeRpm": 56.524,
+    "extremeSignedRpm": -56.524,
+    "undershootRpm": 3.475999999999999,
+    "deviationPctOfTargetRpm": 5.793333333333332,
+    "deviationPctOfStepRpm": 8.689999999999998,
+    "t90Ms": 139.316,
+    "firstSettleWithin1RpmFor500Ms": null,
+    "iaeFirst1sRpmSeconds": 4.389477992430982
+  },
+  "steady": {
+    "initial": {
+      "targetSignedRpm": -60,
+      "durationMs": 10000.0,
+      "meanSignedRpm": -59.995661094088504,
+      "meanErrorSignedRpm": 0.004338905911495772,
+      "meanMagnitudeRpm": 59.995661094088504,
+      "stdRpm": 0.5903844653756021,
+      "outside1RpmSeconds": 0.9046218504397728,
+      "outside1RpmPercent": 9.046218504397729,
+      "checks": {
+        "mean": true,
+        "std": false,
+        "outsideBand": false
+      }
+    },
+    "upper": {
+      "targetSignedRpm": -100,
+      "durationMs": 10000.0,
+      "meanSignedRpm": -100.0014298885306,
+      "meanErrorSignedRpm": -0.0014298885305947806,
+      "meanMagnitudeRpm": 100.0014298885306,
+      "stdRpm": 0.6654613182222475,
+      "outside1RpmSeconds": 1.4212596272407931,
+      "outside1RpmPercent": 14.212596272407932,
+      "checks": {
+        "mean": true,
+        "std": false,
+        "outsideBand": false
+      }
+    },
+    "return": {
+      "targetSignedRpm": -60,
+      "durationMs": 10000.0,
+      "meanSignedRpm": -60.00407744907799,
+      "meanErrorSignedRpm": -0.00407744907798957,
+      "meanMagnitudeRpm": 60.00407744907799,
+      "stdRpm": 0.5901774860798582,
+      "outside1RpmSeconds": 0.89815315027185,
+      "outside1RpmPercent": 8.981531502718502,
+      "checks": {
+        "mean": true,
+        "std": false,
+        "outsideBand": false
+      }
+    }
+  },
+  "returnGuardAfterDownStepMs": 104.316,
+  "profileAck": {
+    "token": 20163,
+    "word": 0,
+    "sequence": [
+      "arm",
+      "profile",
+      "target",
+      "start",
+      "target",
+      "target",
+      "stop"
+    ],
+    "selectorReadbacks": [
+      {
+        "2": 1,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0
+      },
+      {
+        "2": 1,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0
+      },
+      {
+        "2": 0,
+        "6": 75,
+        "7": 70,
+        "8": 0,
+        "9": 0
+      },
+      {
+        "2": 0,
+        "6": 75,
+        "7": 70,
+        "8": 0,
+        "9": 0
+      },
+      {
+        "2": 0,
+        "6": 75,
+        "7": 70,
+        "8": 0,
+        "9": 0
+      },
+      {
+        "2": 1,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0
+      }
+    ]
+  },
+  "deceleration": {
+    "externalTargetRpm": -60,
+    "requestedDecelRpmPerSecond": 0,
+    "observedInteriorDecelRpmPerSecond": 1585.2391270281491,
+    "referenceAtFirstUpdateRpm": 92.51793667234408,
+    "referenceReachedTargetMs": 24.814,
+    "samples": 142,
+    "saturatedSamples": 0,
+    "pwmSlewLimitedSamples": 0,
+    "piIntegrationReasonSamples": {
+      "4": 6,
+      "1": 136
+    },
+    "appliedPwmRangePermille": [
+      -264,
+      -157
+    ],
+    "peakRequestMinusAppliedPermille": 0
+  },
+  "decelWeightPermille": 0,
+  "weightEffect": {
+    "updates": 142,
+    "differentFromUnweighted": 0,
+    "matchedPredictedQ16": 142,
+    "maximumAbsMismatchQ16": 0,
+    "finalBiasMilliCps": 0,
+    "peakAbsWeightEffectPermille": 0.0,
+    "actualProportionalRangePermille": [
+      -31.759780883789062,
+      2.24755859375
+    ],
+    "initialWeightEffectPermille": 0.0,
+    "finalWeightEffectPermille": 0.0
+  },
+  "weightVerified": true,
+  "busVoltageV": null,
+  "absoluteChecks": {
+    "downUndershoot": true,
+    "upT90": true,
+    "upSettle": false,
+    "downT90": true,
+    "downSettle": false,
+    "initialSteady": false,
+    "upperSteady": false,
+    "returnSteady": false
+  }
+}

@@ -1,0 +1,4 @@
+{"type":"tx","hostUtcMs":1796968153136.9136,"line":"#GUGA 61 STATE GET"}
+{"type":"rx","hostUtcMs":1796968153206.069,"line":"OK 61 STATE now_ms=976540 motion_id=10 ready=1 running=0 stop_pe_count=84921 left_mrpm=0 right_mrpm=0 left_target_mrpm=0 right_target_mrpm=0 left_position_ms=976530 right_position_ms=976538 left_speed_ms=976530 right_speed_ms=976538 left_sample_us=976579031 right_sample_us=538714097 left_fault=0 right_fault=0"}
+{"type":"tx","hostUtcMs":1796968153368.7751,"line":"#GUGA 62 STATE GET"}
+{"type":"rx","hostUtcMs":1796968153412.8296,"line":"OK 62 STATE now_ms=976747 motion_id=10 ready=1 running=0 stop_pending=0 trip=0 valid=3 speed_valid=3 left_count=-1 right_count=84921 left_mrpm=0 right_mrpm=0 left_target_mrpm=0 right_target_mrpm=0 left_position_ms=976740 right_position_ms=976738 left_speed_ms=976740 right_speed_ms=976738 left_sample_us=976784032 right_sample_us=538914098 left_fault=0 right_fault=0"}

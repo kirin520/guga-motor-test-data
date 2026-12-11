@@ -1,0 +1,720 @@
+{
+  "elfSha256": "d4b3c6dab8e84b2c8a894bae5970ced1e7b3339e380d239449cf3345e401032e",
+  "description": "High-speed inputs follow the preceding ramp sample. Retargets before motion keep both encoder counts stationary.",
+  "slowAcceleration": {
+    "-60": {
+      "targetMilliRpm": -60000,
+      "profileAccelerationRpmPerSecond": 50,
+      "fault": 0,
+      "firstFaultFromAppliedMs": null,
+      "lastGoodFromAppliedMs": 330,
+      "lastGoodReferenceWheelRpm": -16.999974538115286,
+      "lastGoodMeasuredGmrWheelRpm": -16.749985124540615,
+      "lastGoodOutputCount": 42321,
+      "lastGoodGmrCount": 16694,
+      "lastGoodAppliedPermille": -68,
+      "appliedAt330ms": -68,
+      "phases": [
+        [
+          302,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "-100": {
+      "targetMilliRpm": -100000,
+      "profileAccelerationRpmPerSecond": 100,
+      "fault": 0,
+      "firstFaultFromAppliedMs": null,
+      "lastGoodFromAppliedMs": 330,
+      "lastGoodReferenceWheelRpm": -33.99998992417396,
+      "lastGoodMeasuredGmrWheelRpm": -33.49997024908123,
+      "lastGoodOutputCount": 43876,
+      "lastGoodGmrCount": 19374,
+      "lastGoodAppliedPermille": -110,
+      "appliedAt330ms": -110,
+      "phases": [
+        [
+          302,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "60": {
+      "targetMilliRpm": 60000,
+      "profileAccelerationRpmPerSecond": 50,
+      "fault": 0,
+      "firstFaultFromAppliedMs": null,
+      "lastGoodFromAppliedMs": 330,
+      "lastGoodReferenceWheelRpm": 16.999974538115286,
+      "lastGoodMeasuredGmrWheelRpm": 16.749985124540615,
+      "lastGoodOutputCount": 39213,
+      "lastGoodGmrCount": 11334,
+      "lastGoodAppliedPermille": 67,
+      "appliedAt330ms": 67,
+      "phases": [
+        [
+          302,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "100": {
+      "targetMilliRpm": 100000,
+      "profileAccelerationRpmPerSecond": 100,
+      "fault": 0,
+      "firstFaultFromAppliedMs": null,
+      "lastGoodFromAppliedMs": 330,
+      "lastGoodReferenceWheelRpm": 33.99998992417396,
+      "lastGoodMeasuredGmrWheelRpm": 33.49997024908123,
+      "lastGoodOutputCount": 37658,
+      "lastGoodGmrCount": 8654,
+      "lastGoodAppliedPermille": 110,
+      "appliedAt330ms": 110,
+      "phases": [
+        [
+          302,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "retargetBeforeMovement": {
+    "-1:pending:10500": {
+      "fromMilliRpm": -10000,
+      "toMilliRpm": -10500,
+      "event": "pending",
+      "commandFromFirstAppliedMs": -11,
+      "beforeApplied": 0,
+      "beforePhase": 0,
+      "firstControlApplied": -70,
+      "firstControlPiDuty": 60,
+      "firstControlPhase": 2,
+      "firstControlReason": 0,
+      "peakMagnitudeAfterCommand": 85,
+      "postCommandTrace": [
+        [
+          306,
+          0
+        ],
+        [
+          316,
+          -70
+        ],
+        [
+          360,
+          -75
+        ],
+        [
+          400,
+          -80
+        ],
+        [
+          440,
+          -85
+        ],
+        [
+          560,
+          0
+        ]
+      ],
+      "phaseChanges": [
+        [
+          306,
+          0,
+          0,
+          0
+        ],
+        [
+          310,
+          1,
+          0,
+          0
+        ],
+        [
+          320,
+          2,
+          0,
+          -70
+        ],
+        [
+          560,
+          0,
+          0,
+          0
+        ]
+      ],
+      "fault": 7,
+      "faultFromFirstAppliedMs": 244,
+      "lastApplied": 0,
+      "highestIntegralMagnitudeQ16": 0,
+      "normalPiAfterCommand": false
+    },
+    "-1:pending:20000": {
+      "fromMilliRpm": -10000,
+      "toMilliRpm": -20000,
+      "event": "pending",
+      "commandFromFirstAppliedMs": -11,
+      "beforeApplied": 0,
+      "beforePhase": 0,
+      "firstControlApplied": -92,
+      "firstControlPiDuty": 92,
+      "firstControlPhase": 2,
+      "firstControlReason": 0,
+      "peakMagnitudeAfterCommand": 92,
+      "postCommandTrace": [
+        [
+          306,
+          0
+        ],
+        [
+          316,
+          -92
+        ],
+        [
+          560,
+          0
+        ]
+      ],
+      "phaseChanges": [
+        [
+          306,
+          0,
+          0,
+          0
+        ],
+        [
+          310,
+          1,
+          0,
+          0
+        ],
+        [
+          320,
+          2,
+          0,
+          -92
+        ],
+        [
+          560,
+          0,
+          0,
+          0
+        ]
+      ],
+      "fault": 7,
+      "faultFromFirstAppliedMs": 244,
+      "lastApplied": 0,
+      "highestIntegralMagnitudeQ16": 0,
+      "normalPiAfterCommand": true
+    },
+    "-1:25:10500": {
+      "fromMilliRpm": -10000,
+      "toMilliRpm": -10500,
+      "event": 25,
+      "commandFromFirstAppliedMs": 25,
+      "beforeApplied": -70,
+      "beforePhase": 2,
+      "firstControlApplied": -70,
+      "firstControlPiDuty": 60,
+      "firstControlPhase": 2,
+      "firstControlReason": 0,
+      "peakMagnitudeAfterCommand": 85,
+      "postCommandTrace": [
+        [
+          342,
+          -70
+        ],
+        [
+          360,
+          -75
+        ],
+        [
+          400,
+          -80
+        ],
+        [
+          440,
+          -85
+        ],
+        [
+          560,
+          0
+        ]
+      ],
+      "phaseChanges": [
+        [
+          342,
+          2,
+          0,
+          -70
+        ],
+        [
+          560,
+          0,
+          0,
+          0
+        ]
+      ],
+      "fault": 7,
+      "faultFromFirstAppliedMs": 244,
+      "lastApplied": 0,
+      "highestIntegralMagnitudeQ16": 0,
+      "normalPiAfterCommand": false
+    },
+    "-1:25:20000": {
+      "fromMilliRpm": -10000,
+      "toMilliRpm": -20000,
+      "event": 25,
+      "commandFromFirstAppliedMs": 25,
+      "beforeApplied": -70,
+      "beforePhase": 2,
+      "firstControlApplied": -92,
+      "firstControlPiDuty": 92,
+      "firstControlPhase": 2,
+      "firstControlReason": 0,
+      "peakMagnitudeAfterCommand": 92,
+      "postCommandTrace": [
+        [
+          342,
+          -70
+        ],
+        [
+          345,
+          -92
+        ],
+        [
+          560,
+          0
+        ]
+      ],
+      "phaseChanges": [
+        [
+          342,
+          2,
+          0,
+          -70
+        ],
+        [
+          560,
+          0,
+          0,
+          0
+        ]
+      ],
+      "fault": 7,
+      "faultFromFirstAppliedMs": 244,
+      "lastApplied": 0,
+      "highestIntegralMagnitudeQ16": 0,
+      "normalPiAfterCommand": true
+    },
+    "-1:90:10500": {
+      "fromMilliRpm": -10000,
+      "toMilliRpm": -10500,
+      "event": 90,
+      "commandFromFirstAppliedMs": 90,
+      "beforeApplied": -80,
+      "beforePhase": 2,
+      "firstControlApplied": -80,
+      "firstControlPiDuty": 60,
+      "firstControlPhase": 2,
+      "firstControlReason": 0,
+      "peakMagnitudeAfterCommand": 85,
+      "postCommandTrace": [
+        [
+          407,
+          -80
+        ],
+        [
+          440,
+          -85
+        ],
+        [
+          560,
+          0
+        ]
+      ],
+      "phaseChanges": [
+        [
+          407,
+          2,
+          0,
+          -80
+        ],
+        [
+          560,
+          0,
+          0,
+          0
+        ]
+      ],
+      "fault": 7,
+      "faultFromFirstAppliedMs": 244,
+      "lastApplied": 0,
+      "highestIntegralMagnitudeQ16": 0,
+      "normalPiAfterCommand": false
+    },
+    "-1:90:20000": {
+      "fromMilliRpm": -10000,
+      "toMilliRpm": -20000,
+      "event": 90,
+      "commandFromFirstAppliedMs": 90,
+      "beforeApplied": -80,
+      "beforePhase": 2,
+      "firstControlApplied": -92,
+      "firstControlPiDuty": 92,
+      "firstControlPhase": 2,
+      "firstControlReason": 0,
+      "peakMagnitudeAfterCommand": 92,
+      "postCommandTrace": [
+        [
+          407,
+          -80
+        ],
+        [
+          410,
+          -92
+        ],
+        [
+          560,
+          0
+        ]
+      ],
+      "phaseChanges": [
+        [
+          407,
+          2,
+          0,
+          -80
+        ],
+        [
+          560,
+          0,
+          0,
+          0
+        ]
+      ],
+      "fault": 7,
+      "faultFromFirstAppliedMs": 244,
+      "lastApplied": 0,
+      "highestIntegralMagnitudeQ16": 0,
+      "normalPiAfterCommand": true
+    },
+    "1:pending:10500": {
+      "fromMilliRpm": 10000,
+      "toMilliRpm": 10500,
+      "event": "pending",
+      "commandFromFirstAppliedMs": -11,
+      "beforeApplied": 0,
+      "beforePhase": 0,
+      "firstControlApplied": 75,
+      "firstControlPiDuty": 60,
+      "firstControlPhase": 2,
+      "firstControlReason": 0,
+      "peakMagnitudeAfterCommand": 85,
+      "postCommandTrace": [
+        [
+          306,
+          0
+        ],
+        [
+          316,
+          75
+        ],
+        [
+          360,
+          80
+        ],
+        [
+          400,
+          85
+        ],
+        [
+          560,
+          0
+        ]
+      ],
+      "phaseChanges": [
+        [
+          306,
+          0,
+          0,
+          0
+        ],
+        [
+          310,
+          1,
+          0,
+          0
+        ],
+        [
+          320,
+          2,
+          0,
+          75
+        ],
+        [
+          560,
+          0,
+          0,
+          0
+        ]
+      ],
+      "fault": 7,
+      "faultFromFirstAppliedMs": 244,
+      "lastApplied": 0,
+      "highestIntegralMagnitudeQ16": 0,
+      "normalPiAfterCommand": false
+    },
+    "1:pending:20000": {
+      "fromMilliRpm": 10000,
+      "toMilliRpm": 20000,
+      "event": "pending",
+      "commandFromFirstAppliedMs": -11,
+      "beforeApplied": 0,
+      "beforePhase": 0,
+      "firstControlApplied": 92,
+      "firstControlPiDuty": 92,
+      "firstControlPhase": 2,
+      "firstControlReason": 0,
+      "peakMagnitudeAfterCommand": 92,
+      "postCommandTrace": [
+        [
+          306,
+          0
+        ],
+        [
+          316,
+          92
+        ],
+        [
+          560,
+          0
+        ]
+      ],
+      "phaseChanges": [
+        [
+          306,
+          0,
+          0,
+          0
+        ],
+        [
+          310,
+          1,
+          0,
+          0
+        ],
+        [
+          320,
+          2,
+          0,
+          92
+        ],
+        [
+          560,
+          0,
+          0,
+          0
+        ]
+      ],
+      "fault": 7,
+      "faultFromFirstAppliedMs": 244,
+      "lastApplied": 0,
+      "highestIntegralMagnitudeQ16": 0,
+      "normalPiAfterCommand": true
+    },
+    "1:25:10500": {
+      "fromMilliRpm": 10000,
+      "toMilliRpm": 10500,
+      "event": 25,
+      "commandFromFirstAppliedMs": 25,
+      "beforeApplied": 75,
+      "beforePhase": 2,
+      "firstControlApplied": 75,
+      "firstControlPiDuty": 60,
+      "firstControlPhase": 2,
+      "firstControlReason": 0,
+      "peakMagnitudeAfterCommand": 85,
+      "postCommandTrace": [
+        [
+          342,
+          75
+        ],
+        [
+          360,
+          80
+        ],
+        [
+          400,
+          85
+        ],
+        [
+          560,
+          0
+        ]
+      ],
+      "phaseChanges": [
+        [
+          342,
+          2,
+          0,
+          75
+        ],
+        [
+          560,
+          0,
+          0,
+          0
+        ]
+      ],
+      "fault": 7,
+      "faultFromFirstAppliedMs": 244,
+      "lastApplied": 0,
+      "highestIntegralMagnitudeQ16": 0,
+      "normalPiAfterCommand": false
+    },
+    "1:25:20000": {
+      "fromMilliRpm": 10000,
+      "toMilliRpm": 20000,
+      "event": 25,
+      "commandFromFirstAppliedMs": 25,
+      "beforeApplied": 75,
+      "beforePhase": 2,
+      "firstControlApplied": 92,
+      "firstControlPiDuty": 92,
+      "firstControlPhase": 2,
+      "firstControlReason": 0,
+      "peakMagnitudeAfterCommand": 92,
+      "postCommandTrace": [
+        [
+          342,
+          75
+        ],
+        [
+          345,
+          92
+        ],
+        [
+          560,
+          0
+        ]
+      ],
+      "phaseChanges": [
+        [
+          342,
+          2,
+          0,
+          75
+        ],
+        [
+          560,
+          0,
+          0,
+          0
+        ]
+      ],
+      "fault": 7,
+      "faultFromFirstAppliedMs": 244,
+      "lastApplied": 0,
+      "highestIntegralMagnitudeQ16": 0,
+      "normalPiAfterCommand": true
+    },
+    "1:90:10500": {
+      "fromMilliRpm": 10000,
+      "toMilliRpm": 10500,
+      "event": 90,
+      "commandFromFirstAppliedMs": 90,
+      "beforeApplied": 85,
+      "beforePhase": 2,
+      "firstControlApplied": 85,
+      "firstControlPiDuty": 60,
+      "firstControlPhase": 2,
+      "firstControlReason": 0,
+      "peakMagnitudeAfterCommand": 85,
+      "postCommandTrace": [
+        [
+          407,
+          85
+        ],
+        [
+          560,
+          0
+        ]
+      ],
+      "phaseChanges": [
+        [
+          407,
+          2,
+          0,
+          85
+        ],
+        [
+          560,
+          0,
+          0,
+          0
+        ]
+      ],
+      "fault": 7,
+      "faultFromFirstAppliedMs": 244,
+      "lastApplied": 0,
+      "highestIntegralMagnitudeQ16": 0,
+      "normalPiAfterCommand": false
+    },
+    "1:90:20000": {
+      "fromMilliRpm": 10000,
+      "toMilliRpm": 20000,
+      "event": 90,
+      "commandFromFirstAppliedMs": 90,
+      "beforeApplied": 85,
+      "beforePhase": 2,
+      "firstControlApplied": 92,
+      "firstControlPiDuty": 92,
+      "firstControlPhase": 2,
+      "firstControlReason": 0,
+      "peakMagnitudeAfterCommand": 92,
+      "postCommandTrace": [
+        [
+          407,
+          85
+        ],
+        [
+          410,
+          92
+        ],
+        [
+          560,
+          0
+        ]
+      ],
+      "phaseChanges": [
+        [
+          407,
+          2,
+          0,
+          85
+        ],
+        [
+          560,
+          0,
+          0,
+          0
+        ]
+      ],
+      "fault": 7,
+      "faultFromFirstAppliedMs": 244,
+      "lastApplied": 0,
+      "highestIntegralMagnitudeQ16": 0,
+      "normalPiAfterCommand": true
+    }
+  }
+}

@@ -17,9 +17,11 @@
 | 2026-12-10 | 右轮 Product 2.0.9 反向起动复测 | [181.011° 单点 S70 原始数据、100 ms 推进确认及对照分析](future-tests/mt-correction-ab/next-round/START-05/product-2.0.9/) |
 | 2026-12-10 | 右轮 Product 2.0.10 起动策略 S | [±10.5、±15 rpm 静止起动、反向换角复测和同会话零速再起动](future-tests/mt-correction-ab/next-round/START-05/product-2.0.10/) |
 | 2026-12-10 | 右轮 Product 2.0.11／2.0.12 MT 慢修正 C | [正反向 10→20→10 rpm、60 rpm 起步和 60→100→60 rpm 对照](future-tests/mt-correction-ab/next-round/TRIM-01/) |
+| 2026-12-11 | 右轮 Product 2.0.13 至 2.0.21 空载试验 | [42 条原始记录、起动和减速分析](future-tests/mt-correction-ab/next-round/NO-LOAD-01/) · [反向高速波动专题](future-tests/mt-correction-ab/next-round/NO-LOAD-01/REVERSE_HIGH_SPEED.md) |
 
 ## 分析报告与后续计划
 
+- **[反向高速波动排查](future-tests/mt-correction-ab/next-round/NO-LOAD-01/REVERSE_HIGH_SPEED.md)**　右轮 −100 rpm 实测中，关闭旧 MT 角度表后，轮速超出目标 ±1 rpm 的时间占比从 12.34% 降至 5.11%，仍超过 5% 上限。每转八次的位置波动仍在。
 - **[当前开发入口：解决低速起动失败与运行波动，先验收一套空载可用模式，再进入带载实测](future-tests/mt-correction-ab/next-round/NO_LOAD_ACCEPTANCE_PLAN.md)**
 - [Product 2.0.7 之后的历史阶段计划：起动范围与 MT 慢修正 C](future-tests/mt-correction-ab/next-round/START-05/NEXT_DEVELOPMENT_PLAN.md)
 - [右轮速度控制分析：数据复算、问题假设、MT 慢修正 A/B 及下一轮测试计划](2026-12-09/right-startup-speed-steps/CONTROL_ANALYSIS_AND_TEST_PLAN.md)

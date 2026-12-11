@@ -1,0 +1,145 @@
+{
+  "trial": "decel-003",
+  "attempt": "decel-003",
+  "pair": 2,
+  "arm": "N1-200",
+  "direction": -1,
+  "initialRpm": 60,
+  "highRpm": 100,
+  "wheelSamples": 3939,
+  "stopToZeroPwmWriteMs": 0.035,
+  "motorGmrPeakMagnitudeRpm": 2893.418,
+  "platformTimesMs": [
+    12073.917,
+    13017.999,
+    13017.771
+  ],
+  "startup": {
+    "firstTargetFromStagedAcceptMs": 492.003,
+    "first90PctFromStagedAcceptMs": 192.005,
+    "peakMagnitude2sFromStagedAcceptRpm": 61.344,
+    "settleWithin1RpmFor500MsFromStagedAccept": 10691.936,
+    "firstAppliedUs": 1361166650,
+    "firstAppliedPermille": -158,
+    "stagedAcceptToFirstPwmMs": 62.554,
+    "firstTargetFromPwmMs": 429.449,
+    "first90PctFromPwmMs": 129.451,
+    "sustainedFromPwmMs": 19.450000000000003,
+    "peakMagnitude2sFromPwmRpm": 61.344
+  },
+  "up": {
+    "platformSeconds": 13.017999,
+    "targetMagnitudeRpm": 100,
+    "extremeMagnitudeRpm": 102.816,
+    "extremeSignedRpm": -102.816,
+    "overshootRpm": 2.8160000000000025,
+    "deviationPctOfTargetRpm": 2.8160000000000025,
+    "deviationPctOfStepRpm": 7.040000000000006,
+    "t90Ms": 120.087,
+    "firstSettleWithin1RpmFor500Ms": null,
+    "iaeFirst1sRpmSeconds": 3.8506780686105073
+  },
+  "down": {
+    "platformSeconds": 13.017771,
+    "targetMagnitudeRpm": 60,
+    "extremeMagnitudeRpm": 58.107,
+    "extremeSignedRpm": -58.107,
+    "undershootRpm": 1.8930000000000007,
+    "deviationPctOfTargetRpm": 3.155000000000001,
+    "deviationPctOfStepRpm": 4.732500000000002,
+    "t90Ms": 300.088,
+    "firstSettleWithin1RpmFor500Ms": null,
+    "iaeFirst1sRpmSeconds": 7.692808925614943
+  },
+  "steady": {
+    "initial": {
+      "targetSignedRpm": -60,
+      "durationMs": 10000.0,
+      "meanSignedRpm": -60.01118376342196,
+      "meanErrorSignedRpm": -0.011183763421961146,
+      "meanMagnitudeRpm": 60.01118376342196,
+      "stdRpm": 0.5898479360545279,
+      "outside1RpmSeconds": 0.8538929819823764,
+      "outside1RpmPercent": 8.538929819823764,
+      "checks": {
+        "mean": true,
+        "std": false,
+        "outsideBand": false
+      }
+    },
+    "upper": {
+      "targetSignedRpm": -100,
+      "durationMs": 10000.0,
+      "meanSignedRpm": -100.01733384566697,
+      "meanErrorSignedRpm": -0.017333845666968273,
+      "meanMagnitudeRpm": 100.01733384566697,
+      "stdRpm": 0.6574484795163541,
+      "outside1RpmSeconds": 1.3506162625378404,
+      "outside1RpmPercent": 13.506162625378405,
+      "checks": {
+        "mean": true,
+        "std": false,
+        "outsideBand": false
+      }
+    },
+    "return": {
+      "targetSignedRpm": -60,
+      "durationMs": 10000.0,
+      "meanSignedRpm": -60.006479054831374,
+      "meanErrorSignedRpm": -0.006479054831373787,
+      "meanMagnitudeRpm": 60.006479054831374,
+      "stdRpm": 0.5912500887791253,
+      "outside1RpmSeconds": 0.8793543144738157,
+      "outside1RpmPercent": 8.793543144738157,
+      "checks": {
+        "mean": true,
+        "std": false,
+        "outsideBand": false
+      }
+    }
+  },
+  "returnGuardAfterDownStepMs": 230.088,
+  "profileAck": {
+    "token": 64825,
+    "word": 13107200,
+    "sequence": [
+      "arm",
+      "profile",
+      "target",
+      "start",
+      "target",
+      "target",
+      "stop"
+    ]
+  },
+  "deceleration": {
+    "externalTargetRpm": -60,
+    "requestedDecelRpmPerSecond": 200,
+    "observedInteriorDecelRpmPerSecond": 199.99997095904592,
+    "referenceAtFirstUpdateRpm": 99.38880583896842,
+    "referenceReachedTargetMs": 200.4,
+    "samples": 142,
+    "saturatedSamples": 0,
+    "pwmSlewLimitedSamples": 0,
+    "piIntegrationReasonSamples": {
+      "4": 41,
+      "1": 101
+    },
+    "appliedPwmRangePermille": [
+      -288,
+      -178
+    ],
+    "peakRequestMinusAppliedPermille": 0
+  },
+  "busVoltageV": null,
+  "absoluteChecks": {
+    "downUndershoot": true,
+    "upT90": true,
+    "upSettle": false,
+    "downT90": false,
+    "downSettle": false,
+    "initialSteady": false,
+    "upperSteady": false,
+    "returnSteady": false
+  }
+}

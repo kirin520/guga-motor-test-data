@@ -1,0 +1,9 @@
+{
+  "pairedRows": 365,
+  "feedbackRows": 823,
+  "signedOutputTurns": -3.64404296875,
+  "firstFromTargetAcceptUs": 2547903,
+  "spanUs": 3639820,
+  "maxGapUs": 10182,
+  "targetToStopUs": 7073379
+}
