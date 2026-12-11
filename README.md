@@ -20,11 +20,12 @@
 
 ## 分析报告与后续计划
 
-- **[当前开发入口：Product 2.0.7 之后的建议与计划——反向复验、S 速度/命令覆盖、MT 慢修正 C、联合验证](future-tests/mt-correction-ab/next-round/START-05/NEXT_DEVELOPMENT_PLAN.md)**
+- **[当前开发入口：解决低速起动失败与运行波动，先验收一套空载可用模式，再进入带载实测](future-tests/mt-correction-ab/next-round/NO_LOAD_ACCEPTANCE_PLAN.md)**
+- [Product 2.0.7 之后的历史阶段计划：起动范围与 MT 慢修正 C](future-tests/mt-correction-ab/next-round/START-05/NEXT_DEVELOPMENT_PLAN.md)
 - [右轮速度控制分析：数据复算、问题假设、MT 慢修正 A/B 及下一轮测试计划](2026-12-09/right-startup-speed-steps/CONTROL_ANALYSIS_AND_TEST_PLAN.md)
 - [正式 8 条 MT 慢修正 A/B 数据独立复核与异常起动分析](future-tests/mt-correction-ab/2026-12-09-complete/CONTROL_ANALYSIS_REVIEW.md)
 - [START-02 阶段结论与历史开发计划](future-tests/mt-correction-ab/next-round/START-02/NEXT_DEVELOPMENT_PLAN.md)
 - [总体实验方法、当前状态与历史任务](future-tests/mt-correction-ab/NEXT_EXPERIMENT_PROTOCOL.md)
 - [历史任务书：START→PWM 延迟排查及早期开发交接](future-tests/mt-correction-ab/CODEX_STARTUP_LATENCY_TASK.md)
 
-右轮试验均使用架空的 PCB1.4 节点 1。闭环试次使用前馈＋PI 和固定 GMR 测速窗口。功能验证和重复起动试验使用 Product 2.0.1-dev-pcb1.4（`ed4f8ba`），MT 慢修正 A/B 使用 Product 2.0.2-dev-pcb1.4（`eb7935d`），起动标定和前馈验证使用 Product 2.0.3-dev-pcb1.4（`848f303`），FFW-01 使用 Product 2.0.4-dev-pcb1.4（`68fcc1e`），START-02 和 START-03 使用 Product 2.0.5-dev-pcb1.4（`b95d968`），START-04 三角筛查使用 Product 2.0.6-dev-pcb1.4（`d60fd9f`），180° 反向复测和 START-05 使用 Product 2.0.7-dev-pcb1.4（`05607df`）。供电电压未记录。
+右轮试验均使用架空的 PCB1.4 节点 1。闭环试次使用前馈＋PI 和固定 GMR 测速窗口。功能验证和重复起动试验使用 Product 2.0.1-dev-pcb1.4（`ed4f8ba`），MT 慢修正 A/B 使用 Product 2.0.2-dev-pcb1.4（`eb7935d`），起动标定和前馈验证使用 Product 2.0.3-dev-pcb1.4（`848f303`），FFW-01 使用 Product 2.0.4-dev-pcb1.4（`68fcc1e`），START-02 和 START-03 使用 Product 2.0.5-dev-pcb1.4（`b95d968`），START-04 三角筛查使用 Product 2.0.6-dev-pcb1.4（`d60fd9f`），180° 反向复测和 START-05 使用 Product 2.0.7-dev-pcb1.4（`05607df`）；后续反向确认使用 2.0.9（`c438c89`），起动范围与同会话再起动使用 2.0.10（`a0e4e9d`），TRIM-01 使用 2.0.11（`7f3463b`）及 2.0.12（`201f51b`）。供电电压未记录。
