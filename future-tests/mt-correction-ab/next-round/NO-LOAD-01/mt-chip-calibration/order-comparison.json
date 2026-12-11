@@ -1,0 +1,108 @@
+{
+  "before": {
+    "initial": {
+      "1": {
+        "forwardDeg": 0.09053113284442481,
+        "reverseDeg": 0.09236878783320855,
+        "vectorDifferenceDeg": 0.08370700888903998
+      },
+      "2": {
+        "forwardDeg": 0.07399070812336236,
+        "reverseDeg": 0.0650727443524306,
+        "vectorDifferenceDeg": 0.008924865610253362
+      },
+      "8": {
+        "forwardDeg": 0.009772119121382835,
+        "reverseDeg": 0.09990373575189905,
+        "vectorDifferenceDeg": 0.09100005843421527
+      }
+    },
+    "upper": {
+      "1": {
+        "forwardDeg": 0.08401620152982829,
+        "reverseDeg": 0.09569097755308824,
+        "vectorDifferenceDeg": 0.08546765721276645
+      },
+      "2": {
+        "forwardDeg": 0.07458255558313862,
+        "reverseDeg": 0.06598275817270088,
+        "vectorDifferenceDeg": 0.01152368944456652
+      },
+      "8": {
+        "forwardDeg": 0.004917406766738107,
+        "reverseDeg": 0.10155491384486347,
+        "vectorDifferenceDeg": 0.09664902373375162
+      }
+    },
+    "return": {
+      "1": {
+        "forwardDeg": 0.09000418988139292,
+        "reverseDeg": 0.09775949159849458,
+        "vectorDifferenceDeg": 0.09892583797406238
+      },
+      "2": {
+        "forwardDeg": 0.07384929334022358,
+        "reverseDeg": 0.06141839145849839,
+        "vectorDifferenceDeg": 0.012566198696680912
+      },
+      "8": {
+        "forwardDeg": 0.007045134134273675,
+        "reverseDeg": 0.09771491564069772,
+        "vectorDifferenceDeg": 0.09081526143779221
+      }
+    }
+  },
+  "after": {
+    "initial": {
+      "1": {
+        "forwardDeg": 0.020774658197077227,
+        "reverseDeg": 0.0643145137721696,
+        "vectorDifferenceDeg": 0.07549465387039785
+      },
+      "2": {
+        "forwardDeg": 0.003396124185864208,
+        "reverseDeg": 0.013144578683888486,
+        "vectorDifferenceDeg": 0.012675297515126293
+      },
+      "8": {
+        "forwardDeg": 0.007193334705056196,
+        "reverseDeg": 0.09012536108128283,
+        "vectorDifferenceDeg": 0.09501846252701268
+      }
+    },
+    "upper": {
+      "1": {
+        "forwardDeg": 0.023049447553452236,
+        "reverseDeg": 0.06358782413541889,
+        "vectorDifferenceDeg": 0.07192136207389123
+      },
+      "2": {
+        "forwardDeg": 0.00439133497144814,
+        "reverseDeg": 0.012941747908803628,
+        "vectorDifferenceDeg": 0.009043858920962307
+      },
+      "8": {
+        "forwardDeg": 0.006752825793228351,
+        "reverseDeg": 0.09119715419500167,
+        "vectorDifferenceDeg": 0.09707319583466212
+      }
+    },
+    "return": {
+      "1": {
+        "forwardDeg": 0.01949150503584169,
+        "reverseDeg": 0.0697988699285534,
+        "vectorDifferenceDeg": 0.08573368363450896
+      },
+      "2": {
+        "forwardDeg": 0.008277487341755325,
+        "reverseDeg": 0.01276400231667408,
+        "vectorDifferenceDeg": 0.004888769352092529
+      },
+      "8": {
+        "forwardDeg": 0.0052237015662784944,
+        "reverseDeg": 0.08951646805945244,
+        "vectorDifferenceDeg": 0.09018974505073192
+      }
+    }
+  }
+}

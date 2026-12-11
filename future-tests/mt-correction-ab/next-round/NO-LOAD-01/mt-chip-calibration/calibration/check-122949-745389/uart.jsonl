@@ -1,0 +1,87 @@
+{"type":"tx","hostUtcMs":1796992189961.575,"line":"A"}
+{"type":"rx","hostUtcMs":1796992189987.2449,"line":"CAN1 FD brs=1 init=0 ready=1 nominal=500000 data=2000000 queued=0 tx_ok=0 timeout=0 errors=0 rx=0 rx_drop=0 rx_lost=0 pending=0 status=8 bus_off=0 tec=0 rec=0 lec=7 last_err=0 "}
+{"type":"rx","hostUtcMs":1796992190007.5825,"line":"CAN2 FD brs=1 init=0 ready=1 nominal=500000 data=2000000 queued=47777 tx_ok=47777 timeout=0 errors=0 rx=1826840 rx_drop=4 rx_lost=0 pending=0 status=0 bus_off=0 tec=0 rec=0 lec=7 last_err=0 "}
+{"type":"tx","hostUtcMs":1796992190007.762,"line":"#CANFD 2 201 01 4B 00 00 00 00 00 00"}
+{"type":"rx","hostUtcMs":1796992190007.9902,"line":"CHARGER CAN2 WAIT id=0x620 frames=0 rejected=0"}
+{"type":"rx","hostUtcMs":1796992190028.9563,"line":"CAN TX OK ch=2 id=0x201 dlc=8 status=0"}
+{"type":"rx","hostUtcMs":1796992190029.018,"line":"CAN RX ch=2 id=0x241 data=00 4B 00 00 01 01 06 AE"}
+{"type":"tx","hostUtcMs":1796992190029.0637,"line":"#CANFD 2 201 31 71 00 00 00 00 00 00"}
+{"type":"rx","hostUtcMs":1796992190046.8638,"line":"CAN TX OK ch=2 id=0x201 dlc=8 status=0"}
+{"type":"rx","hostUtcMs":1796992190046.9111,"line":"CAN RX ch=2 id=0x241 data=00 71 00 00 00 00 00 00"}
+{"type":"tx","hostUtcMs":1796992190046.945,"line":"#CANFD 2 201 33 72 00 04 00 00 00 00"}
+{"type":"rx","hostUtcMs":1796992190063.4424,"line":"CAN TX OK ch=2 id=0x201 dlc=8 status=0"}
+{"type":"rx","hostUtcMs":1796992190063.4753,"line":"CAN RX ch=2 id=0x241 data=00 72 00 04 00 00 00 00"}
+{"type":"tx","hostUtcMs":1796992190063.4924,"line":"#CANFD 2 201 33 73 01 04 00 00 00 00"}
+{"type":"rx","hostUtcMs":1796992190079.2983,"line":"CAN TX OK ch=2 id=0x201 dlc=8 status=0"}
+{"type":"rx","hostUtcMs":1796992190079.3606,"line":"CAN RX ch=2 id=0x241 data=00 73 01 04 00 00 00 00"}
+{"type":"tx","hostUtcMs":1796992190079.392,"line":"#CANFD 2 201 33 74 02 04 00 00 00 00"}
+{"type":"rx","hostUtcMs":1796992190096.1687,"line":"CAN TX OK ch=2 id=0x201 dlc=8 status=0"}
+{"type":"rx","hostUtcMs":1796992190096.2017,"line":"CAN RX ch=2 id=0x241 data=00 74 02 04 00 00 00 00"}
+{"type":"tx","hostUtcMs":1796992190096.2197,"line":"#CANFD 2 201 27 75 01 00 00 00 00 00"}
+{"type":"rx","hostUtcMs":1796992190111.1658,"line":"CAN TX OK ch=2 id=0x201 dlc=8 status=0"}
+{"type":"rx","hostUtcMs":1796992190111.197,"line":"CAN RX ch=2 id=0x241 data=00 75 01 00 0B 00 00 00"}
+{"type":"tx","hostUtcMs":1796992190111.2126,"line":"9"}
+{"type":"rx","hostUtcMs":1796992190139.353,"line":"CAN MOTOR FEEDBACK side=L id=2 version_ok=1 heartbeats=81223 heartbeat_age_ms=53 frames=812226 age_ms=3 max_gap_ms=11 sample_us=3829486735 position_valid=1 speed_valid=1 protocol_minor=6 window_us=29942"}
+{"type":"rx","hostUtcMs":1796992190160.195,"line":"CAN MOTOR FEEDBACK side=R id=1 version_ok=1 heartbeats=80796 heartbeat_age_ms=56 frames=807903 age_ms=6 max_gap_ms=28600 sample_us=2145248099 position_valid=1 speed_valid=1 protocol_minor=6 window_us=30000"}
+{"type":"rx","hostUtcMs":1796992190173.9248,"line":"MOTOR CAN ready=1 run_requested=0 trip=0 L=0/0 mRPM count=104 feedback=1 fault=0"}
+{"type":"tx","hostUtcMs":1796992190173.995,"line":"#CANFD 2 201 20 76 01 05 00 00 00 00"}
+{"type":"rx","hostUtcMs":1796992190174.148,"line":"MOTOR CAN R=0/0 mRPM count=-1455968 feedback=1 fault=0"}
+{"type":"rx","hostUtcMs":1796992190190.173,"line":"CAN TX OK ch=2 id=0x201 dlc=8 status=0"}
+{"type":"rx","hostUtcMs":1796992190190.2048,"line":"CAN RX ch=2 id=0x241 data=00 76 01 05 3A 07 00 00"}
+{"type":"tx","hostUtcMs":1796992190190.22,"line":"#CANFD 2 201 20 77 04 02 00 00 00 00"}
+{"type":"rx","hostUtcMs":1796992190211.8743,"line":"CAN TX OK ch=2 id=0x201 dlc=8 status=0"}
+{"type":"rx","hostUtcMs":1796992190211.9382,"line":"CAN RX ch=2 id=0x241 data=00 77 04 02 1F 1A 2B 00"}
+{"type":"tx","hostUtcMs":1796992190211.9717,"line":"#CANFD 2 201 3A 78 0A 00 00 00 00 00"}
+{"type":"rx","hostUtcMs":1796992190228.385,"line":"CAN TX OK ch=2 id=0x201 dlc=8 status=0"}
+{"type":"rx","hostUtcMs":1796992190228.4463,"line":"CAN RX ch=2 id=0x241 data=00 78 0A 00 00 00 00 00"}
+{"type":"tx","hostUtcMs":1796992190228.4763,"line":"#CANFD 2 201 3A 79 05 00 00 00 00 00"}
+{"type":"rx","hostUtcMs":1796992190244.171,"line":"CAN TX OK ch=2 id=0x201 dlc=8 status=0"}
+{"type":"rx","hostUtcMs":1796992190244.2053,"line":"CAN RX ch=2 id=0x241 data=00 79 05 00 56 5A 00 00"}
+{"type":"tx","hostUtcMs":1796992190244.2214,"line":"#CANFD 2 201 20 7A 02 04 00 00 00 00"}
+{"type":"rx","hostUtcMs":1796992190259.6355,"line":"CAN TX OK ch=2 id=0x201 dlc=8 status=0"}
+{"type":"rx","hostUtcMs":1796992190259.6963,"line":"CAN RX ch=2 id=0x241 data=00 7A 02 04 01 00 00 00"}
+{"type":"tx","hostUtcMs":1796992190259.726,"line":"#CANFD 2 201 20 7B 01 07 00 00 00 00"}
+{"type":"rx","hostUtcMs":1796992190276.3228,"line":"CAN TX OK ch=2 id=0x201 dlc=8 status=0"}
+{"type":"rx","hostUtcMs":1796992190276.3835,"line":"CAN RX ch=2 id=0x241 data=00 7B 01 07 A3 00 00 00"}
+{"type":"tx","hostUtcMs":1796992190276.4126,"line":"#CANFD 2 201 20 7C 02 07 00 00 00 00"}
+{"type":"rx","hostUtcMs":1796992190292.1877,"line":"CAN TX OK ch=2 id=0x201 dlc=8 status=0"}
+{"type":"rx","hostUtcMs":1796992190292.2207,"line":"CAN RX ch=2 id=0x241 data=00 7C 02 07 14 00 00 00"}
+{"type":"tx","hostUtcMs":1796992190292.2356,"line":"#CANFD 2 201 20 7D 03 07 00 00 00 00"}
+{"type":"rx","hostUtcMs":1796992190307.2085,"line":"CAN TX OK ch=2 id=0x201 dlc=8 status=0"}
+{"type":"rx","hostUtcMs":1796992190307.269,"line":"CAN RX ch=2 id=0x241 data=00 7D 03 07 11 00 00 00"}
+{"type":"tx","hostUtcMs":1796992190307.2974,"line":"#CANFD 2 201 20 7E 04 07 00 00 00 00"}
+{"type":"rx","hostUtcMs":1796992190322.9485,"line":"CAN TX OK ch=2 id=0x201 dlc=8 status=0"}
+{"type":"rx","hostUtcMs":1796992190322.9812,"line":"CAN RX ch=2 id=0x241 data=00 7E 04 07 4F FF FF FF"}
+{"type":"tx","hostUtcMs":1796992190322.9963,"line":"#CANFD 2 201 20 7F 05 07 00 00 00 00"}
+{"type":"rx","hostUtcMs":1796992190339.207,"line":"CAN TX OK ch=2 id=0x201 dlc=8 status=0"}
+{"type":"rx","hostUtcMs":1796992190339.2537,"line":"CAN RX ch=2 id=0x241 data=00 7F 05 07 F6 22 00 00"}
+{"type":"tx","hostUtcMs":1796992190339.2793,"line":"#CANFD 2 201 3E 80 00 00 00 00 00 00"}
+{"type":"rx","hostUtcMs":1796992190354.176,"line":"CAN TX OK ch=2 id=0x201 dlc=8 status=0"}
+{"type":"rx","hostUtcMs":1796992190354.2092,"line":"CAN RX ch=2 id=0x241 data=00 80 00 00 00 00 00 00"}
+{"type":"tx","hostUtcMs":1796992190354.2258,"line":"#CANFD 2 201 3E 81 01 00 00 00 00 00"}
+{"type":"rx","hostUtcMs":1796992190373.147,"line":"CAN TX OK ch=2 id=0x201 dlc=8 status=0"}
+{"type":"rx","hostUtcMs":1796992190373.2097,"line":"CAN RX ch=2 id=0x241 data=00 81 01 00 00 00 00 00"}
+{"type":"tx","hostUtcMs":1796992190373.2402,"line":"#CANFD 2 201 3E 82 02 00 00 00 00 00"}
+{"type":"rx","hostUtcMs":1796992190390.5425,"line":"CAN TX OK ch=2 id=0x201 dlc=8 status=0"}
+{"type":"rx","hostUtcMs":1796992190390.6057,"line":"CAN RX ch=2 id=0x241 data=00 82 02 00 01 00 00 00"}
+{"type":"tx","hostUtcMs":1796992190390.6372,"line":"#CANFD 2 201 3E 83 03 00 00 00 00 00"}
+{"type":"rx","hostUtcMs":1796992190409.7805,"line":"CAN TX OK ch=2 id=0x201 dlc=8 status=0"}
+{"type":"rx","hostUtcMs":1796992190409.8257,"line":"CAN RX ch=2 id=0x241 data=00 83 03 00 00 00 00 00"}
+{"type":"tx","hostUtcMs":1796992190409.8477,"line":"#CANFD 2 201 3E 84 04 00 00 00 00 00"}
+{"type":"rx","hostUtcMs":1796992190428.2124,"line":"CAN TX OK ch=2 id=0x201 dlc=8 status=0"}
+{"type":"rx","hostUtcMs":1796992190428.2747,"line":"CAN RX ch=2 id=0x241 data=00 84 04 00 05 00 00 00"}
+{"type":"tx","hostUtcMs":1796992190428.305,"line":"#CANFD 2 201 3E 85 05 00 00 00 00 00"}
+{"type":"rx","hostUtcMs":1796992190443.1829,"line":"CAN TX OK ch=2 id=0x201 dlc=8 status=0"}
+{"type":"rx","hostUtcMs":1796992190443.2156,"line":"CAN RX ch=2 id=0x241 data=00 85 05 00 01 00 00 00"}
+{"type":"tx","hostUtcMs":1796992190443.231,"line":"#CANFD 2 201 3E 86 06 00 00 00 00 00"}
+{"type":"rx","hostUtcMs":1796992190459.104,"line":"CAN TX OK ch=2 id=0x201 dlc=8 status=0"}
+{"type":"rx","hostUtcMs":1796992190459.1367,"line":"CAN RX ch=2 id=0x241 data=00 86 06 00 00 00 00 00"}
+{"type":"tx","hostUtcMs":1796992190459.1519,"line":"#CANFD 2 201 3E 87 07 00 00 00 00 00"}
+{"type":"rx","hostUtcMs":1796992190475.1934,"line":"CAN TX OK ch=2 id=0x201 dlc=8 status=0"}
+{"type":"rx","hostUtcMs":1796992190475.2456,"line":"CAN RX ch=2 id=0x241 data=00 87 07 00 00 00 00 00"}
+{"type":"tx","hostUtcMs":1796992190475.2656,"line":"#CANFD 2 201 3E 88 08 00 00 00 00 00"}
+{"type":"rx","hostUtcMs":1796992190490.2085,"line":"CAN TX OK ch=2 id=0x201 dlc=8 status=0"}
+{"type":"rx","hostUtcMs":1796992190490.247,"line":"CAN RX ch=2 id=0x241 data=00 88 08 00 00 00 00 00"}
+{"type":"tx","hostUtcMs":1796992190490.2656,"line":"#CANFD 2 201 3E 89 09 00 00 00 00 00"}
+{"type":"rx","hostUtcMs":1796992190505.572,"line":"CAN TX OK ch=2 id=0x201 dlc=8 status=0"}
+{"type":"rx","hostUtcMs":1796992190505.6204,"line":"CAN RX ch=2 id=0x241 data=00 89 09 00 00 00 00 00"}

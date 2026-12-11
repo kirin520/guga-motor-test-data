@@ -1,0 +1,214 @@
+{
+  "errors": [],
+  "rawSha256": "7f28c579f99664c6a8e0465b7672d9ca3767b9879279b3aba37473d1a4de6ee4",
+  "mtTableEnabled": 0,
+  "coefficientsMilliDeg": [
+    163,
+    20,
+    17,
+    -177
+  ],
+  "firstIndex": 0,
+  "lastIndex": 7616,
+  "firstSequence": 46335,
+  "lastSequence": 53951,
+  "indexBreaks": [],
+  "sampleSequenceBreaks": [],
+  "reader": {
+    "first": 0,
+    "cursor": 7617,
+    "losses": [],
+    "halted": false,
+    "skippedReleases": 0,
+    "overruns": 0
+  },
+  "sampleUs": {
+    "samples": 7617,
+    "spanUs": 38075973,
+    "meanHz": 200.0211524469775,
+    "minGapUs": 3498,
+    "maxGapUs": 5113
+  },
+  "controlUs": {
+    "samples": 7617,
+    "spanUs": 38076218,
+    "meanHz": 200.0198654183564,
+    "minGapUs": 3504,
+    "maxGapUs": 5201
+  },
+  "controlMinusSampleUs": [
+    91,
+    363
+  ],
+  "rippleStates": {
+    "0": 7617
+  },
+  "faultRows": 0,
+  "invalidEncoders": 0,
+  "piUpdates": {
+    "count": 7616,
+    "leadingInactive": 1,
+    "trailingInactive": 0,
+    "interiorInactive": 0
+  },
+  "trial": "raw-reverse",
+  "platforms": {
+    "initial": {
+      "targetRpm": -60,
+      "durationUs": 12082020,
+      "sample": {
+        "samples": 2406,
+        "spanUs": 12024974,
+        "meanHz": 200.00043243336742,
+        "minGapUs": 4887,
+        "maxGapUs": 5113,
+        "startDelayUs": 53619,
+        "endGapUs": 3427,
+        "last10s": {
+          "samples": 2000,
+          "spanUs": 9994957,
+          "meanHz": 200.0008604339168,
+          "minGapUs": 4887,
+          "maxGapUs": 5113,
+          "startDelayUs": 1616
+        }
+      },
+      "control": {
+        "samples": 2406,
+        "spanUs": 12025214,
+        "meanHz": 199.99644081178099,
+        "minGapUs": 4877,
+        "maxGapUs": 5201,
+        "startDelayUs": 53711,
+        "endGapUs": 3095,
+        "last10s": {
+          "samples": 2000,
+          "spanUs": 9994962,
+          "meanHz": 200.000760383081,
+          "minGapUs": 4877,
+          "maxGapUs": 5139,
+          "startDelayUs": 1943
+        }
+      },
+      "wrongTargetRows": 0
+    },
+    "upper": {
+      "targetRpm": -100,
+      "durationUs": 13027929,
+      "sample": {
+        "samples": 2606,
+        "spanUs": 13024433,
+        "meanHz": 200.0087067129909,
+        "minGapUs": 4503,
+        "maxGapUs": 5094,
+        "startDelayUs": 71,
+        "endGapUs": 3425,
+        "last10s": {
+          "samples": 2000,
+          "spanUs": 9994932,
+          "meanHz": 200.00136068959748,
+          "minGapUs": 4929,
+          "maxGapUs": 5094,
+          "startDelayUs": 1643
+        }
+      },
+      "control": {
+        "samples": 2606,
+        "spanUs": 13024427,
+        "meanHz": 200.0087988515733,
+        "minGapUs": 4501,
+        "maxGapUs": 5110,
+        "startDelayUs": 409,
+        "endGapUs": 3093,
+        "last10s": {
+          "samples": 2000,
+          "spanUs": 9994926,
+          "meanHz": 200.00148075133322,
+          "minGapUs": 4898,
+          "maxGapUs": 5110,
+          "startDelayUs": 1981
+        }
+      },
+      "wrongTargetRows": 0
+    },
+    "return": {
+      "targetRpm": -60,
+      "durationUs": 13020258,
+      "sample": {
+        "samples": 2605,
+        "spanUs": 13019570,
+        "meanHz": 200.0066054408863,
+        "minGapUs": 4502,
+        "maxGapUs": 5071,
+        "startDelayUs": 73,
+        "endGapUs": 615,
+        "last10s": {
+          "samples": 2000,
+          "spanUs": 9995068,
+          "meanHz": 199.99863932891702,
+          "minGapUs": 4929,
+          "maxGapUs": 5071,
+          "startDelayUs": 4317
+        }
+      },
+      "control": {
+        "samples": 2605,
+        "spanUs": 13019569,
+        "meanHz": 200.00662080288527,
+        "minGapUs": 4496,
+        "maxGapUs": 5101,
+        "startDelayUs": 411,
+        "endGapUs": 278,
+        "last10s": {
+          "samples": 2000,
+          "spanUs": 9995074,
+          "meanHz": 199.99851927059268,
+          "minGapUs": 4900,
+          "maxGapUs": 5101,
+          "startDelayUs": 4648
+        }
+      },
+      "wrongTargetRows": 0
+    }
+  },
+  "matchedStartupRows": 36,
+  "simultaneousCanPositions": {
+    "compared": 3808,
+    "different": 0
+  },
+  "downDiagnostic": {
+    "canWords": 3266,
+    "matchedRows": 142,
+    "fields": [
+      "sampleUs",
+      "controlUs",
+      "gmrCountLow",
+      "mtCountLow",
+      "gmrFeedbackMilliCps",
+      "mtMilliRpm",
+      "externalTargetMilliRpm",
+      "requestedPwmPermille",
+      "appliedPwmPermille",
+      "gmrValid",
+      "mtValid",
+      "piUpdated",
+      "piSaturated",
+      "startupAssist",
+      "mtTrimEnabled",
+      "bridgeMode",
+      "piIntegrationReason",
+      "mtPhase",
+      "speedMode",
+      "innerReferenceMilliCps",
+      "piProportionalPermille",
+      "piIntegralPermille",
+      "piFeedforwardPermille",
+      "fault",
+      "signedStartupPhase"
+    ],
+    "differences": []
+  },
+  "rows": 7617,
+  "valid": true,
+  "decodedSha256": "d65500edbb4712bcd8ff2e05931f5996828588f4c8e357eaf0b9797231288bf4"
+}

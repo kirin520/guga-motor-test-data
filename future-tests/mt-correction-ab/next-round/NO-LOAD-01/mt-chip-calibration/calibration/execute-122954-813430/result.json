@@ -1,0 +1,1044 @@
+{
+  "static": {
+    "job": "static",
+    "job_code": 1,
+    "state": "DONE",
+    "state_code": 2,
+    "reason": "NONE",
+    "detail": 7
+  },
+  "node": 1,
+  "events": [
+    {
+      "elapsedMs": 201,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 1
+    },
+    {
+      "elapsedMs": 444,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 1
+    },
+    {
+      "elapsedMs": 683,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 1
+    },
+    {
+      "elapsedMs": 906,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 1
+    },
+    {
+      "elapsedMs": 1132,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 1
+    },
+    {
+      "elapsedMs": 1377,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 1
+    },
+    {
+      "elapsedMs": 1625,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 1
+    },
+    {
+      "elapsedMs": 1842,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 1
+    },
+    {
+      "elapsedMs": 2072,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 2325,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 2542,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 2794,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 3022,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 3242,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 3487,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 3713,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 3964,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 4182,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 4434,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 4654,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 4883,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 5118,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 5354,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 5575,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 5819,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 6042,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 6272,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 6502,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 6735,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 6965,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 7204,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 7432,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 7675,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 7914,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 8150,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 8372,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 8607,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 8833,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 9084,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 9303,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 9545,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 9774,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 10013,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 10253,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 10504,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 10734,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 10952,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 11192,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 11426,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 11653,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 11885,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 12124,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 12353,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 12583,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 12834,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 13055,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 13284,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 13524,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 13753,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 13996,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 14233,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 14466,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 14694,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 14933,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 15175,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 15392,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 15626,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 15864,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 16082,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 16315,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 16552,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 16796,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 17024,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 17253,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 17485,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 17713,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 17955,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 18196,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 18423,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 18657,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 18896,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 19116,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "RUNNING",
+        "state_code": 1,
+        "reason": "NONE",
+        "detail": 0
+      },
+      "mtState": 2
+    },
+    {
+      "elapsedMs": 19369,
+      "job": {
+        "job": "mt",
+        "job_code": 4,
+        "state": "DONE",
+        "state_code": 2,
+        "reason": "POWER_CYCLE",
+        "detail": 0
+      },
+      "mtState": 3
+    }
+  ],
+  "pingCount": 248,
+  "terminal": {
+    "job": {
+      "job": "mt",
+      "job_code": 4,
+      "state": "DONE",
+      "state_code": 2,
+      "reason": "POWER_CYCLE",
+      "detail": 0
+    },
+    "mt": [
+      3,
+      0,
+      1
+    ],
+    "flash": 11
+  },
+  "stopSent": true,
+  "final": {
+    "job": {
+      "job": "mt",
+      "job_code": 4,
+      "state": "DONE",
+      "state_code": 2,
+      "reason": "POWER_CYCLE",
+      "detail": 0
+    },
+    "mt": [
+      3,
+      0,
+      1
+    ],
+    "flash": 11
+  },
+  "master": "OK 61 STATE now_ms=8150599 motion_id=0 ready=0 running=0 stop_pending=0 trip=0 valid=1 speed_valid=1 left_count=117 right_count=-829358 left_mrpm=0 right_mrpm=60275 left_target_mrpm=0 right_target_mrpm=0 left_position_ms=8150592 right_position_ms=8149389 left_speed_ms=8150592 right_speed_ms=8149389 left_sample_us=3855721735 right_sample_us=2170273031 left_fault=0 right_fault=0"
+}

@@ -1,0 +1,41 @@
+{
+  "job": {
+    "job": "none",
+    "job_code": 0,
+    "state": "IDLE",
+    "state_code": 0,
+    "reason": "NONE",
+    "detail": 0
+  },
+  "mt": [
+    0,
+    0,
+    0
+  ],
+  "flash": 11,
+  "bus": "CAN2 FD 500000/2000000 BRS=1 rx_drop=4 rx_lost=0",
+  "motorTargetRpm": 1850,
+  "gearRatio": 2824735,
+  "speed": 0,
+  "mtRaw": 23126,
+  "settings": [
+    1,
+    163,
+    20,
+    17,
+    -177,
+    8950
+  ],
+  "controls": [
+    0,
+    0,
+    1,
+    0,
+    5,
+    1,
+    0,
+    0,
+    0,
+    0
+  ]
+}

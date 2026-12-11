@@ -1,0 +1,2 @@
+{"type":"tx","hostUtcMs":1796992738853.0295,"line":"#GUGA 61 STATE GET"}
+{"type":"rx","hostUtcMs":1796992738894.9963,"line":"OK 61 STATE now_ms=500133 motion_id=0 ready=1 running=0 stop_pending=0 trip=0 valid=3 speed_valid=3 left_count=14 right_count=-399 left_mrpm=0 right_mrpm=0 left_target_mrpm=0 right_target_mrpm=0 left_position_ms=500126 right_position_ms=500132 left_speed_ms=500126 right_speed_ms=500132 left_sample_us=500174031 right_sample_us=500178032 left_fault=0 right_fault=0"}

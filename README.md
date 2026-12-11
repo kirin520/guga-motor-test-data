@@ -18,10 +18,13 @@
 | 2026-12-10 | 右轮 Product 2.0.10 起动策略 S | [±10.5、±15 rpm 静止起动、反向换角复测和同会话零速再起动](future-tests/mt-correction-ab/next-round/START-05/product-2.0.10/) |
 | 2026-12-10 | 右轮 Product 2.0.11／2.0.12 MT 慢修正 C | [正反向 10→20→10 rpm、60 rpm 起步和 60→100→60 rpm 对照](future-tests/mt-correction-ab/next-round/TRIM-01/) |
 | 2026-12-11 | 右轮 Product 2.0.13 至 2.0.21 空载试验 | [42 条原始记录、起动和减速分析](future-tests/mt-correction-ab/next-round/NO-LOAD-01/) · [反向高速波动专题](future-tests/mt-correction-ab/next-round/NO-LOAD-01/REVERSE_HIGH_SPEED.md) |
+| 2026-12-11 | 右轮 Product 2.0.22 软件角度表校准 | [MT-CAL-01 双向训练、五条实测对照及停机读数](future-tests/mt-correction-ab/next-round/NO-LOAD-01/mt-calibration-next/) |
+| 2026-12-11 | 右轮 MT6826S 芯片自校准 | [校准过程、断电复查、正反向原始数据及反向八阶分析](future-tests/mt-correction-ab/next-round/NO-LOAD-01/mt-chip-calibration/) |
 
 ## 分析报告与后续计划
 
-- **[当前优先任务 MT-CAL-01：先校准 MT，再定位反向高速波动、完成空载验收](future-tests/mt-correction-ab/next-round/NO-LOAD-01/MT_CALIBRATION_NEXT_PLAN.md)**
+- **[MT6826S 芯片自校准前后对照](future-tests/mt-correction-ab/next-round/NO-LOAD-01/mt-chip-calibration/)**　校准后 −100 rpm 的双轴角度差八阶幅值为 0.09120°，约为正向的 13.5 倍。同一轨迹按 50 ms 窗口回放时，叠加原软件角度表使一、二阶速度波动增大。
+- [MT-CAL-01 试验计划与反向高速波动排查方法](future-tests/mt-correction-ab/next-round/NO-LOAD-01/MT_CALIBRATION_NEXT_PLAN.md)
 
 - **[反向高速波动排查](future-tests/mt-correction-ab/next-round/NO-LOAD-01/REVERSE_HIGH_SPEED.md)**　右轮 −100 rpm 实测中，关闭旧 MT 角度表后，轮速超出目标 ±1 rpm 的时间占比从 12.34% 降至 5.11%，仍超过 5% 上限。每转八次的位置波动仍在。
 - **[空载总计划与验收标准：先形成可用模式，再进入带载实测](future-tests/mt-correction-ab/next-round/NO_LOAD_ACCEPTANCE_PLAN.md)**

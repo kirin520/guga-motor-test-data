@@ -1,0 +1,254 @@
+{
+  "schema": "guga.motor_node.mt_chip_raw.v1",
+  "node": 1,
+  "firmware": "2.0.22-dev-pcb1.4",
+  "sourceCommit": "c448e53490ca3bb5a0689aa11bf078024fe12875",
+  "binarySha256": "46bd47aa71ce23177488b6491de5e29da030ef9f058225a275766553640937ad",
+  "flashSequence": 11,
+  "controls": {
+    "2": 0,
+    "6": 75,
+    "7": 70,
+    "8": 0,
+    "9": 750
+  },
+  "restore": {
+    "2": 1,
+    "6": 0,
+    "7": 0,
+    "8": 0,
+    "9": 0
+  },
+  "startup": {
+    "forwardFloorPermille": 75,
+    "reverseFloorPermille": 70,
+    "boostStepPermille": 5,
+    "minBoostIntervalMs": 40,
+    "axisAssistanceLimitPermille": 90,
+    "totalLimitMs": 290,
+    "maxRecoveries": 1,
+    "supervisedTargetMagnitudeRpm": [
+      10,
+      100
+    ],
+    "boundedBoostTargetMagnitudeRpm": [
+      10,
+      15
+    ],
+    "maxPwmWaitMs": 30,
+    "weakProgressMs": 10,
+    "taperPermillePerMs": 1,
+    "progressWindowSamples": 5,
+    "maxSampleIntervalMs": 10,
+    "minBothAxesRpm": 1.2,
+    "forwardAdvanceMs": 40,
+    "reverseAdvanceMs": 100,
+    "minMtAdvanceCounts": 46,
+    "minGmrFractionOfTarget": 0.3,
+    "earlyReleaseMtFraction": 0.5,
+    "integralReleaseGmrFraction": 0.8,
+    "integralReleaseMtFraction": 0.7,
+    "integralReleaseNeedsUnconstrainedRampComplete": true,
+    "successPhase": 4,
+    "successReason": 1,
+    "forwardMaxBoostSteps": 3,
+    "reverseMaxBoostSteps": 4,
+    "forwardMaxFloorPermille": 90,
+    "reverseMaxFloorPermille": 90,
+    "anticipation": {
+      "windowSamples": 5,
+      "halfWindowIntervals": 2,
+      "minBoostIntervalMs": 10,
+      "stepPermille": 5,
+      "requiresBothAxesMoving": true,
+      "requiresUnconfirmedStartup": true,
+      "holdPhaseOnly": true,
+      "minimumAppliedMs": 30,
+      "durationSource": "sampleUs",
+      "minimumBothAxesRpm": 1.2,
+      "positiveGmrBothHalves": true,
+      "recentGmrMaxFractionOfTarget": 0.25,
+      "recentGmrMaxFractionOfFirstHalf": 1.05,
+      "sharesDirectionalBoostBudget": true
+    },
+    "bothAxesLostAfterProgress": {
+      "requiredPreviousDualWindows": 1,
+      "windowSamples": 5,
+      "minimumBothAxesRpm": 1.2,
+      "requiresBothAxesBelowThreshold": true,
+      "minSinceLastAdvanceMs": 10,
+      "minBoostIntervalMs": 10,
+      "noPriorDualProgressIntervalMs": 40,
+      "sharesDirectionalBoostBudget": true
+    },
+    "motionConfirmationDeadlineMs": 240,
+    "normalOutputEarlyReleaseGmrFraction": 0.6,
+    "windowRelease": {
+      "boundedAssistanceOnly": true,
+      "samples": 5,
+      "gmrFractionOfTarget": 0.5,
+      "mtFractionOfTarget": 0.5,
+      "minMtAdvanceCounts": 46
+    },
+    "taperExtension": {
+      "maximumMs": 50,
+      "requiresTaperBeforeDeadline": true,
+      "requiresContinuedDualProgress": true,
+      "allowRecovery": false,
+      "allowBoost": false
+    },
+    "fastTaper": {
+      "direction": 1,
+      "requiresFloor": true,
+      "requiresNoBoostOrRecovery": true,
+      "requiresQualifiedWindow": true,
+      "permillePerMs": 2
+    }
+  },
+  "gates": {
+    "steadyWindowUs": 10000000,
+    "stableBandRpm": 1,
+    "maxOutsidePercent": 5,
+    "maxMeanAbsErrorRpm": {
+      "10": 0.1,
+      "60": 0.1,
+      "100": 0.2
+    },
+    "maxStdRpm": {
+      "10": 0.45,
+      "60": 0.5,
+      "100": 0.6
+    },
+    "maxDownUndershootRpm": {
+      "10": 1.5,
+      "60": 4.0
+    },
+    "maxT90Ms": {
+      "10": 200,
+      "60": 250
+    },
+    "maxSettleWindowStartMs": 2000,
+    "settleWindowMs": 500,
+    "maxRelativeDeterioration": 0.1
+  },
+  "trials": [
+    {
+      "id": "raw-reverse",
+      "pair": 1,
+      "profile": "high",
+      "arm": "N2-750",
+      "decelRpmPerSecond": 0,
+      "condition": "B",
+      "trace_event": "down",
+      "direction": -1,
+      "platforms": [
+        {
+          "targetRpm": -60,
+          "durationMs": 12000
+        },
+        {
+          "targetRpm": -100,
+          "durationMs": 13000
+        },
+        {
+          "targetRpm": -60,
+          "durationMs": 13000
+        }
+      ],
+      "decelWeightPermille": 750,
+      "mtTable": "RAW",
+      "purpose": "performance"
+    },
+    {
+      "id": "raw-forward",
+      "pair": 2,
+      "profile": "high",
+      "arm": "N2-750",
+      "decelRpmPerSecond": 0,
+      "condition": "B",
+      "trace_event": "down",
+      "direction": 1,
+      "platforms": [
+        {
+          "targetRpm": 60,
+          "durationMs": 12000
+        },
+        {
+          "targetRpm": 100,
+          "durationMs": 13000
+        },
+        {
+          "targetRpm": 60,
+          "durationMs": 13000
+        }
+      ],
+      "decelWeightPermille": 750,
+      "mtTable": "RAW",
+      "purpose": "performance"
+    }
+  ],
+  "method": {
+    "timing": "Node target acceptance to response, independent of ramp completion.",
+    "platform": "Final 10 seconds per platform. Hold the last driven sample to the next event boundary.",
+    "profile": "ARM, echoed OP_PROFILE, signed target, START. Acceleration word is zero.",
+    "diagnostics": "Independent 36-row startup trace and full-rate 142-row deceleration capture."
+  },
+  "highSpeedGuard": {
+    "gearRatio": 28.24735,
+    "nodeOutputTargetCapMilliRpm": 100000,
+    "installedAxisCapMilliRpm": 100000,
+    "effectiveAxisCapMilliRpm": 100000,
+    "nodeMotorTargetCapAsWheelMilliRpm": 113284.94939824851,
+    "nodeMotorProtectionMilliRpm": 3600000,
+    "initialStableBandMilliRpm": 2000,
+    "limits": {
+      "60": {
+        "wheelMilliRpm": 72000,
+        "motorMilliRpm": 2033810
+      },
+      "80": {
+        "wheelMilliRpm": 90000,
+        "motorMilliRpm": 2600000
+      },
+      "100": {
+        "wheelMilliRpm": 110000,
+        "motorMilliRpm": 3200000
+      }
+    }
+  },
+  "highSpeedGuardSha256": "3e0b1595167eae8331eee6176feadf138fbf14ce63759e5327b51bd847efc422",
+  "variant": "n2",
+  "startupSource": {
+    "firmware": "2.0.21-dev-pcb1.4",
+    "sourceCommit": "fa4260b269807eb45dab3339ecb7b8643f705e01",
+    "binarySha256": "47e359ecdb5044d693d10ce26567853ac027529a1788763b6e7cc7d02dfa7376"
+  },
+  "proportionalWeight": {
+    "key": 9,
+    "N0": 0,
+    "N2": 750,
+    "beta": 0.75,
+    "profileWord": 0,
+    "biasStepDivisor": 4,
+    "biasLimitDivisor": 4,
+    "minimumConstantReferenceBeforeTransferMs": 1000,
+    "transferErrorFraction": 0.02,
+    "transferOnRisingReference": true,
+    "integralUsesFullError": true
+  },
+  "tables": {
+    "RAW": {
+      "0x0402": 0,
+      "0x0701": 163,
+      "0x0702": 20,
+      "0x0703": 17,
+      "0x0704": -177
+    }
+  },
+  "pwmLearning": {
+    "key": 5,
+    "entry": 1,
+    "motion": 0,
+    "restore": 1
+  }
+}

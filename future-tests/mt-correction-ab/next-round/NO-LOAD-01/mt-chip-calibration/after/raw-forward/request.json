@@ -1,0 +1,37 @@
+{
+  "trial": {
+    "id": "raw-forward",
+    "pair": 2,
+    "profile": "high",
+    "arm": "N2-750",
+    "decelRpmPerSecond": 0,
+    "condition": "B",
+    "trace_event": "down",
+    "direction": 1,
+    "platforms": [
+      {
+        "targetRpm": 60,
+        "durationMs": 12000
+      },
+      {
+        "targetRpm": 100,
+        "durationMs": 13000
+      },
+      {
+        "targetRpm": 60,
+        "durationMs": 13000
+      }
+    ],
+    "decelWeightPermille": 750,
+    "mtTable": "RAW",
+    "purpose": "performance"
+  },
+  "table": {
+    "0x0402": 0,
+    "0x0701": 163,
+    "0x0702": 20,
+    "0x0703": 17,
+    "0x0704": -177
+  },
+  "binarySha256": "46bd47aa71ce23177488b6491de5e29da030ef9f058225a275766553640937ad"
+}
