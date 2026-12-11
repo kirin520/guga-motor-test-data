@@ -1,5 +1,7 @@
 # 右轮电机控制实验规程与阶段状态
 
+> **最新优先任务（Product 2.0.21）：**[MT-CAL-01 校准与反向高速定位](next-round/NO-LOAD-01/MT_CALIBRATION_NEXT_PLAN.md)。先用已有 MT 校准功能和同版 RAW/OLD/NEW 实测定位测角问题，必要时再做同轴独立参考；最终按空载总计划验收。以下历史任务和方法保留，不要求重新执行已完成的起动/减速探索。
+
 > 制定日期：2026-12-09；依据 [正式 8 次 A/B 分析](2026-12-09-complete/CONTROL_ANALYSIS_REVIEW.md)、[正式结果](2026-12-09-complete/formal-comparison/comparison.md) 和 [历史试跑](2026-12-09-pilot/)。  
 > 原始 A/B 数据版本：`46d7661`；试验节点：右轮 PCB1.4，Node 1；A/B 固件：`2.0.2-dev-pcb1.4`（`eb7935d`）。
 > **历史补充（Product 2.0.3）：**当时已落地起动事件、完成初步标定，并将 START→PWM 约 58 ms 等待列为 LATENCY-01。后续版本已有明显改善，该项不再是当前 P0；[原任务书](CODEX_STARTUP_LATENCY_TASK.md)保留追溯。当前任务以以下 2.0.12 状态和空载模式计划为准。

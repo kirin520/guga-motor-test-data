@@ -21,8 +21,10 @@
 
 ## 分析报告与后续计划
 
+- **[当前优先任务 MT-CAL-01：先校准 MT，再定位反向高速波动、完成空载验收](future-tests/mt-correction-ab/next-round/NO-LOAD-01/MT_CALIBRATION_NEXT_PLAN.md)**
+
 - **[反向高速波动排查](future-tests/mt-correction-ab/next-round/NO-LOAD-01/REVERSE_HIGH_SPEED.md)**　右轮 −100 rpm 实测中，关闭旧 MT 角度表后，轮速超出目标 ±1 rpm 的时间占比从 12.34% 降至 5.11%，仍超过 5% 上限。每转八次的位置波动仍在。
-- **[当前开发入口：解决低速起动失败与运行波动，先验收一套空载可用模式，再进入带载实测](future-tests/mt-correction-ab/next-round/NO_LOAD_ACCEPTANCE_PLAN.md)**
+- **[空载总计划与验收标准：先形成可用模式，再进入带载实测](future-tests/mt-correction-ab/next-round/NO_LOAD_ACCEPTANCE_PLAN.md)**
 - [Product 2.0.7 之后的历史阶段计划：起动范围与 MT 慢修正 C](future-tests/mt-correction-ab/next-round/START-05/NEXT_DEVELOPMENT_PLAN.md)
 - [右轮速度控制分析：数据复算、问题假设、MT 慢修正 A/B 及下一轮测试计划](2026-12-09/right-startup-speed-steps/CONTROL_ANALYSIS_AND_TEST_PLAN.md)
 - [正式 8 条 MT 慢修正 A/B 数据独立复核与异常起动分析](future-tests/mt-correction-ab/2026-12-09-complete/CONTROL_ANALYSIS_REVIEW.md)
