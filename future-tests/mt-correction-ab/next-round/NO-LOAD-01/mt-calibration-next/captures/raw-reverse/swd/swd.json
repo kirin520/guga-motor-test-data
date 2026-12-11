@@ -1,0 +1,32 @@
+{
+  "first": 7617,
+  "cursor": 15234,
+  "losses": [],
+  "maxReadMs": 21,
+  "maxPending": 7,
+  "before": {
+    "timeMs": 242588,
+    "counters": [
+      5,
+      242598,
+      48514,
+      0,
+      0,
+      343,
+      0
+    ]
+  },
+  "after": {
+    "timeMs": 304232,
+    "counters": [
+      5,
+      304239,
+      60843,
+      0,
+      0,
+      343,
+      0
+    ]
+  },
+  "halted": false
+}

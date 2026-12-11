@@ -1,0 +1,65 @@
+{
+  "node": 1,
+  "gear_ratio": 28.24735,
+  "speed_rpm": 100,
+  "tail_s": 10.0,
+  "raw_zero_count": 8950,
+  "encoder_sign": -1,
+  "selected_harmonics": "1+2/rev",
+  "coefficient_order": [
+    "sin1",
+    "cos1",
+    "sin2",
+    "cos2"
+  ],
+  "absolute_can_parameters_mdeg": {
+    "0x0701": 54,
+    "0x0702": -34,
+    "0x0703": 25,
+    "0x0704": -70
+  },
+  "relative_fit_mdeg": null,
+  "error_metric": "RMS of MT-GMR speed magnitude after removing each plateau mean",
+  "cross_validation": {
+    "2/rev": {
+      "train_forward_test_reverse": {
+        "samples": 1000,
+        "before_rms_rpm": 0.6116636782024055,
+        "after_rms_rpm": 0.5892307740815023
+      },
+      "train_reverse_test_forward": {
+        "samples": 1000,
+        "before_rms_rpm": 0.49516344379529226,
+        "after_rms_rpm": 0.4607093680493741
+      }
+    },
+    "1+2/rev": {
+      "train_forward_test_reverse": {
+        "samples": 1000,
+        "before_rms_rpm": 0.6116636782024055,
+        "after_rms_rpm": 0.5876664082758808
+      },
+      "train_reverse_test_forward": {
+        "samples": 1000,
+        "before_rms_rpm": 0.49516344379529226,
+        "after_rms_rpm": 0.4557215670801198
+      }
+    }
+  },
+  "plateaus": {
+    "forward": [
+      {
+        "cycle": 1,
+        "feedback_samples": 1000,
+        "matched_endpoints": 1000
+      }
+    ],
+    "reverse": [
+      {
+        "cycle": 1,
+        "feedback_samples": 1000,
+        "matched_endpoints": 1000
+      }
+    ]
+  }
+}

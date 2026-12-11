@@ -1,0 +1,100 @@
+> #CANFD 2 201 01 B3 00 00 00 00 00 00
+CHARGER CAN2 WAIT id=0x620 frames=0 rejected=0
+CAN TX OK ch=2 id=0x201 dlc=8 status=0
+CAN RX ch=2 id=0x241 data=00 B3 00 00 01 01 06 72
+> #CANFD 2 201 20 B4 02 04 00 00 00 00
+CAN TX OK ch=2 id=0x201 dlc=8 status=0
+CAN RX ch=2 id=0x241 data=00 B4 02 04 01 00 00 00
+> #CANFD 2 201 20 B5 01 07 00 00 00 00
+CAN TX OK ch=2 id=0x201 dlc=8 status=0
+CAN RX ch=2 id=0x241 data=00 B5 01 07 A3 00 00 00
+> #CANFD 2 201 20 B6 02 07 00 00 00 00
+CAN TX OK ch=2 id=0x201 dlc=8 status=0
+CAN RX ch=2 id=0x241 data=00 B6 02 07 14 00 00 00
+> #CANFD 2 201 20 B7 03 07 00 00 00 00
+CAN TX OK ch=2 id=0x201 dlc=8 status=0
+CAN RX ch=2 id=0x241 data=00 B7 03 07 11 00 00 00
+> #CANFD 2 201 20 B8 04 07 00 00 00 00
+CAN TX OK ch=2 id=0x201 dlc=8 status=0
+CAN RX ch=2 id=0x241 data=00 B8 04 07 4F FF FF FF
+> #CANFD 2 201 27 B9 01 00 00 00 00 00
+CAN TX OK ch=2 id=0x201 dlc=8 status=0
+CAN RX ch=2 id=0x241 data=00 B9 01 00 0B 00 00 00
+> #CANFD 2 201 3E BA 05 00 00 00 00 00
+CAN TX OK ch=2 id=0x201 dlc=8 status=0
+CAN RX ch=2 id=0x241 data=00 BA 05 00 01 00 00 00
+> #CANFD 2 201 01 BB 00 00 00 00 00 00
+CAN TX OK ch=2 id=0x201 dlc=8 status=0
+CAN RX ch=2 id=0x241 data=00 BB 00 00 01 01 06 72
+> #CANFD 2 201 34 72 00 00 00 00 00 00
+CAN TX OK ch=2 id=0x201 dlc=8 status=0
+CAN RX ch=2 id=0x241 data=00 72 00 00 09 00 00 00
+> #CANFD 2 201 01 BC 00 00 00 00 00 00
+CAN TX OK ch=2 id=0x201 dlc=8 status=0
+CAN RX ch=2 id=0x241 data=00 BC 00 00 01 01 06 73
+> #CANFD 2 201 35 73 01 07 36 00 00 00
+CAN TX OK ch=2 id=0x201 dlc=8 status=0
+CAN RX ch=2 id=0x241 data=00 73 01 07 36 00 00 00
+> #CANFD 2 201 01 BD 00 00 00 00 00 00
+CAN TX OK ch=2 id=0x201 dlc=8 status=0
+CAN RX ch=2 id=0x241 data=00 BD 00 00 01 01 06 74
+> #CANFD 2 201 35 74 02 07 DE FF FF FF
+CAN TX OK ch=2 id=0x201 dlc=8 status=0
+CAN RX ch=2 id=0x241 data=00 74 02 07 DE FF FF FF
+> #CANFD 2 201 01 BE 00 00 00 00 00 00
+CAN TX OK ch=2 id=0x201 dlc=8 status=0
+CAN RX ch=2 id=0x241 data=00 BE 00 00 01 01 06 75
+> #CANFD 2 201 35 75 03 07 19 00 00 00
+CAN TX OK ch=2 id=0x201 dlc=8 status=0
+CAN RX ch=2 id=0x241 data=00 75 03 07 19 00 00 00
+> #CANFD 2 201 01 BF 00 00 00 00 00 00
+CAN TX OK ch=2 id=0x201 dlc=8 status=0
+CAN RX ch=2 id=0x241 data=00 BF 00 00 01 01 06 76
+> #CANFD 2 201 35 76 04 07 BA FF FF FF
+CAN TX OK ch=2 id=0x201 dlc=8 status=0
+CAN RX ch=2 id=0x241 data=00 76 04 07 BA FF FF FF
+> #CANFD 2 201 01 C0 00 00 00 00 00 00
+CAN TX OK ch=2 id=0x201 dlc=8 status=0
+CAN RX ch=2 id=0x241 data=00 C0 00 00 01 01 06 77
+> #CANFD 2 201 36 77 09 00 00 00 00 00
+CAN TX OK ch=2 id=0x201 dlc=8 status=0
+CAN RX ch=2 id=0x241 data=00 77 09 00 04 00 00 00
+> #CANFD 2 201 20 C1 01 07 00 00 00 00
+CAN TX OK ch=2 id=0x201 dlc=8 status=0
+CAN RX ch=2 id=0x241 data=00 C1 01 07 36 00 00 00
+> #CANFD 2 201 20 C2 02 07 00 00 00 00
+CAN TX OK ch=2 id=0x201 dlc=8 status=0
+CAN RX ch=2 id=0x241 data=00 C2 02 07 DE FF FF FF
+> #CANFD 2 201 20 C3 03 07 00 00 00 00
+CAN TX OK ch=2 id=0x201 dlc=8 status=0
+CAN RX ch=2 id=0x241 data=00 C3 03 07 19 00 00 00
+> #CANFD 2 201 20 C4 04 07 00 00 00 00
+CAN TX OK ch=2 id=0x201 dlc=8 status=0
+CAN RX ch=2 id=0x241 data=00 C4 04 07 BA FF FF FF
+> #CANFD 2 201 01 C5 00 00 00 00 00 00
+CAN TX OK ch=2 id=0x201 dlc=8 status=0
+CAN RX ch=2 id=0x241 data=00 C5 00 00 01 01 06 78
+> #CANFD 2 201 3D 78 05 00 00 00 00 00
+CAN TX OK ch=2 id=0x201 dlc=8 status=0
+CAN RX ch=2 id=0x241 data=00 78 05 00 00 00 00 00
+> #CANFD 2 201 3E C6 05 00 00 00 00 00
+CAN TX OK ch=2 id=0x201 dlc=8 status=0
+CAN RX ch=2 id=0x241 data=00 C6 05 00 00 00 00 00
+> #CANFD 2 201 20 C7 02 04 00 00 00 00
+CAN TX OK ch=2 id=0x201 dlc=8 status=0
+CAN RX ch=2 id=0x241 data=00 C7 02 04 01 00 00 00
+> #CANFD 2 201 20 C8 01 07 00 00 00 00
+CAN TX OK ch=2 id=0x201 dlc=8 status=0
+CAN RX ch=2 id=0x241 data=00 C8 01 07 36 00 00 00
+> #CANFD 2 201 20 C9 02 07 00 00 00 00
+CAN TX OK ch=2 id=0x201 dlc=8 status=0
+CAN RX ch=2 id=0x241 data=00 C9 02 07 DE FF FF FF
+> #CANFD 2 201 20 CA 03 07 00 00 00 00
+CAN TX OK ch=2 id=0x201 dlc=8 status=0
+CAN RX ch=2 id=0x241 data=00 CA 03 07 19 00 00 00
+> #CANFD 2 201 20 CB 04 07 00 00 00 00
+CAN TX OK ch=2 id=0x201 dlc=8 status=0
+CAN RX ch=2 id=0x241 data=00 CB 04 07 BA FF FF FF
+> #CANFD 2 201 27 CC 01 00 00 00 00 00
+CAN TX OK ch=2 id=0x201 dlc=8 status=0
+CAN RX ch=2 id=0x241 data=00 CC 01 00 0B 00 00 00

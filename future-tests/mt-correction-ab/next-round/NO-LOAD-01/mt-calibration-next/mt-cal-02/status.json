@@ -1,0 +1,53 @@
+{
+  "node": 1,
+  "state": {
+    "now_ms": 7166249,
+    "motion_id": 0,
+    "ready": 1,
+    "running": 0,
+    "stop_pending": 0,
+    "trip": 0,
+    "valid": 3,
+    "speed_valid": 3,
+    "left_count": 50,
+    "right_count": -1533864,
+    "left_mrpm": 0,
+    "right_mrpm": 0,
+    "left_target_mrpm": 0,
+    "right_target_mrpm": 0,
+    "left_position_ms": 7166246,
+    "right_position_ms": 7166242,
+    "left_speed_ms": 7166246,
+    "right_speed_ms": 7166242,
+    "left_sample_us": 2871366794,
+    "right_sample_us": 1187138098,
+    "left_fault": 0,
+    "right_fault": 0
+  },
+  "mtCalibrationState": 0,
+  "mtCalibrationError": 0,
+  "powerCycleRequired": 0,
+  "staticMtRawCount": 2718,
+  "staticSpeedMilliRpm": 0,
+  "table": {
+    "0x0402": 1,
+    "0x0701": 163,
+    "0x0702": 20,
+    "0x0703": 17,
+    "0x0704": -177,
+    "0x0705": 8950
+  },
+  "controls": {
+    "0": 0,
+    "1": 0,
+    "2": 1,
+    "3": 0,
+    "4": 5,
+    "5": 1,
+    "6": 0,
+    "7": 0,
+    "8": 0,
+    "9": 0
+  },
+  "flashSequence": 11
+}

@@ -1,0 +1,63 @@
+{
+  "node": 1,
+  "speed_rpm": 100,
+  "tail_s": 10.0,
+  "gear_ratio": 28.24735,
+  "encoder_sign": -1,
+  "directories": [
+    "../captures/raw-forward",
+    "../captures/raw-reverse",
+    "../captures/new-forward",
+    "../captures/new-reverse"
+  ],
+  "applied_can_parameters_mdeg": {
+    "0x0701": 54,
+    "0x0702": -34,
+    "0x0703": 25,
+    "0x0704": -70
+  },
+  "live_comparison": {
+    "forward": {
+      "uncompensated": {
+        "samples": 1000,
+        "plateaus": 1,
+        "mt_mean_rpm": 100.010765,
+        "gmr_mean_rpm": 100.00749595979799,
+        "mt_centered_rms_rpm": 0.46376763769693996,
+        "gmr_centered_rms_rpm": 0.12868291301727997,
+        "mt_minus_gmr_centered_rms_rpm": 0.4811356924548363
+      },
+      "compensated": {
+        "samples": 999,
+        "plateaus": 1,
+        "mt_mean_rpm": 100.01313313313314,
+        "gmr_mean_rpm": 100.00513311857561,
+        "mt_centered_rms_rpm": 0.42514671705696805,
+        "gmr_centered_rms_rpm": 0.12642236015535238,
+        "mt_minus_gmr_centered_rms_rpm": 0.4517890028363376
+      },
+      "improvement_percent": 6.099462184725241
+    },
+    "reverse": {
+      "uncompensated": {
+        "samples": 1000,
+        "plateaus": 1,
+        "mt_mean_rpm": 100.005476,
+        "gmr_mean_rpm": 100.0004815318959,
+        "mt_centered_rms_rpm": 0.6148498543742202,
+        "gmr_centered_rms_rpm": 0.13723009774965161,
+        "mt_minus_gmr_centered_rms_rpm": 0.6324688335746265
+      },
+      "compensated": {
+        "samples": 999,
+        "plateaus": 1,
+        "mt_mean_rpm": 100.00741641641642,
+        "gmr_mean_rpm": 100.00830419744051,
+        "mt_centered_rms_rpm": 0.5679229148467059,
+        "gmr_centered_rms_rpm": 0.1299252788997357,
+        "mt_minus_gmr_centered_rms_rpm": 0.574738310646526
+      },
+      "improvement_percent": 9.127805176077294
+    }
+  }
+}

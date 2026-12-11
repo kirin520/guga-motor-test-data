@@ -1,0 +1,28 @@
+{
+  "digest": "9cef9b2e4df2f4a6f8d9b9819e36c634a64b690b6f4f1a7135db13fbbe9ec222",
+  "first": 0,
+  "before": {
+    "timeMs": 86055,
+    "counters": [
+      5,
+      86064,
+      17206,
+      0,
+      0,
+      51,
+      0
+    ]
+  },
+  "check": {
+    "timeMs": 86166,
+    "counters": [
+      5,
+      86174,
+      17228,
+      0,
+      0,
+      51,
+      0
+    ]
+  }
+}

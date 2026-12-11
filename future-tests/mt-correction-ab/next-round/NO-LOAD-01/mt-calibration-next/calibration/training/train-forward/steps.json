@@ -1,0 +1,14 @@
+{
+  "steps": [
+    {
+      "cycle": 1,
+      "targetRpm": 100,
+      "sendUtcMs": 1796990622738.8525
+    },
+    {
+      "cycle": 1,
+      "targetRpm": 60,
+      "sendUtcMs": 1796990635757.6953
+    }
+  ]
+}

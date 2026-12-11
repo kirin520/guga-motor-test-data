@@ -1,0 +1,3 @@
+Selected 1+2/rev; absolute encoder phase
+train_forward_test_reverse: 0.612 -> 0.588 rpm RMS
+train_reverse_test_forward: 0.495 -> 0.456 rpm RMS

@@ -1,0 +1,214 @@
+{
+  "errors": [],
+  "rawSha256": "6835cf55b8210be79d29d4f5b9f3509af814cc0ef459b9f2827d11625cec6ff6",
+  "mtTableEnabled": 0,
+  "coefficientsMilliDeg": [
+    163,
+    20,
+    17,
+    -177
+  ],
+  "firstIndex": 22847,
+  "lastIndex": 30460,
+  "firstSequence": 113180,
+  "lastSequence": 120793,
+  "indexBreaks": [],
+  "sampleSequenceBreaks": [],
+  "reader": {
+    "first": 22847,
+    "cursor": 30461,
+    "losses": [],
+    "halted": false,
+    "skippedReleases": 0,
+    "overruns": 0
+  },
+  "sampleUs": {
+    "samples": 7614,
+    "spanUs": 38062935,
+    "meanHz": 200.0108504507075,
+    "minGapUs": 3704,
+    "maxGapUs": 5071
+  },
+  "controlUs": {
+    "samples": 7614,
+    "spanUs": 38063174,
+    "meanHz": 200.00959457558636,
+    "minGapUs": 3705,
+    "maxGapUs": 5387
+  },
+  "controlMinusSampleUs": [
+    91,
+    479
+  ],
+  "rippleStates": {
+    "0": 7614
+  },
+  "faultRows": 0,
+  "invalidEncoders": 0,
+  "piUpdates": {
+    "count": 7614,
+    "leadingInactive": 0,
+    "trailingInactive": 0,
+    "interiorInactive": 0
+  },
+  "trial": "train-forward",
+  "platforms": {
+    "initial": {
+      "targetRpm": 60,
+      "durationUs": 12068300,
+      "sample": {
+        "samples": 2406,
+        "spanUs": 12025002,
+        "meanHz": 199.99996673597227,
+        "minGapUs": 4929,
+        "maxGapUs": 5071,
+        "startDelayUs": 42941,
+        "endGapUs": 357,
+        "last10s": {
+          "samples": 2000,
+          "spanUs": 9995067,
+          "meanHz": 199.99865933865175,
+          "minGapUs": 4929,
+          "maxGapUs": 5071,
+          "startDelayUs": 4576
+        }
+      },
+      "control": {
+        "samples": 2405,
+        "spanUs": 12020230,
+        "meanHz": 199.99617311815166,
+        "minGapUs": 4856,
+        "maxGapUs": 5387,
+        "startDelayUs": 43032,
+        "endGapUs": 5038,
+        "last10s": {
+          "samples": 1999,
+          "spanUs": 9990055,
+          "meanHz": 199.99889890496098,
+          "minGapUs": 4900,
+          "maxGapUs": 5100,
+          "startDelayUs": 4907
+        }
+      },
+      "wrongTargetRows": 0
+    },
+    "upper": {
+      "targetRpm": 100,
+      "durationUs": 13018273,
+      "sample": {
+        "samples": 2603,
+        "spanUs": 13010068,
+        "meanHz": 199.99895465573277,
+        "minGapUs": 4929,
+        "maxGapUs": 5071,
+        "startDelayUs": 4574,
+        "endGapUs": 3631,
+        "last10s": {
+          "samples": 2000,
+          "spanUs": 9994998,
+          "meanHz": 200.00004002001802,
+          "minGapUs": 4929,
+          "maxGapUs": 5071,
+          "startDelayUs": 1371
+        }
+      },
+      "control": {
+        "samples": 2604,
+        "spanUs": 13014947,
+        "meanHz": 200.00081444818792,
+        "minGapUs": 4872,
+        "maxGapUs": 5098,
+        "startDelayUs": 33,
+        "endGapUs": 3293,
+        "last10s": {
+          "samples": 2000,
+          "spanUs": 9995008,
+          "meanHz": 199.9998399200881,
+          "minGapUs": 4904,
+          "maxGapUs": 5092,
+          "startDelayUs": 1699
+        }
+      },
+      "wrongTargetRows": 0
+    },
+    "return": {
+      "targetRpm": 60,
+      "durationUs": 13021008,
+      "sample": {
+        "samples": 2605,
+        "spanUs": 13019230,
+        "meanHz": 200.01182865653345,
+        "minGapUs": 4298,
+        "maxGapUs": 5071,
+        "startDelayUs": 73,
+        "endGapUs": 1705,
+        "last10s": {
+          "samples": 2000,
+          "spanUs": 9995001,
+          "meanHz": 199.999979989997,
+          "minGapUs": 4905,
+          "maxGapUs": 5071,
+          "startDelayUs": 3294
+        }
+      },
+      "control": {
+        "samples": 2605,
+        "spanUs": 13019221,
+        "meanHz": 200.01196692183044,
+        "minGapUs": 4297,
+        "maxGapUs": 5100,
+        "startDelayUs": 412,
+        "endGapUs": 1375,
+        "last10s": {
+          "samples": 2000,
+          "spanUs": 9995000,
+          "meanHz": 200.0,
+          "minGapUs": 4898,
+          "maxGapUs": 5100,
+          "startDelayUs": 3625
+        }
+      },
+      "wrongTargetRows": 0
+    }
+  },
+  "matchedStartupRows": 36,
+  "simultaneousCanPositions": {
+    "compared": 3806,
+    "different": 0
+  },
+  "downDiagnostic": {
+    "canWords": 3266,
+    "matchedRows": 142,
+    "fields": [
+      "sampleUs",
+      "controlUs",
+      "gmrCountLow",
+      "mtCountLow",
+      "gmrFeedbackMilliCps",
+      "mtMilliRpm",
+      "externalTargetMilliRpm",
+      "requestedPwmPermille",
+      "appliedPwmPermille",
+      "gmrValid",
+      "mtValid",
+      "piUpdated",
+      "piSaturated",
+      "startupAssist",
+      "mtTrimEnabled",
+      "bridgeMode",
+      "piIntegrationReason",
+      "mtPhase",
+      "speedMode",
+      "innerReferenceMilliCps",
+      "piProportionalPermille",
+      "piIntegralPermille",
+      "piFeedforwardPermille",
+      "fault",
+      "signedStartupPhase"
+    ],
+    "differences": []
+  },
+  "rows": 7614,
+  "valid": true,
+  "decodedSha256": "77365e0f4f368c332ff69b011523670bd875488eafd1990bd35cf60b7319de71"
+}

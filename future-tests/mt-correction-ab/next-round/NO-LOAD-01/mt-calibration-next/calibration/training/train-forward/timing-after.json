@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "records": [
+      {
+        "index": 13,
+        "sequence": 1,
+        "kind": 1,
+        "result": 0,
+        "sofUs": 565867031,
+        "acceptUs": 565867157
+      },
+      {
+        "index": 14,
+        "sequence": 2,
+        "kind": 1,
+        "result": 2,
+        "sofUs": 577935034,
+        "acceptUs": 577935457,
+        "pwmUs": 577935777
+      },
+      {
+        "index": 15,
+        "sequence": 3,
+        "kind": 1,
+        "result": 2,
+        "sofUs": 590953603,
+        "acceptUs": 590953730,
+        "pwmUs": 590954463
+      },
+      {
+        "index": 16,
+        "sequence": 0,
+        "kind": 2,
+        "result": 2,
+        "sofUs": 603974613,
+        "acceptUs": 603974738,
+        "pwmUs": 603974773
+      }
+    ]
+  }
+]
