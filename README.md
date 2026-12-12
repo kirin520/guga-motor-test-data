@@ -23,11 +23,12 @@
 
 ## 分析报告与后续计划
 
+- **[当前开发任务：标准运行模式定版与工程精简](future-tests/mt-correction-ab/next-round/STANDARD_MODE_ENGINEERING_PLAN.md)**　2026-12-12：接受现有右轮空载性能，固定前馈＋GMR PI＋S＋N2，统一上电配置，裁剪诊断与实验资源，完成短回归后推进左轮、双轮联调和整车落地。反向八阶及原收稳指标差距保留为已知问题，不再阻塞工程整理。
 - **[MT6826S 芯片自校准前后对照](future-tests/mt-correction-ab/next-round/NO-LOAD-01/mt-chip-calibration/)**　校准后 −100 rpm 的双轴角度差八阶幅值为 0.09120°，约为正向的 13.5 倍。同一轨迹按 50 ms 窗口回放时，叠加原软件角度表使一、二阶速度波动增大。
-- [MT-CAL-01 试验计划与反向高速波动排查方法](future-tests/mt-correction-ab/next-round/NO-LOAD-01/MT_CALIBRATION_NEXT_PLAN.md)
+- [历史计划：MT-CAL-01 试验与反向高速波动排查方法](future-tests/mt-correction-ab/next-round/NO-LOAD-01/MT_CALIBRATION_NEXT_PLAN.md)
 
 - **[反向高速波动排查](future-tests/mt-correction-ab/next-round/NO-LOAD-01/REVERSE_HIGH_SPEED.md)**　右轮 −100 rpm 实测中，关闭旧 MT 角度表后，轮速超出目标 ±1 rpm 的时间占比从 12.34% 降至 5.11%，仍超过 5% 上限。每转八次的位置波动仍在。
-- **[空载总计划与验收标准：先形成可用模式，再进入带载实测](future-tests/mt-correction-ab/next-round/NO_LOAD_ACCEPTANCE_PLAN.md)**
+- [历史空载开发计划与原验收指标](future-tests/mt-correction-ab/next-round/NO_LOAD_ACCEPTANCE_PLAN.md)
 - [Product 2.0.7 之后的历史阶段计划：起动范围与 MT 慢修正 C](future-tests/mt-correction-ab/next-round/START-05/NEXT_DEVELOPMENT_PLAN.md)
 - [右轮速度控制分析：数据复算、问题假设、MT 慢修正 A/B 及下一轮测试计划](2026-12-09/right-startup-speed-steps/CONTROL_ANALYSIS_AND_TEST_PLAN.md)
 - [正式 8 条 MT 慢修正 A/B 数据独立复核与异常起动分析](future-tests/mt-correction-ab/2026-12-09-complete/CONTROL_ANALYSIS_REVIEW.md)
