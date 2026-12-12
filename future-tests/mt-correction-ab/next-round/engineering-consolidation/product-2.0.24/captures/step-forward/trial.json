@@ -1,0 +1,305 @@
+{
+  "id": "step-forward",
+  "node": 1,
+  "profile": "step",
+  "direction": 1,
+  "firmware": "2.0.24",
+  "build": "Product",
+  "platforms": [
+    {
+      "targetRpm": 60,
+      "durationMs": 12000
+    },
+    {
+      "targetRpm": 100,
+      "durationMs": 13000
+    },
+    {
+      "targetRpm": 60,
+      "durationMs": 13000
+    }
+  ],
+  "limitsMilliRpm": {
+    "10": [
+      32000,
+      903915
+    ],
+    "60": [
+      72000,
+      2033810
+    ],
+    "100": [
+      110000,
+      3200000
+    ]
+  },
+  "targets": [
+    {
+      "sequence": 1,
+      "revPerMin": 60,
+      "sendHostMs": 1797068944049.8047,
+      "txAckHostMs": 1797068944068.331
+    },
+    {
+      "sequence": 2,
+      "revPerMin": 100,
+      "sendHostMs": 1797068956105.0908,
+      "txAckHostMs": 1797068956119.9229
+    },
+    {
+      "sequence": 3,
+      "revPerMin": 60,
+      "sendHostMs": 1797068969136.942,
+      "txAckHostMs": 1797068969154.85
+    }
+  ],
+  "errors": {},
+  "stopConfirmed": true,
+  "startedAt": "2026-12-12T09:49:02.651160+00:00",
+  "status": "complete",
+  "bus": "CAN2 FD 500000/2000000 BRS=1 rx_drop=6 rx_lost=0",
+  "standardStatus": {
+    "node": 1,
+    "firmware": "2.0.24",
+    "build": "Product",
+    "diagnostic": false,
+    "buildFlags": 0,
+    "controls": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 5,
+      "5": 0,
+      "6": 75,
+      "7": 70,
+      "8": 0,
+      "9": 750
+    },
+    "softwareAngleTable": 0,
+    "startup": {
+      "phase": 0,
+      "reason": 0,
+      "lastReason": 1,
+      "pending": false
+    },
+    "appliedPwmPermille": 0,
+    "stagedTargetMilliRpm": 0,
+    "activeTargetMilliRpm": 0,
+    "expected": {
+      "firmware": "2.0.24",
+      "controls": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 5,
+        "5": 0,
+        "6": 75,
+        "7": 70,
+        "8": 0,
+        "9": 750
+      },
+      "softwareAngleTable": 0
+    },
+    "matches": true,
+    "storage": 16974081,
+    "flashSequence": 11,
+    "feedbackPeriodMs": 10,
+    "controlTask": {
+      "maxExecutionUs": 183,
+      "skipped": 0,
+      "overruns": 0,
+      "maxLatenessMs": 0,
+      "runs": 29330
+    },
+    "parameters": {
+      "0x010A": 300,
+      "0x0204": 2824735,
+      "0x020C": 30000,
+      "0x0409": 0,
+      "0x0803": -1,
+      "0x0804": -1,
+      "0x080B": 100000,
+      "0x0705": 2206,
+      "0x0402": 0
+    }
+  },
+  "initialStabilityAtRest": {
+    "samples": 39,
+    "firstSampleUs": 146904033,
+    "spanCounts": 0,
+    "last": {
+      "outputMilliRpm": 0,
+      "motorMilliRpm": 0,
+      "positionMilliDeg": 812,
+      "targetMilliDeg": -2147483648,
+      "sampleUs": 147284090,
+      "positionCount": 74,
+      "positionValid": true,
+      "positionZeroRevision": 1,
+      "nodeUptimeMs": 147289
+    }
+  },
+  "initialMtCount": 74,
+  "pingCount": 459,
+  "armSendHostMs": 1797068944028.7754,
+  "startSendHostMs": 1797068944068.3318,
+  "startAckHostMs": 1797068944088.2803,
+  "initialStability": {
+    "firstSampleUs": 158879034,
+    "lastSampleUs": 159389033,
+    "sampleCount": 52
+  },
+  "returnGuardAppliedUs": 172549033,
+  "stopSendHostMs": 1797068982166.8567,
+  "stopAckHostMs": 1797068982182.7515,
+  "stationaryAfterStop": {
+    "samples": 44,
+    "firstSampleUs": 185644033,
+    "spanCounts": 0,
+    "last": {
+      "outputMilliRpm": 0,
+      "motorMilliRpm": 0,
+      "positionMilliDeg": 16850126,
+      "targetMilliDeg": -2147483648,
+      "sampleUs": 186074033,
+      "positionCount": 1533736,
+      "positionValid": true,
+      "positionZeroRevision": 1,
+      "nodeUptimeMs": 186079
+    }
+  },
+  "wheelSamples": 3921,
+  "wheelCaptureDropped": 0,
+  "maxSampleGapUs": 15001,
+  "masterAfter": {
+    "now_ms": 441784,
+    "motion_id": 0,
+    "ready": 1,
+    "running": 0,
+    "stop_pending": 0,
+    "trip": 0,
+    "valid": 3,
+    "speed_valid": 3,
+    "left_count": -1,
+    "right_count": 1533736,
+    "left_mrpm": 0,
+    "right_mrpm": 0,
+    "left_target_mrpm": 0,
+    "right_target_mrpm": 0,
+    "left_position_ms": 441780,
+    "right_position_ms": 441775,
+    "left_speed_ms": 441780,
+    "right_speed_ms": 441775,
+    "left_sample_us": 441834089,
+    "right_sample_us": 186114090,
+    "left_fault": 0,
+    "right_fault": 0
+  },
+  "standardStatusRestored": {
+    "node": 1,
+    "firmware": "2.0.24",
+    "build": "Product",
+    "diagnostic": false,
+    "buildFlags": 0,
+    "controls": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 5,
+      "5": 0,
+      "6": 75,
+      "7": 70,
+      "8": 0,
+      "9": 750
+    },
+    "softwareAngleTable": 0,
+    "startup": {
+      "phase": 0,
+      "reason": 0,
+      "lastReason": 1,
+      "pending": false
+    },
+    "appliedPwmPermille": 0,
+    "stagedTargetMilliRpm": 0,
+    "activeTargetMilliRpm": 0,
+    "expected": {
+      "firmware": "2.0.24",
+      "controls": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 5,
+        "5": 0,
+        "6": 75,
+        "7": 70,
+        "8": 0,
+        "9": 750
+      },
+      "softwareAngleTable": 0
+    },
+    "matches": true,
+    "storage": 16974081,
+    "flashSequence": 11,
+    "feedbackPeriodMs": 10,
+    "controlTask": {
+      "maxExecutionUs": 207,
+      "skipped": 0,
+      "overruns": 0,
+      "maxLatenessMs": 0,
+      "runs": 37322
+    },
+    "parameters": {
+      "0x010A": 300,
+      "0x0204": 2824735,
+      "0x020C": 30000,
+      "0x0409": 0,
+      "0x0803": -1,
+      "0x0804": -1,
+      "0x080B": 100000,
+      "0x0705": 2206,
+      "0x0402": 0
+    }
+  },
+  "timing": [
+    {
+      "index": 5,
+      "sequence": 1,
+      "kind": 1,
+      "result": 0,
+      "sofUs": 147358219,
+      "acceptUs": 147358345
+    },
+    {
+      "index": 6,
+      "sequence": 2,
+      "kind": 1,
+      "result": 2,
+      "sofUs": 159412457,
+      "acceptUs": 159412584,
+      "pwmUs": 159412960
+    },
+    {
+      "index": 7,
+      "sequence": 3,
+      "kind": 1,
+      "result": 2,
+      "sofUs": 172444456,
+      "acceptUs": 172444591,
+      "pwmUs": 172445119
+    },
+    {
+      "index": 8,
+      "sequence": 0,
+      "kind": 2,
+      "result": 2,
+      "sofUs": 185474729,
+      "acceptUs": 185474862,
+      "pwmUs": 185474890
+    }
+  ],
+  "endedAt": "2026-12-12T09:49:43.848840+00:00"
+}

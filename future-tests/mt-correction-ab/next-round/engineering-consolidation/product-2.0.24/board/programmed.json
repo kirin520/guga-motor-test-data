@@ -1,0 +1,37 @@
+{
+  "node": 1,
+  "status": "programmed_verified",
+  "sourceCommit": "af02de8e005d69f86d886241fbd33e7ca448991c",
+  "product": {
+    "sha256": "18cfc79f8a4167701dc967f11863e39044cc10837e62965c6a03fdf7a4c68a57",
+    "version": "2.0.24-dev-pcb1.4",
+    "bytes": 84720,
+    "elfSha256": "0c1e1b1773dd223395c78dbdfe2b14e130388a206a7ed4bb71c86cfbfeba5f8b"
+  },
+  "nodeSettingsFlashBase": 129024,
+  "settingsSha256": "f5efa412b382c8b5e6ab35a7af8c3bb3905bf818d8986650f7bbdfce700cf7ae",
+  "flashSequence": 11,
+  "mainBeforeSha256": "6888e815a4e8c4cc21884a09e24f4dbc4987d6d68cefc5e13020638b7717c279",
+  "mainReadbackSha256": "74297b02f39ec135e124eaa09ce5cd559d9806c90d45b178254bfe71b92f97fb",
+  "controlsReadback": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 5,
+    "5": 0,
+    "6": 75,
+    "7": 70,
+    "8": 0,
+    "9": 750
+  },
+  "prePostParamDiff": {
+    "0x0402": [
+      1,
+      0
+    ]
+  },
+  "retainedBytes": 2048,
+  "matchingPersistentParameters": 64,
+  "originalProductVersion": "2.0.22-dev-pcb1.4"
+}

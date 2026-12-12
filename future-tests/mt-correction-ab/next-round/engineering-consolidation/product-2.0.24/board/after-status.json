@@ -1,0 +1,53 @@
+{
+  "node": 1,
+  "firmware": "2.0.24",
+  "build": "Product",
+  "diagnostic": false,
+  "buildFlags": 0,
+  "controls": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 5,
+    "5": 0,
+    "6": 75,
+    "7": 70,
+    "8": 0,
+    "9": 750
+  },
+  "softwareAngleTable": 0,
+  "startup": {
+    "phase": 0,
+    "reason": 0,
+    "lastReason": 0,
+    "pending": false
+  },
+  "appliedPwmPermille": 0,
+  "stagedTargetMilliRpm": 0,
+  "activeTargetMilliRpm": 0,
+  "expected": {
+    "firmware": "2.0.24",
+    "controls": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 5,
+      "5": 0,
+      "6": 75,
+      "7": 70,
+      "8": 0,
+      "9": 750
+    },
+    "softwareAngleTable": 0
+  },
+  "matches": true,
+  "controlTask": {
+    "maxExecutionUs": 34,
+    "skipped": 0,
+    "overruns": 0,
+    "maxLatenessMs": 0,
+    "runs": 1589
+  }
+}

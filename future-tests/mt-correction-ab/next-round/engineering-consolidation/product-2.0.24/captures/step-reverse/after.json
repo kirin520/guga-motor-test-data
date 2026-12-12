@@ -1,0 +1,67 @@
+{
+  "node": 1,
+  "firmware": "2.0.24",
+  "build": "Product",
+  "diagnostic": false,
+  "buildFlags": 0,
+  "controls": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 5,
+    "5": 0,
+    "6": 75,
+    "7": 70,
+    "8": 0,
+    "9": 750
+  },
+  "softwareAngleTable": 0,
+  "startup": {
+    "phase": 0,
+    "reason": 0,
+    "lastReason": 1,
+    "pending": false
+  },
+  "appliedPwmPermille": 0,
+  "stagedTargetMilliRpm": 0,
+  "activeTargetMilliRpm": 0,
+  "expected": {
+    "firmware": "2.0.24",
+    "controls": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 5,
+      "5": 0,
+      "6": 75,
+      "7": 70,
+      "8": 0,
+      "9": 750
+    },
+    "softwareAngleTable": 0
+  },
+  "matches": true,
+  "storage": 16974081,
+  "flashSequence": 11,
+  "feedbackPeriodMs": 10,
+  "controlTask": {
+    "maxExecutionUs": 207,
+    "skipped": 0,
+    "overruns": 0,
+    "maxLatenessMs": 0,
+    "runs": 47206
+  },
+  "parameters": {
+    "0x010A": 300,
+    "0x0204": 2824735,
+    "0x020C": 30000,
+    "0x0409": 0,
+    "0x0803": -1,
+    "0x0804": -1,
+    "0x080B": 100000,
+    "0x0705": 2206,
+    "0x0402": 0
+  }
+}

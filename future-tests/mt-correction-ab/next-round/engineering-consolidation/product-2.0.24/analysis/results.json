@@ -1,0 +1,702 @@
+{
+  "matched222": [
+    {
+      "trial": "raw-reverse",
+      "firmware": "2.0.22-dev-pcb1.4",
+      "feedbackFrames": 3947,
+      "maxGapUs": 15002,
+      "referenceUs": 231645508,
+      "gearRatio": 28.24735,
+      "zeroCount": 1742,
+      "wheelSign": -1,
+      "angleTable": 0,
+      "inputSha256": {
+        "trial.json": "354034a003ce182588203f0cadaf4cc07ba067295233f5070af031245a79f2cf",
+        "before.json": "31286d1afe24f5c88ec767675ffa6c971a41c2343c4f84171b943b805de18235",
+        "after.json": "36b684e35fe79294d8644321572a18431f4fb7df08123becfdf80d9bd272dbcb",
+        "feedback.jsonl": "6bd2c37ae4475ad2e00a96ef76209c46d397f763c3d93bc92bc7eb490b34ba58",
+        "uart.jsonl": "9e305c1c0e7ffa0ca2af2f6da6dc6acb4ced4f0e1f82a63fe9e80ef91aaf7ee4"
+      },
+      "startup": {
+        "targetRpm": -60,
+        "origin": "node staged target acceptUs",
+        "holdMs": 12082.02,
+        "sustained90msAt0p8RpmStartMs": 88.592,
+        "first90PctMs": 188.592,
+        "firstTargetMs": 268.593,
+        "peak2sSignedRpm": -61.87,
+        "peak2sMs": 418.593,
+        "gmrPeak2sEquivalentSignedRpm": -61.01605991358481,
+        "gmrPeak2sMs": 388.592,
+        "minimumDirectionalRpmAfterSustainedStart": 2.797,
+        "tail2s": {
+          "meanRpm": -60.001874783975246,
+          "errorRpm": -0.0018747839752464301,
+          "sdRpm": 0.5142274635716771,
+          "outsidePercent": 4.672581279274401
+        },
+        "first500StartMs": 3993.524,
+        "longestMs": 550.0,
+        "within2s": false
+      },
+      "platforms": {
+        "initial": {
+          "targetRpm": -60,
+          "durationUs": 12082020,
+          "samples": 999,
+          "meanSampleHz": 99.95061558262145,
+          "maxSampleGapUs": 15001,
+          "nominalNyquistHz": 49.975307791310726,
+          "order8Hz": 8.002471061504867,
+          "samplesPerCycle": 12.489969012624671,
+          "meanRpm": -60.018532961286496,
+          "errorRpm": -0.018532961286496175,
+          "sdRpm": 0.5156664611992894,
+          "outsidePercent": 4.436761995113679,
+          "limitsMet": {
+            "mean": true,
+            "sd": false,
+            "band": true
+          },
+          "first500StartMs": 3993.524,
+          "longestMs": 550.0,
+          "within2s": false,
+          "position8Deg": 0.08980636858228468,
+          "turnPhaseConcentration8": 0.9952076826447466,
+          "fullTurns": 9,
+          "affineClock8Deg": 0.08966875199463256,
+          "evenOdd8Deg": [
+            0.09223804337821605,
+            0.08753845869604288
+          ],
+          "speed8Rpm": {
+            "MT_CAN": 0.5339096534940706,
+            "GMR_CAN": 0.006677782311326711,
+            "RAW50": 0.5595432625734034
+          }
+        },
+        "upper": {
+          "targetRpm": -100,
+          "durationUs": 13027929,
+          "samples": 1000,
+          "meanSampleHz": 99.99997997998399,
+          "maxSampleGapUs": 10071,
+          "nominalNyquistHz": 49.999989989991995,
+          "order8Hz": 13.33449084175152,
+          "samplesPerCycle": 7.4993474566629,
+          "meanRpm": -100.0086813131364,
+          "errorRpm": -0.008681313136406743,
+          "sdRpm": 0.5233682646901359,
+          "outsidePercent": 5.437551926918793,
+          "limitsMet": {
+            "mean": true,
+            "sd": true,
+            "band": false
+          },
+          "first500StartMs": null,
+          "longestMs": 459.932,
+          "within2s": false,
+          "position8Deg": 0.09354141309747721,
+          "turnPhaseConcentration8": 0.9951262293247051,
+          "fullTurns": 15,
+          "affineClock8Deg": 0.09355356279628801,
+          "evenOdd8Deg": [
+            0.08794426481162024,
+            0.099444077271612
+          ],
+          "speed8Rpm": {
+            "MT_CAN": 0.4590907063821625,
+            "GMR_CAN": 0.003354842497713459,
+            "RAW50": 0.5447490118908987
+          },
+          "t90Ms": 109.572,
+          "overshootRpm": 5.215000000000003
+        },
+        "return": {
+          "targetRpm": -60,
+          "durationUs": 13020258,
+          "samples": 1000,
+          "meanSampleHz": 99.99930931407981,
+          "maxSampleGapUs": 10071,
+          "nominalNyquistHz": 49.999654657039905,
+          "order8Hz": 8.000994429565372,
+          "samplesPerCycle": 12.498360071913204,
+          "meanRpm": -60.00745822174029,
+          "errorRpm": -0.007458221740293425,
+          "sdRpm": 0.5263868712035816,
+          "outsidePercent": 4.948169432525679,
+          "limitsMet": {
+            "mean": true,
+            "sd": false,
+            "band": true
+          },
+          "first500StartMs": 5039.644,
+          "longestMs": 719.93,
+          "within2s": false,
+          "position8Deg": 0.09110562637535127,
+          "turnPhaseConcentration8": 0.9970887059522567,
+          "fullTurns": 9,
+          "affineClock8Deg": 0.09118194790781917,
+          "evenOdd8Deg": [
+            0.08703718193211572,
+            0.09536781997420693
+          ],
+          "speed8Rpm": {
+            "MT_CAN": 0.5505554611790605,
+            "GMR_CAN": 0.012979511106573723,
+            "RAW50": 0.5763969769268479
+          },
+          "t90Ms": 129.644,
+          "undershootRpm": 3.274000000000001
+        }
+      }
+    },
+    {
+      "trial": "raw-forward",
+      "firmware": "2.0.22-dev-pcb1.4",
+      "feedbackFrames": 3939,
+      "maxGapUs": 15002,
+      "referenceUs": 383687688,
+      "gearRatio": 28.24735,
+      "zeroCount": 1742,
+      "wheelSign": -1,
+      "angleTable": 0,
+      "inputSha256": {
+        "trial.json": "7ed3166259f7c8133a255dd1ddd43713b9faf2f05bc394e8ac95e126d09c3069",
+        "before.json": "31286d1afe24f5c88ec767675ffa6c971a41c2343c4f84171b943b805de18235",
+        "after.json": "36b684e35fe79294d8644321572a18431f4fb7df08123becfdf80d9bd272dbcb",
+        "feedback.jsonl": "a7c224fbc1f75e4daffa2317ef721f72784f4e8b7db3533018581c2da02f51b1",
+        "uart.jsonl": "fcc9cadd10126e8024e911dd0866d31a9794583802d46ee003dd8c4218b32087"
+      },
+      "startup": {
+        "targetRpm": 60,
+        "origin": "node staged target acceptUs",
+        "holdMs": 12066.481,
+        "sustained90msAt0p8RpmStartMs": 67.413,
+        "first90PctMs": 177.414,
+        "firstTargetMs": 237.343,
+        "peak2sSignedRpm": 62.291,
+        "peak2sMs": 767.414,
+        "gmrPeak2sEquivalentSignedRpm": 61.35747247086894,
+        "gmrPeak2sMs": 307.411,
+        "minimumDirectionalRpmAfterSustainedStart": 2.05,
+        "tail2s": {
+          "meanRpm": 60.00265552625534,
+          "errorRpm": 0.0026555262553387138,
+          "sdRpm": 0.34887158125235135,
+          "outsidePercent": 0.01521049618320667
+        },
+        "first500StartMs": 1507.414,
+        "longestMs": 4769.931,
+        "within2s": true
+      },
+      "platforms": {
+        "initial": {
+          "targetRpm": 60,
+          "durationUs": 12066481,
+          "samples": 1000,
+          "meanSampleHz": 99.999989989991,
+          "maxSampleGapUs": 10071,
+          "nominalNyquistHz": 49.9999949949955,
+          "order8Hz": 8.001208746076676,
+          "samplesPerCycle": 12.498110368514649,
+          "meanRpm": 60.00906559557507,
+          "errorRpm": 0.00906559557507336,
+          "sdRpm": 0.3478640341749962,
+          "outsidePercent": 0.11894705384616541,
+          "limitsMet": {
+            "mean": true,
+            "sd": true,
+            "band": true
+          },
+          "first500StartMs": 1507.414,
+          "longestMs": 4769.931,
+          "within2s": true,
+          "position8Deg": 0.006241917087191453,
+          "turnPhaseConcentration8": 0.5180452377706709,
+          "fullTurns": 9,
+          "affineClock8Deg": 0.006199851693475885,
+          "evenOdd8Deg": [
+            0.0065926999420641294,
+            0.005728910280680203
+          ],
+          "speed8Rpm": {
+            "MT_CAN": 0.04789494614681383,
+            "GMR_CAN": 0.013651230898278837,
+            "RAW50": 0.0428884949472772
+          }
+        },
+        "upper": {
+          "targetRpm": 100,
+          "durationUs": 13019269,
+          "samples": 1000,
+          "meanSampleHz": 100.00001001001101,
+          "maxSampleGapUs": 15002,
+          "nominalNyquistHz": 50.000005005005505,
+          "order8Hz": 13.336108294045335,
+          "samplesPerCycle": 7.498440159987431,
+          "meanRpm": 100.02081220534001,
+          "errorRpm": 0.020812205340007495,
+          "sdRpm": 0.398731404021998,
+          "outsidePercent": 1.0155975024629746,
+          "limitsMet": {
+            "mean": true,
+            "sd": true,
+            "band": true
+          },
+          "first500StartMs": 1049.864,
+          "longestMs": 2474.999,
+          "within2s": true,
+          "position8Deg": 0.00467937140422006,
+          "turnPhaseConcentration8": 0.29489173499606747,
+          "fullTurns": 15,
+          "affineClock8Deg": 0.004801144423771735,
+          "evenOdd8Deg": [
+            0.002343850127209192,
+            0.00903206831244328
+          ],
+          "speed8Rpm": {
+            "MT_CAN": 0.02632828029556195,
+            "GMR_CAN": 0.010392036667210261,
+            "RAW50": 0.027424214313582974
+          },
+          "t90Ms": 109.862,
+          "overshootRpm": 4.296999999999997
+        },
+        "return": {
+          "targetRpm": 60,
+          "durationUs": 13022050,
+          "samples": 1000,
+          "meanSampleHz": 100.0,
+          "maxSampleGapUs": 10071,
+          "nominalNyquistHz": 50.0,
+          "order8Hz": 8.000614536976023,
+          "samplesPerCycle": 12.499039859730177,
+          "meanRpm": 60.00460902732017,
+          "errorRpm": 0.004609027320171322,
+          "sdRpm": 0.3632005875693735,
+          "outsidePercent": 0.4452404659792465,
+          "limitsMet": {
+            "mean": true,
+            "sd": true,
+            "band": true
+          },
+          "first500StartMs": 814.661,
+          "longestMs": 1960.066,
+          "within2s": true,
+          "position8Deg": 0.005748213966228683,
+          "turnPhaseConcentration8": 0.46158113186017,
+          "fullTurns": 9,
+          "affineClock8Deg": 0.0056808777982423255,
+          "evenOdd8Deg": [
+            0.0061509110188387416,
+            0.005763283851796262
+          ],
+          "speed8Rpm": {
+            "MT_CAN": 0.03854953070698629,
+            "GMR_CAN": 0.00520730647048803,
+            "RAW50": 0.03942253608348894
+          },
+          "t90Ms": 124.661,
+          "undershootRpm": 3.2070000000000007
+        }
+      }
+    }
+  ],
+  "captures": [
+    {
+      "trial": "startup-forward",
+      "firmware": "2.0.24",
+      "feedbackFrames": 608,
+      "maxGapUs": 15001,
+      "referenceUs": 114869994,
+      "gearRatio": 28.24735,
+      "zeroCount": 2206,
+      "wheelSign": -1,
+      "angleTable": 0,
+      "inputSha256": {
+        "trial.json": "8798eb60dd61f0727bb42300ff16e050cfb6c195072b2a8db073d06ddb7267bd",
+        "before.json": "e60e8c818118127f786b718c151caa96ff7366b331fd002231cf6b17058a2bde",
+        "after.json": "63a7175c6ac21a5936248c9e73bf285bfae803e95ca24aecafd42ec2965e8813",
+        "feedback.jsonl": "3fa234d7c63ed9b752ad2591e3963cef625682f36421607fc7ad14e16515564a",
+        "uart.jsonl": "b370d3b2cf9b505990c2cee0e7ce6b15c307a450be51e61623a24367585a9145"
+      },
+      "startup": {
+        "targetRpm": 10,
+        "origin": "node staged target acceptUs",
+        "holdMs": 5064.477,
+        "sustained90msAt0p8RpmStartMs": 54.039,
+        "first90PctMs": 144.098,
+        "firstTargetMs": 174.039,
+        "peak2sSignedRpm": 11.306,
+        "peak2sMs": 814.099,
+        "gmrPeak2sEquivalentSignedRpm": 11.362729601183826,
+        "gmrPeak2sMs": 914.102,
+        "minimumDirectionalRpmAfterSustainedStart": 0.965,
+        "tail2s": {
+          "meanRpm": 10.007644142349568,
+          "errorRpm": 0.007644142349567673,
+          "sdRpm": 0.41953327233379195,
+          "outsidePercent": 1.0652891047940534
+        },
+        "first500StartMs": 1224.039,
+        "longestMs": 1760.058,
+        "within2s": true,
+        "hostTargetSendToStartSendMs": 22.88037109375,
+        "hostStartSendToAckMs": 35.84423828125,
+        "hostStartSendToSustainedFirstReceiptMs": 56.779541015625
+      }
+    },
+    {
+      "trial": "startup-reverse",
+      "firmware": "2.0.24",
+      "feedbackFrames": 613,
+      "maxGapUs": 15001,
+      "referenceUs": 133517501,
+      "gearRatio": 28.24735,
+      "zeroCount": 2206,
+      "wheelSign": -1,
+      "angleTable": 0,
+      "inputSha256": {
+        "trial.json": "18e018744d6c4a154e71b2cf939706e32df76681850b551789a1ffcee7d58a9c",
+        "before.json": "12acea1e24c01bed5f1b243609dd6d88300488d2acb6d87dbf7676bd346c4c84",
+        "after.json": "e0fe74f5107849d89307df7f7717f5d6eafb2b64c3c6b93d9e7cd8e8062eb253",
+        "feedback.jsonl": "8e35762ebbf8271f2d19271a7415a4833547ae985e9889b8b92032afce244996",
+        "uart.jsonl": "6de5efd81c0eed12b4ae55563a391e61739ad8aba8385c8043936cc0c9dbb794"
+      },
+      "startup": {
+        "targetRpm": -10,
+        "origin": "node staged target acceptUs",
+        "holdMs": 5081.015,
+        "sustained90msAt0p8RpmStartMs": 86.593,
+        "first90PctMs": 151.531,
+        "firstTargetMs": 156.595,
+        "peak2sSignedRpm": -11.394,
+        "peak2sMs": 696.593,
+        "gmrPeak2sEquivalentSignedRpm": -11.381846438692477,
+        "gmrPeak2sMs": 686.531,
+        "minimumDirectionalRpmAfterSustainedStart": 0.865,
+        "tail2s": {
+          "meanRpm": -10.000979066545286,
+          "errorRpm": -0.0009790665452857894,
+          "sdRpm": 0.37533401577148107,
+          "outsidePercent": 0.9016634130505947
+        },
+        "first500StartMs": 1536.593,
+        "longestMs": 3189.938,
+        "within2s": true,
+        "hostTargetSendToStartSendMs": 34.604248046875,
+        "hostStartSendToAckMs": 25.610107421875,
+        "hostStartSendToSustainedFirstReceiptMs": 80.46826171875
+      }
+    },
+    {
+      "trial": "step-forward",
+      "firmware": "2.0.24",
+      "feedbackFrames": 3921,
+      "maxGapUs": 15001,
+      "referenceUs": 147358345,
+      "gearRatio": 28.24735,
+      "zeroCount": 2206,
+      "wheelSign": -1,
+      "angleTable": 0,
+      "inputSha256": {
+        "trial.json": "3cd9cdae19279bdc0972ee9f4142b8774fb784a7ac00da4532fd0d472885d884",
+        "before.json": "76302810ab71a678530cbb619b182c66cbd5ac0f645d5e62894a344783f303c8",
+        "after.json": "aea01338281a8cc73a78cd263b5d1d0a5b754b29e21fd37b0385a37523d38d90",
+        "feedback.jsonl": "ecfb5c9500d887044711d14c31d7f2aa176d0df3653f7071ab2563c7e4e7d2e6",
+        "uart.jsonl": "fb80b6bd705f14034c03c1319d03ee316beb423ea1608cf479c67bb39945a980"
+      },
+      "startup": {
+        "targetRpm": 60,
+        "origin": "node staged target acceptUs",
+        "holdMs": 12054.239,
+        "sustained90msAt0p8RpmStartMs": 55.749,
+        "first90PctMs": 155.749,
+        "firstTargetMs": 235.688,
+        "peak2sSignedRpm": 61.901,
+        "peak2sMs": 575.747,
+        "gmrPeak2sEquivalentSignedRpm": 61.32716874326264,
+        "gmrPeak2sMs": 320.688,
+        "minimumDirectionalRpmAfterSustainedStart": 2.028,
+        "tail2s": {
+          "meanRpm": 60.02473329014846,
+          "errorRpm": 0.02473329014846115,
+          "sdRpm": 0.37283235303101275,
+          "outsidePercent": 0.5631286993333388
+        },
+        "first500StartMs": 755.749,
+        "longestMs": 1824.94,
+        "within2s": true,
+        "hostTargetSendToStartSendMs": 18.527099609375,
+        "hostStartSendToAckMs": 19.948486328125,
+        "hostStartSendToSustainedFirstReceiptMs": 56.356201171875
+      },
+      "platforms": {
+        "initial": {
+          "targetRpm": 60,
+          "durationUs": 12054239,
+          "samples": 1000,
+          "meanSampleHz": 99.95057499094541,
+          "maxSampleGapUs": 15001,
+          "nominalNyquistHz": 49.975287495472706,
+          "order8Hz": 8.000778815231287,
+          "samplesPerCycle": 12.492605694918968,
+          "meanRpm": 60.00584111423465,
+          "errorRpm": 0.0058411142346486145,
+          "sdRpm": 0.3751599923277003,
+          "outsidePercent": 1.0322231034666656,
+          "limitsMet": {
+            "mean": true,
+            "sd": true,
+            "band": true
+          },
+          "first500StartMs": 755.749,
+          "longestMs": 1824.94,
+          "within2s": true,
+          "position8Deg": 0.009947647970103602,
+          "turnPhaseConcentration8": 0.7404165911903773,
+          "fullTurns": 9,
+          "affineClock8Deg": 0.010017631819840112,
+          "evenOdd8Deg": [
+            0.012804999336805064,
+            0.008470412710553854
+          ],
+          "speed8Rpm": {
+            "MT_CAN": 0.056070015749265366,
+            "GMR_CAN": 0.0018386709393182492,
+            "RAW50": 0.060107051240579724
+          }
+        },
+        "upper": {
+          "targetRpm": 100,
+          "durationUs": 13032007,
+          "samples": 1000,
+          "meanSampleHz": 99.99940941289736,
+          "maxSampleGapUs": 10064,
+          "nominalNyquistHz": 49.99970470644868,
+          "order8Hz": 13.334648547111211,
+          "samplesPerCycle": 7.499215975554228,
+          "meanRpm": 100.00986410333408,
+          "errorRpm": 0.009864103334081165,
+          "sdRpm": 0.4860747318202674,
+          "outsidePercent": 3.980340512069592,
+          "limitsMet": {
+            "mean": true,
+            "sd": true,
+            "band": true
+          },
+          "first500StartMs": null,
+          "longestMs": 390.0,
+          "within2s": false,
+          "position8Deg": 0.018076081210160924,
+          "turnPhaseConcentration8": 0.805743915053947,
+          "fullTurns": 16,
+          "affineClock8Deg": 0.018208409028267154,
+          "evenOdd8Deg": [
+            0.02106707098751878,
+            0.016283763902485548
+          ],
+          "speed8Rpm": {
+            "MT_CAN": 0.08711466257116954,
+            "GMR_CAN": 0.001777845852495524,
+            "RAW50": 0.10354841489192611
+          },
+          "t90Ms": 114.508,
+          "overshootRpm": 4.3359999999999985
+        },
+        "return": {
+          "targetRpm": 60,
+          "durationUs": 13030271,
+          "samples": 999,
+          "meanSampleHz": 100.0501253132832,
+          "maxSampleGapUs": 15001,
+          "nominalNyquistHz": 50.0250626566416,
+          "order8Hz": 8.001501656725114,
+          "samplesPerCycle": 12.503918589980284,
+          "meanRpm": 60.01126242543835,
+          "errorRpm": 0.011262425438353318,
+          "sdRpm": 0.3811934496256383,
+          "outsidePercent": 0.9692874029820532,
+          "limitsMet": {
+            "mean": true,
+            "sd": true,
+            "band": true
+          },
+          "first500StartMs": 1929.442,
+          "longestMs": 1290.004,
+          "within2s": true,
+          "position8Deg": 0.011536698620334403,
+          "turnPhaseConcentration8": 0.7212030051643572,
+          "fullTurns": 9,
+          "affineClock8Deg": 0.011747146977338512,
+          "evenOdd8Deg": [
+            0.011108043832754686,
+            0.014071169791504216
+          ],
+          "speed8Rpm": {
+            "MT_CAN": 0.07044781397315361,
+            "GMR_CAN": 0.004888322219174328,
+            "RAW50": 0.06898371467999152
+          },
+          "t90Ms": 129.501,
+          "undershootRpm": 3.2379999999999995
+        }
+      }
+    },
+    {
+      "trial": "step-reverse",
+      "firmware": "2.0.24",
+      "feedbackFrames": 3922,
+      "maxGapUs": 15001,
+      "referenceUs": 196769071,
+      "gearRatio": 28.24735,
+      "zeroCount": 2206,
+      "wheelSign": -1,
+      "angleTable": 0,
+      "inputSha256": {
+        "trial.json": "d85b3ae19797156610dd1144550553179b1e7d0b2e35c80e105418eeee60213f",
+        "before.json": "ba73fb4e296629dc343baf97fb3e68b6d827331f19670da4b6646ecc930df3c2",
+        "after.json": "4e6a716d233f71de82dbdad7dcdefc2eb9a8bbc9cb21072c997801186ff713dd",
+        "feedback.jsonl": "ee2ab2d8a8749a870f1db17dcd94c83d30cb83a8207cb440d6f158a2ef852a2a",
+        "uart.jsonl": "4dc2069797c8ebd65da9427c2eadad01075bfd79cf06b8f98c59ea9233cffb22"
+      },
+      "startup": {
+        "targetRpm": -60,
+        "origin": "node staged target acceptUs",
+        "holdMs": 12062.581,
+        "sustained90msAt0p8RpmStartMs": 55.023,
+        "first90PctMs": 159.961,
+        "firstTargetMs": 289.962,
+        "peak2sSignedRpm": -62.036,
+        "peak2sMs": 445.023,
+        "gmrPeak2sEquivalentSignedRpm": -60.67418713613843,
+        "gmrPeak2sMs": 405.025,
+        "minimumDirectionalRpmAfterSustainedStart": 1.757,
+        "tail2s": {
+          "meanRpm": -60.004031089230004,
+          "errorRpm": -0.00403108923000417,
+          "sdRpm": 0.5365597403789242,
+          "outsidePercent": 5.436477796829116
+        },
+        "first500StartMs": 3745.023,
+        "longestMs": 530.0,
+        "within2s": false,
+        "hostTargetSendToStartSendMs": 23.790283203125,
+        "hostStartSendToAckMs": 25.278076171875,
+        "hostStartSendToSustainedFirstReceiptMs": 64.3359375
+      },
+      "platforms": {
+        "initial": {
+          "targetRpm": -60,
+          "durationUs": 12062581,
+          "samples": 1000,
+          "meanSampleHz": 100.00001001001101,
+          "maxSampleGapUs": 15001,
+          "nominalNyquistHz": 50.000005005005505,
+          "order8Hz": 8.001086341739104,
+          "samplesPerCycle": 12.49830407257862,
+          "meanRpm": -60.00814756304327,
+          "errorRpm": -0.008147563043273465,
+          "sdRpm": 0.5390388435702116,
+          "outsidePercent": 5.513809474863147,
+          "limitsMet": {
+            "mean": true,
+            "sd": false,
+            "band": false
+          },
+          "first500StartMs": 3745.023,
+          "longestMs": 530.0,
+          "within2s": false,
+          "position8Deg": 0.09130208727695566,
+          "turnPhaseConcentration8": 0.9981029063554587,
+          "fullTurns": 9,
+          "affineClock8Deg": 0.09123001716766393,
+          "evenOdd8Deg": [
+            0.08883715350146316,
+            0.09534754861446659
+          ],
+          "speed8Rpm": {
+            "MT_CAN": 0.5515731496540677,
+            "GMR_CAN": 0.011563220577596792,
+            "RAW50": 0.574500337622678
+          }
+        },
+        "upper": {
+          "targetRpm": -100,
+          "durationUs": 13025304,
+          "samples": 999,
+          "meanSampleHz": 99.99998997996093,
+          "maxSampleGapUs": 10064,
+          "nominalNyquistHz": 49.999994989980465,
+          "order8Hz": 13.334113431203,
+          "samplesPerCycle": 7.499560469161162,
+          "meanRpm": -100.0058507340225,
+          "errorRpm": -0.005850734022502024,
+          "sdRpm": 0.558395949809664,
+          "outsidePercent": 6.724117708198387,
+          "limitsMet": {
+            "mean": true,
+            "sd": true,
+            "band": false
+          },
+          "first500StartMs": null,
+          "longestMs": 389.999,
+          "within2s": false,
+          "position8Deg": 0.08583388927405262,
+          "turnPhaseConcentration8": 0.9969502773512423,
+          "fullTurns": 15,
+          "affineClock8Deg": 0.08574867888802877,
+          "evenOdd8Deg": [
+            0.08158112965378023,
+            0.09035735521767613
+          ],
+          "speed8Rpm": {
+            "MT_CAN": 0.402831620012927,
+            "GMR_CAN": 0.00968693682792391,
+            "RAW50": 0.4974264844319894
+          },
+          "t90Ms": 114.442,
+          "overshootRpm": 4.876000000000005
+        },
+        "return": {
+          "targetRpm": -60,
+          "durationUs": 13018320,
+          "samples": 1000,
+          "meanSampleHz": 100.0,
+          "maxSampleGapUs": 10064,
+          "nominalNyquistHz": 50.0,
+          "order8Hz": 8.000278856542725,
+          "samplesPerCycle": 12.499564301839154,
+          "meanRpm": -60.00209142407043,
+          "errorRpm": -0.0020914240704286158,
+          "sdRpm": 0.5416067998044015,
+          "outsidePercent": 6.205108952221753,
+          "limitsMet": {
+            "mean": true,
+            "sd": false,
+            "band": false
+          },
+          "first500StartMs": 10091.137,
+          "longestMs": 510.001,
+          "within2s": false,
+          "position8Deg": 0.0901749330422908,
+          "turnPhaseConcentration8": 0.9981294599993069,
+          "fullTurns": 8,
+          "affineClock8Deg": 0.09017012827361548,
+          "evenOdd8Deg": [
+            0.09440425441342117,
+            0.08575084275402846
+          ],
+          "speed8Rpm": {
+            "MT_CAN": 0.5381812922341781,
+            "GMR_CAN": 0.005111141016776968,
+            "RAW50": 0.5686541242933124
+          },
+          "t90Ms": 121.139,
+          "undershootRpm": 2.628999999999998
+        }
+      }
+    }
+  ]
+}

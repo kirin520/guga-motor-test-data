@@ -1,0 +1,204 @@
+{
+  "step-forward": {
+    "initial": {
+      "targetRpm": 60,
+      "order1AmplitudeRpm": 0.16647447287267886,
+      "order8AmplitudeRpm": 0.056070015749265366,
+      "heldOutSdRpmWithout8": 0.3733350315249864,
+      "heldOutSdRpmWithout1And8": 0.3544414081663667,
+      "fullWindowPeaksWithout8": [
+        {
+          "hz": 27.25,
+          "amplitudeRpm": 0.3293955987513968
+        },
+        {
+          "hz": 2.62,
+          "amplitudeRpm": 0.2454291815388115
+        },
+        {
+          "hz": 1.0,
+          "amplitudeRpm": 0.16622055203918634
+        },
+        {
+          "hz": 16.26,
+          "amplitudeRpm": 0.1354480395385944
+        },
+        {
+          "hz": 12.55,
+          "amplitudeRpm": 0.13045717433265822
+        },
+        {
+          "hz": 9.0,
+          "amplitudeRpm": 0.1226268972279985
+        }
+      ]
+    },
+    "upper": {
+      "targetRpm": 100,
+      "order1AmplitudeRpm": 0.28947945372498646,
+      "order8AmplitudeRpm": 0.08711466257116954,
+      "heldOutSdRpmWithout8": 0.4833809995114145,
+      "heldOutSdRpmWithout1And8": 0.43821609077272294,
+      "fullWindowPeaksWithout8": [
+        {
+          "hz": 4.36,
+          "amplitudeRpm": 0.3973397594121984
+        },
+        {
+          "hz": 45.41,
+          "amplitudeRpm": 0.3566227996636187
+        },
+        {
+          "hz": 1.67,
+          "amplitudeRpm": 0.28893133770411034
+        },
+        {
+          "hz": 8.33,
+          "amplitudeRpm": 0.17147439777751106
+        },
+        {
+          "hz": 26.67,
+          "amplitudeRpm": 0.16605716681208066
+        },
+        {
+          "hz": 19.19,
+          "amplitudeRpm": 0.1592116306754789
+        }
+      ]
+    },
+    "return": {
+      "targetRpm": 60,
+      "order1AmplitudeRpm": 0.15873802891965286,
+      "order8AmplitudeRpm": 0.07044781397315361,
+      "heldOutSdRpmWithout8": 0.3786993213252651,
+      "heldOutSdRpmWithout1And8": 0.36206190955775347,
+      "fullWindowPeaksWithout8": [
+        {
+          "hz": 27.25,
+          "amplitudeRpm": 0.32157458595202776
+        },
+        {
+          "hz": 2.62,
+          "amplitudeRpm": 0.240845134622028
+        },
+        {
+          "hz": 1.0,
+          "amplitudeRpm": 0.15808391296603072
+        },
+        {
+          "hz": 12.55,
+          "amplitudeRpm": 0.14174886077456364
+        },
+        {
+          "hz": 31.5,
+          "amplitudeRpm": 0.13291240536850318
+        },
+        {
+          "hz": 9.0,
+          "amplitudeRpm": 0.12120545899402768
+        }
+      ]
+    }
+  },
+  "step-reverse": {
+    "initial": {
+      "targetRpm": -60,
+      "order1AmplitudeRpm": 0.19904314727297914,
+      "order8AmplitudeRpm": 0.5515731496540677,
+      "heldOutSdRpmWithout8": 0.384039552836017,
+      "heldOutSdRpmWithout1And8": 0.357269392267789,
+      "fullWindowPeaksWithout8": [
+        {
+          "hz": 27.25,
+          "amplitudeRpm": 0.31830585101460357
+        },
+        {
+          "hz": 2.61,
+          "amplitudeRpm": 0.2463061913668831
+        },
+        {
+          "hz": 1.0,
+          "amplitudeRpm": 0.19985697527066681
+        },
+        {
+          "hz": 12.56,
+          "amplitudeRpm": 0.14236088533306523
+        },
+        {
+          "hz": 2.02,
+          "amplitudeRpm": 0.13326788122187325
+        },
+        {
+          "hz": 31.48,
+          "amplitudeRpm": 0.11238504193157324
+        }
+      ]
+    },
+    "upper": {
+      "targetRpm": -100,
+      "order1AmplitudeRpm": 0.32826041488420377,
+      "order8AmplitudeRpm": 0.402831620012927,
+      "heldOutSdRpmWithout8": 0.48867478135650894,
+      "heldOutSdRpmWithout1And8": 0.4318644857157922,
+      "fullWindowPeaksWithout8": [
+        {
+          "hz": 4.36,
+          "amplitudeRpm": 0.42490826433536677
+        },
+        {
+          "hz": 1.67,
+          "amplitudeRpm": 0.3254655005941339
+        },
+        {
+          "hz": 45.41,
+          "amplitudeRpm": 0.2336823316220721
+        },
+        {
+          "hz": 3.33,
+          "amplitudeRpm": 0.18496983335775596
+        },
+        {
+          "hz": 26.67,
+          "amplitudeRpm": 0.14712893318756728
+        },
+        {
+          "hz": 5.01,
+          "amplitudeRpm": 0.13660365930076537
+        }
+      ]
+    },
+    "return": {
+      "targetRpm": -60,
+      "order1AmplitudeRpm": 0.2129770985983065,
+      "order8AmplitudeRpm": 0.5381812922341781,
+      "heldOutSdRpmWithout8": 0.3938635233336089,
+      "heldOutSdRpmWithout1And8": 0.3641454825972035,
+      "fullWindowPeaksWithout8": [
+        {
+          "hz": 27.25,
+          "amplitudeRpm": 0.29806515309090403
+        },
+        {
+          "hz": 2.62,
+          "amplitudeRpm": 0.2674377307358374
+        },
+        {
+          "hz": 1.0,
+          "amplitudeRpm": 0.21270995264487694
+        },
+        {
+          "hz": 2.0,
+          "amplitudeRpm": 0.14561173744466513
+        },
+        {
+          "hz": 12.55,
+          "amplitudeRpm": 0.13168071620449587
+        },
+        {
+          "hz": 31.51,
+          "amplitudeRpm": 0.11716432999936914
+        }
+      ]
+    }
+  }
+}

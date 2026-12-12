@@ -1,0 +1,261 @@
+{
+  "id": "startup-reverse",
+  "node": 1,
+  "profile": "startup",
+  "direction": -1,
+  "firmware": "2.0.24",
+  "build": "Product",
+  "platforms": [
+    {
+      "targetRpm": -10,
+      "durationMs": 5000
+    }
+  ],
+  "limitsMilliRpm": {
+    "10": [
+      32000,
+      903915
+    ],
+    "60": [
+      72000,
+      2033810
+    ],
+    "100": [
+      110000,
+      3200000
+    ]
+  },
+  "targets": [
+    {
+      "sequence": 1,
+      "revPerMin": -10,
+      "sendHostMs": 1797068930209.3235,
+      "txAckHostMs": 1797068930243.9268
+    }
+  ],
+  "errors": {},
+  "stopConfirmed": true,
+  "startedAt": "2026-12-12T09:48:48.758831+00:00",
+  "status": "complete",
+  "bus": "CAN2 FD 500000/2000000 BRS=1 rx_drop=6 rx_lost=0",
+  "standardStatus": {
+    "node": 1,
+    "firmware": "2.0.24",
+    "build": "Product",
+    "diagnostic": false,
+    "buildFlags": 0,
+    "controls": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 5,
+      "5": 0,
+      "6": 75,
+      "7": 70,
+      "8": 0,
+      "9": 750
+    },
+    "softwareAngleTable": 0,
+    "startup": {
+      "phase": 0,
+      "reason": 0,
+      "lastReason": 1,
+      "pending": false
+    },
+    "appliedPwmPermille": 0,
+    "stagedTargetMilliRpm": 0,
+    "activeTargetMilliRpm": 0,
+    "expected": {
+      "firmware": "2.0.24",
+      "controls": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 5,
+        "5": 0,
+        "6": 75,
+        "7": 70,
+        "8": 0,
+        "9": 750
+      },
+      "softwareAngleTable": 0
+    },
+    "matches": true,
+    "storage": 16974081,
+    "flashSequence": 11,
+    "feedbackPeriodMs": 10,
+    "controlTask": {
+      "maxExecutionUs": 177,
+      "skipped": 0,
+      "overruns": 0,
+      "maxLatenessMs": 0,
+      "runs": 26553
+    },
+    "parameters": {
+      "0x010A": 300,
+      "0x0204": 2824735,
+      "0x020C": 30000,
+      "0x0409": 0,
+      "0x0803": -1,
+      "0x0804": -1,
+      "0x080B": 100000,
+      "0x0705": 2206,
+      "0x0402": 0
+    }
+  },
+  "initialStabilityAtRest": {
+    "samples": 41,
+    "firstSampleUs": 133044089,
+    "spanCounts": 0,
+    "last": {
+      "outputMilliRpm": 0,
+      "motorMilliRpm": 0,
+      "positionMilliDeg": 304727,
+      "targetMilliDeg": -2147483648,
+      "sampleUs": 133444032,
+      "positionCount": 27737,
+      "positionValid": true,
+      "positionZeroRevision": 1,
+      "nodeUptimeMs": 133449
+    }
+  },
+  "initialMtCount": 27737,
+  "pingCount": 61,
+  "armSendHostMs": 1797068930190.2278,
+  "startSendHostMs": 1797068930243.9277,
+  "startAckHostMs": 1797068930269.5378,
+  "stopSendHostMs": 1797068935290.4119,
+  "stopAckHostMs": 1797068935307.9307,
+  "stationaryAfterStop": {
+    "samples": 44,
+    "firstSampleUs": 138719033,
+    "spanCounts": 0,
+    "last": {
+      "outputMilliRpm": 0,
+      "motorMilliRpm": 0,
+      "positionMilliDeg": 812,
+      "targetMilliDeg": -2147483648,
+      "sampleUs": 139149032,
+      "positionCount": 74,
+      "positionValid": true,
+      "positionZeroRevision": 1,
+      "nodeUptimeMs": 139149
+    }
+  },
+  "wheelSamples": 613,
+  "wheelCaptureDropped": 0,
+  "maxSampleGapUs": 15001,
+  "masterAfter": {
+    "now_ms": 394843,
+    "motion_id": 0,
+    "ready": 1,
+    "running": 0,
+    "stop_pending": 0,
+    "trip": 0,
+    "valid": 3,
+    "speed_valid": 3,
+    "left_count": -1,
+    "right_count": 74,
+    "left_mrpm": 0,
+    "right_mrpm": 0,
+    "left_target_mrpm": 0,
+    "right_target_mrpm": 0,
+    "left_position_ms": 394841,
+    "right_position_ms": 394834,
+    "left_speed_ms": 394841,
+    "right_speed_ms": 394834,
+    "left_sample_us": 394899031,
+    "right_sample_us": 139179032,
+    "left_fault": 0,
+    "right_fault": 0
+  },
+  "standardStatusRestored": {
+    "node": 1,
+    "firmware": "2.0.24",
+    "build": "Product",
+    "diagnostic": false,
+    "buildFlags": 0,
+    "controls": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 5,
+      "5": 0,
+      "6": 75,
+      "7": 70,
+      "8": 0,
+      "9": 750
+    },
+    "softwareAngleTable": 0,
+    "startup": {
+      "phase": 0,
+      "reason": 0,
+      "lastReason": 1,
+      "pending": false
+    },
+    "appliedPwmPermille": 0,
+    "stagedTargetMilliRpm": 0,
+    "activeTargetMilliRpm": 0,
+    "expected": {
+      "firmware": "2.0.24",
+      "controls": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 5,
+        "5": 0,
+        "6": 75,
+        "7": 70,
+        "8": 0,
+        "9": 750
+      },
+      "softwareAngleTable": 0
+    },
+    "matches": true,
+    "storage": 16974081,
+    "flashSequence": 11,
+    "feedbackPeriodMs": 10,
+    "controlTask": {
+      "maxExecutionUs": 183,
+      "skipped": 0,
+      "overruns": 0,
+      "maxLatenessMs": 0,
+      "runs": 27932
+    },
+    "parameters": {
+      "0x010A": 300,
+      "0x0204": 2824735,
+      "0x020C": 30000,
+      "0x0409": 0,
+      "0x0803": -1,
+      "0x0804": -1,
+      "0x080B": 100000,
+      "0x0705": 2206,
+      "0x0402": 0
+    }
+  },
+  "timing": [
+    {
+      "index": 3,
+      "sequence": 1,
+      "kind": 1,
+      "result": 0,
+      "sofUs": 133517374,
+      "acceptUs": 133517501
+    },
+    {
+      "index": 4,
+      "sequence": 0,
+      "kind": 2,
+      "result": 2,
+      "sofUs": 138598383,
+      "acceptUs": 138598516,
+      "pwmUs": 138598545
+    }
+  ],
+  "endedAt": "2026-12-12T09:48:56.734539+00:00"
+}

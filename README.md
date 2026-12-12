@@ -20,9 +20,11 @@
 | 2026-12-11 | 右轮 Product 2.0.13 至 2.0.21 空载试验 | [42 条原始记录、起动和减速分析](future-tests/mt-correction-ab/next-round/NO-LOAD-01/) · [反向高速波动专题](future-tests/mt-correction-ab/next-round/NO-LOAD-01/REVERSE_HIGH_SPEED.md) |
 | 2026-12-11 | 右轮 Product 2.0.22 软件角度表校准 | [MT-CAL-01 双向训练、五条实测对照及停机读数](future-tests/mt-correction-ab/next-round/NO-LOAD-01/mt-calibration-next/) |
 | 2026-12-11 | 右轮 MT6826S 芯片自校准 | [校准过程、断电复查、正反向原始数据及反向八阶分析](future-tests/mt-correction-ab/next-round/NO-LOAD-01/mt-chip-calibration/) |
+| 2026-12-12 | 右轮 Product 2.0.24 空载试验 | [四条实测与反向高速八阶分析](future-tests/mt-correction-ab/next-round/engineering-consolidation/product-2.0.24/) · [100 rpm 剩余波动频谱](future-tests/mt-correction-ab/next-round/engineering-consolidation/product-2.0.24/residual-spectrum.png) · [原始数据](future-tests/mt-correction-ab/next-round/engineering-consolidation/product-2.0.24/captures/) |
 
 ## 分析报告与后续计划
 
+- **[Product 2.0.24 右轮实测与高速波动](future-tests/mt-correction-ab/next-round/engineering-consolidation/product-2.0.24/)**　分段交叉验证中，离线扣除八阶分量后，反向两段 60 rpm 的轮速方差分别下降 49.2% 和 47.1%，−100 rpm 仅下降 23.4%。正反向 100 rpm 均未连续 500 ms 保持在目标 ±1 rpm 内，剩余波动在约 4.36 Hz 和 45.41 Hz 均有峰值。
 - **[当前开发任务：标准运行模式定版与工程精简](future-tests/mt-correction-ab/next-round/STANDARD_MODE_ENGINEERING_PLAN.md)**　2026-12-12：接受现有右轮空载性能，固定前馈＋GMR PI＋S＋N2，统一上电配置，裁剪诊断与实验资源，完成短回归后推进左轮、双轮联调和整车落地。反向八阶及原收稳指标差距保留为已知问题，不再阻塞工程整理。
 - **[MT6826S 芯片自校准前后对照](future-tests/mt-correction-ab/next-round/NO-LOAD-01/mt-chip-calibration/)**　校准后 −100 rpm 的双轴角度差八阶幅值为 0.09120°，约为正向的 13.5 倍。同一轨迹按 50 ms 窗口回放时，叠加原软件角度表使一、二阶速度波动增大。
 - [历史计划：MT-CAL-01 试验与反向高速波动排查方法](future-tests/mt-correction-ab/next-round/NO-LOAD-01/MT_CALIBRATION_NEXT_PLAN.md)
